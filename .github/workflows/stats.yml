@@ -1,0 +1,30 @@
+name: Statistiques (lecture seule)
+
+# Lit les statistiques publiques des vidéos ; ne modifie rien sur la chaîne.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-apncuz]
+    paths: [analytics/stats.py, .github/workflows/stats.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lire les statistiques
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 analytics/stats.py
+      - name: Commiter le résultat
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add analytics/stats.json
+          git commit -m "Statistiques des vidéos" && git push || true
