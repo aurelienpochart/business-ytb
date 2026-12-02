@@ -1,0 +1,109 @@
+[
+ {
+  "at": "p0",
+  "type": "shot",
+  "props": {
+   "photo": "hotdog",
+   "dim": 0.6,
+   "logo": "logo_costco",
+   "kicker": "Costco hot dog and soda, 1985",
+   "number": "$1.50",
+   "numberDelay": 0.1,
+   "color": "gold",
+   "label": "the combo",
+   "source": "NPR; Tasting Table"
+  }
+ },
+ {
+  "at": "p0",
+  "type": "shot",
+  "props": {
+   "photo": "pizza",
+   "dim": 0.68,
+   "kicker": "1985",
+   "text": "Forty years *ago*."
+  },
+  "after": "a Costco hot dog"
+ },
+ {
+  "at": "p1",
+  "type": "shot",
+  "props": {
+   "photo": "menu",
+   "dim": 0.66,
+   "kicker": "Today",
+   "number": "$1.50",
+   "numberDelay": {
+    "$t": "a dollar fifty",
+    "offset": -0.1
+   },
+   "color": "teal",
+   "label": "still",
+   "source": "Costco food court, 2026"
+  }
+ },
+ {
+  "at": "p2",
+  "type": "shot",
+  "props": {
+   "photo": "hotdog2",
+   "dim": 0.66,
+   "icon": "TrendingUp",
+   "kicker": "Adjusted for inflation",
+   "number": "$4.70",
+   "numberDelay": {
+    "$t": "four seventy",
+    "offset": -0.1
+   },
+   "color": "gold",
+   "label": "what $1.50 in 1985 is worth now",
+   "source": "Our calculation, BLS CPI-U (1985 and Sept. 2026)"
+  }
+ },
+ {
+  "at": "p3",
+  "type": "shot",
+  "props": {
+   "photo": "counter",
+   "dim": 0.68,
+   "icon": "Users",
+   "kicker": "In one fiscal year (2023)",
+   "number": "≈200M",
+   "numberDelay": {
+    "$t": "two hundred million",
+    "offset": -0.1
+   },
+   "color": "gold",
+   "label": "hot dog combos sold",
+   "source": "NPR (June 3, 2024)"
+  }
+ },
+ {
+  "at": "p4",
+  "type": "shot",
+  "props": {
+   "photo": "selfserve",
+   "dim": 0.72,
+   "kicker": "Jim Sinegal, Costco co-founder",
+   "text": "Raise the price, and *I'll kill you*.",
+   "source": "Craig Jelinek, 425 Business (2018), via NPR"
+  }
+ },
+ {
+  "at": "p5",
+  "type": "shot",
+  "props": {
+   "photo": "store",
+   "dim": 0.66,
+   "logo": "logo_costco",
+   "kicker": "The real business",
+   "text": "The *membership* pays."
+  }
+ },
+ {
+  "at": "p5",
+  "after": "Full video on the channel",
+  "type": "endcard",
+  "props": {}
+ }
+]
