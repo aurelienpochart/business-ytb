@@ -9,5 +9,10 @@
     "numberLabel": "lost in 2024 alone",
     "logo": "logo_intel.svg",
     "logoRatio": 2.54
+  },
+  "done": {
+    "at": "2026-12-02T06:58:27Z",
+    "old_title": "How Intel Lost the Chip Crown",
+    "thumbnail": true
   }
 }

@@ -9,5 +9,10 @@
     "numberLabel": "its buildings, sold in 2014",
     "photo": "rl_sign.jpg",
     "photoPosition": "50% 40%"
+  },
+  "done": {
+    "at": "2026-12-02T06:58:36Z",
+    "old_title": "Endless Shrimp Didn't Sink Red Lobster",
+    "thumbnail": true
   }
 }
