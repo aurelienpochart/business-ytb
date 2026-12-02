@@ -1,58 +1,128 @@
 [
  {
   "id": "cfa_store",
-  "title": "File:Chick Fil A - Cranberry TWP, PA - panoramio.jpg"
+  "title": "File:Chick Fil A - Cranberry TWP, PA - panoramio.jpg",
+  "file": "media/cfa_store.jpg",
+  "license": "CC BY 3.0",
+  "artist": "v343790",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Chick_Fil_A_-_Cranberry_TWP,_PA_-_panoramio.jpg"
  },
  {
   "id": "cfa_night",
-  "title": "File:Chick-fil-A Fast Food Restaurant in West St Paul, Minnesota, 2018.jpg"
+  "title": "File:Chick-fil-A Fast Food Restaurant in West St Paul, Minnesota, 2018.jpg",
+  "file": "media/cfa_night.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Tony Webster from Minneapolis, Minnesota, United States",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Chick-fil-A_Fast_Food_Restaurant_in_West_St_Paul,_Minnesota,_2018.jpg"
  },
  {
   "id": "cfa_glass",
-  "title": "File:34th St 7th 8th Avs Mid td (2025-12-28) 02 - Chick-fil-A (219 West 34th Street).jpg"
+  "title": "File:34th St 7th 8th Avs Mid td (2025-12-28) 02 - Chick-fil-A (219 West 34th Street).jpg",
+  "file": "media/cfa_glass.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Tdorante10",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:34th_St_7th_8th_Avs_Mid_td_(2025-12-28)_02_-_Chick-fil-A_(219_West_34th_Street).jpg"
  },
  {
   "id": "cfa_inside",
-  "title": "File:A Chick-fil-A fast food restaurant interior in Cornelia, Georgia 04.jpg"
+  "title": "File:A Chick-fil-A fast food restaurant interior in Cornelia, Georgia 04.jpg",
+  "file": "media/cfa_inside.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Harrison Keely",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Chick-fil-A_fast_food_restaurant_interior_in_Cornelia,_Georgia_04.jpg"
  },
  {
   "id": "cfa_drive",
-  "title": "File:Truett's Luau double drive thru.JPG"
+  "title": "File:Truett's Luau double drive thru.JPG",
+  "file": "media/cfa_drive.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Michael Rivera",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Truett%27s_Luau_double_drive_thru.JPG"
  },
  {
   "id": "cfa_sandwich",
-  "title": "File:ChickFilA-ChickenSandwich.jpg"
+  "title": "File:ChickFilA-ChickenSandwich.jpg",
+  "file": "media/cfa_sandwich.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "J. Reed",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:ChickFilA-ChickenSandwich.jpg"
  },
  {
   "id": "cfa_bags",
-  "title": "File:Fast Food Fried Chicken Sandwiches.jpg"
+  "title": "File:Fast Food Fried Chicken Sandwiches.jpg",
+  "file": "media/cfa_bags.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Jackdude101",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Fast_Food_Fried_Chicken_Sandwiches.jpg"
  },
  {
   "id": "mcd_sign",
-  "title": "File:McDonald's in Indianapolis - Everett 01.jpg"
+  "title": "File:McDonald's in Indianapolis - Everett 01.jpg",
+  "file": "media/mcd_sign.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Valerie Everett",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:McDonald%27s_in_Indianapolis_-_Everett_01.jpg"
  },
  {
   "id": "mcd_night",
-  "title": "File:McDonald's Hsinchu Kuang Fu II Restaurant at night.jpg"
+  "title": "File:McDonald's Hsinchu Kuang Fu II Restaurant at night.jpg",
+  "file": "media/mcd_night.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Nomad112",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:McDonald%27s_Hsinchu_Kuang_Fu_II_Restaurant_at_night.jpg"
  },
  {
   "id": "mcd_store2",
-  "title": "File:McDonald's in Broad Ripple.jpg"
+  "title": "File:McDonald's in Broad Ripple.jpg",
+  "file": "media/mcd_store2.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Jeremy Eades",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:McDonald%27s_in_Broad_Ripple.jpg"
  },
  {
   "id": "fries",
-  "title": "File:Fast food in Kenya-French fries, beef burger, salad and sauce.jpg"
+  "title": "File:Fast food in Kenya-French fries, beef burger, salad and sauce.jpg",
+  "file": "media/fries.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Queen Asali",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Fast_food_in_Kenya-French_fries,_beef_burger,_salad_and_sauce.jpg"
  },
  {
   "id": "closed",
-  "title": "File:Sorry We're Closed sign Little Grill Collective Harrisonburg VA April 2009.jpg"
+  "title": "File:Sorry We're Closed sign Little Grill Collective Harrisonburg VA April 2009.jpg",
+  "file": "media/closed.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Artaxerxes",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Sorry_We%27re_Closed_sign_Little_Grill_Collective_Harrisonburg_VA_April_2009.jpg"
  },
  {
   "id": "logo_cfa",
-  "title": "File:Chick-fil-A Logo.svg"
+  "title": "File:Chick-fil-A Logo.svg",
+  "file": "media/logo_cfa.svg",
+  "license": "Public domain",
+  "artist": "Chick-fil-A",
+  "restrictions": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Chick-fil-A_Logo.svg"
  },
  {
   "id": "logo_mcd",
-  "title": "File:McDonald's Golden Arches.svg"
+  "title": "File:McDonald's Golden Arches.svg",
+  "file": "media/logo_mcd.svg",
+  "license": "Public domain",
+  "artist": "McDonald's",
+  "restrictions": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:McDonald%27s_Golden_Arches.svg"
  }
 ]
