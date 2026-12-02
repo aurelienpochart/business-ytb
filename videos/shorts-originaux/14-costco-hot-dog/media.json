@@ -1,50 +1,110 @@
 [
  {
   "id": "hotdog",
-  "title": "File:Food Court of Costco Wholesale (30503545035).jpg"
+  "title": "File:Food Court of Costco Wholesale (30503545035).jpg",
+  "file": "media/hotdog.jpg",
+  "license": "CC BY 2.0",
+  "artist": "GoToVan from Vancouver, Canada",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Food_Court_of_Costco_Wholesale_(30503545035).jpg"
  },
  {
   "id": "hotdog2",
-  "title": "File:20250523 192710 Costco hot dog Taichung Taiwan (horizontal).jpg"
+  "title": "File:20250523 192710 Costco hot dog Taichung Taiwan (horizontal).jpg",
+  "file": "media/hotdog2.jpg",
+  "license": "CC0",
+  "artist": "Saimmx",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:20250523_192710_Costco_hot_dog_Taichung_Taiwan_(horizontal).jpg"
  },
  {
   "id": "hotdog3",
-  "title": "File:20251023 171359 Hamamatsu Costco Hot Dog.jpg"
+  "title": "File:20251023 171359 Hamamatsu Costco Hot Dog.jpg",
+  "file": "media/hotdog3.jpg",
+  "license": "CC0",
+  "artist": "Saimmx",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:20251023_171359_Hamamatsu_Costco_Hot_Dog.jpg"
  },
  {
   "id": "menu",
-  "title": "File:Food court at Costco Wholesale Queens, October 21 2023, New York 4.jpg"
+  "title": "File:Food court at Costco Wholesale Queens, October 21 2023, New York 4.jpg",
+  "file": "media/menu.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Deans Charbal",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Food_court_at_Costco_Wholesale_Queens,_October_21_2023,_New_York_4.jpg"
  },
  {
   "id": "counter",
-  "title": "File:Food court at Costco Wholesale Queens, October 21 2023, New York 2.jpg"
+  "title": "File:Food court at Costco Wholesale Queens, October 21 2023, New York 2.jpg",
+  "file": "media/counter.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Deans Charbal",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Food_court_at_Costco_Wholesale_Queens,_October_21_2023,_New_York_2.jpg"
  },
  {
   "id": "store",
-  "title": "File:Costco Wholesale Club.jpg"
+  "title": "File:Costco Wholesale Club.jpg",
+  "file": "media/store.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Jacob Blanck",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Costco_Wholesale_Club.jpg"
  },
  {
   "id": "inside",
-  "title": "File:Costco Neihu Warehouse 1st Floor Food Area 20160320b.jpg"
+  "title": "File:Costco Neihu Warehouse 1st Floor Food Area 20160320b.jpg",
+  "file": "media/inside.jpg",
+  "license": "CC0",
+  "artist": "玄史生",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Costco_Neihu_Warehouse_1st_Floor_Food_Area_20160320b.jpg"
  },
  {
   "id": "carts",
-  "title": "File:Checkouts at 1st Floor, Costco Neihu Warehouse 20161229.jpg"
+  "title": "File:Checkouts at 1st Floor, Costco Neihu Warehouse 20161229.jpg",
+  "file": "media/carts.jpg",
+  "license": "CC0",
+  "artist": "玄史生",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Checkouts_at_1st_Floor,_Costco_Neihu_Warehouse_20161229.jpg"
  },
  {
   "id": "priceclub",
-  "title": "File:Price Club shopping cart.jpg"
+  "title": "File:Price Club shopping cart.jpg",
+  "file": "media/priceclub.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Amin Eshaiker",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Price_Club_shopping_cart.jpg"
  },
  {
   "id": "pizza",
-  "title": "File:Costco Pizza and Hot Dog (52504855383).jpg"
+  "title": "File:Costco Pizza and Hot Dog (52504855383).jpg",
+  "file": "media/pizza.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Matt Johnson",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Costco_Pizza_and_Hot_Dog_(52504855383).jpg"
  },
  {
   "id": "selfserve",
-  "title": "File:Costco food court self-service kiosks.jpg"
+  "title": "File:Costco food court self-service kiosks.jpg",
+  "file": "media/selfserve.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Nielsoncaetanosalmeron",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Costco_food_court_self-service_kiosks.jpg"
  },
  {
   "id": "logo_costco",
-  "title": "File:Costco Wholesale logo 2010-10-26.svg"
+  "title": "File:Costco Wholesale logo 2010-10-26.svg",
+  "file": "media/logo_costco.svg",
+  "license": "Public domain",
+  "artist": "Costco Wholesale",
+  "restrictions": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Costco_Wholesale_logo_2010-10-26.svg"
  }
 ]
