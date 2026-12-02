@@ -1,0 +1,591 @@
+1
+00:00:00,300 --> 00:00:05,218
+On October twenty ninth, Hershey told investors that the profit from its North
+
+2
+00:00:05,218 --> 00:00:09,820
+American candy business had jumped sixty six percent in a single quarter.
+
+3
+00:00:10,270 --> 00:00:12,565
+Here is what makes that strange.
+
+4
+00:00:12,565 --> 00:00:16,007
+The main thing Hershey buys, cocoa, has crashed.
+
+5
+00:00:16,007 --> 00:00:21,386
+It hit a record of almost thirteen thousand dollars a ton in December 2024.
+
+6
+00:00:21,386 --> 00:00:24,255
+This week it's around fifty two hundred.
+
+7
+00:00:24,255 --> 00:00:26,550
+That's down about sixty percent.
+
+8
+00:00:27,000 --> 00:00:28,653
+And the chocolate on the shelf?
+
+9
+00:00:28,653 --> 00:00:29,720
+It didn't come down.
+
+10
+00:00:30,170 --> 00:00:30,856
+So why not?
+
+11
+00:00:30,856 --> 00:00:33,037
+There are three usual explanations.
+
+12
+00:00:33,037 --> 00:00:36,092
+Hershey is still paying for old, expensive cocoa.
+
+13
+00:00:36,092 --> 00:00:39,146
+Hershey is making up for the years it lost money.
+
+14
+00:00:39,146 --> 00:00:42,076
+Or prices just don't come down once they go up.
+
+15
+00:00:42,076 --> 00:00:45,130
+We'll test all three, with Hershey's own numbers.
+
+16
+00:00:48,730 --> 00:00:50,243
+Start with the bean.
+
+17
+00:00:50,243 --> 00:00:53,496
+About two thirds of the world's cocoa grows
+
+18
+00:00:53,496 --> 00:00:56,900
+in just two countries, Ivory Coast and Ghana.
+
+19
+00:00:56,900 --> 00:01:02,347
+In 2023 and 2024, bad weather and sick trees wrecked the harvests there.
+
+20
+00:01:02,347 --> 00:01:06,130
+The world came up about half a million tons short.
+
+21
+00:01:06,580 --> 00:01:11,949
+For most of the last twenty years, cocoa cost two to three thousand dollars a ton.
+
+22
+00:01:11,949 --> 00:01:13,847
+Then the price went vertical.
+
+23
+00:01:13,847 --> 00:01:18,561
+Cocoa nearly tripled in 2024, and in December it set an all-time record:
+
+24
+00:01:18,561 --> 00:01:21,900
+twelve thousand nine hundred and six dollars a ton.
+
+25
+00:01:22,350 --> 00:01:23,833
+Then it all reversed.
+
+26
+00:01:23,833 --> 00:01:28,071
+Farmers planted, the rain came back, and buyers bought less.
+
+27
+00:01:28,071 --> 00:01:32,450
+By late February 2026, cocoa was below three thousand dollars.
+
+28
+00:01:32,450 --> 00:01:36,688
+Hershey itself now talks about a record surplus this season,
+
+29
+00:01:36,688 --> 00:01:41,350
+five to six hundred thousand tons more cocoa than the world needs.
+
+30
+00:01:41,800 --> 00:01:46,609
+Cocoa has bounced since then, to about fifty two hundred dollars a ton this week.
+
+31
+00:01:46,609 --> 00:01:49,400
+But that is still sixty percent below the peak.
+
+32
+00:01:49,850 --> 00:01:53,297
+So the most expensive ingredient got a lot cheaper.
+
+33
+00:01:53,297 --> 00:01:55,730
+Now let's look at the price you pay.
+
+34
+00:01:56,830 --> 00:02:00,032
+In July 2025, near the top of the cocoa spike,
+
+35
+00:02:00,032 --> 00:02:05,182
+Hershey announced a double-digit price increase across its American candy.
+
+36
+00:02:05,182 --> 00:02:07,270
+It hit shelves that September.
+
+37
+00:02:07,720 --> 00:02:13,650
+The tracking firm Datasembly saw chocolate shelf prices rise almost eight percent
+
+38
+00:02:13,650 --> 00:02:19,360
+in early 2025, and then another fourteen percent on top of that in early 2026.
+
+39
+00:02:19,810 --> 00:02:23,361
+And the government's price index for candy?
+
+40
+00:02:23,361 --> 00:02:28,233
+In September 2026 it was up almost eight percent in a year,
+
+41
+00:02:28,233 --> 00:02:30,711
+about twice overall inflation.
+
+42
+00:02:30,711 --> 00:02:33,931
+And since February it has barely moved.
+
+43
+00:02:33,931 --> 00:02:35,170
+Flat, not down.
+
+44
+00:02:35,620 --> 00:02:41,614
+So cocoa fell by more than half, and candy prices stopped rising, but did not fall.
+
+45
+00:02:41,614 --> 00:02:43,780
+Let's go through the suspects.
+
+46
+00:02:44,880 --> 00:02:48,746
+The first explanation is the one Hershey gives, and it's real.
+
+47
+00:02:48,746 --> 00:02:52,113
+Chocolate makers don't buy cocoa the day they need it.
+
+48
+00:02:52,113 --> 00:02:56,041
+They lock in prices months ahead, with contracts called hedges.
+
+49
+00:02:56,041 --> 00:02:59,720
+Hershey hedges anywhere from three months to two years out.
+
+50
+00:03:00,170 --> 00:03:02,636
+That protects Hershey when prices spike.
+
+51
+00:03:02,636 --> 00:03:05,163
+But it also means that when prices crash,
+
+52
+00:03:05,163 --> 00:03:08,553
+Hershey keeps paying the old, higher price for a while.
+
+53
+00:03:08,553 --> 00:03:12,066
+In February, its chief executive said Hershey was "hedged
+
+54
+00:03:12,066 --> 00:03:15,395
+above current market levels." Reuters says it can take
+
+55
+00:03:15,395 --> 00:03:18,970
+about ten months for a change in cocoa to reach the shelf.
+
+56
+00:03:19,420 --> 00:03:20,864
+Picture it like this.
+
+57
+00:03:20,864 --> 00:03:24,509
+Many chocolate makers locked in their cocoa at around
+
+58
+00:03:24,509 --> 00:03:27,741
+six thousand dollars a ton in the fall of 2025.
+
+59
+00:03:27,741 --> 00:03:32,693
+Say the cocoa arrives months later, when the market is at four thousand.
+
+60
+00:03:32,693 --> 00:03:34,549
+The company still pays six.
+
+61
+00:03:34,549 --> 00:03:37,850
+So a chocolate maker can be paying far more than
+
+62
+00:03:37,850 --> 00:03:41,220
+today's price, and be telling the truth about it.
+
+63
+00:03:41,670 --> 00:03:47,559
+So, part of the answer: in early 2026, Hershey was still eating expensive cocoa.
+
+64
+00:03:47,559 --> 00:03:52,490
+But cocoa has cost less than half its peak since the start of 2026.
+
+65
+00:03:52,490 --> 00:03:54,919
+That delay should be running out.
+
+66
+00:03:54,919 --> 00:03:57,790
+And Hershey's latest results say it is.
+
+67
+00:03:58,890 --> 00:04:01,893
+The second explanation: Hershey lost a lot
+
+68
+00:04:01,893 --> 00:04:04,968
+during the spike, and it's winning it back.
+
+69
+00:04:04,968 --> 00:04:06,183
+That's also true.
+
+70
+00:04:06,183 --> 00:04:10,331
+Hershey's North American candy business used to keep about
+
+71
+00:04:10,331 --> 00:04:14,835
+thirty four cents of operating profit on every dollar of sales.
+
+72
+00:04:14,835 --> 00:04:18,053
+In 2025, that fell to about twenty six cents.
+
+73
+00:04:18,053 --> 00:04:23,130
+In the last quarter of 2025, Hershey's total profit fell sixty percent.
+
+74
+00:04:23,580 --> 00:04:26,740
+Hershey says it absorbed the costs for two years,
+
+75
+00:04:26,740 --> 00:04:30,157
+and that its price increases didn't fully cover them.
+
+76
+00:04:30,157 --> 00:04:35,380
+And it was open about the plan: "to recover those costs over the next few years."
+
+77
+00:04:35,830 --> 00:04:39,372
+Now look at the latest quarter, July to September 2026.
+
+78
+00:04:39,372 --> 00:04:42,721
+Prices up about thirteen percent from a year before.
+
+79
+00:04:42,721 --> 00:04:45,619
+Profit from the segment up sixty six percent,
+
+80
+00:04:45,619 --> 00:04:48,324
+to nine hundred and fifty million dollars.
+
+81
+00:04:48,324 --> 00:04:53,670
+And the margin went from under twenty two cents on the dollar to almost thirty six.
+
+82
+00:04:54,120 --> 00:04:56,309
+Across the whole company, the same story.
+
+83
+00:04:56,309 --> 00:04:59,084
+Hershey's gross margin, what's left after paying for
+
+84
+00:04:59,084 --> 00:05:02,447
+ingredients and factories, rose almost eleven points in a year.
+
+85
+00:05:02,447 --> 00:05:05,117
+Its adjusted earnings per share more than doubled.
+
+86
+00:05:05,117 --> 00:05:08,960
+Hershey itself credits cocoa cost recovery and the timing of its hedges.
+
+87
+00:05:09,410 --> 00:05:12,286
+That's a strong season, with Halloween in it.
+
+88
+00:05:12,286 --> 00:05:15,674
+But thirty six cents is already higher than Hershey's
+
+89
+00:05:15,674 --> 00:05:19,190
+margin for the whole of 2023, before cocoa ever spiked.
+
+90
+00:05:19,190 --> 00:05:22,450
+By that measure, the comeback has already happened.
+
+91
+00:05:23,550 --> 00:05:25,644
+Which leaves the third explanation.
+
+92
+00:05:25,644 --> 00:05:28,217
+Economists have a name for it: prices go up
+
+93
+00:05:28,217 --> 00:05:30,790
+like a rocket and come down like a feather.
+
+94
+00:05:31,240 --> 00:05:34,986
+An analyst at the research firm NielsenIQ put the logic
+
+95
+00:05:34,986 --> 00:05:39,141
+plainly in February: "If the customer is still willing to pay
+
+96
+00:05:39,141 --> 00:05:43,160
+that higher price point, do we really take the price down?"
+
+97
+00:05:43,610 --> 00:05:46,916
+And Hershey's answer, on its October call, was no.
+
+98
+00:05:46,916 --> 00:05:52,139
+Asked whether chocolate had become too expensive compared with cheaper options,
+
+99
+00:05:52,139 --> 00:05:56,370
+its chief executive said: "It is not about rolling back prices."
+
+100
+00:05:56,820 --> 00:06:00,439
+Instead, Hershey says it will give value through "targeted
+
+101
+00:06:00,439 --> 00:06:03,434
+promotions" and new pack sizes and price points.
+
+102
+00:06:03,434 --> 00:06:07,552
+In its words, "bespoke promotions versus overall price decreases."
+
+103
+00:06:07,552 --> 00:06:11,420
+So the sticker stays where it is, and the deal comes and goes.
+
+104
+00:06:11,870 --> 00:06:12,774
+That matters.
+
+105
+00:06:12,774 --> 00:06:14,790
+A promotion can end any week.
+
+106
+00:06:14,790 --> 00:06:17,710
+A lower list price is hard to raise again.
+
+107
+00:06:18,160 --> 00:06:19,437
+Hershey isn't alone.
+
+108
+00:06:19,437 --> 00:06:23,397
+In February, the boss of Mondelez said he didn't expect to cut
+
+109
+00:06:23,397 --> 00:06:27,229
+prices unless cocoa fell below three thousand dollars a ton.
+
+110
+00:06:27,229 --> 00:06:29,720
+It has been well above that ever since.
+
+111
+00:06:30,820 --> 00:06:33,890
+But there's a limit to the feather, and it's you.
+
+112
+00:06:33,890 --> 00:06:37,336
+In that same quarter, Hershey sold about eleven percent
+
+113
+00:06:37,336 --> 00:06:40,281
+less candy in North America than a year before.
+
+114
+00:06:40,281 --> 00:06:42,976
+In convenience stores, candy, gum and mints
+
+115
+00:06:42,976 --> 00:06:45,733
+fell nearly five percent in September alone.
+
+116
+00:06:45,733 --> 00:06:50,620
+Hershey blames gas prices, inflation and interest rates piling up on shoppers.
+
+117
+00:06:51,070 --> 00:06:54,613
+In 2025, Americans spent almost seven percent
+
+118
+00:06:54,613 --> 00:06:58,470
+more on chocolate, and bought fewer pieces of it.
+
+119
+00:06:58,920 --> 00:07:01,400
+We've seen what happens next.
+
+120
+00:07:01,400 --> 00:07:08,327
+Mondelez, the maker of Cadbury and Milka, pushed prices up eight percent in 2025.
+
+121
+00:07:08,327 --> 00:07:11,063
+In Europe, shoppers walked away.
+
+122
+00:07:11,063 --> 00:07:16,280
+And in 2026, Mondelez cut some prices in Britain and Germany.
+
+123
+00:07:16,730 --> 00:07:19,417
+Hershey is moving too, just more quietly.
+
+124
+00:07:19,417 --> 00:07:23,021
+Its price increases drop to single digits this quarter,
+
+125
+00:07:23,021 --> 00:07:25,314
+and to low single digits next year.
+
+126
+00:07:25,314 --> 00:07:28,132
+It says it has "strong visibility into cost
+
+127
+00:07:28,132 --> 00:07:30,950
+deflation in 2027." And there's the recipe.
+
+128
+00:07:30,950 --> 00:07:35,471
+This year, the grandson of the man who invented Reese's Peanut Butter
+
+129
+00:07:35,471 --> 00:07:40,058
+Cups criticized Hershey for turning some of its products into what the
+
+130
+00:07:40,058 --> 00:07:44,383
+label calls "chocolate candy." Hershey has since promised that all
+
+131
+00:07:44,383 --> 00:07:48,970
+Hershey's and Reese's products will go back to their original recipes.
+
+132
+00:07:50,070 --> 00:07:53,103
+So why isn't chocolate getting cheaper?
+
+133
+00:07:53,103 --> 00:07:57,380
+Old cocoa explains the delay, but that delay is ending.
+
+134
+00:07:57,380 --> 00:08:01,112
+The comeback explains the profit, but the margin
+
+135
+00:08:01,112 --> 00:08:04,767
+is already past where it was before the crisis.
+
+136
+00:08:04,767 --> 00:08:08,577
+What's left is the simplest reason: a price comes
+
+137
+00:08:08,577 --> 00:08:12,310
+down when people stop paying it, and not before.
+
+138
+00:08:12,760 --> 00:08:14,477
+Cocoa, down sixty percent.
+
+139
+00:08:14,477 --> 00:08:19,366
+Hershey's candy margin, from twenty two cents on the dollar to thirty six.
+
+140
+00:08:19,366 --> 00:08:21,678
+And eleven percent less candy sold.
+
+141
+00:08:21,678 --> 00:08:24,320
+Those three numbers are the whole story.
+
+142
+00:08:24,770 --> 00:08:27,729
+So don't expect the price tag on a Hershey's bar to drop.
+
+143
+00:08:27,729 --> 00:08:30,999
+Watch for the deals, the bigger bags and the new "value" packs.
+
+144
+00:08:30,999 --> 00:08:33,490
+That's where the cocoa crash will show up first.
+
+145
+00:08:33,940 --> 00:08:37,225
+If you want to see the same story with another everyday price,
+
+146
+00:08:37,225 --> 00:08:40,034
+here's who really got paid when eggs hit six dollars.
+
+147
+00:08:40,034 --> 00:08:41,040
+I'm The Cost Curve.
+
+148
+00:08:41,040 --> 00:08:42,100
+Thanks for watching.
