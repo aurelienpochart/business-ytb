@@ -1,122 +1,272 @@
 [
  {
   "id": "hs_times",
-  "title": "File:The Strip Las Vegas (16811611024).jpg"
+  "title": "File:The Strip Las Vegas (16811611024).jpg",
+  "file": "media/hs_times.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Tomás Del Coro from Las Vegas, Nevada, USA",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Strip_Las_Vegas_(16811611024).jpg"
  },
  {
   "id": "hs_world",
-  "title": "File:Hershey Chocolate World, Hersheypark, 2013-08-10.jpg"
+  "title": "File:Hershey Chocolate World, Hersheypark, 2013-08-10.jpg",
+  "file": "media/hs_world.jpg",
+  "license": "Public domain",
+  "artist": "Paulo Ordoveza from Washington, DC",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hershey_Chocolate_World,_Hersheypark,_2013-08-10.jpg"
  },
  {
   "id": "hs_world_in",
-  "title": "File:Inside Hershey's Chocolate World NYC.jpg"
+  "title": "File:Inside Hershey's Chocolate World NYC.jpg",
+  "file": "media/hs_world_in.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "TaurusEmerald",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Inside_Hershey%27s_Chocolate_World_NYC.jpg"
  },
  {
   "id": "hs_factory",
-  "title": "File:Hershey Factory.jpg"
+  "title": "File:Hershey Factory.jpg",
+  "file": "media/hs_factory.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Antarctic96",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hershey_Factory.jpg"
  },
  {
   "id": "bar_open",
-  "title": "File:Hershey-bar-open.JPG"
+  "title": "File:Hershey-bar-open.JPG",
+  "file": "media/bar_open.jpg",
+  "license": "Public domain",
+  "artist": "Evan-Amos",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hershey-bar-open.JPG"
  },
  {
   "id": "bar_wrap",
-  "title": "File:HERSHEY'S Chocolate Bar Greatest Milk Chocolate.jpg"
+  "title": "File:HERSHEY'S Chocolate Bar Greatest Milk Chocolate.jpg",
+  "file": "media/bar_wrap.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Kfarren23",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:HERSHEY%27S_Chocolate_Bar_Greatest_Milk_Chocolate.jpg"
  },
  {
   "id": "bar_king",
-  "title": "File:Hershey's KING SIZE Milk Chocolate Bar (19476732213).jpg"
+  "title": "File:Hershey's KING SIZE Milk Chocolate Bar (19476732213).jpg",
+  "file": "media/bar_king.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Willis Lam",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hershey%27s_KING_SIZE_Milk_Chocolate_Bar_(19476732213).jpg"
  },
  {
   "id": "bars_many",
-  "title": "File:Hershey chocolate bar.jpg"
+  "title": "File:Hershey chocolate bar.jpg",
+  "file": "media/bars_many.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Famartin",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hershey_chocolate_bar.jpg"
  },
  {
   "id": "kisses",
-  "title": "File:Hershey's Kisses, Easter colours, Canada, 2026-02-27 01.jpg"
+  "title": "File:Hershey's Kisses, Easter colours, Canada, 2026-02-27 01.jpg",
+  "file": "media/kisses.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Chris Woodrich",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hershey%27s_Kisses,_Easter_colours,_Canada,_2026-02-27_01.jpg"
  },
  {
   "id": "kisses2",
-  "title": "File:Hershey's Kisses, Easter colours, Canada, 2026-02-27 02.jpg"
+  "title": "File:Hershey's Kisses, Easter colours, Canada, 2026-02-27 02.jpg",
+  "file": "media/kisses2.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Chris Woodrich",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hershey%27s_Kisses,_Easter_colours,_Canada,_2026-02-27_02.jpg"
  },
  {
   "id": "reeses",
-  "title": "File:Reeses-PB-Cups.jpg"
+  "title": "File:Reeses-PB-Cups.jpg",
+  "file": "media/reeses.jpg",
+  "license": "Public domain",
+  "artist": "Evan-Amos",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Reeses-PB-Cups.jpg"
  },
  {
   "id": "reeses_bag",
-  "title": "File:Peanut Butter Cups by Matthew Bisanz (cropped).JPG"
+  "title": "File:Peanut Butter Cups by Matthew Bisanz (cropped).JPG",
+  "file": "media/reeses_bag.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Peanut_Butter_Cups_by_Matthew_Bisanz.JPG: MBisanz\nderivative work: MBisanz talk",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Peanut_Butter_Cups_by_Matthew_Bisanz_(cropped).JPG"
  },
  {
   "id": "pods",
-  "title": "File:Cocoa Pods (Theobroma cacao).jpg"
+  "title": "File:Cocoa Pods (Theobroma cacao).jpg",
+  "file": "media/pods.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Sannidhishetty",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cocoa_Pods_(Theobroma_cacao).jpg"
  },
  {
   "id": "pods_tree",
-  "title": "File:Cocoa Pods.JPG"
+  "title": "File:Cocoa Pods.JPG",
+  "file": "media/pods_tree.jpg",
+  "license": "Public domain",
+  "artist": "Photo by Medicaster.",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cocoa_Pods.JPG"
  },
  {
   "id": "pods_basket",
-  "title": "File:Cocoa Pods and Seeds.jpg"
+  "title": "File:Cocoa Pods and Seeds.jpg",
+  "file": "media/pods_basket.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Lolay",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cocoa_Pods_and_Seeds.jpg"
  },
  {
   "id": "beans_dry",
-  "title": "File:Cocoa beans in Guadeloupe.jpg"
+  "title": "File:Cocoa beans in Guadeloupe.jpg",
+  "file": "media/beans_dry.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Pkraemer",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cocoa_beans_in_Guadeloupe.jpg"
  },
  {
   "id": "beans_close",
-  "title": "File:Sao Tome Monteforte Cocoa Beans Drying 2 (16062855549).jpg"
+  "title": "File:Sao Tome Monteforte Cocoa Beans Drying 2 (16062855549).jpg",
+  "file": "media/beans_close.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Chuck Moravec",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Sao_Tome_Monteforte_Cocoa_Beans_Drying_2_(16062855549).jpg"
  },
  {
   "id": "beans_sack",
-  "title": "File:Cocoa beans in a sack.jpg"
+  "title": "File:Cocoa beans in a sack.jpg",
+  "file": "media/beans_sack.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Ei'eke",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cocoa_beans_in_a_sack.jpg"
  },
  {
   "id": "farmer",
-  "title": "File:Cultivateur de cacao 01.jpg"
+  "title": "File:Cultivateur de cacao 01.jpg",
+  "file": "media/farmer.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "KokoDZ",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cultivateur_de_cacao_01.jpg"
  },
  {
   "id": "ghana_farm",
-  "title": "File:A cocoa farm in Ghana.jpg"
+  "title": "File:A cocoa farm in Ghana.jpg",
+  "file": "media/ghana_farm.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "King Bangaba",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:A_cocoa_farm_in_Ghana.jpg"
  },
  {
   "id": "ghana_women",
-  "title": "File:Zabzugu cocoa farm 02.jpg"
+  "title": "File:Zabzugu cocoa farm 02.jpg",
+  "file": "media/ghana_women.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Achiri Bitamsimli",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Zabzugu_cocoa_farm_02.jpg"
  },
  {
   "id": "candy_shelf",
-  "title": "File:Halloween candy 1.jpg"
+  "title": "File:Halloween candy 1.jpg",
+  "file": "media/candy_shelf.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "OhanaSurf",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Halloween_candy_1.jpg"
  },
  {
   "id": "candy_bag",
-  "title": "File:020231024 180820 Halloween candy.jpg"
+  "title": "File:020231024 180820 Halloween candy.jpg",
+  "file": "media/candy_bag.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Silar",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:020231024_180820_Halloween_candy.jpg"
  },
  {
   "id": "trick",
-  "title": "File:02024 1221 Trick-or-treating.jpg"
+  "title": "File:02024 1221 Trick-or-treating.jpg",
+  "file": "media/trick.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Silar",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:02024_1221_Trick-or-treating.jpg"
  },
  {
   "id": "trading",
-  "title": "File:Commodities futures trading (2535018248).jpg"
+  "title": "File:Commodities futures trading (2535018248).jpg",
+  "file": "media/trading.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Lars Plougmann from United States",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Commodities_futures_trading_(2535018248).jpg"
  },
  {
   "id": "logo_hershey",
-  "title": "File:Hershey company textlogo.svg"
+  "title": "File:Hershey company textlogo.svg",
+  "file": "media/logo_hershey.svg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "restrictions": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Hershey_company_textlogo.svg"
  },
  {
   "id": "logo_mondelez",
-  "title": "File:Mondelez International logo.jpg"
+  "title": "File:Mondelez International logo.jpg",
+  "file": "media/logo_mondelez.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Mondelez International",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Mondelez_International_logo.jpg"
  },
  {
   "id": "kitkat_hershey",
-  "title": "File:An Hershey’s, Hershey’s cookies and cream, and KitKat bar.jpg"
+  "title": "File:An Hershey’s, Hershey’s cookies and cream, and KitKat bar.jpg",
+  "file": "media/kitkat_hershey.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Dancingpolishcow",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:An_Hershey%E2%80%99s,_Hershey%E2%80%99s_cookies_and_cream,_and_KitKat_bar.jpg"
  },
  {
   "id": "easter",
-  "title": "File:Easter-Eggs-1.jpg"
+  "title": "File:Easter-Eggs-1.jpg",
+  "file": "media/easter.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Lotus Head from Johannesburg, Gauteng, South Africa",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Easter-Eggs-1.jpg"
  },
  {
   "id": "cocoa_butter",
-  "title": "File:Cocoa butter p1410148.JPG"
+  "title": "File:Cocoa butter p1410148.JPG",
+  "file": "media/cocoa_butter.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "David Monniaux",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cocoa_butter_p1410148.JPG"
  }
 ]
