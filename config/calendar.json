@@ -210,6 +210,12 @@
       "folder": "videos/11-starbucks/shorts/1",
       "video_id": "s2F0DyBIWjs",
       "publish_at": "2026-12-03T17:00:00Z"
+    },
+    {
+      "kind": "short",
+      "folder": "videos/shorts-originaux/13-airline-bags",
+      "video_id": "nW19cBQ_-i0",
+      "publish_at": "2026-12-04T17:00:00Z"
     }
   ]
 }
