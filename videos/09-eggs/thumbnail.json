@@ -1,9 +1,8 @@
 {
-  "variant": "etiquette",
-  "words": "Who *really* got paid?",
+  "variant": "choc",
+  "words": "The *DOJ* is suing",
   "number": "$6.23",
-  "from": "$1.93",
-  "numberLabel": "A DOZEN EGGS",
-  "photo": "shelf_full.jpg",
-  "photoPosition": "50% 50%"
+  "numberLabel": "a dozen eggs, 2025",
+  "photo": "eggs_closeup.jpg",
+  "color": "#FFD200"
 }

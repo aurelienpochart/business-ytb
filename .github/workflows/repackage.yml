@@ -1,0 +1,93 @@
+name: Réemballer une vidéo (titre, miniature)
+
+# Nouveau titre et, si repackage.json le demande, nouvelle miniature rendue depuis thumbnail.json.
+# Une seule fois par vidéo (pipeline/BOUCLE.md, « Réemballage »). Se lance tout seul quand un
+# repackage.json est poussé : traite toutes les vidéos dont le repackage.json n'a pas encore de « done ».
+on:
+  push:
+    branches: [claude/project-thread-t3c48c]
+    paths:
+      - videos/**/repackage.json
+  workflow_dispatch:
+    inputs:
+      video:
+        description: Dossier de la vidéo (vide = toutes les vidéos en attente)
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: commit-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  repackage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - id: list
+        name: Vidéos en attente
+        env:
+          ONLY: ${{ inputs.video }}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, pathlib
+          only = (os.environ.get("ONLY") or "").strip().rstrip("/")
+          todo = []
+          for f in sorted(pathlib.Path("videos").rglob("repackage.json")):
+              d = f.parent.as_posix()
+              if only and d != only:
+                  continue
+              cfg = json.loads(f.read_text())
+              if not cfg.get("done"):
+                  todo.append((d, bool(cfg.get("thumbnail"))))
+          print("todo=" + " ".join(d for d, _ in todo))
+          print("thumbs=" + " ".join(d for d, t in todo if t))
+          PY
+          cat "$GITHUB_OUTPUT"
+
+      - name: Rendre les nouvelles miniatures
+        if: steps.list.outputs.thumbs != ''
+        working-directory: remotion
+        run: |
+          npm ci --no-audit --no-fund
+          npx remotion browser ensure
+          for V in ${{ steps.list.outputs.thumbs }}; do
+            rm -rf public/media && mkdir -p public/media
+            cp "../$V/thumbnail.json" "../$V/metadata.json" public/
+            find "../$V/media" -maxdepth 1 -type f -exec cp {} public/media/ \;
+            npx remotion still Thumbnail out/thumbnail.png --scale=1
+            mkdir -p "../$V/build" && cp out/thumbnail.png "../$V/build/thumbnail.png"
+          done
+
+      - name: Mettre à jour sur YouTube
+        if: steps.list.outputs.todo != ''
+        working-directory: pipeline
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          THUMBS: ${{ steps.list.outputs.thumbs }}
+        run: |
+          for V in ${{ steps.list.outputs.todo }}; do
+            if [[ " $THUMBS " == *" $V "* ]]; then
+              python3 repackage.py "../$V" "../$V/build/thumbnail.png"
+            else
+              python3 repackage.py "../$V"
+            fi
+          done
+
+      - name: Commiter
+        if: steps.list.outputs.todo != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for V in ${{ steps.list.outputs.todo }}; do
+            git add "$V/repackage.json" "$V/metadata.json"
+            [ -f "$V/build/thumbnail.png" ] && git add -f "$V/build/thumbnail.png"
+          done
+          git commit -m "Réemballage : ${{ steps.list.outputs.todo }}" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

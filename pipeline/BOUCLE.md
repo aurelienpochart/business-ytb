@@ -4,8 +4,8 @@ Mise en place le 23/11/2026 à la demande d'aurelien : chaque vidéo longue publ
 
 ## Fonctionnement
 
-- Une **tâche programmée Claude** (« The Cost Curve : production automatique ») se lance **chaque mercredi et chaque samedi à 9 h 23 UTC** (10 h 23 à Paris), c'est-à-dire le lendemain des sorties du mardi et du vendredi 15 h UTC. Chaque lancement ouvre une session neuve sur ce dépôt.
-- La session lit ce fichier et suit la procédure ci-dessous. Si une vidéo longue est déjà programmée dans le futur, elle ne fait rien : la boucle ne produit donc qu'une vidéo d'avance et se cale toute seule sur les sorties, même après une panne.
+- Une **tâche programmée Claude** (« The Cost Curve : production automatique ») se lance **chaque mercredi et chaque samedi à 9 h 23 UTC** (10 h 23 à Paris). Chaque lancement ouvre une session neuve sur ce dépôt. Depuis le 02/12/2026, la vidéo longue de la semaine (vendredi 15 h UTC) est produite par le premier lancement qui trouve le calendrier vide ; chaque lancement fait aussi ses Shorts.
+- La session lit ce fichier et suit la procédure ci-dessous. Si une vidéo longue est déjà programmée dans le futur, elle ne fait pas de vidéo longue (seulement les Shorts) : la boucle ne produit donc qu'une vidéo d'avance et se cale toute seule sur les sorties, même après une panne.
 - Branche de production : `claude/project-thread-t3c48c` (celle de `config/boucle.json`). Toutes les productions y sont commitées et les workflows y tournent, pour que `config/calendar.json` reste à jour d'une production à l'autre.
 
 ## Arrêter la boucle
@@ -19,16 +19,63 @@ Une vidéo déjà envoyée reste programmée : pour l'empêcher de sortir, la re
 
 ## Procédure de chaque lancement
 
+**Depuis le 02/12/2026 (plan de visibilité validé par aurelien)** : 1 vidéo longue par semaine (vendredi 15 h UTC), 5 Shorts originaux par semaine, plus de Shorts extraits. Étude complète : /mnt/project-files/etude-visibilite/etude-visibilite.html. Les règles de ce fichier priment sur le skill `produire-video-youtube` quand elles diffèrent.
+
 1. `git fetch origin <branche>` puis travailler sur cette branche (worktree si besoin) ; pousser uniquement sur elle.
 2. Garde-fous, dans l'ordre ; si l'un bloque, s'arrêter et le dire dans le compte rendu :
    - `config/boucle.json` : `active` doit valoir `true`.
-   - `config/calendar.json` : si une entrée `kind: long` a un `publish_at` dans le futur, il n'y a rien à faire.
-   - Au plus 3 vidéos longues par semaine (le calendrier mar./ven. en donne 2).
    - Un échec d'envoi, une réclamation Content ID, un avertissement, une monétisation limitée ou un refus YPP signalé dans le dépôt ou la mémoire du projet : mettre `active` à `false`, ne rien envoyer, prévenir aurelien (retour à la validation manuelle, checklist de conformité).
-3. Choisir le sujet dans `config/sujets.md` (règles en tête du fichier), vérifier qu'il n'a pas déjà été traité (`videos/`), et le rayer.
-4. Produire la vidéo longue de bout en bout avec le skill `produire-video-youtube` (recherche sourcée et datée, script, métadonnées, médias, visuels, miniature en plusieurs variantes, rendu 1440p, contrôle de l'aperçu, musique, envoi en privé avec `publish_at` = `auto`), puis son Short extrait (`videos/<v>/shorts/1`), puis **un** Short original (`videos/shorts-originaux/<n>`, sujet du quotidien, `publish_at` = `auto`). Deux lancements par semaine donnent 2 Shorts originaux par semaine.
-5. Commiter les IDs YouTube (les workflows le font) et cocher le sujet dans `config/sujets.md`.
-6. Compte rendu final court : titre, date de sortie programmée (heure de Paris), liens YouTube, miniature retenue. Plus rien à faire dans YouTube Studio (voir « Fin des vidéos »).
+3. **Statistiques** : lancer le workflow `stats.yml` (lecture seule) sur la branche de production et lire `analytics/stats.json` (vues de chaque vidéo ; impressions, CTR, rétention et sources de trafic quand le jeton a le droit `yt-analytics.readonly`). S'en servir pour les étapes 4 à 6 : refaire ce qui marche, abandonner ce qui ne marche pas.
+4. **Réemballage** (voir plus bas) : toute vidéo longue ou Short sorti depuis au moins 7 jours avec moins de 50 vues, et jamais réemballé, reçoit un nouveau titre (et, pour une vidéo longue, une nouvelle miniature) via `repackage.yml`.
+5. **Vidéo longue** : seulement si aucune entrée `kind: long` de `config/calendar.json` n'a de `publish_at` dans le futur (sinon passer à l'étape 6). Au plus 1 par semaine.
+   - Choisir le sujet par l'emballage (section « Emballage d'abord »). `config/sujets.md` est une réserve d'idées, pas un ordre imposé.
+   - Produire de bout en bout avec le skill `produire-video-youtube`, en appliquant les sections « Emballage d'abord », « Script » et « Miniatures » ci-dessous. Envoi en privé avec `publish_at` = `auto` (vendredi suivant 15 h UTC).
+   - **Pas de Short extrait.** Exception : un passage qui tient seul avec une accroche « chiffre choc » ; il compte alors comme l'un des Shorts de l'étape 6.
+6. **Shorts originaux** : 3 le mercredi, 2 le samedi (5 par semaine), `videos/shorts-originaux/<n>`, `publish_at` = `auto` (un par jour, 17 h UTC). Ne pas en produire si 6 Shorts ou plus sont déjà programmés dans le futur. Formule : section « Shorts ».
+7. Commiter les IDs YouTube (les workflows le font) et cocher les sujets dans `config/sujets.md`.
+8. Compte rendu final court : titres, dates de sortie (heure de Paris), liens YouTube, miniature retenue, réemballages faits, et 3 chiffres de la semaine (vues totales, meilleure vidéo, CTR moyen si disponible).
+
+## Emballage d'abord (vidéo longue)
+
+Le titre et la miniature décident des vues ; on les écrit avant le script.
+- Chercher l'actualité de la semaine sur une marque que l'Américain moyen connaît (hausse de prix, faillite, fermetures, résultats records, rappel, polémique sourcée). Une actualité de moins de 7 jours passe avant la réserve.
+- Écrire au moins 10 titres candidats dans `videos/<v>/titres.md`, puis garder le meilleur selon ces règles :
+  - il **affirme un fait surprenant et vérifiable**, avec un chiffre ou un contraste (« Ferrari Makes 69x More Profit Per Car Than Toyota », « Starbucks Pays 13¢ for the Coffee in Your $9 Drink ») ;
+  - **une entreprise, un conflit** : pas de « How X Makes Money », « What Really Went Wrong at X », « The Rise and Fall of X » (déjà occupés par Company Man, Modern MBA, How Money Works…) ;
+  - 40 à 65 caractères, la marque dans les 3 premiers mots ;
+  - vérifier par une recherche web qu'aucune grosse chaîne n'a déjà publié le même angle ; si oui, changer d'angle ou de sujet.
+- Si aucun titre ne passe ces règles, prendre un autre sujet.
+
+## Script (vidéo longue)
+
+- 8 à 10 minutes (environ 1 300 à 1 600 mots), plus 12-14.
+- Les 30 premières secondes : le fait surprenant du titre, l'enjeu pour le spectateur et la promesse de la vidéo. Pas d'introduction de chaîne, pas de contexte historique avant 0:45.
+- Une question ouverte relancée à chaque tiers ; chaque section finit sur ce qui pousse à regarder la suivante.
+- Plus de mouvement à l'image : photos animées, cartes et graphiques qui bougent ; éviter les plans fixes de plus de 6 s.
+
+## Miniatures (vidéos longues, depuis le 02/12/2026)
+
+Utiliser en priorité les variantes `choc`, `duel` et `fleche` (remotion/src/ThumbnailVariantsPunch.tsx) ; les anciennes compositions sombres or/verre ne sont plus la règle.
+- Une couleur franche par vidéo (champ `color` : jaune, rouge, blanc, vert, bleu vif selon la marque), plus de fond bleu nuit uniforme.
+- Un objet central très gros (photo du produit ou du lieu, bien éclairée) et un chiffre géant.
+- 2 à 4 mots en sans-serif très gras, jamais une phrase ; les mots ne répètent pas le titre, ils le complètent.
+- Faire 3 variantes et contrôler chacune réduite à 320 x 180 (`npx remotion still … --scale=0.25`) : le chiffre et les mots doivent rester lisibles. Garder la plus lisible.
+
+## Shorts
+
+La formule qui a marché (Ferrari 881 vues, Nvidia 402, Big Mac 342) : **marque connue + comparaison chiffrée choquante**.
+- Le titre affirme le fait avec son chiffre : « [Marque] [verbe fort] [N]x [plus/moins] que [référence connue] » ou « [Produit connu] [a fait quelque chose d'inattendu] by [$X] ». Pas de titre en question vague (« Why X Costs So Much »).
+- Le chiffre et la comparaison sont à l'écran dès la première image, en très gros ; la phrase d'accroche dit le fait dans les 2 premières secondes.
+- 25 à 40 secondes, 70 à 100 mots, fin qui boucle sur le début.
+- Varier les marques et les secteurs ; une marque ne revient pas deux semaines de suite.
+
+## Réemballage
+
+Une vidéo qui a raté son test peut être retentée une fois avec un meilleur titre et une meilleure miniature.
+- Critère : sortie depuis au moins 7 jours, moins de 50 vues (`analytics/stats.json`), jamais réemballée (`videos/<v>/repackage.json` absent ou `done` vide).
+- Écrire `videos/<v>/repackage.json` : `{"title": "…", "thumbnail": true|false}` ; si `thumbnail` vaut true, mettre la nouvelle composition dans `thumbnail.json` (l'ancienne est gardée dans `repackage.json` sous `old_thumbnail`).
+- Pousser le `repackage.json` sur la branche de production : `repackage.yml` se lance tout seul (ou à la main, input `video`). Le workflow met à jour le titre (et la miniature), garde l'ancien titre et la date dans `repackage.json` (`done`).
+- Ne jamais réemballer deux fois la même vidéo ; ne pas toucher aux vidéos de plus de 50 vues.
 
 ## Fin des vidéos (depuis le 28/11/2026)
 

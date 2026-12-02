@@ -2,7 +2,9 @@
 
 Règle d'aurelien (09/11 puis 23/11) : des sujets qui font réagir l'Américain moyen, des choses qu'il voit tous les jours (Big Mac, œufs, café, courses, fast-food, abonnements, essence…), plutôt que des entreprises invisibles. Pas de politique partisane, pas d'accusation non sourcée, pas de conseil d'investissement.
 
-Chaque production prend le premier sujet de la liste qui respecte la rotation (pilier différent de la vidéo précédente si possible, jamais deux fois de suite le même gabarit, aucun pilier plus de deux fois de suite), le raye ici avec le numéro de la vidéo, et peut ajouter de nouvelles idées en bas (actualité récente vérifiée).
+**Depuis le 02/12/2026 (plan de visibilité)** : cette liste est une réserve, pas un ordre. Une actualité de la semaine sur une marque connue passe avant. Un sujet n'est retenu que si un titre « fait surprenant + chiffre » passe les règles de pipeline/BOUCLE.md (« Emballage d'abord ») et que l'angle n'a pas déjà été fait par une grosse chaîne. Ce qui a marché : marque très connue + chiffre choquant (Ferrari 69x, Big Mac, Nvidia) ; ce qui n'a pas marché : sujets du quotidien sans contraste (popcorn, sapin, Thanksgiving, Black Friday).
+
+Ancienne règle, toujours valable pour départager : chaque production prend le premier sujet de la liste qui respecte la rotation (pilier différent de la vidéo précédente si possible, jamais deux fois de suite le même gabarit, aucun pilier plus de deux fois de suite), le raye ici avec le numéro de la vidéo, et peut ajouter de nouvelles idées en bas (actualité récente vérifiée).
 
 Piliers : The Business Model, The Supply Chain, Rise & Fall, The Hidden Economics. Gabarits : The Question, The Teardown, The Timeline, The Journey.
 
@@ -26,6 +28,8 @@ Piliers : The Business Model, The Supply Chain, Rise & Fall, The Hidden Economic
 - [ ] L'iPhone : ce que coûte vraiment un iPhone à 1 199 $ (Supply Chain, Journey)
 
 ## Shorts originaux
+
+Formule obligatoire (BOUCLE.md, « Shorts ») : marque connue + comparaison chiffrée choquante, chiffre à l'écran dès la première image. Reformuler chaque idée ainsi avant de la produire.
 
 - [x] 08 Le dîner de Thanksgiving à 58,63 $
 - [x] 09 Le popcorn au cinéma (AMC)

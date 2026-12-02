@@ -1,1 +1,11 @@
-{"words": "*Dethroned*", "variant": "couronne", "number": "−$18.8B", "numberLabel": "lost in 2024 alone", "logo": "logo_intel.svg", "logoRatio": 2.54}
+{
+  "variant": "duel",
+  "words": "*Intel*",
+  "number": "+$19.9B",
+  "numberLabel": "2021",
+  "photo": "intel_hq.jpg",
+  "photo2": "fab_oregon.jpg",
+  "number2": "−$18.8B",
+  "label2": "2024",
+  "color": "#FFD200"
+}

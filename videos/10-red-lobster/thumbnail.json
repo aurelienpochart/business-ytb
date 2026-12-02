@@ -1,8 +1,8 @@
 {
-  "variant": "naufrage",
-  "words": "What *really* sank it?",
-  "number": "$1.5B",
-  "numberLabel": "its buildings, sold in 2014",
+  "variant": "choc",
+  "words": "Sold *its own* buildings",
+  "number": "$190M",
+  "numberLabel": "rent, every year",
   "photo": "rl_sign.jpg",
-  "photoPosition": "50% 40%"
+  "color": "#D2232A"
 }

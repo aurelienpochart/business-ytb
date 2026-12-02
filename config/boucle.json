@@ -1,7 +1,9 @@
 {
-  "_doc": "Interrupteur de la production automatique (pipeline/BOUCLE.md). active=false : la tâche programmée s'arrête sans rien produire.",
+  "_doc": "Interrupteur de la production automatique (pipeline/BOUCLE.md). active=false : la tâche programmée s'arrête sans rien produire. Depuis le 02/12/2026 (plan de visibilité) : 1 vidéo longue par semaine, 5 Shorts originaux par semaine, plus de Shorts extraits.",
   "active": true,
   "branch": "claude/project-thread-t3c48c",
-  "per_run": {"long": 1, "short_extract": 1, "short_original": 1},
-  "max_long_per_week": 3
+  "per_run": {"long": 1, "short_extract": 0, "short_original": {"wednesday": 3, "saturday": 2}},
+  "max_long_per_week": 1,
+  "max_shorts_scheduled_ahead": 6,
+  "repackage": {"after_days": 7, "min_views": 50, "max_times": 1}
 }

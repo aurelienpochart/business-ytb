@@ -1,1 +1,8 @@
-{"words": "Not the *groceries*", "variant": "carte", "number": "$5.9B", "numberLabel": "a year in membership fees", "logo": "logo_costco.svg", "logoRatio": 2.8}
+{
+  "variant": "choc",
+  "words": "*Not* the groceries",
+  "number": "$5.9B",
+  "numberLabel": "a year in fees",
+  "photo": "costco_front.jpg",
+  "color": "#005DAA"
+}

@@ -1,6 +1,8 @@
 {
-  "variant": "ticket",
-  "words": "The coffee is *13¢*",
-  "photo": "sb_night.jpg",
-  "photoPosition": "50% 50%"
+  "variant": "choc",
+  "words": "is *coffee*",
+  "number": "13¢",
+  "numberLabel": "of your $9 drink",
+  "photo": "sb_cup.jpg",
+  "color": "#00704A"
 }
