@@ -1,0 +1,155 @@
+[
+ {
+  "at": "p0",
+  "type": "shot",
+  "props": {
+   "photo": "cfa_store",
+   "dim": 0.66,
+   "logo": "logo_cfa",
+   "kicker": "Closed every Sunday",
+   "number": "1.9x",
+   "numberDelay": 0.1,
+   "color": "gold",
+   "label": "a McDonald's, in sales per restaurant",
+   "source": "QSR Magazine, 2025 U.S. data"
+  }
+ },
+ {
+  "at": "p0",
+  "type": "shot",
+  "props": {
+   "photo": "closed",
+   "dim": 0.7,
+   "kicker": "Every Sunday",
+   "text": "One day a week, *gone*."
+  },
+  "after": "One day a week"
+ },
+ {
+  "at": "p1",
+  "type": "shot",
+  "props": {
+   "photo": "cfa_glass",
+   "dim": 0.7,
+   "logo": "logo_cfa",
+   "icon": "Store",
+   "kicker": "Average Chick-fil-A, 2025",
+   "number": "$7.7M",
+   "numberDelay": {
+    "$t": "seven point seven",
+    "offset": -0.1
+   },
+   "color": "gold",
+   "label": "sales per U.S. restaurant",
+   "source": "QSR Magazine estimate"
+  }
+ },
+ {
+  "at": "p2",
+  "type": "shot",
+  "props": {
+   "photo": "mcd_sign",
+   "dim": 0.66,
+   "logo": "logo_mcd",
+   "icon": "Store",
+   "kicker": "Average McDonald's, 2025",
+   "number": "$4.1M",
+   "numberDelay": {
+    "$t": "four point one",
+    "offset": -0.1
+   },
+   "color": "teal",
+   "label": "sales per U.S. restaurant",
+   "source": "QSR Magazine, 2025 U.S. data"
+  }
+ },
+ {
+  "at": "p3",
+  "type": "shot",
+  "props": {
+   "photo": "cfa_sandwich",
+   "dim": 0.7,
+   "kicker": "Six days vs. seven",
+   "number": "1.9x",
+   "numberDelay": {
+    "$t": "twice",
+    "offset": -0.1
+   },
+   "color": "gold",
+   "label": "the sales of a McDonald's",
+   "source": "Our calculation from QSR Magazine"
+  }
+ },
+ {
+  "at": "p3",
+  "type": "shot",
+  "props": {
+   "photo": "cfa_bags",
+   "dim": 0.72,
+   "icon": "CalendarDays",
+   "kicker": "Per day open",
+   "number": "2.2x",
+   "numberDelay": {
+    "$t": "double",
+    "offset": -0.1
+   },
+   "color": "gold",
+   "label": "more than double",
+   "source": "Our calculation from QSR Magazine"
+  },
+  "after": "Per day open"
+ },
+ {
+  "at": "p4",
+  "type": "shot",
+  "props": {
+   "photo": "cfa_drive",
+   "dim": 0.7,
+   "logo": "logo_cfa",
+   "kicker": "U.S. restaurants",
+   "number": "3,287",
+   "numberDelay": {
+    "$t": "thirty-three hundred",
+    "offset": -0.1
+   },
+   "color": "gold",
+   "label": "Chick-fil-A",
+   "source": "QSR Magazine, 2025 U.S. data"
+  }
+ },
+ {
+  "at": "p4",
+  "type": "shot",
+  "props": {
+   "photo": "mcd_store2",
+   "dim": 0.7,
+   "logo": "logo_mcd",
+   "kicker": "U.S. restaurants",
+   "number": "13,706",
+   "numberDelay": {
+    "$t": "thirteen thousand",
+    "offset": -0.1
+   },
+   "color": "teal",
+   "label": "McDonald's",
+   "source": "QSR Magazine, 2025 U.S. data"
+  },
+  "after": "McDonald's has"
+ },
+ {
+  "at": "p5",
+  "type": "shot",
+  "props": {
+   "photo": "cfa_night",
+   "dim": 0.68,
+   "kicker": "Chick-fil-A",
+   "text": "Fewer days. *More* sales."
+  }
+ },
+ {
+  "at": "p5",
+  "after": "More on the channel",
+  "type": "endcard",
+  "props": {}
+ }
+]

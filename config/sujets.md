@@ -18,7 +18,7 @@ Piliers : The Business Model, The Supply Chain, Rise & Fall, The Hidden Economic
 - [ ] Walmart : comment le roi des petits prix gagne de l'argent (Business Model, Teardown)
 - [ ] Chipotle : pourquoi le burrito coûte plus et pèse moins (Hidden Economics, Question)
 - [ ] Spirit Airlines : la chute de la compagnie la moins chère d'Amérique (Rise & Fall, Timeline)
-- [ ] Le chocolat et Hershey : du cacao à 12 000 $ la tonne à la tablette (Supply Chain, Journey)
+- [x] 12 Hershey : le cacao a chuté de 60 %, le bénéfice chocolat de Hershey +66 % (Hidden Economics, Question ; 2/12)
 - [ ] Amazon Prime : ce que rapportent vraiment 139 $ par an (Business Model, Teardown)
 - [ ] L'assurance auto : pourquoi la prime a explosé (Hidden Economics, Question)
 - [ ] Dollar General : l'empire des petites villes et ses problèmes (Rise & Fall, Timeline)
@@ -36,10 +36,10 @@ Formule obligatoire (BOUCLE.md, « Shorts ») : marque connue + comparaison chif
 - [x] 10 Black Friday : combien les Américains dépensent en un week-end (à publier fin novembre)
 - [x] 11 Le sapin de Noël : pourquoi il coûte de plus en plus cher (30/11)
 - [ ] Les cartes cadeaux jamais utilisées (décembre)
-- [ ] Le hot-dog Costco à 1,50 $ depuis 1985
-- [ ] Chick-fil-A gagne plus par restaurant en étant fermé le dimanche
+- [x] 14 Le hot-dog Costco à 1,50 $ depuis 1985 (devrait coûter 4,70 $)
+- [x] 12 Chick-fil-A vend presque 2x un McDonald's par restaurant, fermé le dimanche
 - [ ] L'Arizona Iced Tea à 99 cents
-- [ ] Les frais de bagages des compagnies aériennes
+- [x] 13 Les frais de bagages (7,4 Md$) dépassent le bénéfice des compagnies américaines (6,0 Md$)
 - [ ] Les « resort fees » des hôtels
 - [ ] La station-service gagne plus sur les snacks que sur l'essence
 - [ ] Ce que coûte une pub au Super Bowl (fin janvier)
