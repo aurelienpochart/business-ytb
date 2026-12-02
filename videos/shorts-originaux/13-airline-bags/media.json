@@ -1,46 +1,101 @@
 [
  {
   "id": "suitcase",
-  "title": "File:Suitcase. The airport in Poznan.jpg"
+  "title": "File:Suitcase. The airport in Poznan.jpg",
+  "file": "media/suitcase.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "MOs810",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Suitcase._The_airport_in_Poznan.jpg"
  },
  {
   "id": "carousel",
-  "title": "File:Baggage claim carousel 2 with display screen at Terminal 3 of Toronto Pearson International Airport (YYZ).jpg"
+  "title": "File:Baggage claim carousel 2 with display screen at Terminal 3 of Toronto Pearson International Airport (YYZ).jpg",
+  "file": "media/carousel.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Silver Dovelet",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Baggage_claim_carousel_2_with_display_screen_at_Terminal_3_of_Toronto_Pearson_International_Airport_(YYZ).jpg"
  },
  {
   "id": "carousel2",
-  "title": "File:Zuerich airport-Baggage conveyor belt baggage claim-01ASD.jpg"
+  "title": "File:Zuerich airport-Baggage conveyor belt baggage claim-01ASD.jpg",
+  "file": "media/carousel2.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Asurnipal",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Zuerich_airport-Baggage_conveyor_belt_baggage_claim-01ASD.jpg"
  },
  {
   "id": "checkin",
-  "title": "File:Niigata Airport Check-in Counter 02.JPG"
+  "title": "File:Niigata Airport Check-in Counter 02.JPG",
+  "file": "media/checkin.jpg",
+  "license": "Public domain",
+  "artist": "Abasaa",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Niigata_Airport_Check-in_Counter_02.JPG"
  },
  {
   "id": "jetblue",
-  "title": "File:JetBlue Airways Airbus A321-231 (N983JT) departs LAX.jpg"
+  "title": "File:JetBlue Airways Airbus A321-231 (N983JT) departs LAX.jpg",
+  "file": "media/jetblue.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Greg Gayden",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:JetBlue_Airways_Airbus_A321-231_(N983JT)_departs_LAX.jpg"
  },
  {
   "id": "united",
-  "title": "File:United Boeing 737-700 N23708 BWI MD1.jpg"
+  "title": "File:United Boeing 737-700 N23708 BWI MD1.jpg",
+  "file": "media/united.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Acroterion",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:United_Boeing_737-700_N23708_BWI_MD1.jpg"
  },
  {
   "id": "southwest",
-  "title": "File:Southwest Boeing 737-800 N8676A BWI MD1.jpg"
+  "title": "File:Southwest Boeing 737-800 N8676A BWI MD1.jpg",
+  "file": "media/southwest.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Acroterion",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Southwest_Boeing_737-800_N8676A_BWI_MD1.jpg"
  },
  {
   "id": "delta",
-  "title": "File:Airbus A220-100 ‘N126DU - 8126’ Delta Air Lines.jpg"
+  "title": "File:Airbus A220-100 ‘N126DU - 8126’ Delta Air Lines.jpg",
+  "file": "media/delta.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Alan Wilson",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Airbus_A220-100_%E2%80%98N126DU_-_8126%E2%80%99_Delta_Air_Lines.jpg"
  },
  {
   "id": "tarmac",
-  "title": "File:BaggagehandlerLAS.JPG"
+  "title": "File:BaggagehandlerLAS.JPG",
+  "file": "media/tarmac.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Saskjon",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:BaggagehandlerLAS.JPG"
  },
  {
   "id": "containers",
-  "title": "File:United Airlines baggage carts at Tokyo-Narita International Airport.jpg"
+  "title": "File:United Airlines baggage carts at Tokyo-Narita International Airport.jpg",
+  "file": "media/containers.jpg",
+  "license": "CC0",
+  "artist": "Quintin Soloviev",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:United_Airlines_baggage_carts_at_Tokyo-Narita_International_Airport.jpg"
  },
  {
   "id": "terminal",
-  "title": "File:Washington Dulles International Airport at Dusk.jpg"
+  "title": "File:Washington Dulles International Airport at Dusk.jpg",
+  "file": "media/terminal.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Joe Ravi (Shutterstock iStock Dreamstime)",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Washington_Dulles_International_Airport_at_Dusk.jpg"
  }
 ]
