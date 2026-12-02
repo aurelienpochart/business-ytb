@@ -59,9 +59,9 @@ In July 2025, near the top of the cocoa spike, Hershey announced a double-digit 
 
 The tracking firm Datasembly saw chocolate shelf prices rise almost eight percent in early 2025, and then another fourteen percent on top of that in early 2026. [H9]
 
-> Ligne : indice BLS « candy and chewing gum », plat depuis février 2026.
+> Barres : indice BLS « candy and chewing gum » +7,7 % contre +3,7 % pour tous les prix (sept. 2026) ; plat depuis février.
 
-And the government's price index for candy? By August 2026 it was up eight percent in a year, more than twice overall inflation. Since February it has gone flat. Flat, not down. [H10]
+And the government's price index for candy? In September 2026 it was up almost eight percent in a year, about twice overall inflation. And since February it has barely moved. Flat, not down. [H10]
 
 > Énoncé : « Cocoa: −60%. Candy: still up. »
 

@@ -21,7 +21,7 @@ Ton : chiffres de Hershey et de sources publiques ; aucune accusation (pas d'« 
 | H7 | Kirk Tanner (PDG), 5 févr. 2026 : les hausses de 2025 « does not fully cover our cocoa cost inflation in 2026 » ; Hershey est « hedged above current [cocoa] market levels » | Axios, 13 févr. 2026 (9) ; (7) |
 | H8 | Hershey couvre ses matières premières **3 à 24 mois** à l'avance ; Reuters : « It can take 10 months or so for cocoa price changes to filter down to chocolate retail prices » | (7) d'après le 10-K ; Reuters (2) |
 | H9 | Prix du chocolat en rayon (Datasembly) : **+14 %** début 2026 sur un an, « on top of a 7.8% increase » à la même période de 2025 ; ventes de chocolat aux États-Unis **+6,7 %** en 2025, unités **−1,3 %** (NIQ) | AP via PBS, 13 févr. 2026 (10) |
-| H10 | Indice des prix BLS « candy and chewing gum » : **+8,1 %** sur un an en août 2026 (inflation générale +3,4 %) ; plat depuis février 2026, sans baisse | (7) d'après le BLS |
+| H10 | Indice des prix BLS « candy and chewing gum » : **+7,7 %** sur un an en septembre 2026, contre **+3,7 %** pour l'ensemble des prix (CPI-U 336,940) ; +8,1 % en août ; plat depuis février 2026 (113,9 en février, 113,7 en août, base déc. 2024 = 100), sans baisse | BLS, CPI de septembre 2026, 14 oct. 2026 (13) ; (7) |
 | H11 | Chris Costagli (NIQ) : « If the customer is still willing to pay that higher price point, do we really take the price down? » | (10) |
 | H12 | Marge du segment Confiserie Amérique du Nord : **34,2 % (2023)**, 32,3 % (2024), **26,3 % (2025)**, creux 24,2 % au T2 2025 | (7) d'après les rapports de Hershey |
 | H13 | T4 2025 : bénéfice net **−59,9 %** | CoBank (4) |
@@ -57,4 +57,5 @@ Ton : chiffres de Hershey et de sources publiques ; aucune accusation (pas d'« 
 9. Axios, 13 févr. 2026 : https://www.axios.com/2026/02/13/trump-tariffs-chocolate-prices-valentines-day
 10. AP via PBS NewsHour, 13 févr. 2026 : https://www.pbs.org/newshour/economy/roses-are-red-violets-are-blue-if-cocoa-is-cheaper-why-isnt-chocolate-too
 11. Hershey, communiqué T3 2026, 29 oct. 2026 : https://www.prnewswire.com/news-releases/hershey-reports-third-quarter-2026-financial-results-302922691.html
+13. BLS, Consumer Price Index, septembre 2026 (14 oct. 2026) : https://www.dol.gov/newsroom/economicdata/cpi_10142026.pdf
 12. Motley Fool, transcription de la conférence T3 2026 : https://www.fool.com/earnings/call-transcripts/2026/10/29/hershey-hsy-q3-2026-earnings-call-transcript/
