@@ -284,6 +284,29 @@ export const TINTS: Record<string, Palette> = {
       heroNumGlow: 'rgba(255,100,70,0.5)',
     },
   },
+  hershey: {
+    // Hershey (vidéo 12) : nuit chocolat noir, presque noire, halos cacao chaud comme une tablette sous une lampe
+    // de cuisine ; l'or reste l'accent principal (le prix). Les chiffres « teal » passent à un argent bleuté de
+    // papier de Kiss (#B9D3EA), lisible sur le brun et distinct de l'or et du rouge brique (cacao en chute).
+    C: {ink: '#070302', navy: '#180C07', navyLight: '#28160D', mute: '#B3A196', slate: '#8E7A6E', teal: '#B9D3EA'},
+    GRAD: {
+      teal: ['#4F6E8C', '#E2EEF8', 'rgba(185,211,234,0.40)'],
+      slate: ['#3A2A22', '#A7928A', 'rgba(167,146,138,0.25)'],
+    },
+    AMB: {
+      inkRgb: '7,3,2',
+      night: '#4A2413',
+      nightSoft: '#3B1D10',
+      orbCool: 'rgba(160,80,40,0.11)',
+      orbTeal: 'rgba(185,211,234,0.05)',
+      particle: '#f6e8dc',
+      photoGrade: 'rgba(90,40,16,0.24)',
+      photoFilter: '',
+      regradeFilter: 'saturate(0.6)',
+      heroNum: '#FFC861',
+      heroNumGlow: 'rgba(255,170,60,0.55)',
+    },
+  },
 };
 
 const DEFAULT = {C: {...C}, GRAD: {...GRAD}, AMB: {...AMB}};
