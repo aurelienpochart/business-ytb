@@ -1,0 +1,1220 @@
+[
+ {
+  "at": "c0p0",
+  "type": "hero",
+  "props": {
+   "photo": "hs_times",
+   "logo": "logo_hershey",
+   "number": "+66%",
+   "label": "profit, North American candy, July–Sept. 2026",
+   "kicker": "Hershey, October 29, 2026",
+   "numberAt": 6.4,
+   "source": "Hershey Q3 2026 results (Oct. 29, 2026)"
+  }
+ },
+ {
+  "at": "c0p1",
+  "type": "photo",
+  "props": {
+   "photo": "pods",
+   "kicker": "The main ingredient",
+   "text": "Cocoa *crashed*."
+  }
+ },
+ {
+  "at": "c0p1",
+  "after": "It hit a record",
+  "type": "line",
+  "props": {
+   "title": "Cocoa, $ per metric ton",
+   "points": [
+    {
+     "x": "2005–22",
+     "y": 2500,
+     "label": "≈ $2–3K"
+    },
+    {
+     "x": "Dec '23",
+     "y": 4200
+    },
+    {
+     "x": "Dec '24",
+     "y": 12906,
+     "label": "$12,906"
+    },
+    {
+     "x": "May '25",
+     "y": 10000
+    },
+    {
+     "x": "Dec '25",
+     "y": 6000
+    },
+    {
+     "x": "Feb '26",
+     "y": 2888,
+     "label": "$2,888"
+    },
+    {
+     "x": "Jun '26",
+     "y": 4360
+    },
+    {
+     "x": "Oct '26",
+     "y": 5613
+    },
+    {
+     "x": "Dec '26",
+     "y": 5216,
+     "label": "$5,216"
+    }
+   ],
+   "name": "Cocoa",
+   "prefix": "$",
+   "decimals": 0,
+   "draw": [
+    0.3,
+    7.5
+   ],
+   "color": "brick",
+   "source": "Trading Economics, ICE cocoa futures; CoBank; World Bank (approximate)"
+  }
+ },
+ {
+  "at": "c0p1",
+  "after": "That's down about",
+  "type": "numbers",
+  "props": {
+   "title": "Since the December 2024 record",
+   "items": [
+    {
+     "value": 60,
+     "prefix": "−",
+     "suffix": "%",
+     "label": "cocoa price",
+     "color": "brick",
+     "icon": "TrendingDown"
+    }
+   ],
+   "source": "Trading Economics, ICE cocoa futures (Dec. 1, 2026)"
+  },
+  "bg": "beans_dry"
+ },
+ {
+  "at": "c0p2",
+  "type": "statement",
+  "props": {
+   "kicker": "On the shelf",
+   "text": "Your chocolate? *Not cheaper.*",
+   "icon": "Tag",
+   "source": "BLS, candy and chewing gum index"
+  },
+  "bg": "candy_shelf"
+ },
+ {
+  "at": "c0p3",
+  "type": "trails",
+  "props": {
+   "question": "Why isn't chocolate getting cheaper?",
+   "trails": [
+    {
+     "label": "Old, expensive cocoa",
+     "icon": "Hourglass"
+    },
+    {
+     "label": "Making up for lost years",
+     "icon": "Undo2"
+    },
+    {
+     "label": "Prices don't come down",
+     "icon": "Feather"
+    }
+   ],
+   "current": -1
+  }
+ },
+ {
+  "at": "c1p0",
+  "type": "photo",
+  "props": {
+   "photo": "ghana_farm",
+   "kicker": "Ivory Coast and Ghana",
+   "text": "About *two thirds* of the world's cocoa.",
+   "focus": "50% 50%",
+   "source": "CoBank (Mar. 26, 2026)"
+  }
+ },
+ {
+  "at": "c1p0",
+  "after": "In 2023 and 2024",
+  "type": "numbers",
+  "props": {
+   "title": "World cocoa, 2024/25 season",
+   "items": [
+    {
+     "value": 0.5,
+     "decimals": 1,
+     "prefix": "≈ −",
+     "suffix": "M tons",
+     "label": "short of what buyers needed",
+     "color": "brick",
+     "icon": "CloudRain"
+    }
+   ],
+   "source": "CoBank (Mar. 26, 2026)"
+  },
+  "bg": "pods_tree"
+ },
+ {
+  "at": "c1p1",
+  "type": "line",
+  "props": {
+   "title": "Cocoa, $ per metric ton",
+   "points": [
+    {
+     "x": "2005–22",
+     "y": 2500,
+     "label": "≈ $2–3K"
+    },
+    {
+     "x": "Dec '23",
+     "y": 4200
+    },
+    {
+     "x": "Dec '24",
+     "y": 12906,
+     "label": "$12,906"
+    }
+   ],
+   "name": "Cocoa",
+   "prefix": "$",
+   "decimals": 0,
+   "draw": [
+    0.6,
+    9.0
+   ],
+   "color": "brick",
+   "source": "Trading Economics, ICE cocoa futures"
+  }
+ },
+ {
+  "at": "c1p2",
+  "type": "photo",
+  "props": {
+   "photo": "beans_close",
+   "kicker": "2025–26",
+   "text": "The rain came back.",
+   "focus": "50% 50%"
+  }
+ },
+ {
+  "at": "c1p2",
+  "after": "By late February",
+  "type": "line",
+  "props": {
+   "title": "Cocoa, $ per metric ton",
+   "points": [
+    {
+     "x": "2005–22",
+     "y": 2500,
+     "label": "≈ $2–3K"
+    },
+    {
+     "x": "Dec '23",
+     "y": 4200
+    },
+    {
+     "x": "Dec '24",
+     "y": 12906,
+     "label": "$12,906"
+    },
+    {
+     "x": "May '25",
+     "y": 10000
+    },
+    {
+     "x": "Dec '25",
+     "y": 6000
+    },
+    {
+     "x": "Feb '26",
+     "y": 2888,
+     "label": "$2,888"
+    }
+   ],
+   "name": "Cocoa",
+   "prefix": "$",
+   "decimals": 0,
+   "draw": [
+    0.3,
+    3.0
+   ],
+   "color": "brick",
+   "source": "Trading Economics, ICE cocoa futures; Benzinga (Mar. 3, 2026)"
+  }
+ },
+ {
+  "at": "c1p2",
+  "after": "Hershey itself",
+  "type": "numbers",
+  "props": {
+   "title": "Cocoa, 2025-26 season",
+   "items": [
+    {
+     "value": 500,
+     "prefix": "+",
+     "suffix": "–600K tons",
+     "label": "record surplus, per Hershey",
+     "color": "teal",
+     "icon": "Sprout"
+    }
+   ],
+   "source": "Hershey Q3 2026 prepared remarks"
+  },
+  "bg": "beans_sack"
+ },
+ {
+  "at": "c1p3",
+  "type": "line",
+  "props": {
+   "title": "Cocoa, $ per metric ton",
+   "points": [
+    {
+     "x": "2005–22",
+     "y": 2500,
+     "label": "≈ $2–3K"
+    },
+    {
+     "x": "Dec '23",
+     "y": 4200
+    },
+    {
+     "x": "Dec '24",
+     "y": 12906,
+     "label": "$12,906"
+    },
+    {
+     "x": "May '25",
+     "y": 10000
+    },
+    {
+     "x": "Dec '25",
+     "y": 6000
+    },
+    {
+     "x": "Feb '26",
+     "y": 2888,
+     "label": "$2,888"
+    },
+    {
+     "x": "Jun '26",
+     "y": 4360
+    },
+    {
+     "x": "Oct '26",
+     "y": 5613
+    },
+    {
+     "x": "Dec '26",
+     "y": 5216,
+     "label": "$5,216"
+    }
+   ],
+   "name": "Cocoa",
+   "prefix": "$",
+   "decimals": 0,
+   "draw": [
+    0.3,
+    4.0
+   ],
+   "color": "brick",
+   "source": "Trading Economics, ICE cocoa futures (Dec. 1, 2026)"
+  }
+ },
+ {
+  "at": "c1p4",
+  "type": "statement",
+  "props": {
+   "kicker": "The bill went down",
+   "text": "Did the *price*?",
+   "icon": "CircleHelp"
+  },
+  "bg": "bar_open"
+ },
+ {
+  "at": "c2p0",
+  "type": "timeline",
+  "props": {
+   "title": "Hershey's price increase",
+   "events": [
+    {
+     "date": "July 2025",
+     "text": "*Double-digit* increase announced"
+    },
+    {
+     "date": "Sept. 2025",
+     "text": "On the *shelves*",
+     "color": "teal"
+    }
+   ],
+   "stagger": 4.0,
+   "start": 0.6,
+   "source": "Hershey, via Business Model Analyst (Oct. 2026)"
+  },
+  "bg": "bar_king"
+ },
+ {
+  "at": "c2p1",
+  "type": "bars",
+  "props": {
+   "title": "Chocolate shelf prices, early in the year",
+   "bars": [
+    {
+     "label": "2025",
+     "value": 7.8,
+     "display": "+7.8%",
+     "color": "amber",
+     "note": "vs. early 2024"
+    },
+    {
+     "label": "2026",
+     "value": 14,
+     "display": "+14%",
+     "color": "brick",
+     "note": "on top of that"
+    }
+   ],
+   "delays": [
+    2.0,
+    5.5
+   ],
+   "source": "Datasembly, via AP (Feb. 13, 2026)"
+  }
+ },
+ {
+  "at": "c2p2",
+  "type": "bars",
+  "props": {
+   "title": "Prices, Sept. 2026 vs. a year before",
+   "bars": [
+    {
+     "label": "All prices",
+     "value": 3.7,
+     "display": "+3.7%",
+     "color": "slate"
+    },
+    {
+     "label": "Candy and gum",
+     "value": 7.7,
+     "display": "+7.7%",
+     "color": "amber"
+    }
+   ],
+   "delays": [
+    1.5,
+    3.0
+   ],
+   "source": "BLS, Consumer Price Index (Oct. 14, 2026)"
+  }
+ },
+ {
+  "at": "c2p2",
+  "after": "And since February",
+  "type": "statement",
+  "props": {
+   "kicker": "Candy prices since February",
+   "text": "Flat. *Not down.*",
+   "icon": "Scale",
+   "source": "BLS, via Business Model Analyst"
+  },
+  "bg": "candy_bag"
+ },
+ {
+  "at": "c2p3",
+  "type": "tiles",
+  "props": {
+   "kicker": "The score so far",
+   "items": [
+    {
+     "icon": "TrendingDown",
+     "label": "Cocoa",
+     "value": "−60%",
+     "sub": "from the record",
+     "color": "teal"
+    },
+    {
+     "icon": "Candy",
+     "label": "Candy prices",
+     "value": "still up",
+     "sub": "flat since February",
+     "color": "amber"
+    }
+   ],
+   "delays": [
+    0.4,
+    2.8
+   ],
+   "source": "Trading Economics; BLS"
+  }
+ },
+ {
+  "at": "c3p0",
+  "type": "trails",
+  "props": {
+   "question": "Why isn't chocolate getting cheaper?",
+   "trails": [
+    {
+     "label": "Old, expensive cocoa",
+     "icon": "Hourglass"
+    },
+    {
+     "label": "Making up for lost years",
+     "icon": "Undo2"
+    },
+    {
+     "label": "Prices don't come down",
+     "icon": "Feather"
+    }
+   ],
+   "current": 0
+  }
+ },
+ {
+  "at": "c3p0",
+  "after": "They lock in prices",
+  "type": "statement",
+  "props": {
+   "kicker": "Hedging",
+   "text": "Cocoa bought *3 to 24 months* ahead.",
+   "icon": "Lock",
+   "source": "Hershey 10-K, via Business Model Analyst"
+  },
+  "bg": "trading"
+ },
+ {
+  "at": "c3p1",
+  "type": "quote",
+  "props": {
+   "text": "Hedged above current market levels.",
+   "by": "Kirk Tanner, CEO of Hershey, February 2026",
+   "source": "Axios (Feb. 13, 2026)"
+  },
+  "after": "In February"
+ },
+ {
+  "at": "c3p1",
+  "after": "Reuters says",
+  "type": "numbers",
+  "props": {
+   "title": "From cocoa market to store shelf",
+   "items": [
+    {
+     "value": 10,
+     "prefix": "≈ ",
+     "suffix": " months",
+     "label": "for a cocoa price change to reach retail",
+     "color": "amber",
+     "icon": "CalendarClock"
+    }
+   ],
+   "source": "Reuters (May 20, 2026)"
+  },
+  "bg": "hs_factory"
+ },
+ {
+  "at": "c3p2",
+  "type": "prices",
+  "props": {
+   "kicker": "Illustration: one ton of cocoa",
+   "items": [
+    {
+     "name": "Price locked in",
+     "sub": "fall 2025",
+     "from": "$6,000",
+     "to": "$6,000"
+    },
+    {
+     "name": "Market price",
+     "sub": "when it arrives",
+     "from": "$6,000",
+     "to": "$4,000"
+    }
+   ],
+   "start": 0.8,
+   "stagger": 4.5,
+   "source": "CoBank (Mar. 26, 2026); figures illustrative"
+  }
+ },
+ {
+  "at": "c3p3",
+  "type": "trails",
+  "props": {
+   "question": "Why isn't chocolate getting cheaper?",
+   "trails": [
+    {
+     "label": "Old, expensive cocoa",
+     "icon": "Hourglass"
+    },
+    {
+     "label": "Making up for lost years",
+     "icon": "Undo2"
+    },
+    {
+     "label": "Prices don't come down",
+     "icon": "Feather"
+    }
+   ],
+   "current": 0,
+   "stampAt": 1.0
+  }
+ },
+ {
+  "at": "c3p3",
+  "after": "But cocoa has cost",
+  "type": "statement",
+  "props": {
+   "kicker": "Since January 2026",
+   "text": "Cocoa under *half* its peak.",
+   "icon": "Hourglass",
+   "source": "CoBank; Trading Economics"
+  },
+  "bg": "beans_dry"
+ },
+ {
+  "at": "c4p0",
+  "type": "trails",
+  "props": {
+   "question": "Why isn't chocolate getting cheaper?",
+   "trails": [
+    {
+     "label": "Old, expensive cocoa",
+     "icon": "Hourglass"
+    },
+    {
+     "label": "Making up for lost years",
+     "icon": "Undo2"
+    },
+    {
+     "label": "Prices don't come down",
+     "icon": "Feather"
+    }
+   ],
+   "current": 1,
+   "stamped": [
+    0
+   ]
+  }
+ },
+ {
+  "at": "c4p0",
+  "after": "Hershey's North American",
+  "type": "bars",
+  "props": {
+   "title": "North American candy: profit per $1 of sales",
+   "bars": [
+    {
+     "label": "2023",
+     "value": 34.2,
+     "display": "34¢",
+     "color": "amber"
+    },
+    {
+     "label": "2025",
+     "value": 26.3,
+     "display": "26¢",
+     "color": "brick"
+    }
+   ],
+   "delays": [
+    2.0,
+    6.5
+   ],
+   "source": "Hershey annual reports, via Business Model Analyst"
+  }
+ },
+ {
+  "at": "c4p0",
+  "after": "In the last quarter of 2025",
+  "type": "numbers",
+  "props": {
+   "title": "Hershey, Oct.–Dec. 2025",
+   "items": [
+    {
+     "value": 59.9,
+     "decimals": 1,
+     "prefix": "−",
+     "suffix": "%",
+     "label": "net income vs. a year before",
+     "color": "brick",
+     "icon": "TrendingDown"
+    }
+   ],
+   "source": "CoBank (Mar. 26, 2026)"
+  },
+  "bg": "hs_world"
+ },
+ {
+  "at": "c4p1",
+  "type": "quote",
+  "props": {
+   "text": "We absorbed unprecedented cocoa costs for two years before taking pricing in 2025 that didn't fully cover those costs.",
+   "by": "Allison Kleinfelter, Hershey, May 2026",
+   "source": "Axios (May 22, 2026)"
+  }
+ },
+ {
+  "at": "c4p1",
+  "after": "And it was open",
+  "type": "statement",
+  "props": {
+   "kicker": "Hershey's plan",
+   "text": "\"Recover those costs over the next *few years*.\"",
+   "icon": "Undo2",
+   "source": "Axios (May 22, 2026)"
+  },
+  "bg": "hs_world_in"
+ },
+ {
+  "at": "c4p2",
+  "type": "tiles",
+  "props": {
+   "kicker": "North American candy, July–Sept. 2026",
+   "items": [
+    {
+     "icon": "Tag",
+     "label": "Prices",
+     "value": "+13%",
+     "sub": "vs. a year before",
+     "color": "amber"
+    },
+    {
+     "icon": "Coins",
+     "label": "Segment profit",
+     "value": "+66%",
+     "sub": "$950 million",
+     "color": "amber"
+    }
+   ],
+   "delays": [
+    3.0,
+    5.2
+   ],
+   "source": "Hershey Q3 2026 results (Oct. 29, 2026)"
+  }
+ },
+ {
+  "at": "c4p2",
+  "after": "And the margin went",
+  "type": "bars",
+  "props": {
+   "title": "Profit per $1 of sales, July–Sept.",
+   "bars": [
+    {
+     "label": "2025",
+     "value": 21.8,
+     "display": "22¢",
+     "color": "brick"
+    },
+    {
+     "label": "2026",
+     "value": 35.8,
+     "display": "36¢",
+     "color": "amber"
+    }
+   ],
+   "delays": [
+    1.0,
+    2.6
+   ],
+   "source": "Hershey Q3 2026 results (Oct. 29, 2026)"
+  }
+ },
+ {
+  "at": "c4p3",
+  "type": "numbers",
+  "props": {
+   "title": "Hershey, July–Sept. 2026",
+   "items": [
+    {
+     "value": 10.9,
+     "decimals": 1,
+     "prefix": "+",
+     "suffix": " pts",
+     "label": "adjusted gross margin, to 42.7%",
+     "color": "amber",
+     "icon": "Percent"
+    },
+    {
+     "value": 103,
+     "prefix": "+",
+     "suffix": "%",
+     "label": "adjusted earnings per share",
+     "color": "teal",
+     "icon": "TrendingUp"
+    }
+   ],
+   "source": "Hershey Q3 2026 results (Oct. 29, 2026)"
+  }
+ },
+ {
+  "at": "c4p4",
+  "type": "photo",
+  "props": {
+   "photo": "trick",
+   "kicker": "July to September",
+   "text": "The *Halloween* quarter.",
+   "focus": "50% 50%"
+  }
+ },
+ {
+  "at": "c4p4",
+  "after": "But thirty six cents",
+  "type": "bars",
+  "props": {
+   "title": "North American candy: profit per $1 of sales",
+   "bars": [
+    {
+     "label": "2023, full year",
+     "value": 34.2,
+     "display": "34¢",
+     "color": "slate",
+     "note": "before the spike"
+    },
+    {
+     "label": "2025, full year",
+     "value": 26.3,
+     "display": "26¢",
+     "color": "brick"
+    },
+    {
+     "label": "Q3 2026",
+     "value": 35.8,
+     "display": "36¢",
+     "color": "amber"
+    }
+   ],
+   "delays": [
+    0.6,
+    1.6,
+    2.8
+   ],
+   "source": "Hershey reports; Hershey Q3 2026 results"
+  }
+ },
+ {
+  "at": "c4p4",
+  "after": "By that measure",
+  "type": "trails",
+  "props": {
+   "question": "Why isn't chocolate getting cheaper?",
+   "trails": [
+    {
+     "label": "Old, expensive cocoa",
+     "icon": "Hourglass"
+    },
+    {
+     "label": "Making up for lost years",
+     "icon": "Undo2"
+    },
+    {
+     "label": "Prices don't come down",
+     "icon": "Feather"
+    }
+   ],
+   "current": 1,
+   "stamped": [
+    0
+   ],
+   "stampAt": 0.6
+  }
+ },
+ {
+  "at": "c5p0",
+  "type": "trails",
+  "props": {
+   "question": "Why isn't chocolate getting cheaper?",
+   "trails": [
+    {
+     "label": "Old, expensive cocoa",
+     "icon": "Hourglass"
+    },
+    {
+     "label": "Making up for lost years",
+     "icon": "Undo2"
+    },
+    {
+     "label": "Prices don't come down",
+     "icon": "Feather"
+    }
+   ],
+   "current": 2,
+   "stamped": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "at": "c5p0",
+  "after": "prices go up like",
+  "type": "tiles",
+  "props": {
+   "kicker": "Rockets and feathers",
+   "items": [
+    {
+     "icon": "Rocket",
+     "label": "Up like a rocket",
+     "sub": "when costs rise",
+     "color": "brick"
+    },
+    {
+     "icon": "Feather",
+     "label": "Down like a feather",
+     "sub": "when costs fall",
+     "color": "teal"
+    }
+   ],
+   "delays": [
+    0.3,
+    2.0
+   ]
+  }
+ },
+ {
+  "at": "c5p1",
+  "type": "quote",
+  "props": {
+   "text": "If the customer is still willing to pay that higher price point, do we really take the price down?",
+   "by": "Chris Costagli, NielsenIQ, February 2026",
+   "source": "AP via PBS NewsHour (Feb. 13, 2026)"
+  }
+ },
+ {
+  "at": "c5p2",
+  "type": "photo",
+  "props": {
+   "photo": "kisses",
+   "kicker": "Hershey's earnings call, Oct. 29, 2026",
+   "text": "Too expensive?",
+   "focus": "50% 50%"
+  }
+ },
+ {
+  "at": "c5p2",
+  "after": "its chief executive",
+  "type": "quote",
+  "props": {
+   "text": "It is not about rolling back prices.",
+   "by": "Kirk Tanner, CEO of Hershey, October 29, 2026",
+   "source": "Hershey Q3 2026 earnings call (Motley Fool transcript)"
+  }
+ },
+ {
+  "at": "c5p3",
+  "type": "list",
+  "props": {
+   "title": "Hershey's \"value\" instead of lower prices",
+   "items": [
+    {
+     "label": "Targeted promotions",
+     "icon": "BadgePercent",
+     "highlight": true
+    },
+    {
+     "label": "New pack sizes",
+     "icon": "Package"
+    },
+    {
+     "label": "New price points",
+     "icon": "Tag"
+    }
+   ],
+   "stagger": 1.6,
+   "start": 0.8,
+   "source": "Hershey Q3 2026 earnings call"
+  },
+  "bg": "candy_shelf"
+ },
+ {
+  "at": "c5p3",
+  "after": "In its words",
+  "type": "quote",
+  "props": {
+   "text": "Bespoke promotions versus overall price decreases.",
+   "by": "Kirk Tanner, CEO of Hershey, October 29, 2026",
+   "source": "Hershey Q3 2026 earnings call (Motley Fool transcript)"
+  }
+ },
+ {
+  "at": "c5p4",
+  "type": "statement",
+  "props": {
+   "kicker": "Why it matters",
+   "text": "The list price is the *anchor*.",
+   "icon": "Anchor"
+  },
+  "bg": "bar_wrap"
+ },
+ {
+  "at": "c5p5",
+  "type": "numbers",
+  "props": {
+   "title": "Mondelez, February 2026",
+   "items": [
+    {
+     "value": 3000,
+     "prefix": "$",
+     "suffix": "/ton",
+     "label": "cocoa level before a price cut, per its CEO",
+     "color": "amber",
+     "icon": "Scale"
+    }
+   ],
+   "source": "CoBank (Mar. 26, 2026)"
+  },
+  "bg": "cocoa_butter"
+ },
+ {
+  "at": "c6p0",
+  "type": "trails",
+  "props": {
+   "question": "Why isn't chocolate getting cheaper?",
+   "trails": [
+    {
+     "label": "Old, expensive cocoa",
+     "icon": "Hourglass"
+    },
+    {
+     "label": "Making up for lost years",
+     "icon": "Undo2"
+    },
+    {
+     "label": "Prices don't come down",
+     "icon": "Feather"
+    }
+   ],
+   "current": 2,
+   "stamped": [
+    0,
+    1
+   ],
+   "stampAt": 0.4,
+   "stampText": "TRUE"
+  }
+ },
+ {
+  "at": "c6p0",
+  "after": "In that same quarter",
+  "type": "numbers",
+  "props": {
+   "title": "Hershey, North American candy, July–Sept. 2026",
+   "items": [
+    {
+     "value": 11,
+     "prefix": "≈ −",
+     "suffix": "%",
+     "label": "volume vs. a year before",
+     "color": "brick",
+     "icon": "ShoppingCart"
+    }
+   ],
+   "source": "Hershey Q3 2026 results (Oct. 29, 2026)"
+  },
+  "bg": "candy_bag"
+ },
+ {
+  "at": "c6p0",
+  "after": "In convenience stores",
+  "type": "numbers",
+  "props": {
+   "title": "U.S. convenience stores, September 2026",
+   "items": [
+    {
+     "value": 5,
+     "prefix": "≈ −",
+     "suffix": "%",
+     "label": "candy, gum and mints",
+     "color": "brick",
+     "icon": "Store"
+    }
+   ],
+   "source": "Hershey Q3 2026 prepared remarks"
+  },
+  "bg": "kitkat_hershey"
+ },
+ {
+  "at": "c6p1",
+  "type": "bars",
+  "props": {
+   "title": "U.S. chocolate, 2025 vs. 2024",
+   "bars": [
+    {
+     "label": "Dollars spent",
+     "value": 6.7,
+     "display": "+6.7%",
+     "color": "amber"
+    },
+    {
+     "label": "Units bought",
+     "value": -1.3,
+     "display": "−1.3%",
+     "color": "brick"
+    }
+   ],
+   "delays": [
+    1.2,
+    3.2
+   ],
+   "source": "NIQ, via AP (Feb. 13, 2026)"
+  }
+ },
+ {
+  "at": "c6p2",
+  "type": "photo",
+  "props": {
+   "photo": "easter",
+   "kicker": "Mondelez: Cadbury, Milka",
+   "text": "Prices *+8%* in 2025.",
+   "focus": "50% 50%",
+   "source": "AP via PBS NewsHour (Feb. 13, 2026)"
+  }
+ },
+ {
+  "at": "c6p2",
+  "after": "And in 2026",
+  "type": "statement",
+  "props": {
+   "kicker": "Mondelez, 2026",
+   "text": "Some prices *cut* in Britain and Germany.",
+   "icon": "TrendingDown",
+   "source": "AP (Feb. 13, 2026); Reuters (May 20, 2026)"
+  },
+  "bg": "candy_shelf"
+ },
+ {
+  "at": "c6p3",
+  "type": "timeline",
+  "props": {
+   "title": "Hershey, quietly",
+   "events": [
+    {
+     "date": "Q3 2026",
+     "text": "Price increases in the *high teens*"
+    },
+    {
+     "date": "Q4 2026",
+     "text": "*Single-digit* increases",
+     "color": "teal"
+    },
+    {
+     "date": "2027",
+     "text": "*Low single-digit*, and \"cost deflation\"",
+     "color": "teal"
+    }
+   ],
+   "stagger": 2.6,
+   "start": 0.5,
+   "source": "Hershey Q3 2026 earnings call and prepared remarks"
+  }
+ },
+ {
+  "at": "c6p3",
+  "after": "And there's the recipe",
+  "type": "photo",
+  "props": {
+   "photo": "reeses",
+   "kicker": "Reese's",
+   "text": "Back to the *original* recipes.",
+   "focus": "50% 50%",
+   "source": "Reuters (May 20, 2026)"
+  }
+ },
+ {
+  "at": "c7p0",
+  "type": "trails",
+  "props": {
+   "question": "Why isn't chocolate getting cheaper?",
+   "trails": [
+    {
+     "label": "Old, expensive cocoa",
+     "icon": "Hourglass"
+    },
+    {
+     "label": "Making up for lost years",
+     "icon": "Undo2"
+    },
+    {
+     "label": "Prices don't come down",
+     "icon": "Feather"
+    }
+   ],
+   "answer": {
+    "label": "You stop paying",
+    "icon": "ShoppingCart",
+    "sub": "prices fall when shoppers walk"
+   },
+   "stamped": [
+    0,
+    1,
+    2
+   ],
+   "revealAt": 7.0
+  }
+ },
+ {
+  "at": "c7p1",
+  "type": "tiles",
+  "props": {
+   "kicker": "The whole story",
+   "items": [
+    {
+     "icon": "TrendingDown",
+     "label": "Cocoa",
+     "value": "−60%",
+     "sub": "from the record",
+     "color": "teal"
+    },
+    {
+     "icon": "Percent",
+     "label": "Hershey's candy margin",
+     "value": "22¢ → 36¢",
+     "sub": "per $1, July–Sept.",
+     "color": "amber"
+    },
+    {
+     "icon": "ShoppingCart",
+     "label": "Candy sold",
+     "value": "−11%",
+     "sub": "North America",
+     "color": "brick"
+    }
+   ],
+   "delays": [
+    0.3,
+    2.4,
+    5.6
+   ],
+   "source": "Trading Economics; Hershey Q3 2026 results (Oct. 29, 2026)"
+  }
+ },
+ {
+  "at": "c7p2",
+  "type": "statement",
+  "props": {
+   "kicker": "What to watch",
+   "text": "The *deals*, not the sticker.",
+   "icon": "Eye"
+  },
+  "bg": "bars_many"
+ },
+ {
+  "at": "c7p3",
+  "type": "photo",
+  "props": {
+   "photo": "hs_world",
+   "kicker": "The Cost Curve",
+   "text": "Thanks for watching.",
+   "focus": "50% 50%"
+  }
+ }
+]

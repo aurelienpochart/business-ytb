@@ -1,0 +1,51 @@
+{
+ "title": "Hershey's Chocolate Profit Jumped 66% After Cocoa Crashed",
+ "summary": "Cocoa is down about 60% from its December 2024 record, yet chocolate prices haven't come down. In July–September 2026, profit from Hershey's North American candy business rose 66% and its margin went from 21.8% to 35.8%. We test the three usual explanations (old hedged cocoa, making up for lost years, sticky prices) with Hershey's own numbers. The 66% compares with a weak quarter a year earlier, and July–September includes Halloween.",
+ "chapter_titles": {
+  "0": "Profit up, cocoa down",
+  "1": "The crash",
+  "2": "The price tag",
+  "3": "Suspect one: old cocoa",
+  "4": "Suspect two: the comeback",
+  "5": "Suspect three: the feather",
+  "6": "The catch",
+  "7": "The answer"
+ },
+ "sources": [
+  "Hershey Q3 2026 results: https://www.prnewswire.com/news-releases/hershey-reports-third-quarter-2026-financial-results-302922691.html",
+  "Hershey Q3 2026 prepared remarks: https://hershey.gcs-web.com/static-files/b5403215-3c95-49ed-93d0-b27226148ec5",
+  "Hershey Q3 2026 call (Motley Fool): https://www.fool.com/earnings/call-transcripts/2026/10/29/hershey-hsy-q3-2026-earnings-call-transcript/",
+  "Cocoa futures: https://tradingeconomics.com/commodity/cocoa",
+  "Axios, May 2026: https://www.axios.com/2026/05/22/cocoa-chocolate-hershey-prices",
+  "Axios, Feb. 2026: https://www.axios.com/2026/02/13/trump-tariffs-chocolate-prices-valentines-day",
+  "AP via PBS, Feb. 2026: https://www.pbs.org/newshour/economy/roses-are-red-violets-are-blue-if-cocoa-is-cheaper-why-isnt-chocolate-too",
+  "Reuters, May 2026: https://finance.yahoo.com/markets/commodities/articles/cocoa-prices-melt-down-real-154416572.html",
+  "CoBank, Mar. 2026: https://www.cobank.com/knowledge-exchange/chocolate-lovers-shift-to-premium-brands-as-cocoa-prices-swing",
+  "BLS CPI, Sept. 2026: https://www.dol.gov/newsroom/economicdata/cpi_10142026.pdf",
+  "Hershey margins history (Business Model Analyst): https://businessmodelanalyst.com/halloween-candy-prices-cocoa-crash-hershey/"
+ ],
+ "credits": [
+  "Fonts: Inter, IBM Plex Mono, Instrument Serif (OFL); icons: Lucide (ISC). Charts by The Cost Curve from the sources above."
+ ],
+ "subject_company": "Hershey",
+ "tags": [
+  "Hershey",
+  "Hershey's",
+  "chocolate prices",
+  "cocoa prices",
+  "why is chocolate so expensive",
+  "cocoa crash",
+  "Reese's",
+  "candy prices",
+  "Hershey earnings",
+  "shrinkflation",
+  "inflation",
+  "business explained",
+  "The Cost Curve"
+ ],
+ "category_id": "27",
+ "contains_synthetic_media": true,
+ "made_for_kids": false,
+ "tint": "hershey",
+ "next_video": "videos/09-eggs"
+}

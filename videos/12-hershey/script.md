@@ -121,10 +121,6 @@ An analyst at the research firm NielsenIQ put the logic plainly in February: "If
 
 And Hershey's answer, on its October call, was no. Asked whether chocolate had become too expensive compared with cheaper options, its chief executive said: "It is not about rolling back prices." [H16]
 
-> Chiffres : Mondelez, pas de baisse « unless cocoa dips below $3,000 ».
-
-Hershey isn't alone. In February, the boss of Mondelez said he didn't expect to cut prices unless cocoa fell below three thousand dollars a ton. [H21] It has been well above that ever since.
-
 > Liste : promotions ciblées, nouveaux formats, petits prix d'appel.
 
 Instead, Hershey says it will give value through "targeted promotions" and new pack sizes and price points. In its words, "bespoke promotions versus overall price decreases." [H16] So the sticker stays where it is, and the deal comes and goes.
@@ -132,6 +128,10 @@ Instead, Hershey says it will give value through "targeted promotions" and new p
 > Énoncé : « The list price is the anchor. »
 
 That matters. A promotion can end any week. A lower list price is hard to raise again.
+
+> Chiffres : Mondelez, pas de baisse « unless cocoa dips below $3,000 ».
+
+Hershey isn't alone. In February, the boss of Mondelez said he didn't expect to cut prices unless cocoa fell below three thousand dollars a ton. [H21] It has been well above that ever since.
 
 ## 6. The catch
 

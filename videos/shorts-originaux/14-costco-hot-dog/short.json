@@ -1,0 +1,13 @@
+{
+  "format": "Then vs Now",
+  "angle": "Costco's hot dog and soda combo has cost $1.50 since 1985. Adjusted for U.S. consumer prices (CPI-U 107.6 in 1985, 336.94 in Sept. 2026), that's about $4.70 today. Costco sold nearly 200 million combos in fiscal 2023 (NPR). Founder Jim Sinegal reportedly told his successor he'd 'kill' him if he raised the price. The hot dog brings members back; the membership fees make the money.",
+  "hook": "Costco's hot dog should cost *$4.70*",
+  "paragraphs": [
+    "In {nineteen eighty-five|1985}, a Costco hot dog and soda cost {a dollar fifty|$1.50}.",
+    "Today? Still {a dollar fifty|$1.50}.",
+    "With forty years of inflation, that combo would cost about {four seventy|$4.70} now.",
+    "Costco sold nearly {two hundred million|200 million} of them in a single year.",
+    "Its co-founder, Jim Sinegal, reportedly warned the next boss: raise the price of the hot dog, and I'll kill you.",
+    "Costco doesn't need the hot dog to make money. The membership does that. Full video on the channel."
+  ]
+}
