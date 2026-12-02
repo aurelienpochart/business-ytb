@@ -1,0 +1,632 @@
+{
+ "generated_at": "2026-12-02T07:01:47Z",
+ "videos": [
+  {
+   "id": "7u5rmYz2k-M",
+   "kind": "long",
+   "folder": "videos/01-tesla",
+   "publish_at": "2026-10-23T15:00:00Z",
+   "title": "How Tesla Actually Makes Money",
+   "duration": "PT12M18S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "1033",
+    "likeCount": "7",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "cKCUly3HTNY",
+   "kind": "short",
+   "folder": "videos/01-tesla/shorts/1",
+   "publish_at": "2026-10-25T17:00:00Z",
+   "title": "Why Tesla's Rivals Paid It $1.58 Billion",
+   "duration": "PT50S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "11",
+    "likeCount": "3",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "SkjDDFQuy_k",
+   "kind": "long",
+   "folder": "videos/02-nvidia",
+   "publish_at": "2026-10-27T15:00:00Z",
+   "title": "Who Can Actually Beat Nvidia?",
+   "duration": "PT12M28S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "190",
+    "likeCount": "4",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "S4I-0n9ZBOg",
+   "kind": "short",
+   "folder": "videos/01-tesla/shorts/2",
+   "publish_at": "2026-10-28T17:00:00Z",
+   "title": "Tesla's Fastest-Growing Business Isn't Cars",
+   "duration": "PT52S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "8",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "t_Na39nFVpg",
+   "kind": "short",
+   "folder": "videos/02-nvidia/shorts/1",
+   "publish_at": "2026-10-29T17:00:00Z",
+   "title": "Nvidia's Biggest Rival Is Its Best Customer",
+   "duration": "PT48S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "402",
+    "likeCount": "5",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "GwBL1gpKZeE",
+   "kind": "long",
+   "folder": "videos/03-costco",
+   "publish_at": "2026-10-30T15:00:00Z",
+   "title": "Costco Barely Profits on Groceries. The Card Is the Business",
+   "duration": "PT11M59S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "8",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "7OwXK42wfQs",
+   "kind": "short",
+   "folder": "videos/02-nvidia/shorts/2",
+   "publish_at": "2026-11-01T17:00:00Z",
+   "title": "Why Cheaper AI Didn't Kill Nvidia",
+   "duration": "PT58S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "95",
+    "likeCount": "6",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "hOpx7IU0XvU",
+   "kind": "short",
+   "folder": "videos/03-costco/shorts/1",
+   "publish_at": "2026-11-02T17:00:00Z",
+   "title": "Where $100 at Costco really goes",
+   "duration": "PT51S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "11",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "sOiLMcA4evs",
+   "kind": "long",
+   "folder": "videos/04-intel",
+   "publish_at": "2026-11-03T15:00:00Z",
+   "title": "Intel Went From +$19.9B to −$18.8B in Three Years",
+   "duration": "PT14M9S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "4",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "gYGStBTm6Hk",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/01-apple-services",
+   "publish_at": "2026-11-04T17:00:00Z",
+   "title": "Is Apple Really a Hardware Company?",
+   "duration": "PT57S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "12",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "HfdxtZrA6YQ",
+   "kind": "short",
+   "folder": "videos/04-intel/shorts/1",
+   "publish_at": "2026-11-05T17:00:00Z",
+   "title": "How Intel lost the chip lead",
+   "duration": "PT55S",
+   "privacy": "private",
+   "stats": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "V9xGazRsyTo",
+   "kind": "long",
+   "folder": "videos/05-ryanair",
+   "publish_at": "2026-11-06T15:00:00Z",
+   "title": "How Ryanair Makes Money on €15 Flights",
+   "duration": "PT12M54S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "47",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "77hbDSs27bk",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/02-big-mac",
+   "publish_at": "2026-11-07T17:00:00Z",
+   "title": "The Big Mac Beat Inflation by $1.37",
+   "duration": "PT51S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "342",
+    "likeCount": "5",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "2"
+   }
+  },
+  {
+   "id": "VrG-CpslvKA",
+   "kind": "short",
+   "folder": "videos/05-ryanair/shorts/1",
+   "publish_at": "2026-11-08T17:00:00Z",
+   "title": "Ryanair's ticket doesn't pay for your flight",
+   "duration": "PT47S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "42",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "NV0fuE8pdjs",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/03-disney",
+   "publish_at": "2026-11-09T17:00:00Z",
+   "title": "61% of Disney's Profit Comes From One Division",
+   "duration": "PT55S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "2",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "RHi3KcfUbWs",
+   "kind": "long",
+   "folder": "videos/06-temu",
+   "publish_at": "2026-11-10T15:00:00Z",
+   "title": "Can Temu Survive Without Duty-Free Shipping?",
+   "duration": "PT12M37S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "97",
+    "likeCount": "2",
+    "dislikeCount": "1",
+    "favoriteCount": "0",
+    "commentCount": "1"
+   }
+  },
+  {
+   "id": "8OHKuzjuGp0",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/07-big-mac-minutes",
+   "publish_at": "2026-11-10T17:00:00Z",
+   "title": "A Big Mac Now Costs Less Work Than in 1990",
+   "duration": "PT50S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "4",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "cf2tKfzbjPY",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/04-coffee",
+   "publish_at": "2026-11-11T17:00:00Z",
+   "title": "Half the World's Coffee Comes From Two Countries",
+   "duration": "PT52S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "11",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "nm-oGn4lrZY",
+   "kind": "short",
+   "folder": "videos/06-temu/shorts/1",
+   "publish_at": "2026-11-12T17:00:00Z",
+   "title": "Temu's trick was one parcel at a time",
+   "duration": "PT53S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "9",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "VXVrAVBo0Uw",
+   "kind": "long",
+   "folder": "videos/07-netflix",
+   "publish_at": "2026-11-13T15:00:00Z",
+   "title": "How Netflix Turns a Third of Every Dollar Into Profit",
+   "duration": "PT13M17S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "13",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "AXyq5w7AZq0",
+   "kind": "short",
+   "folder": "videos/07-netflix/shorts/1",
+   "publish_at": "2026-11-15T17:00:00Z",
+   "title": "Where one Netflix dollar actually goes",
+   "duration": "PT40S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "41",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "9FgVT2qzy7o",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/05-ferrari",
+   "publish_at": "2026-11-16T17:00:00Z",
+   "title": "Ferrari Makes 69x More Profit Per Car Than Toyota",
+   "duration": "PT48S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "881",
+    "likeCount": "9",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "wTI0-V7peZQ",
+   "kind": "long",
+   "folder": "videos/08-boeing",
+   "publish_at": "2026-11-17T15:00:00Z",
+   "title": "What Really Went Wrong at Boeing",
+   "duration": "PT13M46S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "106",
+    "likeCount": "1",
+    "dislikeCount": "2",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "T9brXDbiXIE",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/06-lego",
+   "publish_at": "2026-11-18T17:00:00Z",
+   "title": "LEGO Now Makes More Profit Than It Used to Sell",
+   "duration": "PT48S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "2",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "FGzGglp-YKg",
+   "kind": "short",
+   "folder": "videos/08-boeing/shorts/1",
+   "publish_at": "2026-11-19T17:00:00Z",
+   "title": "Boeing spent $43B on its own shares. Then the bill came",
+   "duration": "PT55S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "26",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "I6nW2N785AI",
+   "kind": "long",
+   "folder": "videos/09-eggs",
+   "publish_at": "2026-11-24T15:00:00Z",
+   "title": "Why the DOJ Is Suing Over Your $6 Eggs",
+   "duration": "PT11M27S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "4",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "dRFCKP3rZ4w",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/08-thanksgiving",
+   "publish_at": "2026-11-24T17:00:00Z",
+   "title": "Thanksgiving Dinner for 10 Now Costs $58.63",
+   "duration": "PT46S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "8",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "6QbGXidT8lE",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/09-popcorn",
+   "publish_at": "2026-11-25T17:00:00Z",
+   "title": "Why Movie Theater Popcorn Costs So Much",
+   "duration": "PT38S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "3",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "_OB4yILIrj4",
+   "kind": "short",
+   "folder": "videos/09-eggs/shorts/1",
+   "publish_at": "2026-11-26T17:00:00Z",
+   "title": "The Secret Price Behind Your Eggs",
+   "duration": "PT43S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "5",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "rRZyWC4Q5TI",
+   "kind": "long",
+   "folder": "videos/10-red-lobster",
+   "publish_at": "2026-11-27T15:00:00Z",
+   "title": "Red Lobster Sold Its Buildings. Then Came $190M a Year in Rent",
+   "duration": "PT11M",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "3",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "kJEmJ_Dd1Kk",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/10-black-friday",
+   "publish_at": "2026-11-27T17:00:00Z",
+   "title": "What Americans Spend Over Black Friday Weekend",
+   "duration": "PT41S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "3",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "zqVKg8ns0h8",
+   "kind": "short",
+   "folder": "videos/10-red-lobster/shorts/1",
+   "publish_at": "2026-11-29T17:00:00Z",
+   "title": "What Really Sank Red Lobster",
+   "duration": "PT40S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "7",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "GCdW0YU9Q8A",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/11-christmas-tree",
+   "publish_at": "2026-11-30T17:00:00Z",
+   "title": "Why Your Christmas Tree Costs More Every Year",
+   "duration": "PT42S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "4",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "97Ia6PY1e5Q",
+   "kind": "long",
+   "folder": "videos/11-starbucks",
+   "publish_at": "2026-12-01T15:00:00Z",
+   "title": "Only 13¢ of Your $9 Starbucks Drink Is Coffee",
+   "duration": "PT9M48S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "2",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "s2F0DyBIWjs",
+   "kind": "short",
+   "folder": "videos/11-starbucks/shorts/1",
+   "publish_at": "2026-12-03T17:00:00Z",
+   "title": "Where Your $9 Starbucks Order Goes",
+   "duration": "PT38S",
+   "privacy": "private",
+   "stats": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  }
+ ],
+ "channel": [
+  {
+   "kind": "youtube#channel",
+   "etag": "x--Hp_Wh6TT_2FJ6j_eEUl2kDVA",
+   "id": "UC9jo-GByFScs7WJmBfq8nSg",
+   "snippet": {
+    "title": "The Cost Curve",
+    "description": "How does Costco make money on $60 memberships? Why are the world's best chips made on one island? Where did Nokia go?\nThe Cost Curve explains how business and industry really work: the money, the machines, the supply chains and the decisions behind the products you use every day. Every video starts from a question, follows the data, and lists its sources.\nNew long-form explainers every week, plus short breakdowns in between.\nWe don't give investment advice and we don't pick stocks. We explain how things work so you can make up your own mind.\nThe Cost Curve is produced with the help of AI tools, including a synthetic narrator voice. Research, sources and editorial choices are checked before publication.\n",
+    "customUrl": "@thecostcurvetv",
+    "publishedAt": "2026-10-15T11:39:03.933966Z",
+    "thumbnails": {
+     "default": {
+      "url": "https://yt3.ggpht.com/wn74_nCih8bmWf9KEk2eY6JDWKj-WKt_uao93GX8jxIQVdWx5jRKk3D0VIgeNJLTnVPW1LEezA=s88-c-k-c0x00ffffff-no-rj",
+      "width": 88,
+      "height": 88
+     },
+     "medium": {
+      "url": "https://yt3.ggpht.com/wn74_nCih8bmWf9KEk2eY6JDWKj-WKt_uao93GX8jxIQVdWx5jRKk3D0VIgeNJLTnVPW1LEezA=s240-c-k-c0x00ffffff-no-rj",
+      "width": 240,
+      "height": 240
+     },
+     "high": {
+      "url": "https://yt3.ggpht.com/wn74_nCih8bmWf9KEk2eY6JDWKj-WKt_uao93GX8jxIQVdWx5jRKk3D0VIgeNJLTnVPW1LEezA=s800-c-k-c0x00ffffff-no-rj",
+      "width": 800,
+      "height": 800
+     }
+    },
+    "localized": {
+     "title": "The Cost Curve",
+     "description": "How does Costco make money on $60 memberships? Why are the world's best chips made on one island? Where did Nokia go?\nThe Cost Curve explains how business and industry really work: the money, the machines, the supply chains and the decisions behind the products you use every day. Every video starts from a question, follows the data, and lists its sources.\nNew long-form explainers every week, plus short breakdowns in between.\nWe don't give investment advice and we don't pick stocks. We explain how things work so you can make up your own mind.\nThe Cost Curve is produced with the help of AI tools, including a synthetic narrator voice. Research, sources and editorial choices are checked before publication.\n"
+    },
+    "country": "FR"
+   },
+   "statistics": {
+    "viewCount": "3428",
+    "subscriberCount": "14",
+    "hiddenSubscriberCount": false,
+    "videoCount": "33"
+   }
+  }
+ ],
+ "analytics": {
+  "par_video": {
+   "error": 403,
+   "body": "{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCES"
+  },
+  "impressions_par_video": {
+   "error": 403,
+   "body": "{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCES"
+  },
+  "sources_de_trafic": {
+   "error": 403,
+   "body": "{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCES"
+  },
+  "sources_par_video": {
+   "error": 403,
+   "body": "{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCES"
+  },
+  "par_jour": {
+   "error": 403,
+   "body": "{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCES"
+  },
+  "pays": {
+   "error": 403,
+   "body": "{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCES"
+  }
+ }
+}
