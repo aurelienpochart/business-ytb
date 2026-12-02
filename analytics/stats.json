@@ -892,7 +892,7 @@
     "why are Christmas trees so expensive"
    ],
    "stats": {
-    "viewCount": "2",
+    "viewCount": "4",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -923,7 +923,7 @@
     "why is Starbucks so expensive"
    ],
    "stats": {
-    "viewCount": "1",
+    "viewCount": "2",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -959,7 +959,7 @@
  "channel": [
   {
    "kind": "youtube#channel",
-   "etag": "b5LvyhBlfQcUrk8LG4hdqi4fqig",
+   "etag": "vbSDJn5UdQ_TK3lvcQ1PTHLBq_M",
    "id": "UC9jo-GByFScs7WJmBfq8nSg",
    "snippet": {
     "title": "The Cost Curve",
@@ -990,7 +990,7 @@
     "country": "FR"
    },
    "statistics": {
-    "viewCount": "3428",
+    "viewCount": "3436",
     "subscriberCount": "14",
     "hiddenSubscriberCount": false,
     "videoCount": "33"
