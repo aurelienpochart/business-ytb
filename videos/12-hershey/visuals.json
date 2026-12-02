@@ -667,8 +667,8 @@
   "after": "And it was open",
   "type": "statement",
   "props": {
-   "kicker": "Hershey's plan",
-   "text": "\"Recover those costs over the next *few years*.\"",
+   "kicker": "Hershey's plan, in its words",
+   "text": "Recover those costs over the next *few years.*",
    "icon": "Undo2",
    "source": "Axios (May 22, 2026)"
   },
