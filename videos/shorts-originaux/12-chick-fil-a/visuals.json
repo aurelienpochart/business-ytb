@@ -90,7 +90,7 @@
    "kicker": "Per day open",
    "number": "2.2x",
    "numberDelay": {
-    "$t": "double",
+    "$t": "more than double",
     "offset": -0.1
    },
    "color": "gold",
