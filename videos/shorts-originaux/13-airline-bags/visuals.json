@@ -1,0 +1,118 @@
+[
+ {
+  "at": "p0",
+  "type": "shot",
+  "props": {
+   "photo": "carousel",
+   "dim": 0.68,
+   "icon": "Luggage",
+   "kicker": "U.S. airlines, 2025",
+   "number": "$7.4B",
+   "numberDelay": {
+    "$t": "seven point four",
+    "offset": -0.1
+   },
+   "color": "gold",
+   "label": "from bag fees alone",
+   "source": "BTS (May 12, 2026)"
+  }
+ },
+ {
+  "at": "p1",
+  "type": "shot",
+  "props": {
+   "photo": "united",
+   "dim": 0.66,
+   "icon": "Plane",
+   "kicker": "Whole industry, after taxes",
+   "number": "$6.0B",
+   "numberDelay": {
+    "$t": "Six billion",
+    "offset": -0.1
+   },
+   "color": "teal",
+   "label": "total net profit",
+   "source": "BTS (May 12, 2026)"
+  }
+ },
+ {
+  "at": "p2",
+  "type": "shot",
+  "props": {
+   "photo": "suitcase",
+   "dim": 0.66,
+   "kicker": "$7.4B vs. $6.0B",
+   "text": "Bags *beat* the profit."
+  }
+ },
+ {
+  "at": "p3",
+  "type": "shot",
+  "props": {
+   "photo": "containers",
+   "dim": 0.72,
+   "icon": "Coins",
+   "kicker": "Out of every $100 taken in",
+   "number": "$2.40",
+   "numberDelay": {
+    "$t": "two dollars forty",
+    "offset": -0.1
+   },
+   "color": "gold",
+   "label": "kept as profit",
+   "source": "BTS (May 12, 2026)"
+  }
+ },
+ {
+  "at": "p4",
+  "type": "shot",
+  "props": {
+   "photo": "southwest",
+   "dim": 0.66,
+   "icon": "Luggage",
+   "kicker": "Most big U.S. airlines",
+   "number": "$45",
+   "numberDelay": {
+    "$t": "forty-five",
+    "offset": -0.1
+   },
+   "color": "gold",
+   "label": "first checked bag",
+   "source": "AFAR (Nov. 10, 2026)"
+  }
+ },
+ {
+  "at": "p4",
+  "type": "shot",
+  "props": {
+   "photo": "jetblue",
+   "dim": 0.66,
+   "kicker": "JetBlue, since November",
+   "number": "$50",
+   "numberDelay": {
+    "$t": "fifty",
+    "offset": -0.1
+   },
+   "color": "gold",
+   "label": "first bag, off-peak",
+   "source": "AFAR (Nov. 10, 2026)"
+  },
+  "after": "JetBlue just went"
+ },
+ {
+  "at": "p5",
+  "type": "shot",
+  "props": {
+   "photo": "tarmac",
+   "dim": 0.68,
+   "kicker": "Your suitcase",
+   "text": "It's the *profit*."
+  }
+ },
+ {
+  "at": "p5",
+  "after": "More on the channel",
+  "type": "endcard",
+  "props": {}
+ }
+]
