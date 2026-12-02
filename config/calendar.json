@@ -212,6 +212,12 @@
       "publish_at": "2026-12-03T17:00:00Z"
     },
     {
+      "kind": "long",
+      "folder": "videos/12-hershey",
+      "video_id": "VmsXW9IVPpw",
+      "publish_at": "2026-12-04T15:00:00Z"
+    },
+    {
       "kind": "short",
       "folder": "videos/shorts-originaux/13-airline-bags",
       "video_id": "nW19cBQ_-i0",
