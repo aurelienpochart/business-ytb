@@ -48,6 +48,10 @@ for k in range(0, len(ids), 50):
             "id": v["id"], "kind": meta["kind"], "folder": meta["folder"], "publish_at": meta["publish_at"],
             "title": v["snippet"]["title"], "duration": v["contentDetails"]["duration"],
             "privacy": v["status"]["privacyStatus"], "stats": v.get("statistics", {}),
+            # Contrôle après envoi : rejet, échec, restriction d'âge ou de pays.
+            "upload_status": v["status"].get("uploadStatus"), "rejection": v["status"].get("rejectionReason"),
+            "failure": v["status"].get("failureReason"), "age_restricted": v["contentDetails"].get("contentRating", {}).get("ytRating") == "ytAgeRestricted",
+            "region_restriction": v["contentDetails"].get("regionRestriction"),
         })
 
 report("par_video", dimensions="video", metrics="views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained,likes", sort="-views", maxResults="200")

@@ -24,6 +24,7 @@ Une vidéo déjà envoyée reste programmée : pour l'empêcher de sortir, la re
 1. `git fetch origin <branche>` puis travailler sur cette branche (worktree si besoin) ; pousser uniquement sur elle.
 2. Garde-fous, dans l'ordre ; si l'un bloque, s'arrêter et le dire dans le compte rendu :
    - `config/boucle.json` : `active` doit valoir `true`.
+   - Dans `analytics/stats.json` (étape 3), une vidéo avec `rejection`, `failure`, `upload_status` = rejected/failed, `age_restricted` ou `region_restriction` compte comme un signal négatif ci-dessous.
    - Un échec d'envoi, une réclamation Content ID, un avertissement, une monétisation limitée ou un refus YPP signalé dans le dépôt ou la mémoire du projet : mettre `active` à `false`, ne rien envoyer, prévenir aurelien (retour à la validation manuelle, checklist de conformité).
 3. **Statistiques** : lancer le workflow `stats.yml` (lecture seule) sur la branche de production et lire `analytics/stats.json` (vues de chaque vidéo ; impressions, CTR, rétention et sources de trafic quand le jeton a le droit `yt-analytics.readonly`). S'en servir pour les étapes 4 à 6 : refaire ce qui marche, abandonner ce qui ne marche pas.
 4. **Réemballage** (voir plus bas) : toute vidéo longue ou Short sorti depuis au moins 7 jours avec moins de 50 vues, et jamais réemballé, reçoit un nouveau titre (et, pour une vidéo longue, une nouvelle miniature) via `repackage.yml`.
@@ -33,6 +34,7 @@ Une vidéo déjà envoyée reste programmée : pour l'empêcher de sortir, la re
    - **Pas de Short extrait.** Exception : un passage qui tient seul avec une accroche « chiffre choc » ; il compte alors comme l'un des Shorts de l'étape 6.
 6. **Shorts originaux** : 3 le mercredi, 2 le samedi (5 par semaine), `videos/shorts-originaux/<n>`, `publish_at` = `auto` (un par jour, 17 h UTC). Ne pas en produire si 6 Shorts ou plus sont déjà programmés dans le futur. Formule : section « Shorts ».
 7. Commiter les IDs YouTube (les workflows le font) et cocher les sujets dans `config/sujets.md`.
+7 bis. **Entretien de la chaîne** (section plus bas) : ajouter chaque nouvelle vidéo dans la bonne playlist de `config/playlists.json` (le push lance `channel.yml`), lire `analytics/comments.json` et répondre aux commentaires sans réponse dans `config/replies.json`.
 8. Compte rendu final court : titres, dates de sortie (heure de Paris), liens YouTube, miniature retenue, réemballages faits, et 3 chiffres de la semaine (vues totales, meilleure vidéo, CTR moyen si disponible).
 
 ## Emballage d'abord (vidéo longue)
@@ -68,6 +70,24 @@ La formule qui a marché (Ferrari 881 vues, Nvidia 402, Big Mac 342) : **marque 
 - Le chiffre et la comparaison sont à l'écran dès la première image, en très gros ; la phrase d'accroche dit le fait dans les 2 premières secondes.
 - 25 à 40 secondes, 70 à 100 mots, fin qui boucle sur le début.
 - Varier les marques et les secteurs ; une marque ne revient pas deux semaines de suite.
+
+## Entretien de la chaîne (sans Studio, depuis le 04/12/2026)
+
+aurelien ne va plus du tout dans Studio. `channel.yml` (pipeline/channel_upkeep.py) fait, à chaque push de `config/playlists.json` ou `config/replies.json`, ou à la main :
+- **Playlists** : celles de `config/playlists.json`, créées en public si absentes, vidéos manquantes ajoutées. Une vidéo longue va dans la playlist de son thème (créer un nouveau thème quand 2 vidéos au moins le justifient) ; un Short « chiffre choc » qui dépasse 100 vues va dans « Shocking Numbers (Shorts) ».
+- **Bande-annonce** (non-abonnés) : la vidéo longue publique la plus vue, mise à jour seule.
+- **Commentaires** : la liste des fils est écrite dans `analytics/comments.json` (`answered` = la chaîne a déjà répondu).
+
+Lancer `channel.yml` au début de chaque lancement (après `stats.yml`) pour avoir les commentaires à jour.
+
+## Commentaires
+
+Répondre à chaque commentaire sans réponse, une fois, en ajoutant `{"thread_id": "...", "text": "..."}` dans `config/replies.json` puis en poussant (publication automatique).
+- En anglais, 1 à 3 phrases, ton aimable et factuel ; remercier, répondre à la question avec un chiffre sourcé de la vidéo, ou relancer avec une question qui invite à répondre.
+- Si le commentaire propose un sujet ou une correction juste : le dire, et noter l'idée dans `config/sujets.md`.
+- Jamais de conseil d'investissement, de politique partisane, d'argument avec un troll, ni de lien externe. Ne pas répondre au spam, aux insultes et aux commentaires hors sujet.
+- Ne jamais prétendre être un humain ; si on demande, la chaîne utilise une voix de synthèse et l'aide de l'IA (c'est dans la description).
+- Un commentaire qui signale une erreur factuelle grave, une réclamation ou une menace juridique : ne pas répondre, `active` à `false` et prévenir aurelien.
 
 ## Réemballage
 

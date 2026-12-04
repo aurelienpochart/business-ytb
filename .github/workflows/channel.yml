@@ -1,0 +1,39 @@
+name: Entretien de la chaîne (playlists, bande-annonce, commentaires)
+
+# pipeline/channel_upkeep.py : playlists, bande-annonce, liste des commentaires, réponses de config/replies.json.
+on:
+  push:
+    branches: [claude/project-thread-t3c48c]
+    paths:
+      - config/playlists.json
+      - config/replies.json
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: commit-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  upkeep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Entretien
+        working-directory: pipeline
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 channel_upkeep.py
+      - name: Commiter
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add analytics/comments.json config/replies.json 2>/dev/null || true
+          git commit -m "Entretien de la chaîne" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
