@@ -2,8 +2,8 @@
 
 Écrit analytics/stats.json :
 - videos : vues, likes, commentaires publics de chaque vidéo (API Data, droit youtube.force-ssl) ;
-- analytics : par vidéo, durée moyenne vue, % vu, abonnés gagnés ; impressions et CTR de la miniature ;
-  sources de trafic de la chaîne (API YouTube Analytics, droit yt-analytics.readonly). Chaque requête qui
+- analytics : par vidéo, durée moyenne vue, % vu, abonnés gagnés ; sources de trafic de la chaîne
+  et de chaque vidéo longue (API YouTube Analytics, droit yt-analytics.readonly). Chaque requête qui
   échoue est notée avec son erreur, sans faire échouer le reste.
 """
 import datetime as dt
@@ -51,11 +51,16 @@ for k in range(0, len(ids), 50):
         })
 
 report("par_video", dimensions="video", metrics="views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained,likes", sort="-views", maxResults="200")
-report("impressions_par_video", dimensions="video", metrics="videoThumbnailImpressions,videoThumbnailImpressionsClickRate,views", sort="-views", maxResults="200")
+# Impressions et CTR de la miniature : non disponibles dans l'API YouTube Analytics (seulement dans Studio).
 report("sources_de_trafic", dimensions="insightTrafficSourceType", metrics="views,estimatedMinutesWatched", sort="-views")
-report("sources_par_video", dimensions="video,insightTrafficSourceType", metrics="views", sort="-views", maxResults="200")
 report("par_jour", dimensions="day", metrics="views,estimatedMinutesWatched,subscribersGained", sort="day")
 report("pays", dimensions="country", metrics="views", sort="-views", maxResults="15")
+
+# Sources de trafic de chaque vidéo longue (l'API refuse la combinaison vidéo x source en une requête).
+for v in out["videos"]:
+    if v["kind"] == "long":
+        report("sources_" + v["id"], dimensions="insightTrafficSourceType", metrics="views,estimatedMinutesWatched",
+               filters="video==" + v["id"], sort="-views")
 
 (ROOT / "analytics/stats.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
 ok = [k for k, v in out["analytics"].items() if "error" not in v]
