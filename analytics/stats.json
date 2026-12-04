@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T10:37:14Z",
+ "generated_at": "2026-12-04T10:54:18Z",
  "videos": [
   {
    "id": "7u5rmYz2k-M",
@@ -15,7 +15,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "cKCUly3HTNY",
@@ -31,7 +36,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "SkjDDFQuy_k",
@@ -47,7 +57,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "S4I-0n9ZBOg",
@@ -63,7 +78,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "t_Na39nFVpg",
@@ -79,7 +99,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "GwBL1gpKZeE",
@@ -95,7 +120,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "7OwXK42wfQs",
@@ -111,7 +141,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "hOpx7IU0XvU",
@@ -127,7 +162,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "sOiLMcA4evs",
@@ -143,7 +183,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "gYGStBTm6Hk",
@@ -159,7 +204,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "HfdxtZrA6YQ",
@@ -175,7 +225,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "V9xGazRsyTo",
@@ -191,7 +246,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "77hbDSs27bk",
@@ -207,7 +267,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "2"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "VrG-CpslvKA",
@@ -223,7 +288,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "NV0fuE8pdjs",
@@ -239,7 +309,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "RHi3KcfUbWs",
@@ -255,7 +330,12 @@
     "dislikeCount": "1",
     "favoriteCount": "0",
     "commentCount": "1"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "8OHKuzjuGp0",
@@ -271,7 +351,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "cf2tKfzbjPY",
@@ -287,7 +372,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "nm-oGn4lrZY",
@@ -303,7 +393,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "VXVrAVBo0Uw",
@@ -319,7 +414,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "AXyq5w7AZq0",
@@ -335,7 +435,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "9FgVT2qzy7o",
@@ -351,7 +456,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "wTI0-V7peZQ",
@@ -367,7 +477,12 @@
     "dislikeCount": "2",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "T9brXDbiXIE",
@@ -383,7 +498,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "FGzGglp-YKg",
@@ -399,7 +519,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "I6nW2N785AI",
@@ -415,7 +540,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "dRFCKP3rZ4w",
@@ -431,7 +561,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "6QbGXidT8lE",
@@ -447,7 +582,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "_OB4yILIrj4",
@@ -463,7 +603,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "rRZyWC4Q5TI",
@@ -479,7 +624,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "kJEmJ_Dd1Kk",
@@ -495,7 +645,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "zqVKg8ns0h8",
@@ -511,7 +666,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "GCdW0YU9Q8A",
@@ -527,7 +687,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "97Ia6PY1e5Q",
@@ -543,7 +708,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "s2F0DyBIWjs",
@@ -559,7 +729,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "VmsXW9IVPpw",
@@ -575,7 +750,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "nW19cBQ_-i0",
@@ -591,7 +771,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "mfO0YeGr16g",
@@ -607,7 +792,12 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   },
   {
    "id": "TDbv5RtNxL4",
@@ -623,13 +813,18 @@
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
-   }
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
   }
  ],
  "channel": [
   {
    "kind": "youtube#channel",
-   "etag": "GC4nfhomeKVydC2SMrQaFgy1fPk",
+   "etag": "fSbtUriNcTqX0YySLEUwtl1K-Dc",
    "id": "UC9jo-GByFScs7WJmBfq8nSg",
    "snippet": {
     "title": "The Cost Curve",
@@ -653,6 +848,7 @@
       "height": 800
      }
     },
+    "defaultLanguage": "en",
     "localized": {
      "title": "The Cost Curve",
      "description": "How does Costco make money on $60 memberships? Why are the world's best chips made on one island? Where did Nokia go?\nThe Cost Curve explains how business and industry really work: the money, the machines, the supply chains and the decisions behind the products you use every day. Every video starts from a question, follows the data, and lists its sources.\nNew long-form explainers every week, plus short breakdowns in between.\nWe don't give investment advice and we don't pick stocks. We explain how things work so you can make up your own mind.\nThe Cost Curve is produced with the help of AI tools, including a synthetic narrator voice. Research, sources and editorial choices are checked before publication.\n"
@@ -1038,7 +1234,7 @@
    "rows": [
     [
      "SHORTS",
-     1780,
+     1778,
      399
     ],
     [

@@ -1,4 +1,4 @@
-# Bilan de performance (04/12/2026 10:48 UTC)
+# Bilan de performance (04/12/2026 10:54 UTC)
 
 Généré par analytics/learn.py depuis analytics/stats.json. Ne pas modifier à la main : les conclusions vont dans config/lecons.md.
 
@@ -52,7 +52,7 @@ Médiane : 9 vues, 62 % regardé.
 
 ## Sources de trafic (chaîne)
 
-- SHORTS : 1780 vues (51 %)
+- SHORTS : 1778 vues (51 %)
 - SUBSCRIBER : 1310 vues (38 %)
 - YT_SEARCH : 137 vues (3 %)
 - RELATED_VIDEO : 85 vues (2 %)
