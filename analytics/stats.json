@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T10:33:51Z",
+ "generated_at": "2026-12-04T10:37:14Z",
  "videos": [
   {
    "id": "7u5rmYz2k-M",
@@ -1016,10 +1016,6 @@
     ]
    ]
   },
-  "impressions_par_video": {
-   "error": 400,
-   "body": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.\",\n    \"errors\": [\n      {\n        \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported q"
-  },
   "sources_de_trafic": {
    "kind": "youtubeAnalytics#resultTable",
    "columnHeaders": [
@@ -1042,7 +1038,7 @@
    "rows": [
     [
      "SHORTS",
-     1778,
+     1780,
      399
     ],
     [
@@ -1091,10 +1087,6 @@
      0
     ]
    ]
-  },
-  "sources_par_video": {
-   "error": 400,
-   "body": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.\",\n    \"errors\": [\n      {\n        \"message\": \"The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported q"
   },
   "par_jour": {
    "kind": "youtubeAnalytics#resultTable",
@@ -1471,6 +1463,524 @@
      0
     ]
    ]
+  },
+  "sources_7u5rmYz2k-M": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "estimatedMinutesWatched",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "SUBSCRIBER",
+     979,
+     444
+    ],
+    [
+     "YT_SEARCH",
+     20,
+     9
+    ],
+    [
+     "NO_LINK_OTHER",
+     12,
+     6
+    ],
+    [
+     "RELATED_VIDEO",
+     10,
+     60
+    ],
+    [
+     "YT_CHANNEL",
+     8,
+     2
+    ],
+    [
+     "SHORTS_CONTENT_LINKS",
+     2,
+     2
+    ],
+    [
+     "YT_OTHER_PAGE",
+     1,
+     0
+    ],
+    [
+     "PLAYLIST",
+     1,
+     5
+    ]
+   ]
+  },
+  "sources_SkjDDFQuy_k": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "estimatedMinutesWatched",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "SUBSCRIBER",
+     172,
+     29
+    ],
+    [
+     "YT_CHANNEL",
+     9,
+     1
+    ],
+    [
+     "RELATED_VIDEO",
+     4,
+     25
+    ],
+    [
+     "PLAYLIST",
+     2,
+     0
+    ],
+    [
+     "NO_LINK_OTHER",
+     1,
+     0
+    ],
+    [
+     "YT_SEARCH",
+     1,
+     1
+    ],
+    [
+     "SHORTS_CONTENT_LINKS",
+     1,
+     0
+    ]
+   ]
+  },
+  "sources_GwBL1gpKZeE": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "estimatedMinutesWatched",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "YT_CHANNEL",
+     4,
+     2
+    ],
+    [
+     "SUBSCRIBER",
+     3,
+     0
+    ],
+    [
+     "PLAYLIST",
+     1,
+     0
+    ],
+    [
+     "NO_LINK_OTHER",
+     0,
+     0
+    ]
+   ]
+  },
+  "sources_sOiLMcA4evs": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "estimatedMinutesWatched",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "YT_SEARCH",
+     3,
+     0
+    ],
+    [
+     "YT_CHANNEL",
+     1,
+     0
+    ],
+    [
+     "NO_LINK_OTHER",
+     0,
+     0
+    ]
+   ]
+  },
+  "sources_V9xGazRsyTo": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "estimatedMinutesWatched",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "SUBSCRIBER",
+     28,
+     101
+    ],
+    [
+     "RELATED_VIDEO",
+     9,
+     57
+    ],
+    [
+     "YT_SEARCH",
+     8,
+     0
+    ],
+    [
+     "YT_CHANNEL",
+     2,
+     0
+    ],
+    [
+     "NO_LINK_OTHER",
+     0,
+     0
+    ]
+   ]
+  },
+  "sources_RHi3KcfUbWs": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "estimatedMinutesWatched",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "SUBSCRIBER",
+     53,
+     51
+    ],
+    [
+     "RELATED_VIDEO",
+     17,
+     77
+    ],
+    [
+     "YT_SEARCH",
+     16,
+     21
+    ],
+    [
+     "NO_LINK_OTHER",
+     5,
+     21
+    ],
+    [
+     "YT_CHANNEL",
+     2,
+     0
+    ],
+    [
+     "YT_OTHER_PAGE",
+     2,
+     1
+    ],
+    [
+     "PLAYLIST",
+     2,
+     0
+    ]
+   ]
+  },
+  "sources_VXVrAVBo0Uw": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "estimatedMinutesWatched",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "RELATED_VIDEO",
+     6,
+     20
+    ],
+    [
+     "YT_SEARCH",
+     3,
+     0
+    ],
+    [
+     "SUBSCRIBER",
+     2,
+     0
+    ],
+    [
+     "NO_LINK_OTHER",
+     1,
+     0
+    ],
+    [
+     "YT_CHANNEL",
+     1,
+     0
+    ]
+   ]
+  },
+  "sources_wTI0-V7peZQ": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "estimatedMinutesWatched",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "SUBSCRIBER",
+     69,
+     40
+    ],
+    [
+     "RELATED_VIDEO",
+     32,
+     154
+    ],
+    [
+     "NO_LINK_OTHER",
+     3,
+     4
+    ],
+    [
+     "YT_CHANNEL",
+     1,
+     0
+    ],
+    [
+     "YT_SEARCH",
+     1,
+     0
+    ]
+   ]
+  },
+  "sources_I6nW2N785AI": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "estimatedMinutesWatched",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "RELATED_VIDEO",
+     3,
+     2
+    ],
+    [
+     "YT_SEARCH",
+     1,
+     0
+    ]
+   ]
+  },
+  "sources_rRZyWC4Q5TI": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "estimatedMinutesWatched",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "RELATED_VIDEO",
+     3,
+     0
+    ],
+    [
+     "NO_LINK_OTHER",
+     0,
+     0
+    ]
+   ]
+  },
+  "sources_97Ia6PY1e5Q": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "estimatedMinutesWatched",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "YT_SEARCH",
+     1,
+     9
+    ],
+    [
+     "RELATED_VIDEO",
+     1,
+     9
+    ],
+    [
+     "NO_LINK_OTHER",
+     0,
+     0
+    ]
+   ]
+  },
+  "sources_VmsXW9IVPpw": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "estimatedMinutesWatched",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": []
   }
  }
 }
