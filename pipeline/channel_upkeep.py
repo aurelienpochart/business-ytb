@@ -6,6 +6,7 @@
 """
 import json
 import sys
+import time
 import urllib.error
 import urllib.parse
 from datetime import datetime, timezone
@@ -52,15 +53,27 @@ def playlists():
                 "snippet": {"title": pl["title"], "description": pl.get("description", ""), "defaultLanguage": "en"},
                 "status": {"privacyStatus": "public"}})["id"]
             print(f"Playlist créée : {pl['title']}")
-        have = {i["contentDetails"]["videoId"] for i in pages("playlistItems", {"part": "contentDetails", "playlistId": pid})}
+        try:
+            have = {i["contentDetails"]["videoId"] for i in pages("playlistItems", {"part": "contentDetails", "playlistId": pid})}
+        except urllib.error.HTTPError as e:
+            if e.code != 404:  # playlist toute neuve : pas encore lisible, elle est vide
+                raise
+            have = set()
         for folder in pl["items"]:
             vid = ids.get(folder)
             if not vid:
                 print(f"  {folder} : pas encore d'ID YouTube, ignoré")
             elif vid not in have:
-                call("POST", "playlistItems", {"part": "snippet"},
-                     {"snippet": {"playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}})
-                print(f"  + {folder} -> {pl['title']}")
+                for attempt in range(4):
+                    try:
+                        call("POST", "playlistItems", {"part": "snippet"},
+                             {"snippet": {"playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}})
+                        print(f"  + {folder} -> {pl['title']}")
+                        break
+                    except urllib.error.HTTPError as e:
+                        if e.code != 404 or attempt == 3:
+                            raise
+                        time.sleep(10)  # playlist toute neuve : laisser YouTube la propager
 
 
 def trailer():
