@@ -19,6 +19,9 @@ import schedule  # noqa: E402
 CHUNK = 64 * 1024 * 1024
 
 
+EXPECTED_CHANNEL = "UC9jo-GByFScs7WJmBfq8nSg"  # The Cost Curve
+
+
 def access_token():
     data = urllib.parse.urlencode({
         "client_id": os.environ["YT_CLIENT_ID"],
@@ -27,7 +30,16 @@ def access_token():
         "grant_type": "refresh_token",
     }).encode()
     with urllib.request.urlopen("https://oauth2.googleapis.com/token", data=data, timeout=60) as resp:
-        return json.load(resp)["access_token"]
+        token = json.load(resp)["access_token"]
+    # Garde-fou (04/12/2026) : un jeton autorisé sur une autre chaîne enverrait les vidéos au mauvais endroit.
+    req = urllib.request.Request("https://www.googleapis.com/youtube/v3/channels?part=id&mine=true",
+                                 headers={"Authorization": f"Bearer {token}"})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        ids = [c["id"] for c in json.load(resp).get("items", [])]
+    if EXPECTED_CHANNEL not in ids:
+        sys.exit(f"Le jeton YT_REFRESH_TOKEN donne accès à {ids or 'aucune chaîne'}, pas à The Cost Curve "
+                 f"({EXPECTED_CHANNEL}) : rien n'est envoyé. Refaire le jeton en choisissant la chaîne The Cost Curve.")
+    return token
 
 
 def request(method, url, token, body=None, headers=None):
