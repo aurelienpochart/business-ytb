@@ -1,26 +1,56 @@
 [
  {
   "id": "can",
-  "title": "File:AriZona Watermelon.jpg"
+  "title": "File:AriZona Watermelon.jpg",
+  "file": "media/can.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Rotesdiadem",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:AriZona_Watermelon.jpg"
  },
  {
   "id": "cooler",
-  "title": "File:HK TKO 將軍澳 Tseung Kwan O PopCorn mall shop food drinks plastic bottles January 2022 Px3.jpg"
+  "title": "File:HK TKO 將軍澳 Tseung Kwan O PopCorn mall shop food drinks plastic bottles January 2022 Px3.jpg",
+  "file": "media/cooler.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Hwo15OOFA",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:HK_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_PopCorn_mall_shop_food_drinks_plastic_bottles_January_2022_Px3.jpg"
  },
  {
   "id": "bodega",
-  "title": "File:East Seven Deli (52327770977).jpg"
+  "title": "File:East Seven Deli (52327770977).jpg",
+  "file": "media/bodega.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Eden, Janine and Jim from New York City",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:East_Seven_Deli_(52327770977).jpg"
  },
  {
   "id": "factory",
-  "title": "File:Arizona-ice-tea-hq.jpg"
+  "title": "File:Arizona-ice-tea-hq.jpg",
+  "file": "media/factory.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Americasroof",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Arizona-ice-tea-hq.jpg"
  },
  {
   "id": "cans",
-  "title": "File:Cans of Arizona Ice Tea to Match the Car (53519751211).jpg"
+  "title": "File:Cans of Arizona Ice Tea to Match the Car (53519751211).jpg",
+  "file": "media/cans.jpg",
+  "license": "CC BY 2.0",
+  "artist": "crudmucosa",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cans_of_Arizona_Ice_Tea_to_Match_the_Car_(53519751211).jpg"
  },
  {
   "id": "coil",
-  "title": "File:PILE OF ALUMINUM BEER AND SOFT DRINK CANS ARE THE RAW MATERIAL FOR BUILDING BLOCKS OF AN EXPERIMENTAL HOUSE BEING... - NARA - 556639.jpg"
+  "title": "File:PILE OF ALUMINUM BEER AND SOFT DRINK CANS ARE THE RAW MATERIAL FOR BUILDING BLOCKS OF AN EXPERIMENTAL HOUSE BEING... - NARA - 556639.jpg",
+  "file": "media/coil.jpg",
+  "license": "Public domain",
+  "artist": "David Hiser",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:PILE_OF_ALUMINUM_BEER_AND_SOFT_DRINK_CANS_ARE_THE_RAW_MATERIAL_FOR_BUILDING_BLOCKS_OF_AN_EXPERIMENTAL_HOUSE_BEING..._-_NARA_-_556639.jpg"
  }
 ]
