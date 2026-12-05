@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T10:54:18Z",
+ "generated_at": "2026-12-05T09:29:10Z",
  "videos": [
   {
    "id": "7u5rmYz2k-M",
@@ -409,7 +409,7 @@
    "duration": "PT13M17S",
    "privacy": "public",
    "stats": {
-    "viewCount": "13",
+    "viewCount": "15",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -743,9 +743,9 @@
    "publish_at": "2026-12-04T15:00:00Z",
    "title": "Hershey's Chocolate Profit Jumped 66% After Cocoa Crashed",
    "duration": "PT9M3S",
-   "privacy": "private",
+   "privacy": "public",
    "stats": {
-    "viewCount": "0",
+    "viewCount": "5",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -764,9 +764,9 @@
    "publish_at": "2026-12-04T17:00:00Z",
    "title": "Airlines Made $7.4B on Bags, More Than Their Whole Profit",
    "duration": "PT37S",
-   "privacy": "private",
+   "privacy": "public",
    "stats": {
-    "viewCount": "0",
+    "viewCount": "8",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -824,7 +824,7 @@
  "channel": [
   {
    "kind": "youtube#channel",
-   "etag": "fSbtUriNcTqX0YySLEUwtl1K-Dc",
+   "etag": "3NAdl5U1fT9lW01VKW7rSyQlua8",
    "id": "UC9jo-GByFScs7WJmBfq8nSg",
    "snippet": {
     "title": "The Cost Curve",
@@ -856,10 +856,10 @@
     "country": "FR"
    },
    "statistics": {
-    "viewCount": "3448",
+    "viewCount": "3449",
     "subscriberCount": "14",
     "hiddenSubscriberCount": false,
-    "videoCount": "34"
+    "videoCount": "36"
    }
   }
  ],
@@ -906,10 +906,10 @@
    "rows": [
     [
      "7u5rmYz2k-M",
-     1033,
+     1034,
      531,
-     152,
-     20.66,
+     151,
+     20.56,
      1,
      7
     ],
@@ -942,8 +942,8 @@
     ],
     [
      "SkjDDFQuy_k",
-     190,
-     58,
+     195,
+     59,
      97,
      12.990000000000002,
      0,
@@ -1094,6 +1094,15 @@
      0
     ],
     [
+     "97Ia6PY1e5Q",
+     7,
+     43,
+     466,
+     79.31,
+     0,
+     0
+    ],
+    [
      "zqVKg8ns0h8",
      7,
      1,
@@ -1175,15 +1184,6 @@
      0
     ],
     [
-     "97Ia6PY1e5Q",
-     2,
-     19,
-     583,
-     99.21,
-     0,
-     0
-    ],
-    [
      "NV0fuE8pdjs",
      2,
      0,
@@ -1234,23 +1234,23 @@
    "rows": [
     [
      "SHORTS",
-     1778,
+     1780,
      399
     ],
     [
      "SUBSCRIBER",
-     1310,
+     1315,
      668
     ],
     [
      "YT_SEARCH",
-     137,
+     139,
      53
     ],
     [
      "RELATED_VIDEO",
-     85,
-     408
+     89,
+     432
     ],
     [
      "YT_CHANNEL",
@@ -1596,6 +1596,12 @@
      9,
      21,
      0
+    ],
+    [
+     "2026-12-02",
+     11,
+     24,
+     0
     ]
    ]
   },
@@ -1687,7 +1693,7 @@
     ],
     [
      "YT_SEARCH",
-     20,
+     21,
      9
     ],
     [
@@ -1744,7 +1750,7 @@
    "rows": [
     [
      "SUBSCRIBER",
-     172,
+     177,
      29
     ],
     [
@@ -2141,13 +2147,13 @@
    ],
    "rows": [
     [
-     "YT_SEARCH",
-     1,
-     9
+     "RELATED_VIDEO",
+     5,
+     33
     ],
     [
-     "RELATED_VIDEO",
-     1,
+     "YT_SEARCH",
+     2,
      9
     ],
     [
