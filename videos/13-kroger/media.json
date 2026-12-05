@@ -1,114 +1,254 @@
 [
  {
   "id": "k_store",
-  "title": "File:The exterior of a Kroger Marketplace store in Athens, Georgia 04.jpg"
+  "title": "File:The exterior of a Kroger Marketplace store in Athens, Georgia 04.jpg",
+  "file": "media/k_store.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Harrison Keely",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_exterior_of_a_Kroger_Marketplace_store_in_Athens,_Georgia_04.jpg"
  },
  {
   "id": "k_store2",
-  "title": "File:The exterior of a Kroger Marketplace store in Athens, Georgia 05.jpg"
+  "title": "File:The exterior of a Kroger Marketplace store in Athens, Georgia 05.jpg",
+  "file": "media/k_store2.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Harrison Keely",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_exterior_of_a_Kroger_Marketplace_store_in_Athens,_Georgia_05.jpg"
  },
  {
   "id": "k_store3",
-  "title": "File:The exterior of a Kroger Marketplace store in Athens, Georgia 01.jpg"
+  "title": "File:The exterior of a Kroger Marketplace store in Athens, Georgia 01.jpg",
+  "file": "media/k_store3.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Harrison Keely",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_exterior_of_a_Kroger_Marketplace_store_in_Athens,_Georgia_01.jpg"
  },
  {
   "id": "k_produce",
-  "title": "File:The interior produce section of a Kroger Marketplace store in Athens, Georgia 03.jpg"
+  "title": "File:The interior produce section of a Kroger Marketplace store in Athens, Georgia 03.jpg",
+  "file": "media/k_produce.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Harrison Keely",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_interior_produce_section_of_a_Kroger_Marketplace_store_in_Athens,_Georgia_03.jpg"
  },
  {
   "id": "k_produce2",
-  "title": "File:The interior produce section of a Kroger Marketplace store in Athens, Georgia 02.jpg"
+  "title": "File:The interior produce section of a Kroger Marketplace store in Athens, Georgia 02.jpg",
+  "file": "media/k_produce2.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Harrison Keely",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_interior_produce_section_of_a_Kroger_Marketplace_store_in_Athens,_Georgia_02.jpg"
  },
  {
   "id": "k_collierville",
-  "title": "File:Collierville Kroger Sep 2021.jpg"
+  "title": "File:Collierville Kroger Sep 2021.jpg",
+  "file": "media/k_collierville.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Chase Via",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Collierville_Kroger_Sep_2021.jpg"
  },
  {
   "id": "logo_kroger",
-  "title": "File:Kroger logo (1961-2019).svg"
+  "title": "File:Kroger logo (1961-2019).svg",
+  "file": "media/logo_kroger.svg",
+  "license": "Public domain",
+  "artist": "Kroger",
+  "restrictions": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Kroger_logo_(1961-2019).svg"
  },
  {
   "id": "k_hq",
-  "title": "File:Kroger Headquarters, Cincinnati, OH (33477128798).jpg"
+  "title": "File:Kroger Headquarters, Cincinnati, OH (33477128798).jpg",
+  "file": "media/k_hq.jpg",
+  "license": "CC0",
+  "artist": "Warren LeMay from Cincinnati, OH, United States",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Kroger_Headquarters,_Cincinnati,_OH_(33477128798).jpg"
  },
  {
   "id": "k_hq2",
-  "title": "File:Kroger HQ from northeast 2025.jpg"
+  "title": "File:Kroger HQ from northeast 2025.jpg",
+  "file": "media/k_hq2.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "User:Visviva",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Kroger_HQ_from_northeast_2025.jpg"
  },
  {
   "id": "cincy",
-  "title": "File:Cincinnati night skyline from Covington, January 2019 (2).jpg"
+  "title": "File:Cincinnati night skyline from Covington, January 2019 (2).jpg",
+  "file": "media/cincy.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Jason Zhang",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cincinnati_night_skyline_from_Covington,_January_2019_(2).jpg"
  },
  {
   "id": "harris",
-  "title": "File:Harris Teeter, Fernandina Beach, Florida.jpg"
+  "title": "File:Harris Teeter, Fernandina Beach, Florida.jpg",
+  "file": "media/harris.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Pokemonprime",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Harris_Teeter,_Fernandina_Beach,_Florida.jpg"
  },
  {
   "id": "ralphs",
-  "title": "File:Ralphs supermarket, North La Brea Avenue (Hollywood) July 2023.jpg"
+  "title": "File:Ralphs supermarket, North La Brea Avenue (Hollywood) July 2023.jpg",
+  "file": "media/ralphs.jpg",
+  "license": "CC0",
+  "artist": "Benoît Prieur",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ralphs_supermarket,_North_La_Brea_Avenue_(Hollywood)_July_2023.jpg"
  },
  {
   "id": "fredmeyer",
-  "title": "File:Hillsboro Fred Meyer store sign with TV Highway, 2013.jpg"
+  "title": "File:Hillsboro Fred Meyer store sign with TV Highway, 2013.jpg",
+  "file": "media/fredmeyer.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Steve Morgan",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hillsboro_Fred_Meyer_store_sign_with_TV_Highway,_2013.jpg"
  },
  {
   "id": "fm_checkout",
-  "title": "File:Looking down the front end - Self checkout at Fred Meyer.jpg"
+  "title": "File:Looking down the front end - Self checkout at Fred Meyer.jpg",
+  "file": "media/fm_checkout.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Northwest Retail",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Looking_down_the_front_end_-_Self_checkout_at_Fred_Meyer.jpg"
  },
  {
   "id": "card_back",
-  "title": "File:Supercoop card, Winschoten (2020) 04.jpg"
+  "title": "File:Supercoop card, Winschoten (2020) 04.jpg",
+  "file": "media/card_back.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics ",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Supercoop_card,_Winschoten_(2020)_04.jpg"
  },
  {
   "id": "card_key",
-  "title": "File:Jumbo Extra's keychain card, Hoogeveen (2020) 01.jpg"
+  "title": "File:Jumbo Extra's keychain card, Hoogeveen (2020) 01.jpg",
+  "file": "media/card_key.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics ",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Jumbo_Extra%27s_keychain_card,_Hoogeveen_(2020)_01.jpg"
  },
  {
   "id": "checkout",
-  "title": "File:Supermarket self-checkout EDEKA E-Center Dürr Tauberbischofsheim 8.jpg"
+  "title": "File:Supermarket self-checkout EDEKA E-Center Dürr Tauberbischofsheim 8.jpg",
+  "file": "media/checkout.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Triplec85",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Supermarket_self-checkout_EDEKA_E-Center_D%C3%BCrr_Tauberbischofsheim_8.jpg"
  },
  {
   "id": "cart",
-  "title": "File:Shopping Cart Supermarket.jpg"
+  "title": "File:Shopping Cart Supermarket.jpg",
+  "file": "media/cart.jpg",
+  "license": "CC0",
+  "artist": "safaritravelplus",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Shopping_Cart_Supermarket.jpg"
  },
  {
   "id": "carts",
-  "title": "File:Publix MetroWest Village shopping carts.jpg"
+  "title": "File:Publix MetroWest Village shopping carts.jpg",
+  "file": "media/carts.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Nielsoncaetanosalmeron",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Publix_MetroWest_Village_shopping_carts.jpg"
  },
  {
   "id": "receipt",
-  "title": "File:Grocery Store Receipt in Vienna.jpg"
+  "title": "File:Grocery Store Receipt in Vienna.jpg",
+  "file": "media/receipt.jpg",
+  "license": "Public domain",
+  "artist": "Grandmaster Huon",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Grocery_Store_Receipt_in_Vienna.jpg"
  },
  {
   "id": "aisle",
-  "title": "File:Aisles 4 and 5 in Publix Super Market at Carrollwood Square, Tampa, Florida, Jan 2025.jpg"
+  "title": "File:Aisles 4 and 5 in Publix Super Market at Carrollwood Square, Tampa, Florida, Jan 2025.jpg",
+  "file": "media/aisle.jpg",
+  "license": "CC0",
+  "artist": "MatthewHoobin",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Aisles_4_and_5_in_Publix_Super_Market_at_Carrollwood_Square,_Tampa,_Florida,_Jan_2025.jpg"
  },
  {
   "id": "cereal",
-  "title": "File:Tesco Supermarket (Cereal).jpg"
+  "title": "File:Tesco Supermarket (Cereal).jpg",
+  "file": "media/cereal.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Vauxford",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Tesco_Supermarket_(Cereal).jpg"
  },
  {
   "id": "esl",
-  "title": "File:Electronic shelf labels on spice products in Adcoops supermarket, United Arab Emirates.jpg"
+  "title": "File:Electronic shelf labels on spice products in Adcoops supermarket, United Arab Emirates.jpg",
+  "file": "media/esl.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Maheshod98",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Electronic_shelf_labels_on_spice_products_in_Adcoops_supermarket,_United_Arab_Emirates.jpg"
  },
  {
   "id": "coupons",
-  "title": "File:Couponing workshop helps military families save money 160221-F-XU223-003.jpg"
+  "title": "File:Couponing workshop helps military families save money 160221-F-XU223-003.jpg",
+  "file": "media/coupons.jpg",
+  "license": "Public domain",
+  "artist": "Beverly A Joyner",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Couponing_workshop_helps_military_families_save_money_160221-F-XU223-003.jpg"
  },
  {
   "id": "produce",
-  "title": "File:Produce section at Publix.jpg"
+  "title": "File:Produce section at Publix.jpg",
+  "file": "media/produce.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Nielsoncaetanosalmeron",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Produce_section_at_Publix.jpg"
  },
  {
   "id": "servers",
-  "title": "File:BalticServers data center.jpg"
+  "title": "File:BalticServers data center.jpg",
+  "file": "media/servers.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "BalticServers.com",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
  },
  {
   "id": "servers2",
-  "title": "File:Wikimedia Foundation Servers-8055 13.jpg"
+  "title": "File:Wikimedia Foundation Servers-8055 13.jpg",
+  "file": "media/servers2.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Victorgrigas",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_13.jpg"
  },
  {
   "id": "parking",
-  "title": "File:Galleria Supermarket parking lot - 20200603.jpg"
+  "title": "File:Galleria Supermarket parking lot - 20200603.jpg",
+  "file": "media/parking.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Sikander Iqbal",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Galleria_Supermarket_parking_lot_-_20200603.jpg"
  }
 ]
