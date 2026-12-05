@@ -1,34 +1,74 @@
 [
  {
   "id": "dg_store",
-  "title": "File:Dollar General, Barstow.jpg"
+  "title": "File:Dollar General, Barstow.jpg",
+  "file": "media/dg_store.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "YosemiteYamper",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Dollar_General,_Barstow.jpg"
  },
  {
   "id": "dg_sign",
-  "title": "File:Dollar General, Hartford, New York.jpg"
+  "title": "File:Dollar General, Hartford, New York.jpg",
+  "file": "media/dg_sign.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Tyler A. McNeil",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Dollar_General,_Hartford,_New_York.jpg"
  },
  {
   "id": "rural",
-  "title": "File:Dollar General, Apalachicola, Florida.jpg"
+  "title": "File:Dollar General, Apalachicola, Florida.jpg",
+  "file": "media/rural.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "The Bushranger",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Dollar_General,_Apalachicola,_Florida.jpg"
  },
  {
   "id": "town",
-  "title": "File:Dollar General, Bristol, Florida.jpg"
+  "title": "File:Dollar General, Bristol, Florida.jpg",
+  "file": "media/town.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "The Bushranger",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Dollar_General,_Bristol,_Florida.jpg"
  },
  {
   "id": "build",
-  "title": "File:Dollar General Barre VT October 2016.jpg"
+  "title": "File:Dollar General Barre VT October 2016.jpg",
+  "file": "media/build.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Artaxerxes",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Dollar_General_Barre_VT_October_2016.jpg"
  },
  {
   "id": "map",
-  "title": "File:City Lights of the United States 2012.jpg"
+  "title": "File:City Lights of the United States 2012.jpg",
+  "file": "media/map.jpg",
+  "license": "Public domain",
+  "artist": "NASA Earth Observatory",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:City_Lights_of_the_United_States_2012.jpg"
  },
  {
   "id": "dg_inside",
-  "title": "File:Dollar General Market.jpg"
+  "title": "File:Dollar General Market.jpg",
+  "file": "media/dg_inside.jpg",
+  "license": "CC0",
+  "artist": "Rangerjim214",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Dollar_General_Market.jpg"
  },
  {
   "id": "mcd",
-  "title": "File:McDonald's sign in Redlands, California, June 1, 2025.jpg"
+  "title": "File:McDonald's sign in Redlands, California, June 1, 2025.jpg",
+  "file": "media/mcd.jpg",
+  "license": "Public domain",
+  "artist": "EnDeeDoubleYou",
+  "restrictions": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:McDonald%27s_sign_in_Redlands,_California,_June_1,_2025.jpg"
  }
 ]
