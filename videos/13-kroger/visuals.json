@@ -1,0 +1,1124 @@
+[
+ {
+  "at": "c0p0",
+  "type": "hero",
+  "props": {
+   "photo": "k_store",
+   "logo": "logo_kroger",
+   "number": "+27%",
+   "label": "Kroger ad sales, Aug.–Nov. 2026",
+   "kicker": "Kroger, December 3, 2026",
+   "numberAt": 7.0,
+   "source": "Kroger Q3 2026 results (Dec. 3, 2026)"
+  }
+ },
+ {
+  "at": "c0p1",
+  "type": "tiles",
+  "props": {
+   "kicker": "Kroger, 12 weeks to Nov. 7, 2026",
+   "items": [
+    {
+     "icon": "Megaphone",
+     "label": "Ad sales",
+     "value": "+27%",
+     "sub": "retail media revenue",
+     "color": "amber"
+    },
+    {
+     "icon": "Store",
+     "label": "Store sales",
+     "value": "+0.1%",
+     "sub": "same stores, without fuel",
+     "color": "slate"
+    }
+   ],
+   "delays": [
+    0.3,
+    1.2
+   ],
+   "source": "Kroger Q3 2026 results (Dec. 3, 2026)"
+  }
+ },
+ {
+  "at": "c0p1",
+  "after": "So the part of Kroger",
+  "type": "bars",
+  "props": {
+   "title": "Growth, Aug.–Nov. 2026",
+   "bars": [
+    {
+     "label": "Store sales",
+     "value": 0.1,
+     "display": "+0.1%",
+     "color": "slate"
+    },
+    {
+     "label": "Ad sales",
+     "value": 27,
+     "display": "+27%",
+     "color": "amber"
+    }
+   ],
+   "delays": [
+    0.4,
+    1.6
+   ],
+   "source": "Kroger Q3 2026 results (Dec. 3, 2026)"
+  }
+ },
+ {
+  "at": "c0p2",
+  "type": "photo",
+  "props": {
+   "photo": "card_key",
+   "kicker": "The card you scan",
+   "text": "Kroger sells groceries. And it sells *you.*",
+   "focus": "50% 50%"
+  }
+ },
+ {
+  "at": "c0p2",
+  "after": "Today we take",
+  "type": "list",
+  "props": {
+   "title": "Today's teardown",
+   "items": [
+    {
+     "label": "What Kroger earns from food",
+     "icon": "ShoppingCart"
+    },
+    {
+     "label": "What it earns from you",
+     "icon": "ScanBarcode",
+     "highlight": true
+    },
+    {
+     "label": "What it means for your price",
+     "icon": "Tag"
+    }
+   ],
+   "columns": 1,
+   "stagger": 1.3,
+   "start": 0.4
+  },
+  "bg": "k_produce"
+ },
+ {
+  "at": "c1p0",
+  "type": "photo",
+  "props": {
+   "photo": "k_produce2",
+   "kicker": "Kroger, 2025",
+   "text": "*$147.6 billion* of sales.",
+   "focus": "50% 50%",
+   "source": "Kroger 2025 results (Mar. 5, 2026)"
+  }
+ },
+ {
+  "at": "c1p1",
+  "type": "cascade",
+  "props": {
+   "title": "One dollar spent at Kroger, 2025",
+   "total": {
+    "label": "Spent at the checkout",
+    "display": "$1.00",
+    "value": 100
+   },
+   "parts": [
+    {
+     "label": "Products, wages, rent, trucks",
+     "value": 96.7,
+     "display": "96.7¢",
+     "color": "slate"
+    },
+    {
+     "label": "Kept: operating profit",
+     "value": 3.3,
+     "display": "3.3¢",
+     "color": "amber",
+     "sub": "before interest and taxes"
+    }
+   ],
+   "bill": {
+    "value": "$1",
+    "top": "spent at Kroger",
+    "bottom": "2025"
+   },
+   "delays": [
+    0.4,
+    2.5,
+    7.5
+   ],
+   "focus": 2,
+   "source": "Kroger 2025 results; adjusted FIFO operating profit $4.9B on $147.6B sales"
+  }
+ },
+ {
+  "at": "c1p2",
+  "type": "statement",
+  "props": {
+   "kicker": "Normal for a supermarket",
+   "text": "*3.3¢* per dollar.",
+   "icon": "Coins",
+   "source": "Kroger 2025 results (our calculation)"
+  },
+  "bg": "aisle"
+ },
+ {
+  "at": "c1p2",
+  "after": "Prices are easy",
+  "type": "photo",
+  "props": {
+   "photo": "parking",
+   "kicker": "Too expensive?",
+   "text": "Drive to *the next store*.",
+   "focus": "50% 50%"
+  }
+ },
+ {
+  "at": "c1p3",
+  "type": "bars",
+  "props": {
+   "title": "Kroger same-store sales, without fuel",
+   "bars": [
+    {
+     "label": "Aug.–Nov. 2025",
+     "value": 2.6,
+     "display": "+2.6%",
+     "color": "teal"
+    },
+    {
+     "label": "Aug.–Nov. 2026",
+     "value": 0.1,
+     "display": "+0.1%",
+     "color": "brick"
+    }
+   ],
+   "delays": [
+    1.0,
+    3.6
+   ],
+   "source": "Kroger Q3 2026 results (Dec. 3, 2026)"
+  }
+ },
+ {
+  "at": "c1p3",
+  "after": "Part of that is",
+  "type": "numbers",
+  "props": {
+   "title": "Without the new drug-price rule",
+   "items": [
+    {
+     "value": 1.5,
+     "decimals": 1,
+     "prefix": "≈ +",
+     "suffix": "%",
+     "label": "same-store sales",
+     "color": "amber",
+     "icon": "Pill"
+    }
+   ],
+   "source": "Kroger Q3 2026 call, via PPC Land (Dec. 4, 2026)"
+  },
+  "bg": "k_produce"
+ },
+ {
+  "at": "c1p3",
+  "after": "But Kroger's finance chief",
+  "type": "quote",
+  "props": {
+   "text": "Units are still negative.",
+   "by": "David Kennerley, CFO of Kroger, December 3, 2026",
+   "source": "Kroger Q3 2026 call (Motley Fool transcript, via PPC Land)"
+  }
+ },
+ {
+  "at": "c1p4",
+  "type": "statement",
+  "props": {
+   "kicker": "And yet",
+   "text": "Fewer items. *More profit?*",
+   "icon": "TrendingUp"
+  },
+  "bg": "cart"
+ },
+ {
+  "at": "c2p0",
+  "type": "list",
+  "props": {
+   "title": "Kroger's \"alternative profit businesses\"",
+   "items": [
+    {
+     "label": "Advertising",
+     "sub": "Kroger Precision Marketing",
+     "icon": "Megaphone",
+     "highlight": true
+    },
+    {
+     "label": "Data",
+     "sub": "84.51°",
+     "icon": "Database"
+    },
+    {
+     "label": "Financial services",
+     "sub": "credit card and more",
+     "icon": "CreditCard"
+    }
+   ],
+   "columns": 1,
+   "stagger": 1.4,
+   "start": 2.0,
+   "source": "Kroger 2025 results (Mar. 5, 2026)"
+  }
+ },
+ {
+  "at": "c2p0",
+  "after": "Last year, that group",
+  "type": "numbers",
+  "props": {
+   "title": "Alternative profit businesses, 2025",
+   "items": [
+    {
+     "value": 1.5,
+     "decimals": 1,
+     "prefix": "$",
+     "suffix": "B",
+     "label": "operating profit",
+     "color": "amber",
+     "icon": "Coins"
+    }
+   ],
+   "source": "Kroger 2025 results (Mar. 5, 2026)"
+  },
+  "bg": "k_hq"
+ },
+ {
+  "at": "c2p1",
+  "type": "donut",
+  "props": {
+   "title": "Kroger adjusted operating profit, 2025",
+   "parts": [
+    {
+     "label": "Alternative profit",
+     "value": 31,
+     "color": "amber",
+     "sub": "ads, data, finance"
+    },
+    {
+     "label": "Everything else",
+     "value": 69,
+     "color": "slate",
+     "sub": "mostly selling groceries"
+    }
+   ],
+   "center": "$4.9B",
+   "centerLabel": "total",
+   "suffix": "%",
+   "start": 0.6,
+   "stagger": 1.6,
+   "focus": 0,
+   "source": "Kroger 2025 results; $1.5B ÷ $4.9B (our calculation)"
+  }
+ },
+ {
+  "at": "c2p1",
+  "after": "Consumer Reports put it",
+  "type": "statement",
+  "props": {
+   "kicker": "Consumer Reports, May 2025",
+   "text": "More than *a third* of net income.",
+   "icon": "Percent",
+   "source": "Consumer Reports (May 21, 2025)"
+  },
+  "bg": "k_hq2"
+ },
+ {
+  "at": "c2p2",
+  "type": "cascade",
+  "props": {
+   "title": "One dollar spent at Kroger, 2025",
+   "total": {
+    "label": "Spent at the checkout",
+    "display": "$1.00",
+    "value": 100
+   },
+   "parts": [
+    {
+     "label": "Products, wages, rent, trucks",
+     "value": 96.7,
+     "display": "96.7¢",
+     "color": "slate"
+    },
+    {
+     "label": "Profit from the stores",
+     "value": 2.3,
+     "display": "≈ 2.3¢",
+     "color": "teal"
+    },
+    {
+     "label": "Profit from ads, data, finance",
+     "value": 1.0,
+     "display": "≈ 1¢",
+     "color": "amber"
+    }
+   ],
+   "bill": {
+    "value": "$1",
+    "top": "spent at Kroger",
+    "bottom": "2025"
+   },
+   "shown": 2,
+   "delays": [
+    1.0,
+    3.2
+   ],
+   "focus": 3,
+   "source": "Kroger 2025 results (our calculation)"
+  }
+ },
+ {
+  "at": "c2p2",
+  "after": "Profit at the ad business",
+  "type": "bars",
+  "props": {
+   "title": "Kroger's ad business, 2026",
+   "bars": [
+    {
+     "label": "Spring: profit",
+     "value": 20,
+     "display": "+20%+",
+     "color": "teal"
+    },
+    {
+     "label": "Summer: profit",
+     "value": 24,
+     "display": "+24%",
+     "color": "teal"
+    },
+    {
+     "label": "Fall: sales",
+     "value": 27,
+     "display": "+27%",
+     "color": "amber"
+    }
+   ],
+   "delays": [
+    0.8,
+    2.2,
+    4.2
+   ],
+   "source": "Kroger Q1, Q2, Q3 2026 results"
+  }
+ },
+ {
+  "at": "c2p3",
+  "type": "statement",
+  "props": {
+   "kicker": "To find out what Kroger sells",
+   "text": "Look in your *wallet*.",
+   "icon": "Wallet"
+  },
+  "bg": "card_back"
+ },
+ {
+  "at": "c3p0",
+  "type": "photo",
+  "props": {
+   "photo": "fm_checkout",
+   "kicker": "At the checkout",
+   "text": "You get *the member price*.",
+   "focus": "50% 50%"
+  }
+ },
+ {
+  "at": "c3p0",
+  "after": "Kroger gets something",
+  "type": "receipt",
+  "props": {
+   "header": "KROGER",
+   "subheader": "what the card records",
+   "lines": [
+    {
+     "label": "Every item you bought",
+     "value": "✓"
+    },
+    {
+     "label": "When",
+     "value": "✓"
+    },
+    {
+     "label": "Which store",
+     "value": "✓"
+    },
+    {
+     "label": "Price you paid",
+     "value": "✓"
+    },
+    {
+     "rule": true,
+     "label": ""
+    },
+    {
+     "label": "Your household",
+     "value": "ID",
+     "strong": true,
+     "mark": true
+    }
+   ],
+   "stagger": 0.9,
+   "start": 0.4
+  }
+ },
+ {
+  "at": "c3p1",
+  "type": "numbers",
+  "props": {
+   "title": "Kroger's loyalty program",
+   "items": [
+    {
+     "value": 63,
+     "suffix": "M",
+     "label": "households a year",
+     "color": "amber",
+     "icon": "Users"
+    },
+    {
+     "value": 95,
+     "prefix": "> ",
+     "suffix": "%",
+     "label": "of sales tied to a card",
+     "color": "teal",
+     "icon": "ScanBarcode"
+    }
+   ],
+   "source": "Kroger 10-K (Mar. 2026); Consumer Reports (May 2025)"
+  },
+  "bg": "carts"
+ },
+ {
+  "at": "c3p1",
+  "after": "like Ralphs",
+  "type": "tiles",
+  "props": {
+   "kicker": "Same company, same card data",
+   "items": [
+    {
+     "label": "Ralphs",
+     "sub": "California",
+     "icon": "Store",
+     "color": "teal"
+    },
+    {
+     "label": "Fred Meyer",
+     "sub": "Northwest",
+     "icon": "Store",
+     "color": "teal"
+    },
+    {
+     "label": "Harris Teeter",
+     "sub": "Southeast",
+     "icon": "Store",
+     "color": "teal"
+    }
+   ],
+   "delays": [
+    0.2,
+    0.9,
+    1.6
+   ]
+  }
+ },
+ {
+  "at": "c3p1",
+  "after": "Almost no one",
+  "type": "statement",
+  "props": {
+   "kicker": "Shopping at Kroger",
+   "text": "Almost no one is *anonymous*.",
+   "icon": "ScanBarcode"
+  },
+  "bg": "checkout"
+ },
+ {
+  "at": "c3p2",
+  "type": "timeline",
+  "props": {
+   "title": "Kroger's data company",
+   "events": [
+    {
+     "date": "April 2015",
+     "text": "Buys most of *dunnhumbyUSA*"
+    },
+    {
+     "date": "Its new name",
+     "text": "*84.51°*: the longitude of its Cincinnati office",
+     "color": "teal"
+    }
+   ],
+   "stagger": 3.2,
+   "start": 0.8,
+   "source": "Kroger (Apr. 27, 2015); CDO Magazine"
+  },
+  "bg": "cincy"
+ },
+ {
+  "at": "c3p2",
+  "after": "Its job is to study",
+  "type": "photo",
+  "props": {
+   "photo": "servers",
+   "kicker": "84.51°",
+   "text": "Predict what you'll buy *next*.",
+   "focus": "50% 50%"
+  }
+ },
+ {
+  "at": "c3p3",
+  "type": "list",
+  "props": {
+   "title": "In one shopper's Kroger file (Consumer Reports)",
+   "items": [
+    {
+     "label": "\"Income predictor\"",
+     "sub": "a guess at his income",
+     "icon": "Wallet",
+     "highlight": true
+    },
+    {
+     "label": "Premium brands",
+     "sub": "how likely he is to buy them",
+     "icon": "Gem"
+    },
+    {
+     "label": "Loyalty",
+     "sub": "a \"truly loyal\" shopper?",
+     "icon": "Heart"
+    }
+   ],
+   "columns": 1,
+   "stagger": 1.8,
+   "start": 2.5,
+   "source": "Consumer Reports (May 21, 2025)"
+  }
+ },
+ {
+  "at": "c3p4",
+  "type": "statement",
+  "props": {
+   "kicker": "Who pays for that?",
+   "text": "The brands on *the shelves*.",
+   "icon": "Megaphone"
+  },
+  "bg": "cereal"
+ },
+ {
+  "at": "c4p0",
+  "type": "photo",
+  "props": {
+   "photo": "aisle",
+   "kicker": "Picture a cereal brand",
+   "text": "TV ad, and *hope*.",
+   "focus": "50% 50%"
+  }
+ },
+ {
+  "at": "c4p0",
+  "after": "Now it can pay Kroger",
+  "type": "loop",
+  "props": {
+   "title": "Kroger's ad loop",
+   "nodes": [
+    {
+     "label": "Brand pays Kroger",
+     "icon": "Coins"
+    },
+    {
+     "label": "Ad to past buyers",
+     "icon": "Megaphone"
+    },
+    {
+     "label": "You buy the box",
+     "icon": "ShoppingCart"
+    },
+    {
+     "label": "Receipt proves it",
+     "icon": "Receipt",
+     "color": "amber"
+    }
+   ],
+   "center": "Kroger",
+   "stagger": 1.6,
+   "start": 0.4,
+   "flowAt": 8.0
+  }
+ },
+ {
+  "at": "c4p0",
+  "after": "only the store has",
+  "type": "statement",
+  "props": {
+   "kicker": "What advertisers want",
+   "text": "Only the store has *the receipt*.",
+   "icon": "Receipt"
+  },
+  "bg": "receipt"
+ },
+ {
+  "at": "c4p1",
+  "type": "list",
+  "props": {
+   "title": "Where Kroger sells ads",
+   "items": [
+    {
+     "label": "Website and app",
+     "sub": "sponsored products",
+     "icon": "Smartphone"
+    },
+    {
+     "label": "AI shopping assistant",
+     "sub": "since summer 2026",
+     "icon": "Bot"
+    },
+    {
+     "label": "In-store screens",
+     "sub": "wine aisles, ≈ 600 stores",
+     "icon": "Monitor"
+    },
+    {
+     "label": "YouTube and TikTok",
+     "sub": "with Kroger's shopper data",
+     "icon": "Tv",
+     "highlight": true
+    }
+   ],
+   "columns": 2,
+   "stagger": 2.2,
+   "start": 2.4,
+   "source": "PPC Land (Dec. 4, 2026); Modern Retail (Sept. 11, 2026)"
+  }
+ },
+ {
+  "at": "c4p1",
+  "after": "And since March",
+  "type": "timeline",
+  "props": {
+   "title": "Kroger's data, beyond the store",
+   "events": [
+    {
+     "date": "March 2026",
+     "text": "*YouTube* and YouTube TV, with Google"
+    },
+    {
+     "date": "June 2026",
+     "text": "*TikTok*",
+     "color": "teal"
+    }
+   ],
+   "stagger": 3.0,
+   "start": 0.4,
+   "source": "Modern Retail (Sept. 11, 2026)"
+  }
+ },
+ {
+  "at": "c4p2",
+  "type": "statement",
+  "props": {
+   "kicker": "If you shop at Kroger",
+   "text": "Even the ads *on YouTube*.",
+   "icon": "Tv",
+   "source": "Modern Retail (Sept. 11, 2026)"
+  },
+  "bg": "k_store3"
+ },
+ {
+  "at": "c4p3",
+  "type": "timeline",
+  "props": {
+   "title": "Greg Foran, chief executive of Kroger",
+   "events": [
+    {
+     "date": "Until 2019",
+     "text": "Runs *Walmart U.S.*, launches its ad business"
+    },
+    {
+     "date": "Summer 2026",
+     "text": "Kroger's best ad profit growth *since 2021*",
+     "color": "teal"
+    }
+   ],
+   "stagger": 4.0,
+   "start": 0.6,
+   "source": "Modern Retail (Sept. 11, 2026)"
+  },
+  "bg": "k_hq2"
+ },
+ {
+  "at": "c5p0",
+  "type": "tiles",
+  "props": {
+   "kicker": "One more sale",
+   "items": [
+    {
+     "icon": "Package",
+     "label": "A box of cereal",
+     "value": "a few ¢",
+     "sub": "buy it, truck it, stock it",
+     "color": "slate"
+    },
+    {
+     "icon": "Megaphone",
+     "label": "An ad",
+     "value": "mostly profit",
+     "sub": "shelves, app and data already paid for",
+     "color": "amber"
+    }
+   ],
+   "delays": [
+    0.6,
+    6.5
+   ]
+  }
+ },
+ {
+  "at": "c5p1",
+  "type": "tiles",
+  "props": {
+   "kicker": "Kroger, Aug.–Nov. 2026",
+   "items": [
+    {
+     "icon": "ShoppingCart",
+     "label": "Items sold",
+     "value": "down",
+     "sub": "\"units are still negative\"",
+     "color": "brick"
+    },
+    {
+     "icon": "Percent",
+     "label": "Gross margin, without fuel",
+     "value": "+0.3 pt",
+     "sub": "helped by retail media",
+     "color": "teal"
+    },
+    {
+     "icon": "TrendingUp",
+     "label": "Adjusted operating profit",
+     "value": "+2.9%",
+     "sub": "$1.12B",
+     "color": "amber"
+    }
+   ],
+   "delays": [
+    1.0,
+    2.8,
+    6.5
+   ],
+   "source": "Kroger Q3 2026 results; PPC Land (Dec. 4, 2026)"
+  }
+ },
+ {
+  "at": "c5p2",
+  "type": "numbers",
+  "props": {
+   "title": "Kroger, Aug.–Nov. 2026",
+   "items": [
+    {
+     "value": 17,
+     "prefix": "+",
+     "suffix": "%",
+     "label": "adjusted profit per share",
+     "color": "amber",
+     "icon": "TrendingUp"
+    },
+    {
+     "value": 591,
+     "suffix": "M",
+     "label": "shares, down from 658M",
+     "color": "teal",
+     "icon": "Scissors"
+    }
+   ],
+   "source": "Kroger Q3 2026 results (Dec. 3, 2026)"
+  }
+ },
+ {
+  "at": "c5p2",
+  "after": "It just approved",
+  "type": "numbers",
+  "props": {
+   "title": "Approved December 3, 2026",
+   "items": [
+    {
+     "value": 2,
+     "prefix": "$",
+     "suffix": "B",
+     "label": "more share buybacks",
+     "color": "amber",
+     "icon": "Repeat"
+    }
+   ],
+   "source": "Kroger Q3 2026 results (Dec. 3, 2026)"
+  },
+  "bg": "k_hq"
+ },
+ {
+  "at": "c5p3",
+  "type": "loop",
+  "props": {
+   "title": "How Kroger makes money now",
+   "nodes": [
+    {
+     "label": "Stores",
+     "sub": "bring shoppers",
+     "icon": "Store"
+    },
+    {
+     "label": "Shoppers",
+     "sub": "bring data",
+     "icon": "Users"
+    },
+    {
+     "label": "Data",
+     "sub": "brings ad money",
+     "icon": "Database",
+     "color": "amber"
+    }
+   ],
+   "center": "Kroger",
+   "stagger": 1.5,
+   "start": 1.0,
+   "flowAt": 6.0
+  }
+ },
+ {
+  "at": "c6p0",
+  "type": "photo",
+  "props": {
+   "photo": "esl",
+   "kicker": "Every shopper should ask",
+   "text": "Does it charge *you* more?",
+   "focus": "50% 50%"
+  }
+ },
+ {
+  "at": "c6p1",
+  "type": "list",
+  "props": {
+   "title": "What Consumer Reports argued (May 2025)",
+   "items": [
+    {
+     "label": "Fewer of the best discounts",
+     "sub": "for shoppers seen as lower income",
+     "icon": "BadgePercent",
+     "highlight": true
+    },
+    {
+     "label": "Data made available to 50+ companies",
+     "sub": "incl. tobacco makers, a data broker",
+     "icon": "Share2"
+    }
+   ],
+   "columns": 1,
+   "stagger": 3.5,
+   "start": 0.6,
+   "source": "Consumer Reports (May 21, 2025); The Record (May 21, 2025)"
+  }
+ },
+ {
+  "at": "c6p2",
+  "type": "quote",
+  "props": {
+   "text": "The characterization of widespread pricing concerns is patently false.",
+   "by": "Kroger, May 2025",
+   "source": "The Record (May 21, 2025)"
+  }
+ },
+ {
+  "at": "c6p3",
+  "type": "photo",
+  "props": {
+   "photo": "esl",
+   "kicker": "Electronic shelf labels",
+   "text": "About *500* Kroger stores in 2024.",
+   "focus": "50% 50%",
+   "source": "Senators' letter to Kroger (Aug. 7, 2024)"
+  }
+ },
+ {
+  "at": "c6p3",
+  "after": "Kroger said no",
+  "type": "tiles",
+  "props": {
+   "kicker": "Kroger's answer",
+   "items": [
+    {
+     "icon": "Ban",
+     "label": "No surge pricing",
+     "sub": "no higher prices at peak times",
+     "color": "teal"
+    },
+    {
+     "icon": "ScanFace",
+     "label": "No facial recognition",
+     "sub": "behind shelf prices",
+     "color": "teal"
+    }
+   ],
+   "delays": [
+    0.6,
+    2.4
+   ],
+   "source": "AP via KUTV (June 2025)"
+  }
+ },
+ {
+  "at": "c6p4",
+  "type": "numbers",
+  "props": {
+   "title": "Study of a U.S. grocery chain, 2019–2024",
+   "items": [
+    {
+     "value": 0.0006,
+     "decimals": 4,
+     "prefix": "+",
+     "suffix": " pt",
+     "label": "change in daily surge pricing after digital tags",
+     "color": "teal",
+     "icon": "Scale"
+    }
+   ],
+   "source": "Stamatopoulos, Sanders, Bray (May 2025), via AP"
+  },
+  "bg": "aisle"
+ },
+ {
+  "at": "c6p4",
+  "after": "Discounts actually",
+  "type": "statement",
+  "props": {
+   "kicker": "After the digital tags",
+   "text": "\"Virtually *no* surge pricing.\"",
+   "icon": "Scale",
+   "source": "Study (May 2025), via AP"
+  },
+  "bg": "esl"
+ },
+ {
+  "at": "c6p5",
+  "type": "statement",
+  "props": {
+   "kicker": "The real risk",
+   "text": "Not a higher price. A *different deal*.",
+   "icon": "BadgePercent"
+  },
+  "bg": "coupons"
+ },
+ {
+  "at": "c7p0",
+  "type": "cascade",
+  "props": {
+   "title": "One dollar spent at Kroger, 2025",
+   "total": {
+    "label": "Spent at the checkout",
+    "display": "$1.00",
+    "value": 100
+   },
+   "parts": [
+    {
+     "label": "Products, wages, rent, trucks",
+     "value": 96.7,
+     "display": "96.7¢",
+     "color": "slate"
+    },
+    {
+     "label": "Profit from the stores",
+     "value": 2.3,
+     "display": "≈ 2.3¢",
+     "color": "teal"
+    },
+    {
+     "label": "Profit from ads, data, finance",
+     "value": 1.0,
+     "display": "≈ 1¢",
+     "color": "amber"
+    }
+   ],
+   "bill": {
+    "value": "$1",
+    "top": "spent at Kroger",
+    "bottom": "2025"
+   },
+   "shown": 3,
+   "delays": [
+    2.0
+   ],
+   "focus": 3,
+   "source": "Kroger 2025 results (our calculation)"
+  }
+ },
+ {
+  "at": "c7p1",
+  "type": "tiles",
+  "props": {
+   "kicker": "The whole business",
+   "items": [
+    {
+     "icon": "Megaphone",
+     "label": "Ad sales",
+     "value": "+27%",
+     "color": "amber"
+    },
+    {
+     "icon": "Store",
+     "label": "Store sales",
+     "value": "+0.1%",
+     "color": "slate"
+    },
+    {
+     "icon": "Users",
+     "label": "In the database",
+     "value": "63M",
+     "sub": "households",
+     "color": "teal"
+    }
+   ],
+   "delays": [
+    0.3,
+    1.6,
+    3.0
+   ],
+   "source": "Kroger Q3 2026 results; Kroger 10-K"
+  }
+ },
+ {
+  "at": "c7p2",
+  "type": "photo",
+  "props": {
+   "photo": "card_back",
+   "kicker": "Keep the card",
+   "text": "The discount is real *money*.",
+   "focus": "50% 50%"
+  }
+ },
+ {
+  "at": "c7p2",
+  "after": "But it's worth knowing",
+  "type": "statement",
+  "props": {
+   "kicker": "The trade",
+   "text": "Your discount pays for *your data*.",
+   "icon": "Repeat"
+  },
+  "bg": "k_store2"
+ },
+ {
+  "at": "c7p3",
+  "type": "photo",
+  "props": {
+   "photo": "k_collierville",
+   "kicker": "The Cost Curve",
+   "text": "Thanks for watching.",
+   "focus": "50% 50%"
+  }
+ }
+]

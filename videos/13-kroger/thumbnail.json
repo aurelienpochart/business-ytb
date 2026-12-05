@@ -1,0 +1,11 @@
+{
+  "variant": "duel",
+  "words": "*Ads*",
+  "number": "+27%",
+  "numberLabel": "Kroger ads",
+  "photo": "k_store.jpg",
+  "photo2": "aisle.jpg",
+  "number2": "+0.1%",
+  "label2": "Store sales",
+  "color": "#2F6BFF"
+}
