@@ -9,5 +9,10 @@
     "numberLabel": "operating margin",
     "logo": "logo_netflix.svg",
     "logoRatio": 3.7
+  },
+  "done": {
+    "at": "2026-12-05T09:38:23Z",
+    "old_title": "How Netflix Turns a Third of Every Dollar Into Profit",
+    "thumbnail": true
   }
 }

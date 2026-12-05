@@ -1,5 +1,10 @@
 {
   "title": "A Big Mac Took 13 Minutes of Work in 1990. Now 11.5",
   "thumbnail": false,
-  "reason": "Boucle du 05/12/2026 : sortie depuis plus de 7 jours, moins de 50 vues ; titre « marque + fait chiffré » (BOUCLE.md, Réemballage)."
+  "reason": "Boucle du 05/12/2026 : sortie depuis plus de 7 jours, moins de 50 vues ; titre « marque + fait chiffré » (BOUCLE.md, Réemballage).",
+  "done": {
+    "at": "2026-12-05T09:38:29Z",
+    "old_title": "A Big Mac Now Costs Less Work Than in 1990",
+    "thumbnail": false
+  }
 }

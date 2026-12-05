@@ -11,5 +11,10 @@
     "label2": "profit in six months",
     "photo": "takeoff.jpg",
     "photoPosition": "50% 40%"
+  },
+  "done": {
+    "at": "2026-12-05T09:38:17Z",
+    "old_title": "How Ryanair Makes Money on €15 Flights",
+    "thumbnail": true
   }
 }
