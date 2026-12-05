@@ -1,0 +1,22 @@
+{
+ "q_store": "Kroger supermarket store exterior",
+ "q_inside": "Kroger store interior aisle",
+ "q_hq": "Kroger headquarters Cincinnati",
+ "q_logo": "Kroger logo",
+ "q_ralphs": "Ralphs supermarket",
+ "q_harris": "Harris Teeter store",
+ "q_fredmeyer": "Fred Meyer store",
+ "q_card": "supermarket loyalty card",
+ "q_checkout": "supermarket self checkout",
+ "q_cart": "shopping cart supermarket",
+ "q_receipt": "grocery receipt",
+ "q_shelf": "electronic shelf label supermarket",
+ "q_coupon": "grocery coupons",
+ "q_cereal": "cereal aisle supermarket",
+ "q_produce": "supermarket produce section",
+ "q_screen": "digital signage screen in store",
+ "q_phone": "smartphone shopping app",
+ "q_datacenter": "data center servers",
+ "q_cincinnati": "Cincinnati skyline",
+ "q_parking": "supermarket parking lot"
+}
