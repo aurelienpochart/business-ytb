@@ -1,551 +1,551 @@
 1
-00:00:00,300 --> 00:00:02,783
+00:00:00,300 --> 00:00:03,396
 If you shop at Kroger, you've been part of its
 
 2
-00:00:02,783 --> 00:00:05,428
+00:00:03,396 --> 00:00:06,695
 fastest-growing business, and it isn't groceries.
 
 3
-00:00:05,428 --> 00:00:07,911
+00:00:06,695 --> 00:00:09,791
 On December third, Kroger said its advertising
 
 4
-00:00:07,911 --> 00:00:10,340
+00:00:09,791 --> 00:00:12,820
 sales grew twenty seven percent last quarter.
 
 5
-00:00:10,790 --> 00:00:16,339
+00:00:13,270 --> 00:00:18,190
 Sales in its stores, the same stores as a year ago, grew zero point one percent.
 
 6
-00:00:16,339 --> 00:00:20,154
+00:00:18,190 --> 00:00:21,573
 So the part of Kroger that sells food is barely moving,
 
 7
-00:00:20,154 --> 00:00:22,790
+00:00:21,573 --> 00:00:23,910
 and the part that sells ads is racing.
 
 8
-00:00:23,240 --> 00:00:25,820
+00:00:24,360 --> 00:00:27,144
 Those ads are built on what's in your cart,
 
 9
-00:00:25,820 --> 00:00:28,640
+00:00:27,144 --> 00:00:30,187
 and on the card you scan to get the sale price.
 
 10
-00:00:28,640 --> 00:00:33,440
+00:00:30,187 --> 00:00:35,367
 Today we take Kroger apart, cent by cent, to see what it really earns from food,
 
 11
-00:00:33,440 --> 00:00:37,400
+00:00:35,367 --> 00:00:39,640
 what it earns from you, and what that means for the price you pay.
 
 12
-00:00:41,000 --> 00:00:44,284
+00:00:43,240 --> 00:00:46,646
 Start with a single dollar spent at Kroger.
 
 13
-00:00:44,284 --> 00:00:50,545
+00:00:46,646 --> 00:00:53,143
 Last year, Kroger sold one hundred forty seven point six billion dollars of stuff.
 
 14
-00:00:50,545 --> 00:00:52,760
+00:00:53,143 --> 00:00:55,440
 Food, gas, medicine, flowers.
 
 15
-00:00:53,210 --> 00:00:56,190
+00:00:55,890 --> 00:00:58,807
 Almost all of that dollar goes right back out.
 
 16
-00:00:56,190 --> 00:01:00,791
+00:00:58,807 --> 00:01:03,310
 To the farmers and brands that made the products, to the more than four
 
 17
-00:01:00,791 --> 00:01:05,520
+00:01:03,310 --> 00:01:07,940
 hundred thousand people who work for it, to rent, trucks and electricity.
 
 18
-00:01:05,520 --> 00:01:10,250
+00:01:07,940 --> 00:01:12,570
 What's left, before interest and taxes, is about three point three cents.
 
 19
-00:01:10,700 --> 00:01:14,031
+00:01:13,020 --> 00:01:16,510
 Three cents on the dollar is normal for a supermarket.
 
 20
-00:01:14,031 --> 00:01:16,560
+00:01:16,510 --> 00:01:19,160
 It's a giant business with a tiny margin.
 
 21
-00:01:16,560 --> 00:01:19,891
+00:01:19,160 --> 00:01:22,650
 Prices are easy to compare, and if Kroger raises them,
 
 22
-00:01:19,891 --> 00:01:22,420
+00:01:22,650 --> 00:01:25,300
 you can drive to Walmart, Costco or Aldi.
 
 23
-00:01:22,870 --> 00:01:25,836
+00:01:25,750 --> 00:01:28,716
 And this year, even the volume is stalling.
 
 24
-00:01:25,836 --> 00:01:30,803
+00:01:28,716 --> 00:01:33,683
 A year ago, sales in the same stores were growing two point six percent.
 
 25
-00:01:30,803 --> 00:01:32,459
+00:01:33,683 --> 00:01:35,339
 Now it's zero point one.
 
 26
-00:01:32,459 --> 00:01:36,736
+00:01:35,339 --> 00:01:39,616
 Part of that is a new federal rule that cut the prices of some
 
 27
-00:01:36,736 --> 00:01:40,669
+00:01:39,616 --> 00:01:43,549
 prescription drugs, which shrank Kroger's pharmacy sales.
 
 28
-00:01:40,669 --> 00:01:44,601
+00:01:43,549 --> 00:01:47,481
 Without it, growth would be about one and a half percent.
 
 29
-00:01:44,601 --> 00:01:49,085
+00:01:47,481 --> 00:01:51,965
 But Kroger's finance chief admitted the real problem on the call:
 
 30
-00:01:49,085 --> 00:01:54,190
+00:01:51,965 --> 00:01:57,070
 "Units are still negative." Shoppers are putting fewer things in the cart.
 
 31
-00:01:54,640 --> 00:01:57,123
+00:01:57,520 --> 00:02:00,466
 And yet, Kroger's adjusted profit went up.
 
 32
-00:01:57,123 --> 00:01:58,720
+00:02:00,466 --> 00:02:02,360
 So where is it coming from?
 
 33
-00:01:59,820 --> 00:02:02,472
+00:02:03,460 --> 00:02:06,112
 Here's the line most shoppers never see.
 
 34
-00:02:02,472 --> 00:02:06,913
+00:02:06,112 --> 00:02:10,553
 Kroger has a group it calls "alternative profit businesses." That's
 
 35
-00:02:06,913 --> 00:02:11,089
+00:02:10,553 --> 00:02:14,729
 advertising, data, and financial services like its credit card.
 
 36
-00:02:11,089 --> 00:02:16,260
+00:02:14,729 --> 00:02:19,900
 Last year, that group made one and a half billion dollars of operating profit.
 
 37
-00:02:16,710 --> 00:02:21,182
+00:02:20,350 --> 00:02:25,014
 Kroger's total adjusted operating profit was four point nine billion.
 
 38
-00:02:21,182 --> 00:02:24,681
+00:02:25,014 --> 00:02:28,664
 So about thirty one cents of every dollar Kroger earns
 
 39
-00:02:24,681 --> 00:02:28,181
+00:02:28,664 --> 00:02:32,315
 comes from something other than selling you groceries.
 
 40
-00:02:28,181 --> 00:02:33,430
+00:02:32,315 --> 00:02:37,790
 Consumer Reports put it even higher, at more than a third of Kroger's net income.
 
 41
-00:02:33,880 --> 00:02:35,242
+00:02:38,240 --> 00:02:39,667
 Go back to our dollar.
 
 42
-00:02:35,242 --> 00:02:37,967
+00:02:39,667 --> 00:02:42,520
 Of the three point three cents Kroger keeps,
 
 43
-00:02:37,967 --> 00:02:41,064
+00:02:42,520 --> 00:02:45,763
 roughly one cent comes from those side businesses.
 
 44
-00:02:41,064 --> 00:02:43,726
+00:02:45,763 --> 00:02:48,551
 And unlike groceries, they're growing fast.
 
 45
-00:02:43,726 --> 00:02:48,061
+00:02:48,551 --> 00:02:53,091
 Profit at the ad business grew more than twenty percent in the spring,
 
 46
-00:02:48,061 --> 00:02:52,520
+00:02:53,091 --> 00:02:57,760
 twenty four percent in the summer, and now ad sales are up twenty seven.
 
 47
-00:02:52,970 --> 00:02:55,655
+00:02:58,210 --> 00:03:00,538
 To understand what Kroger is actually selling,
 
 48
-00:02:55,655 --> 00:02:58,690
+00:03:00,538 --> 00:03:03,170
 you have to look at the plastic card in your wallet.
 
 49
-00:02:59,790 --> 00:03:04,718
+00:03:04,270 --> 00:03:10,374
 When you scan a Kroger card, or type in your phone number, you get the member price.
 
 50
-00:03:04,718 --> 00:03:07,593
+00:03:10,374 --> 00:03:13,935
 Kroger gets something too: a record of everything
 
 51
-00:03:07,593 --> 00:03:10,350
+00:03:13,935 --> 00:03:17,350
 you bought, when, where, and how much you paid.
 
 52
-00:03:10,800 --> 00:03:15,370
+00:03:17,800 --> 00:03:22,426
 About sixty three million households shop at Kroger and its sister
 
 53
-00:03:15,370 --> 00:03:19,594
+00:03:22,426 --> 00:03:26,701
 chains every year, like Ralphs, Fred Meyer and Harris Teeter.
 
 54
-00:03:19,594 --> 00:03:25,064
+00:03:26,701 --> 00:03:32,237
 And more than ninety five percent of Kroger's sales are tied to a loyalty card.
 
 55
-00:03:25,064 --> 00:03:27,280
+00:03:32,237 --> 00:03:34,480
 Almost no one shops anonymously.
 
 56
-00:03:27,730 --> 00:03:30,789
+00:03:34,930 --> 00:03:38,256
 Kroger turned that into a company of its own.
 
 57
-00:03:30,789 --> 00:03:35,411
+00:03:38,256 --> 00:03:43,282
 In 2015, it bought most of the data firm dunnhumbyUSA and renamed it
 
 58
-00:03:35,411 --> 00:03:40,033
+00:03:43,282 --> 00:03:48,308
 eighty four fifty one, after the longitude of its Cincinnati office.
 
 59
-00:03:40,033 --> 00:03:43,975
+00:03:48,308 --> 00:03:52,595
 Its job is to study what tens of millions of families buy,
 
 60
-00:03:43,975 --> 00:03:46,490
+00:03:52,595 --> 00:03:55,330
 and to predict what they'll buy next.
 
 61
-00:03:46,940 --> 00:03:49,495
+00:03:55,780 --> 00:03:58,173
 Those predictions can get personal.
 
 62
-00:03:49,495 --> 00:03:52,706
+00:03:58,173 --> 00:04:01,182
 In 2025, Consumer Reports looked at the file
 
 63
-00:03:52,706 --> 00:03:55,772
+00:04:01,182 --> 00:04:04,054
 Kroger had built on one shopper in Oregon.
 
 64
-00:03:55,772 --> 00:03:59,932
+00:04:04,054 --> 00:04:07,951
 It included an "income predictor," a guess at his income,
 
 65
-00:03:59,932 --> 00:04:04,020
+00:04:07,951 --> 00:04:11,780
 and scores like how likely he was to buy premium brands.
 
 66
-00:04:04,470 --> 00:04:07,033
+00:04:12,230 --> 00:04:14,793
 So who pays for that kind of knowledge?
 
 67
-00:04:07,033 --> 00:04:09,070
+00:04:14,793 --> 00:04:16,830
 The brands on Kroger's shelves.
 
 68
-00:04:10,170 --> 00:04:11,741
+00:04:17,930 --> 00:04:19,531
 Picture a cereal brand.
 
 69
-00:04:11,741 --> 00:04:14,199
+00:04:19,531 --> 00:04:22,037
 It used to pay for a TV ad and hope.
 
 70
-00:04:14,199 --> 00:04:19,457
+00:04:22,037 --> 00:04:27,396
 Now it can pay Kroger to show its box to people who bought cereal last month,
 
 71
-00:04:19,457 --> 00:04:24,716
+00:04:27,396 --> 00:04:32,756
 and then Kroger can tell it how many of those people actually bought the box.
 
 72
-00:04:24,716 --> 00:04:28,540
+00:04:32,756 --> 00:04:36,654
 That loop, from ad to receipt, is what advertisers want,
 
 73
-00:04:28,540 --> 00:04:30,930
+00:04:36,654 --> 00:04:39,090
 and only the store has the receipt.
 
 74
-00:04:31,380 --> 00:04:35,087
+00:04:39,540 --> 00:04:43,153
 Kroger now sells ads almost everywhere it can reach you.
 
 75
-00:04:35,087 --> 00:04:37,867
+00:04:43,153 --> 00:04:45,863
 Sponsored products on its website and app.
 
 76
-00:04:37,867 --> 00:04:41,573
+00:04:45,863 --> 00:04:49,477
 Ads inside its AI shopping assistant, added this summer.
 
 77
-00:04:41,573 --> 00:04:45,677
+00:04:49,477 --> 00:04:53,477
 Video screens in the wine aisles of almost six hundred stores.
 
 78
-00:04:45,677 --> 00:04:49,847
+00:04:53,477 --> 00:04:57,542
 And since March, brands can use Kroger's shopper data to target
 
 79
-00:04:49,847 --> 00:04:53,620
+00:04:57,542 --> 00:05:01,220
 ads on YouTube and YouTube TV, and since June, on TikTok.
 
 80
-00:04:54,070 --> 00:04:56,890
+00:05:01,670 --> 00:05:04,910
 Which means that if you shop at Kroger, an ad you see on
 
 81
-00:04:56,890 --> 00:04:59,710
+00:05:04,910 --> 00:05:08,150
 YouTube may have been picked using your grocery history.
 
 82
-00:05:00,160 --> 00:05:02,985
+00:05:08,600 --> 00:05:11,432
 And Kroger's new boss knows this game.
 
 83
-00:05:02,985 --> 00:05:07,148
+00:05:11,432 --> 00:05:15,605
 Chief executive Greg Foran ran Walmart's American stores
 
 84
-00:05:07,148 --> 00:05:10,790
+00:05:15,605 --> 00:05:19,256
 for six years and launched Walmart's ad business.
 
 85
-00:05:10,790 --> 00:05:16,440
+00:05:19,256 --> 00:05:24,920
 Under him, Kroger's retail media just had its best profit growth since 2021.
 
 86
-00:05:17,540 --> 00:05:19,637
+00:05:26,020 --> 00:05:28,117
 Here's why a grocer loves this.
 
 87
-00:05:19,637 --> 00:05:23,561
+00:05:28,117 --> 00:05:32,041
 To sell one more box of cereal, Kroger has to buy the box,
 
 88
-00:05:23,561 --> 00:05:26,537
+00:05:32,041 --> 00:05:35,017
 truck it, stock it, and maybe throw it away.
 
 89
-00:05:26,537 --> 00:05:27,958
+00:05:35,017 --> 00:05:36,438
 It keeps a few cents.
 
 90
-00:05:27,958 --> 00:05:30,596
+00:05:36,438 --> 00:05:39,076
 To sell one more ad, it uses a website,
 
 91
-00:05:30,596 --> 00:05:34,858
+00:05:39,076 --> 00:05:43,338
 an app and shelves that already exist, and data it already has.
 
 92
-00:05:34,858 --> 00:05:36,820
+00:05:43,338 --> 00:05:45,300
 Most of that money is profit.
 
 93
-00:05:37,270 --> 00:05:39,241
+00:05:45,750 --> 00:05:47,636
 You can see it in the quarter.
 
 94
-00:05:39,241 --> 00:05:43,184
+00:05:47,636 --> 00:05:51,407
 Kroger sold fewer items, but its gross margin, without fuel,
 
 95
-00:05:43,184 --> 00:05:47,719
+00:05:51,407 --> 00:05:55,744
 improved by about a third of a point, helped in part by retail media.
 
 96
-00:05:47,719 --> 00:05:51,070
+00:05:55,744 --> 00:05:58,950
 Adjusted operating profit rose about three percent.
 
 97
-00:05:51,520 --> 00:05:54,360
+00:05:59,400 --> 00:06:02,183
 And profit per share jumped seventeen percent,
 
 98
-00:05:54,360 --> 00:05:57,880
+00:06:02,183 --> 00:06:05,632
 mostly because Kroger bought back a lot of its own stock.
 
 99
-00:05:57,880 --> 00:06:01,400
+00:06:05,632 --> 00:06:09,080
 It just approved another two billion dollars of buybacks.
 
 100
-00:06:01,850 --> 00:06:03,530
+00:06:09,530 --> 00:06:11,457
 So the picture is clear.
 
 101
-00:06:03,530 --> 00:06:05,630
+00:06:11,457 --> 00:06:13,866
 The stores bring the shoppers.
 
 102
-00:06:05,630 --> 00:06:07,590
+00:06:13,866 --> 00:06:16,114
 The shoppers bring the data.
 
 103
-00:06:07,590 --> 00:06:11,370
+00:06:16,114 --> 00:06:20,450
 And the data brings in the money that groceries can't.
 
 104
-00:06:12,470 --> 00:06:15,553
+00:06:21,550 --> 00:06:24,208
 But there's a question every shopper should ask.
 
 105
-00:06:15,553 --> 00:06:19,150
+00:06:24,208 --> 00:06:27,310
 If the store knows your income, does it charge you more?
 
 106
-00:06:19,600 --> 00:06:23,870
+00:06:27,760 --> 00:06:31,814
 Consumer Reports argued that shoppers Kroger sees as lower income could get
 
 107
-00:06:23,870 --> 00:06:28,084
+00:06:31,814 --> 00:06:35,814
 fewer of its best discounts, and that its data reports were made available
 
 108
-00:06:28,084 --> 00:06:32,240
+00:06:35,814 --> 00:06:39,760
 to more than fifty companies, including tobacco makers and a data broker.
 
 109
-00:06:32,690 --> 00:06:34,094
+00:06:40,210 --> 00:06:41,675
 Kroger rejected that.
 
 110
-00:06:34,094 --> 00:06:38,507
+00:06:41,675 --> 00:06:46,281
 It called the claims misinformation and said "the characterization
 
 111
-00:06:38,507 --> 00:06:41,850
+00:06:46,281 --> 00:06:49,770
 of widespread pricing concerns is patently false."
 
 112
-00:06:42,300 --> 00:06:44,952
+00:06:50,220 --> 00:06:52,866
 Then there are the digital price tags.
 
 113
-00:06:44,952 --> 00:06:49,767
+00:06:52,866 --> 00:06:57,671
 In 2024, two senators asked whether Kroger's electronic shelf labels,
 
 114
-00:06:49,767 --> 00:06:55,070
+00:06:57,671 --> 00:07:02,963
 in about five hundred stores, could let it raise prices when demand is high.
 
 115
-00:06:55,070 --> 00:06:57,861
+00:07:02,963 --> 00:07:05,749
 Kroger said no: it doesn't surge prices,
 
 116
-00:06:57,861 --> 00:07:01,420
+00:07:05,749 --> 00:07:09,300
 and its labels aren't linked to facial recognition.
 
 117
-00:07:01,870 --> 00:07:04,725
+00:07:09,750 --> 00:07:12,605
 And so far, the evidence backs that up.
 
 118
-00:07:04,725 --> 00:07:09,557
+00:07:12,605 --> 00:07:17,437
 A 2025 study of a large American grocery chain, from 2019 to 2024,
 
 119
-00:07:09,557 --> 00:07:14,389
+00:07:17,437 --> 00:07:22,269
 found "virtually no surge pricing" after the digital tags arrived.
 
 120
-00:07:14,389 --> 00:07:17,830
+00:07:22,269 --> 00:07:25,710
 Discounts actually became slightly more common.
 
 121
-00:07:18,280 --> 00:07:20,926
+00:07:26,160 --> 00:07:29,312
 So the real risk isn't a higher sticker.
 
 122
-00:07:20,926 --> 00:07:24,960
+00:07:29,312 --> 00:07:34,120
 It's quieter: which coupons you get, and which you never see.
 
 123
-00:07:26,060 --> 00:07:28,947
+00:07:35,220 --> 00:07:37,755
 So what does Kroger really make money on?
 
 124
-00:07:28,947 --> 00:07:33,030
+00:07:37,755 --> 00:07:41,342
 Out of every dollar you spend, it keeps about three cents.
 
 125
-00:07:33,030 --> 00:07:36,128
+00:07:41,342 --> 00:07:44,063
 About one of those cents now comes from ads,
 
 126
-00:07:36,128 --> 00:07:39,860
+00:07:44,063 --> 00:07:47,340
 data and finance, and that's the part that's growing.
 
 127
-00:07:40,310 --> 00:07:42,380
+00:07:47,790 --> 00:07:49,546
 Ads up twenty seven percent.
 
 128
-00:07:42,380 --> 00:07:44,597
+00:07:49,546 --> 00:07:51,428
 Store sales up zero point one.
 
 129
-00:07:44,597 --> 00:07:48,072
+00:07:51,428 --> 00:07:54,376
 Sixty three million households in the database.
 
 130
-00:07:48,072 --> 00:07:49,550
+00:07:54,376 --> 00:07:55,630
 That's the business.
 
 131
-00:07:50,000 --> 00:07:52,653
+00:07:56,080 --> 00:07:59,227
 None of this means you should throw away your card.
 
 132
-00:07:52,653 --> 00:07:54,370
+00:07:59,227 --> 00:08:01,263
 The member prices are real money.
 
 133
-00:07:54,370 --> 00:07:58,583
+00:08:01,263 --> 00:08:06,261
 But it's worth knowing the trade: the discount is what Kroger pays for your data,
 
 134
-00:07:58,583 --> 00:08:01,600
+00:08:06,261 --> 00:08:09,840
 and your data is one of the most valuable things it sells.
 
 135
-00:08:02,050 --> 00:08:06,413
+00:08:10,290 --> 00:08:14,689
 If you want to see where your money goes at another store you visit every week,
 
 136
-00:08:06,413 --> 00:08:09,616
+00:08:14,689 --> 00:08:17,918
 here's where your nine-dollar Starbucks order really goes.
 
 137
-00:08:09,616 --> 00:08:10,665
+00:08:17,918 --> 00:08:18,976
 I'm The Cost Curve.
 
 138
-00:08:10,665 --> 00:08:11,770
+00:08:18,976 --> 00:08:20,090
 Thanks for watching.

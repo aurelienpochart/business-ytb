@@ -1,6 +1,6 @@
 {
-  "duration": 492.77,
-  "ident": 37.7,
+  "duration": 501.09,
+  "ident": 39.94,
   "segments": [
     {
       "id": "c0p0",
@@ -8,279 +8,279 @@
       "chapter_title": "Hook",
       "text": "If you shop at Kroger, you've been part of its fastest-growing business, and it isn't groceries. On December third, Kroger said its advertising sales grew twenty seven percent last quarter.",
       "start": 0.3,
-      "end": 10.34
+      "end": 12.82
     },
     {
       "id": "c0p1",
       "chapter": 0,
       "chapter_title": "Hook",
       "text": "Sales in its stores, the same stores as a year ago, grew zero point one percent. So the part of Kroger that sells food is barely moving, and the part that sells ads is racing.",
-      "start": 10.79,
-      "end": 22.79
+      "start": 13.27,
+      "end": 23.91
     },
     {
       "id": "c0p2",
       "chapter": 0,
       "chapter_title": "Hook",
       "text": "Those ads are built on what's in your cart, and on the card you scan to get the sale price. Today we take Kroger apart, cent by cent, to see what it really earns from food, what it earns from you, and what that means for the price you pay.",
-      "start": 23.24,
-      "end": 37.4
+      "start": 24.36,
+      "end": 39.64
     },
     {
       "id": "c1p0",
       "chapter": 1,
       "chapter_title": "The grocery math",
       "text": "Start with a single dollar spent at Kroger. Last year, Kroger sold one hundred forty seven point six billion dollars of stuff. Food, gas, medicine, flowers.",
-      "start": 41.0,
-      "end": 52.76
+      "start": 43.24,
+      "end": 55.44
     },
     {
       "id": "c1p1",
       "chapter": 1,
       "chapter_title": "The grocery math",
       "text": "Almost all of that dollar goes right back out. To the farmers and brands that made the products, to the more than four hundred thousand people who work for it, to rent, trucks and electricity. What's left, before interest and taxes, is about three point three cents.",
-      "start": 53.21,
-      "end": 70.25
+      "start": 55.89,
+      "end": 72.57
     },
     {
       "id": "c1p2",
       "chapter": 1,
       "chapter_title": "The grocery math",
       "text": "Three cents on the dollar is normal for a supermarket. It's a giant business with a tiny margin. Prices are easy to compare, and if Kroger raises them, you can drive to Walmart, Costco or Aldi.",
-      "start": 70.7,
-      "end": 82.42
+      "start": 73.02,
+      "end": 85.3
     },
     {
       "id": "c1p3",
       "chapter": 1,
       "chapter_title": "The grocery math",
       "text": "And this year, even the volume is stalling. A year ago, sales in the same stores were growing two point six percent. Now it's zero point one. Part of that is a new federal rule that cut the prices of some prescription drugs, which shrank Kroger's pharmacy sales. Without it, growth would be about one and a half percent. But Kroger's finance chief admitted the real problem on the call: \"Units are still negative.\" Shoppers are putting fewer things in the cart.",
-      "start": 82.87,
-      "end": 114.19
+      "start": 85.75,
+      "end": 117.07
     },
     {
       "id": "c1p4",
       "chapter": 1,
       "chapter_title": "The grocery math",
       "text": "And yet, Kroger's adjusted profit went up. So where is it coming from?",
-      "start": 114.64,
-      "end": 118.72
+      "start": 117.52,
+      "end": 122.36
     },
     {
       "id": "c2p0",
       "chapter": 2,
       "chapter_title": "The other cent",
       "text": "Here's the line most shoppers never see. Kroger has a group it calls \"alternative profit businesses.\" That's advertising, data, and financial services like its credit card. Last year, that group made one and a half billion dollars of operating profit.",
-      "start": 119.82,
-      "end": 136.26
+      "start": 123.46,
+      "end": 139.9
     },
     {
       "id": "c2p1",
       "chapter": 2,
       "chapter_title": "The other cent",
       "text": "Kroger's total adjusted operating profit was four point nine billion. So about thirty one cents of every dollar Kroger earns comes from something other than selling you groceries. Consumer Reports put it even higher, at more than a third of Kroger's net income.",
-      "start": 136.71,
-      "end": 153.43
+      "start": 140.35,
+      "end": 157.79
     },
     {
       "id": "c2p2",
       "chapter": 2,
       "chapter_title": "The other cent",
       "text": "Go back to our dollar. Of the three point three cents Kroger keeps, roughly one cent comes from those side businesses. And unlike groceries, they're growing fast. Profit at the ad business grew more than twenty percent in the spring, twenty four percent in the summer, and now ad sales are up twenty seven.",
-      "start": 153.88,
-      "end": 172.52
+      "start": 158.24,
+      "end": 177.76
     },
     {
       "id": "c2p3",
       "chapter": 2,
       "chapter_title": "The other cent",
       "text": "To understand what Kroger is actually selling, you have to look at the plastic card in your wallet.",
-      "start": 172.97,
-      "end": 178.69
+      "start": 178.21,
+      "end": 183.17
     },
     {
       "id": "c3p0",
       "chapter": 3,
       "chapter_title": "The card",
       "text": "When you scan a Kroger card, or type in your phone number, you get the member price. Kroger gets something too: a record of everything you bought, when, where, and how much you paid.",
-      "start": 179.79,
-      "end": 190.35
+      "start": 184.27,
+      "end": 197.35
     },
     {
       "id": "c3p1",
       "chapter": 3,
       "chapter_title": "The card",
       "text": "About sixty three million households shop at Kroger and its sister chains every year, like Ralphs, Fred Meyer and Harris Teeter. And more than ninety five percent of Kroger's sales are tied to a loyalty card. Almost no one shops anonymously.",
-      "start": 190.8,
-      "end": 207.28
+      "start": 197.8,
+      "end": 214.48
     },
     {
       "id": "c3p2",
       "chapter": 3,
       "chapter_title": "The card",
       "text": "Kroger turned that into a company of its own. In 2015, it bought most of the data firm dunnhumbyUSA and renamed it eighty four fifty one, after the longitude of its Cincinnati office. Its job is to study what tens of millions of families buy, and to predict what they'll buy next.",
-      "start": 207.73,
-      "end": 226.49
+      "start": 214.93,
+      "end": 235.33
     },
     {
       "id": "c3p3",
       "chapter": 3,
       "chapter_title": "The card",
       "text": "Those predictions can get personal. In 2025, Consumer Reports looked at the file Kroger had built on one shopper in Oregon. It included an \"income predictor,\" a guess at his income, and scores like how likely he was to buy premium brands.",
-      "start": 226.94,
-      "end": 244.02
+      "start": 235.78,
+      "end": 251.78
     },
     {
       "id": "c3p4",
       "chapter": 3,
       "chapter_title": "The card",
       "text": "So who pays for that kind of knowledge? The brands on Kroger's shelves.",
-      "start": 244.47,
-      "end": 249.07
+      "start": 252.23,
+      "end": 256.83
     },
     {
       "id": "c4p0",
       "chapter": 4,
       "chapter_title": "The ad machine",
       "text": "Picture a cereal brand. It used to pay for a TV ad and hope. Now it can pay Kroger to show its box to people who bought cereal last month, and then Kroger can tell it how many of those people actually bought the box. That loop, from ad to receipt, is what advertisers want, and only the store has the receipt.",
-      "start": 250.17,
-      "end": 270.93
+      "start": 257.93,
+      "end": 279.09
     },
     {
       "id": "c4p1",
       "chapter": 4,
       "chapter_title": "The ad machine",
       "text": "Kroger now sells ads almost everywhere it can reach you. Sponsored products on its website and app. Ads inside its AI shopping assistant, added this summer. Video screens in the wine aisles of almost six hundred stores. And since March, brands can use Kroger's shopper data to target ads on YouTube and YouTube TV, and since June, on TikTok.",
-      "start": 271.38,
-      "end": 293.62
+      "start": 279.54,
+      "end": 301.22
     },
     {
       "id": "c4p2",
       "chapter": 4,
       "chapter_title": "The ad machine",
       "text": "Which means that if you shop at Kroger, an ad you see on YouTube may have been picked using your grocery history.",
-      "start": 294.07,
-      "end": 299.71
+      "start": 301.67,
+      "end": 308.15
     },
     {
       "id": "c4p3",
       "chapter": 4,
       "chapter_title": "The ad machine",
       "text": "And Kroger's new boss knows this game. Chief executive Greg Foran ran Walmart's American stores for six years and launched Walmart's ad business. Under him, Kroger's retail media just had its best profit growth since 2021.",
-      "start": 300.16,
-      "end": 316.44
+      "start": 308.6,
+      "end": 324.92
     },
     {
       "id": "c5p0",
       "chapter": 5,
       "chapter_title": "Why ads beat groceries",
       "text": "Here's why a grocer loves this. To sell one more box of cereal, Kroger has to buy the box, truck it, stock it, and maybe throw it away. It keeps a few cents. To sell one more ad, it uses a website, an app and shelves that already exist, and data it already has. Most of that money is profit.",
-      "start": 317.54,
-      "end": 336.82
+      "start": 326.02,
+      "end": 345.3
     },
     {
       "id": "c5p1",
       "chapter": 5,
       "chapter_title": "Why ads beat groceries",
       "text": "You can see it in the quarter. Kroger sold fewer items, but its gross margin, without fuel, improved by about a third of a point, helped in part by retail media. Adjusted operating profit rose about three percent.",
-      "start": 337.27,
-      "end": 351.07
+      "start": 345.75,
+      "end": 358.95
     },
     {
       "id": "c5p2",
       "chapter": 5,
       "chapter_title": "Why ads beat groceries",
       "text": "And profit per share jumped seventeen percent, mostly because Kroger bought back a lot of its own stock. It just approved another two billion dollars of buybacks.",
-      "start": 351.52,
-      "end": 361.4
+      "start": 359.4,
+      "end": 369.08
     },
     {
       "id": "c5p3",
       "chapter": 5,
       "chapter_title": "Why ads beat groceries",
       "text": "So the picture is clear. The stores bring the shoppers. The shoppers bring the data. And the data brings in the money that groceries can't.",
-      "start": 361.85,
-      "end": 371.37
+      "start": 369.53,
+      "end": 380.45
     },
     {
       "id": "c6p0",
       "chapter": 6,
       "chapter_title": "The catch",
       "text": "But there's a question every shopper should ask. If the store knows your income, does it charge you more?",
-      "start": 372.47,
-      "end": 379.15
+      "start": 381.55,
+      "end": 387.31
     },
     {
       "id": "c6p1",
       "chapter": 6,
       "chapter_title": "The catch",
       "text": "Consumer Reports argued that shoppers Kroger sees as lower income could get fewer of its best discounts, and that its data reports were made available to more than fifty companies, including tobacco makers and a data broker.",
-      "start": 379.6,
-      "end": 392.24
+      "start": 387.76,
+      "end": 399.76
     },
     {
       "id": "c6p2",
       "chapter": 6,
       "chapter_title": "The catch",
       "text": "Kroger rejected that. It called the claims misinformation and said \"the characterization of widespread pricing concerns is patently false.\"",
-      "start": 392.69,
-      "end": 401.85
+      "start": 400.21,
+      "end": 409.77
     },
     {
       "id": "c6p3",
       "chapter": 6,
       "chapter_title": "The catch",
       "text": "Then there are the digital price tags. In 2024, two senators asked whether Kroger's electronic shelf labels, in about five hundred stores, could let it raise prices when demand is high. Kroger said no: it doesn't surge prices, and its labels aren't linked to facial recognition.",
-      "start": 402.3,
-      "end": 421.42
+      "start": 410.22,
+      "end": 429.3
     },
     {
       "id": "c6p4",
       "chapter": 6,
       "chapter_title": "The catch",
       "text": "And so far, the evidence backs that up. A 2025 study of a large American grocery chain, from 2019 to 2024, found \"virtually no surge pricing\" after the digital tags arrived. Discounts actually became slightly more common.",
-      "start": 421.87,
-      "end": 437.83
+      "start": 429.75,
+      "end": 445.71
     },
     {
       "id": "c6p5",
       "chapter": 6,
       "chapter_title": "The catch",
       "text": "So the real risk isn't a higher sticker. It's quieter: which coupons you get, and which you never see.",
-      "start": 438.28,
-      "end": 444.96
+      "start": 446.16,
+      "end": 454.12
     },
     {
       "id": "c7p0",
       "chapter": 7,
       "chapter_title": "The answer",
       "text": "So what does Kroger really make money on? Out of every dollar you spend, it keeps about three cents. About one of those cents now comes from ads, data and finance, and that's the part that's growing.",
-      "start": 446.06,
-      "end": 459.86
+      "start": 455.22,
+      "end": 467.34
     },
     {
       "id": "c7p1",
       "chapter": 7,
       "chapter_title": "The answer",
       "text": "Ads up twenty seven percent. Store sales up zero point one. Sixty three million households in the database. That's the business.",
-      "start": 460.31,
-      "end": 469.55
+      "start": 467.79,
+      "end": 475.63
     },
     {
       "id": "c7p2",
       "chapter": 7,
       "chapter_title": "The answer",
       "text": "None of this means you should throw away your card. The member prices are real money. But it's worth knowing the trade: the discount is what Kroger pays for your data, and your data is one of the most valuable things it sells.",
-      "start": 470.0,
-      "end": 481.6
+      "start": 476.08,
+      "end": 489.84
     },
     {
       "id": "c7p3",
       "chapter": 7,
       "chapter_title": "The answer",
       "text": "If you want to see where your money goes at another store you visit every week, here's where your nine-dollar Starbucks order really goes. I'm The Cost Curve. Thanks for watching.",
-      "start": 482.05,
-      "end": 491.77
+      "start": 490.29,
+      "end": 500.09
     }
   ]
 }
