@@ -1,0 +1,13 @@
+{
+  "format": "Then vs Now",
+  "angle": "AriZona's big can of iced tea has cost 99¢ since 1992, with the price printed on the can. Adjusted for U.S. consumer prices (CPI-U 1992 average 140.3, September 2026 336.94), that's about $2.38 today. Founder Don Vultaggio: 'We're successful, we're debt-free, we own everything.' The can went from 23 to 22 ounces; 2025 aluminum tariffs put the price at risk, but it is still 99¢ in late 2026.",
+  "hook": "AriZona should cost *$2.38*",
+  "paragraphs": [
+    "In {nineteen ninety-two|1992}, a big can of AriZona iced tea cost {ninety-nine cents|99¢}.",
+    "Today? Still {ninety-nine cents|99¢}. The price is printed right on the can.",
+    "With thirty-four years of inflation, it would cost about {two thirty-eight|$2.38} now.",
+    "How? The founder says: we're debt-free, and we own everything. No shareholders asking for more.",
+    "And the can quietly got smaller, from {twenty-three ounces|23 oz} to {twenty-two|22 oz}.",
+    "Tariffs on aluminum almost broke the price in {twenty twenty-five|2025}. It's still ninety-nine cents. More on the channel."
+  ]
+}

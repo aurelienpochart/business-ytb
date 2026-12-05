@@ -1,0 +1,12 @@
+[
+ {"at": "p0", "type": "shot", "props": {"photo": "dg_store", "dim": 0.66, "icon": "Store", "kicker": "Dollar General, Dec. 2026", "number": "21,000+", "numberDelay": {"$t": "twenty-one thousand", "offset": -0.1}, "color": "gold", "label": "stores in America", "source": "Dollar General Q3 2026 call (Dec. 3, 2026)"}},
+ {"at": "p1", "type": "shot", "props": {"photo": "mcd", "dim": 0.66, "icon": "Utensils", "kicker": "McDonald's, U.S., end of 2025", "number": "13,706", "numberDelay": {"$t": "thirteen thousand", "offset": -0.1}, "color": "teal", "label": "restaurants", "source": "Restaurant Business (2026)"}},
+ {"at": "p2", "type": "shot", "props": {"photo": "dg_sign", "dim": 0.66, "kicker": "21,000 vs. 13,706", "text": "About *50% more*."}},
+ {"at": "p2", "after": "Dollar General says", "type": "shot", "props": {"photo": "rural", "dim": 0.68, "icon": "MapPin", "kicker": "Within 5 miles of one", "number": "3 in 4", "numberDelay": {"$t": "three Americans in four", "offset": -0.1}, "color": "gold", "label": "Americans", "source": "Dollar General Q3 2026 call"}},
+ {"at": "p3", "type": "shot", "props": {"photo": "town", "dim": 0.68, "icon": "House", "kicker": "Towns of 20,000 or fewer", "number": "80%", "numberDelay": {"$t": "eighty percent", "offset": -0.1}, "color": "gold", "label": "of its stores", "source": "Dollar General Q3 2026 call"}},
+ {"at": "p4", "type": "shot", "props": {"photo": "build", "dim": 0.68, "icon": "Hammer", "kicker": "New U.S. stores in 2026", "number": "450", "numberDelay": {"$t": "four hundred fifty", "offset": -0.1}, "color": "gold", "label": "opened this year", "source": "Dollar General Q3 2026 call"}},
+ {"at": "p4", "after": "it sees room", "type": "shot", "props": {"photo": "map", "dim": 0.6, "icon": "Map", "kicker": "Room for", "number": "11,000", "numberDelay": {"$t": "eleven thousand", "offset": -0.1}, "color": "teal", "label": "more stores, it says", "source": "Dollar General Q3 2026 call"}},
+ {"at": "p5", "type": "shot", "props": {"photo": "dg_inside", "dim": 0.66, "icon": "Coins", "kicker": "One new store", "number": "$0.5M", "numberDelay": {"$t": "half a million", "offset": -0.1}, "color": "gold", "label": "to open", "source": "Dollar General Q3 2026 call"}},
+ {"at": "p5", "after": "Small stores", "type": "shot", "props": {"photo": "dg_store", "dim": 0.68, "kicker": "The trick", "text": "Small stores, *everywhere*."}},
+ {"at": "p5", "after": "More on the channel", "type": "endcard", "props": {}}
+]

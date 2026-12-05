@@ -1,0 +1,10 @@
+[
+ {"at": "p0", "type": "shot", "props": {"photo": "can", "dim": 0.62, "icon": "CupSoda", "kicker": "AriZona iced tea, 1992", "number": "99¢", "numberDelay": {"$t": "ninety-nine cents", "offset": -0.1}, "color": "gold", "label": "a big can", "source": "Delish (Aug. 15, 2025)"}},
+ {"at": "p1", "type": "shot", "props": {"photo": "cooler", "dim": 0.66, "icon": "Tag", "kicker": "Today", "number": "99¢", "numberDelay": {"$t": "ninety-nine cents", "offset": -0.1}, "color": "teal", "label": "printed on the can", "source": "AP (Oct. 2, 2026)"}},
+ {"at": "p2", "type": "shot", "props": {"photo": "bodega", "dim": 0.66, "icon": "TrendingUp", "kicker": "With inflation since 1992", "number": "$2.38", "numberDelay": {"$t": "two thirty-eight", "offset": -0.1}, "color": "gold", "label": "what 99¢ would be today", "source": "BLS CPI-U; our calculation"}},
+ {"at": "p3", "type": "shot", "props": {"photo": "factory", "dim": 0.68, "kicker": "Founder Don Vultaggio", "text": "\"We're debt-free, we own *everything*.\"", "source": "Fortune (June 27, 2024)"}},
+ {"at": "p4", "type": "shot", "props": {"photo": "cans", "dim": 0.66, "icon": "Ruler", "kicker": "The can", "number": "23 → 22 oz", "numberDelay": {"$t": "twenty-three ounces", "offset": -0.1}, "color": "gold", "label": "quietly smaller", "source": "Fortune (June 27, 2024)"}},
+ {"at": "p5", "type": "shot", "props": {"photo": "coil", "dim": 0.68, "icon": "Factory", "kicker": "2025: aluminum tariffs", "number": "50%", "numberDelay": {"$t": "Tariffs on aluminum", "offset": 0.1}, "color": "brick", "label": "on imported aluminum", "source": "Delish (Aug. 15, 2025)"}},
+ {"at": "p5", "after": "It's still", "type": "shot", "props": {"photo": "can", "dim": 0.64, "kicker": "December 2026", "text": "Still *99¢*."}},
+ {"at": "p5", "after": "More on the channel", "type": "endcard", "props": {}}
+]

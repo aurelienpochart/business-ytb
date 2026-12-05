@@ -1,0 +1,13 @@
+{
+  "format": "One Number",
+  "angle": "Dollar General has more than 21,000 stores (Q3 2026 call, Dec. 3, 2026), about 50% more than McDonald's 13,706 U.S. restaurants (end of 2025). It says its stores sit within 5 miles of 75% of Americans, about 80% serve towns of 20,000 people or fewer, and it opens 450 U.S. stores a year with room for about 11,000 more. A new store costs about $0.5 million.",
+  "hook": "Dollar General has *more stores than McDonald's*",
+  "paragraphs": [
+    "Dollar General now has more than {twenty-one thousand|21,000} stores in America.",
+    "McDonald's, in the whole country? About {thirteen thousand seven hundred|13,700}.",
+    "That's about fifty percent more. Dollar General says three Americans in four live within five miles of one.",
+    "About {eighty percent|80%} of its stores serve towns of twenty thousand people or fewer.",
+    "And it isn't done: {four hundred fifty|450} new stores this year, and it sees room for {eleven thousand|11,000} more.",
+    "The trick is the size. A new store costs about {half a million dollars|$0.5M} to open. Small stores, everywhere. More on the channel."
+  ]
+}
