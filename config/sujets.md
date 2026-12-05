@@ -19,6 +19,7 @@ Piliers : The Business Model, The Supply Chain, Rise & Fall, The Hidden Economic
 - [ ] Chipotle : pourquoi le burrito coûte plus et pèse moins (Hidden Economics, Question)
 - [ ] Spirit Airlines : la chute de la compagnie la moins chère d'Amérique (Rise & Fall, Timeline)
 - [x] 12 Hershey : le cacao a chuté de 60 %, le bénéfice chocolat de Hershey +66 % (Hidden Economics, Question ; 2/12)
+- [x] 13 Kroger : la pub +27 % contre les magasins +0,1 %, la carte de fidélité (Business Model, Teardown ; 5/12, actualité du 3/12)
 - [ ] Amazon Prime : ce que rapportent vraiment 139 $ par an (Business Model, Teardown)
 - [ ] L'assurance auto : pourquoi la prime a explosé (Hidden Economics, Question)
 - [ ] Dollar General : l'empire des petites villes et ses problèmes (Rise & Fall, Timeline)
@@ -38,7 +39,8 @@ Formule obligatoire (BOUCLE.md, « Shorts ») : marque connue + comparaison chif
 - [ ] Les cartes cadeaux jamais utilisées (décembre)
 - [x] 14 Le hot-dog Costco à 1,50 $ depuis 1985 (devrait coûter 4,70 $)
 - [x] 12 Chick-fil-A vend presque 2x un McDonald's par restaurant, fermé le dimanche
-- [ ] L'Arizona Iced Tea à 99 cents
+- [x] 16 L'AriZona Iced Tea à 99 cents depuis 1992 (2,38 $ avec l'inflation)
+- [x] 15 Dollar General : 21 000 magasins, 50 % de plus que McDonald's aux États-Unis
 - [x] 13 Les frais de bagages (7,4 Md$) dépassent le bénéfice des compagnies américaines (6,0 Md$)
 - [ ] Les « resort fees » des hôtels
 - [ ] La station-service gagne plus sur les snacks que sur l'essence
