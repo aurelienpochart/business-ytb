@@ -1,0 +1,14 @@
+{
+  "title": "Netflix Is Up 150% Since 2011. Inflation Says $11.97",
+  "sentence": "Netflix's unlimited streaming plan cost $7.99 a month when it split DVD and streaming in July 2011. In March 2026, the U.S. Standard plan rose to $19.99 a month (Standard with ads: $8.99). That is a 150% increase, while U.S. consumer prices rose about 50% (CPI-U, 2011 average 224.939, September 2026 336.94), which would put $7.99 at about $11.97 today (our calculation).",
+  "source": [
+    "TidBITS, Netflix separates DVD and streaming plans (July 12, 2011): https://tidbits.com/2011/07/12/netflix-separates-dvd-and-streaming-plans-raising-prices/",
+    "CBS News, Netflix price increase (Mar. 27, 2026): https://www.cbsnews.com/news/netflix-price-increase-2026-subscription-fees",
+    "BLS, CPI September 2026 (Oct. 14, 2026): https://www.dol.gov/newsroom/economicdata/cpi_10142026.pdf"
+  ],
+  "related": {"video": "videos/07-netflix"},
+  "tags": ["Netflix", "Netflix price increase", "streaming", "subscription prices", "inflation", "Netflix 2011", "business explained", "The Cost Curve"],
+  "category_id": "27",
+  "made_for_kids": false,
+  "contains_synthetic_media": true
+}

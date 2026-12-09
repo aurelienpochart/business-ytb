@@ -1,0 +1,13 @@
+{
+  "format": "Then vs Now",
+  "angle": "In July 2011 Netflix's unlimited streaming plan cost $7.99 a month. In March 2026 the U.S. Standard plan rose to $19.99 (ads plan $8.99). That's +150%. U.S. consumer prices (CPI-U, 2011 average 224.939, September 2026 336.94) rose about 50%, so $7.99 adjusted is about $11.97 (our calculation).",
+  "hook": "Netflix is up *150%* since 2011",
+  "paragraphs": [
+    "In {twenty eleven|2011}, Netflix streaming cost {seven ninety-nine|$7.99} a month.",
+    "This year, the Standard plan went to {nineteen ninety-nine|$19.99}.",
+    "That's up {one hundred fifty percent|+150%}.",
+    "Prices in general rose about {fifty percent|+50%} over the same years. With inflation alone, it would be about {eleven ninety-seven|$11.97}.",
+    "Want something close to the old price? Today's cheapest plan is {eight ninety-nine|$8.99}... with ads.",
+    "Seven ninety-nine, then nineteen ninety-nine. Full video on the channel."
+  ]
+}
