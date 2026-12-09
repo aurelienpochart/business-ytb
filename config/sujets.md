@@ -43,7 +43,11 @@ Formule obligatoire (BOUCLE.md, « Shorts ») : marque connue + comparaison chif
 - [x] 15 Dollar General : 21 000 magasins, 50 % de plus que McDonald's aux États-Unis
 - [x] 13 Les frais de bagages (7,4 Md$) dépassent le bénéfice des compagnies américaines (6,0 Md$)
 - [ ] Les « resort fees » des hôtels
-- [ ] La station-service gagne plus sur les snacks que sur l'essence
+- [x] 19 La station-service : carburant 65 % des ventes mais 39 % de la marge (NACS)
 - [ ] Ce que coûte une pub au Super Bowl (fin janvier)
 - [ ] Les cookies des Girl Scouts (février)
 - [ ] Dollar Tree : la fin du tout à 1 $
+- [x] 17 Walmart vend un an de salaire médian en moins de 3 secondes (713 Md$)
+- [x] 18 Netflix +150 % depuis 2011 (7,99 $ → 19,99 $), l'inflation dit 11,97 $
+- [ ] Les cartes cadeaux : Walmart et Starbucks gardent chacun plus de 1 Md$ de cartes non utilisées (Bankrate) ; attendre que Starbucks ne soit plus récent
+- [ ] Costco poulet rôti à 4,99 $ depuis 2009 (pas avant fin décembre : Costco hot-dog le 5/12)
