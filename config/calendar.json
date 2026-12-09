@@ -258,6 +258,12 @@
       "folder": "videos/13-kroger",
       "video_id": "mrS5tQwOcCY",
       "publish_at": "2026-12-11T15:00:00Z"
+    },
+    {
+      "kind": "short",
+      "folder": "videos/shorts-originaux/18-netflix-price",
+      "video_id": "8QGo4hxZRgM",
+      "publish_at": "2026-12-11T17:00:00Z"
     }
   ]
 }
