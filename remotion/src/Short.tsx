@@ -71,7 +71,7 @@ const Hook: React.FC<{text: string}> = ({text}) => {
         <span style={{fontFamily: FONT.title, fontWeight: 800, fontSize: 17, letterSpacing: 5, color: C.paper}}>THE COST CURVE</span>
       </div>
       <div style={{position: 'absolute', left: 60, right: 60, top: 134, height: 196, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
-        <div style={{fontFamily: FONT.display, fontSize: 80, lineHeight: 1.02, color: C.paper, textAlign: 'center', letterSpacing: -0.5, textShadow: '0 6px 30px rgba(0,0,0,0.7)'}}>
+        <div style={{fontFamily: FONT.display, fontSize: 80, lineHeight: 1.02, color: C.paper, textAlign: 'center', letterSpacing: -0.5, textShadow: '0 6px 30px rgba(0,0,0,0.7)', ...({textWrap: 'balance'} as React.CSSProperties)}}>
           {text.split(/(\*[^*]+\*)/).map((part, i) =>
             part.startsWith('*') ? (
               <span key={i} style={{...gold(frame, fps, i * 7), filter: 'drop-shadow(0 0 22px rgba(240,181,78,0.35))'}}>

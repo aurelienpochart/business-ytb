@@ -8,10 +8,6 @@
    "icon": "Fuel",
    "kicker": "U.S. gas stations, 2025",
    "number": "65%",
-   "numberDelay": {
-    "$t": "sixty-five percent",
-    "offset": -0.1
-   },
    "color": "teal",
    "label": "of sales: fuel",
    "source": "NACS State of the Industry (Apr. 15, 2026)"

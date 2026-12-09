@@ -1,11 +1,134 @@
 [
- {"at": "p0", "type": "shot", "props": {"photo": "facade", "dim": 0.64, "icon": "ShoppingCart", "kicker": "Walmart, fiscal year 2026", "number": "$713B", "numberDelay": {"$t": "seven hundred thirteen billion", "offset": -0.1}, "color": "gold", "label": "in sales", "source": "Walmart FY26 results (Feb. 19, 2026)"}},
- {"at": "p1", "type": "shot", "props": {"photo": "checkout", "dim": 0.66, "icon": "Timer", "kicker": "Every second", "number": "$22,600", "numberDelay": {"$t": "twenty-two thousand", "offset": -0.1}, "color": "gold", "label": "day and night", "source": "Our calculation: $713B / 365 days"}},
- {"at": "p1", "after": "day and night", "type": "shot", "props": {"photo": "clock", "dim": 0.62, "kicker": "24 hours a day", "text": "Even at *3 a.m.*"}},
- {"at": "p2", "type": "shot", "props": {"photo": "shopper", "dim": 0.66, "icon": "Wallet", "kicker": "Typical full-time U.S. worker", "number": "$64,000", "numberDelay": {"$t": "sixty-four thousand", "offset": -0.1}, "color": "teal", "label": "a year", "source": "BLS median weekly earnings, Q3 2026 × 52"}},
- {"at": "p3", "type": "shot", "props": {"photo": "aisle", "dim": 0.66, "icon": "Clock", "kicker": "A whole year of pay", "number": "< 3 sec", "numberDelay": {"$t": "three seconds", "offset": -0.1}, "color": "brick", "label": "of Walmart sales", "source": "Our calculation"}},
- {"at": "p4", "type": "shot", "props": {"photo": "pylon", "dim": 0.64, "icon": "Coins", "kicker": "Net profit per dollar", "number": "3¢", "numberDelay": {"$t": "three cents", "offset": -0.1}, "color": "gold", "label": "$22.3B on $713B", "source": "Walmart FY26 results"}},
- {"at": "p5", "type": "shot", "props": {"photo": "truck", "dim": 0.64, "kicker": "The model", "text": "Tiny margin, *giant volume.*"}},
- {"at": "p5", "after": "Three more seconds", "type": "shot", "props": {"photo": "lot", "dim": 0.66, "icon": "Timer", "kicker": "Meanwhile", "number": "+$68,000", "numberDelay": {"$t": "Three more seconds", "offset": 0.1}, "color": "gold", "label": "sold while you watched that", "source": "Our calculation"}},
- {"at": "p5", "after": "More on the channel", "type": "endcard", "props": {}}
+ {
+  "at": "p0",
+  "type": "shot",
+  "props": {
+   "photo": "facade",
+   "dim": 0.64,
+   "icon": "ShoppingCart",
+   "kicker": "Walmart, fiscal year 2026",
+   "number": "$713B",
+   "color": "gold",
+   "label": "in sales",
+   "source": "Walmart FY26 results (Feb. 19, 2026)"
+  }
+ },
+ {
+  "at": "p1",
+  "type": "shot",
+  "props": {
+   "photo": "checkout",
+   "dim": 0.66,
+   "icon": "Timer",
+   "kicker": "Every second",
+   "number": "$22,600",
+   "numberDelay": {
+    "$t": "twenty-two thousand",
+    "offset": -0.1
+   },
+   "color": "gold",
+   "label": "day and night",
+   "source": "Our calculation: $713B / 365 days"
+  }
+ },
+ {
+  "at": "p1",
+  "after": "day and night",
+  "type": "shot",
+  "props": {
+   "photo": "clock",
+   "dim": 0.62,
+   "kicker": "24 hours a day",
+   "text": "Even at *3 a.m.*"
+  }
+ },
+ {
+  "at": "p2",
+  "type": "shot",
+  "props": {
+   "photo": "shopper",
+   "dim": 0.66,
+   "icon": "Wallet",
+   "kicker": "Typical full-time U.S. worker",
+   "number": "$64,000",
+   "numberDelay": {
+    "$t": "sixty-four thousand",
+    "offset": -0.1
+   },
+   "color": "teal",
+   "label": "a year",
+   "source": "BLS median weekly earnings, Q3 2026 × 52"
+  }
+ },
+ {
+  "at": "p3",
+  "type": "shot",
+  "props": {
+   "photo": "aisle",
+   "dim": 0.66,
+   "icon": "Clock",
+   "kicker": "A whole year of pay",
+   "number": "< 3 sec",
+   "numberDelay": {
+    "$t": "three seconds",
+    "offset": -0.1
+   },
+   "color": "brick",
+   "label": "of Walmart sales",
+   "source": "Our calculation"
+  }
+ },
+ {
+  "at": "p4",
+  "type": "shot",
+  "props": {
+   "photo": "pylon",
+   "dim": 0.64,
+   "icon": "Coins",
+   "kicker": "Net profit per dollar",
+   "number": "3¢",
+   "numberDelay": {
+    "$t": "three cents",
+    "offset": -0.1
+   },
+   "color": "gold",
+   "label": "$22.3B on $713B",
+   "source": "Walmart FY26 results"
+  }
+ },
+ {
+  "at": "p5",
+  "type": "shot",
+  "props": {
+   "photo": "truck",
+   "dim": 0.64,
+   "kicker": "The model",
+   "text": "Tiny margin, *giant volume.*"
+  }
+ },
+ {
+  "at": "p5",
+  "after": "Three more seconds",
+  "type": "shot",
+  "props": {
+   "photo": "lot",
+   "dim": 0.66,
+   "icon": "Timer",
+   "kicker": "Meanwhile",
+   "number": "+$68,000",
+   "numberDelay": {
+    "$t": "Three more seconds",
+    "offset": 0.1
+   },
+   "color": "gold",
+   "label": "sold while you watched that",
+   "source": "Our calculation"
+  }
+ },
+ {
+  "at": "p5",
+  "after": "More on the channel",
+  "type": "endcard",
+  "props": {}
+ }
 ]
