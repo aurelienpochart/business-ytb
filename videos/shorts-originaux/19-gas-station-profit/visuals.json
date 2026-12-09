@@ -1,0 +1,10 @@
+[
+ {"at": "p0", "type": "shot", "props": {"photo": "pump", "dim": 0.62, "icon": "Fuel", "kicker": "U.S. gas stations, 2025", "number": "65%", "numberDelay": {"$t": "sixty-five percent", "offset": -0.1}, "color": "teal", "label": "of sales: fuel", "source": "NACS State of the Industry (Apr. 15, 2026)"}},
+ {"at": "p1", "type": "shot", "props": {"photo": "canopy", "dim": 0.64, "icon": "TrendingDown", "kicker": "Fuel's share of gross profit", "number": "39%", "numberDelay": {"$t": "thirty-nine percent", "offset": -0.1}, "color": "brick", "label": "of the profit", "source": "NACS (Apr. 15, 2026)"}},
+ {"at": "p2", "type": "shot", "props": {"photo": "store", "dim": 0.64, "icon": "Store", "kicker": "Inside the store", "number": "61%", "numberDelay": {"$t": "sixty-one percent", "offset": -0.1}, "color": "gold", "label": "of the profit", "source": "NACS; 100% − 38.8%"}},
+ {"at": "p3", "type": "shot", "props": {"photo": "hotdog", "dim": 0.64, "icon": "Utensils", "kicker": "Food: share of store sales", "number": "29%", "numberDelay": {"$t": "twenty-nine percent", "offset": -0.1}, "color": "teal", "label": "hot dogs, pizza, coffee", "source": "NACS (Apr. 15, 2026)"}},
+ {"at": "p3", "after": "but thirty", "type": "shot", "props": {"photo": "coffee", "dim": 0.64, "icon": "Coffee", "kicker": "Food: share of store profit", "number": "39%", "numberDelay": {"$t": "thirty-nine percent of its", "offset": -0.1}, "color": "gold", "label": "of in-store gross profit", "source": "NACS (Apr. 15, 2026)"}},
+ {"at": "p4", "type": "shot", "props": {"photo": "snacks", "dim": 0.64, "kicker": "The business model", "text": "The pump gets you in. *The snacks pay.*"}},
+ {"at": "p5", "type": "shot", "props": {"photo": "pump", "dim": 0.66, "kicker": "Next fill-up", "text": "They want you *inside.*"}},
+ {"at": "p5", "after": "More on the channel", "type": "endcard", "props": {}}
+]

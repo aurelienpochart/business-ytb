@@ -1,0 +1,10 @@
+[
+ {"at": "p0", "type": "shot", "props": {"photo": "dvd", "dim": 0.64, "icon": "Tv", "kicker": "Netflix streaming, July 2011", "number": "$7.99", "numberDelay": {"$t": "seven ninety-nine", "offset": -0.1}, "color": "teal", "label": "a month", "source": "TidBITS (July 12, 2011)"}},
+ {"at": "p1", "type": "shot", "props": {"photo": "tv", "dim": 0.64, "icon": "Tag", "kicker": "Standard plan, March 2026", "number": "$19.99", "numberDelay": {"$t": "nineteen ninety-nine", "offset": -0.1}, "color": "brick", "label": "a month", "source": "CBS News (Mar. 27, 2026)"}},
+ {"at": "p2", "type": "shot", "props": {"photo": "logo", "dim": 0.62, "icon": "TrendingUp", "kicker": "2011 → 2026", "number": "+150%", "numberDelay": {"$t": "one hundred fifty percent", "offset": -0.1}, "color": "brick", "label": "Netflix price", "source": "Our calculation"}},
+ {"at": "p3", "type": "shot", "props": {"photo": "couch", "dim": 0.66, "icon": "ShoppingBasket", "kicker": "U.S. prices, same years", "number": "+50%", "numberDelay": {"$t": "fifty percent", "offset": -0.1}, "color": "teal", "label": "inflation (CPI-U)", "source": "BLS CPI-U, 2011 avg. → Sept. 2026"}},
+ {"at": "p3", "after": "With inflation alone", "type": "shot", "props": {"photo": "remote", "dim": 0.64, "icon": "Calculator", "kicker": "$7.99 with inflation only", "number": "$11.97", "numberDelay": {"$t": "eleven ninety-seven", "offset": -0.1}, "color": "gold", "label": "vs. $19.99 today", "source": "Our calculation, BLS CPI-U"}},
+ {"at": "p4", "type": "shot", "props": {"photo": "phone", "dim": 0.64, "icon": "Megaphone", "kicker": "Cheapest plan today", "number": "$8.99", "numberDelay": {"$t": "eight ninety-nine", "offset": -0.1}, "color": "gold", "label": "with ads", "source": "CBS News (Mar. 27, 2026)"}},
+ {"at": "p5", "type": "shot", "props": {"photo": "hq", "dim": 0.66, "kicker": "Netflix, 2011 → 2026", "text": "$7.99 → *$19.99*"}},
+ {"at": "p5", "after": "Full video on the channel", "type": "endcard", "props": {}}
+]
