@@ -1,5 +1,5 @@
 {
-  "title": "Why Your Christmas Tree Costs More Every Year",
+  "title": "Christmas Trees Jumped 31% to $84. Blame 2008",
   "sentence": "The average real Christmas tree cost $64 in 2015 (Square and National Christmas Tree Association) and about $83.87 in 2025 (Finder's analysis of NCTA data), up about 31% (our calculation). Trees take eight to ten years to reach market height, and growers planted fewer during the 2008 recession, which tightened supply a decade later. For 2026, 91% of wholesale growers surveyed by the Real Christmas Tree Board said they do not plan to raise wholesale prices.",
   "source": [
     "Real Christmas Tree Board grower survey, 2026 (Austin County News, Nov. 21, 2026): https://austincountynewsonline.com/christmas-tree-prices-2026-strong-supply-stable-costs/",
@@ -7,8 +7,21 @@
     "2015 average price, Square / NCTA (Decluttering Mom, Sept. 9, 2026): https://declutteringmom.com/a-real-christmas-tree-now-costs-almost-as-much-as-a-cheap-artificial-one-does-national-christmas-tree-association-data-shows-and-the-math-may-genuinely-surprise-you/",
     "Recession plantings, NCTA data (Statista): https://www.statista.com/chart/amp/20305/real-and-fake-christmas-trees-purchased-by-year"
   ],
-  "related": {"channel": true},
-  "tags": ["Christmas tree", "Christmas tree prices", "real Christmas tree", "why are Christmas trees so expensive", "Christmas tree shortage", "Christmas 2026", "holiday prices", "inflation", "business explained", "The Cost Curve"],
+  "related": {
+    "channel": true
+  },
+  "tags": [
+    "Christmas tree",
+    "Christmas tree prices",
+    "real Christmas tree",
+    "why are Christmas trees so expensive",
+    "Christmas tree shortage",
+    "Christmas 2026",
+    "holiday prices",
+    "inflation",
+    "business explained",
+    "The Cost Curve"
+  ],
   "category_id": "27",
   "made_for_kids": false,
   "contains_synthetic_media": true,
