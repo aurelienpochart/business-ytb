@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T09:29:10Z",
+ "generated_at": "2026-12-09T09:37:49Z",
  "videos": [
   {
    "id": "7u5rmYz2k-M",
@@ -10,11 +10,11 @@
    "duration": "PT12M18S",
    "privacy": "public",
    "stats": {
-    "viewCount": "1034",
+    "viewCount": "1035",
     "likeCount": "7",
     "dislikeCount": "0",
     "favoriteCount": "0",
-    "commentCount": "0"
+    "commentCount": "1"
    },
    "upload_status": "processed",
    "rejection": null,
@@ -27,7 +27,7 @@
    "kind": "short",
    "folder": "videos/01-tesla/shorts/1",
    "publish_at": "2026-10-25T17:00:00Z",
-   "title": "Why Tesla's Rivals Paid It $1.58 Billion",
+   "title": "Tesla's Rivals Paid It $1.58B. Its Whole 2020 Profit: $721M",
    "duration": "PT50S",
    "privacy": "public",
    "stats": {
@@ -69,7 +69,7 @@
    "kind": "short",
    "folder": "videos/01-tesla/shorts/2",
    "publish_at": "2026-10-28T17:00:00Z",
-   "title": "Tesla's Fastest-Growing Business Isn't Cars",
+   "title": "Tesla's Battery Business Grew 15x in Five Years",
    "duration": "PT52S",
    "privacy": "public",
    "stats": {
@@ -153,7 +153,7 @@
    "kind": "short",
    "folder": "videos/03-costco/shorts/1",
    "publish_at": "2026-11-02T17:00:00Z",
-   "title": "Where $100 at Costco really goes",
+   "title": "Costco Keeps $1.94 From a $100 Sale. The Card Pays More",
    "duration": "PT51S",
    "privacy": "public",
    "stats": {
@@ -195,7 +195,7 @@
    "kind": "short",
    "folder": "videos/shorts-originaux/01-apple-services",
    "publish_at": "2026-11-04T17:00:00Z",
-   "title": "Is Apple Really a Hardware Company?",
+   "title": "Apple Keeps 76¢ per Dollar on Services, 40¢ on iPhones",
    "duration": "PT57S",
    "privacy": "public",
    "stats": {
@@ -237,7 +237,7 @@
    "kind": "long",
    "folder": "videos/05-ryanair",
    "publish_at": "2026-11-06T15:00:00Z",
-   "title": "How Ryanair Makes Money on €15 Flights",
+   "title": "Ryanair Sells €15 Seats. It Made €2.15B in Six Months",
    "duration": "PT12M54S",
    "privacy": "public",
    "stats": {
@@ -279,7 +279,7 @@
    "kind": "short",
    "folder": "videos/05-ryanair/shorts/1",
    "publish_at": "2026-11-08T17:00:00Z",
-   "title": "Ryanair's ticket doesn't pay for your flight",
+   "title": "Ryanair Loses €12 on Your Ticket. The Extras Bring €24",
    "duration": "PT47S",
    "privacy": "public",
    "stats": {
@@ -300,7 +300,7 @@
    "kind": "short",
    "folder": "videos/shorts-originaux/03-disney",
    "publish_at": "2026-11-09T17:00:00Z",
-   "title": "61% of Disney's Profit Comes From One Division",
+   "title": "Disney Parks Make 61% of Its Profit. Movies and TV: 28%",
    "duration": "PT55S",
    "privacy": "public",
    "stats": {
@@ -325,7 +325,7 @@
    "duration": "PT12M37S",
    "privacy": "public",
    "stats": {
-    "viewCount": "97",
+    "viewCount": "98",
     "likeCount": "2",
     "dislikeCount": "1",
     "favoriteCount": "0",
@@ -342,7 +342,7 @@
    "kind": "short",
    "folder": "videos/shorts-originaux/07-big-mac-minutes",
    "publish_at": "2026-11-10T17:00:00Z",
-   "title": "A Big Mac Now Costs Less Work Than in 1990",
+   "title": "A Big Mac Took 13 Minutes of Work in 1990. Now 11.5",
    "duration": "PT50S",
    "privacy": "public",
    "stats": {
@@ -363,7 +363,7 @@
    "kind": "short",
    "folder": "videos/shorts-originaux/04-coffee",
    "publish_at": "2026-11-11T17:00:00Z",
-   "title": "Half the World's Coffee Comes From Two Countries",
+   "title": "Brazil and Vietnam Grow 55% of the World's Coffee",
    "duration": "PT52S",
    "privacy": "public",
    "stats": {
@@ -384,7 +384,7 @@
    "kind": "short",
    "folder": "videos/06-temu/shorts/1",
    "publish_at": "2026-11-12T17:00:00Z",
-   "title": "Temu's trick was one parcel at a time",
+   "title": "Temu Rode a Rule That Let 3.7M Parcels a Day In Duty-Free",
    "duration": "PT53S",
    "privacy": "public",
    "stats": {
@@ -405,7 +405,7 @@
    "kind": "long",
    "folder": "videos/07-netflix",
    "publish_at": "2026-11-13T15:00:00Z",
-   "title": "How Netflix Turns a Third of Every Dollar Into Profit",
+   "title": "Netflix Keeps 34.6¢ of Every Dollar as Operating Profit",
    "duration": "PT13M17S",
    "privacy": "public",
    "stats": {
@@ -426,7 +426,7 @@
    "kind": "short",
    "folder": "videos/07-netflix/shorts/1",
    "publish_at": "2026-11-15T17:00:00Z",
-   "title": "Where one Netflix dollar actually goes",
+   "title": "Netflix Keeps 34.6¢ of Every $1 as Operating Profit",
    "duration": "PT40S",
    "privacy": "public",
    "stats": {
@@ -451,7 +451,7 @@
    "duration": "PT48S",
    "privacy": "public",
    "stats": {
-    "viewCount": "881",
+    "viewCount": "883",
     "likeCount": "9",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -472,7 +472,7 @@
    "duration": "PT13M46S",
    "privacy": "public",
    "stats": {
-    "viewCount": "106",
+    "viewCount": "109",
     "likeCount": "1",
     "dislikeCount": "2",
     "favoriteCount": "0",
@@ -489,7 +489,7 @@
    "kind": "short",
    "folder": "videos/shorts-originaux/06-lego",
    "publish_at": "2026-11-18T17:00:00Z",
-   "title": "LEGO Now Makes More Profit Than It Used to Sell",
+   "title": "LEGO Lost 1.8B Kroner in 2004. Now It Makes 16.7B",
    "duration": "PT48S",
    "privacy": "public",
    "stats": {
@@ -510,7 +510,7 @@
    "kind": "short",
    "folder": "videos/08-boeing/shorts/1",
    "publish_at": "2026-11-19T17:00:00Z",
-   "title": "Boeing spent $43B on its own shares. Then the bill came",
+   "title": "Boeing Spent $43B on Its Own Shares, $16B on Plane Research",
    "duration": "PT55S",
    "privacy": "public",
    "stats": {
@@ -552,7 +552,7 @@
    "kind": "short",
    "folder": "videos/shorts-originaux/08-thanksgiving",
    "publish_at": "2026-11-24T17:00:00Z",
-   "title": "Thanksgiving Dinner for 10 Now Costs $58.63",
+   "title": "The Thanksgiving Turkey Jumped 10% to $23.68",
    "duration": "PT46S",
    "privacy": "public",
    "stats": {
@@ -573,7 +573,7 @@
    "kind": "short",
    "folder": "videos/shorts-originaux/09-popcorn",
    "publish_at": "2026-11-25T17:00:00Z",
-   "title": "Why Movie Theater Popcorn Costs So Much",
+   "title": "AMC Keeps 82¢ of Every Popcorn Dollar, 50¢ of a Ticket",
    "duration": "PT38S",
    "privacy": "public",
    "stats": {
@@ -594,7 +594,7 @@
    "kind": "short",
    "folder": "videos/09-eggs/shorts/1",
    "publish_at": "2026-11-26T17:00:00Z",
-   "title": "The Secret Price Behind Your Eggs",
+   "title": "Egg Giants Settled Price Claims for $3.3M and 53M Eggs",
    "duration": "PT43S",
    "privacy": "public",
    "stats": {
@@ -636,7 +636,7 @@
    "kind": "short",
    "folder": "videos/shorts-originaux/10-black-friday",
    "publish_at": "2026-11-27T17:00:00Z",
-   "title": "What Americans Spend Over Black Friday Weekend",
+   "title": "Americans Spent $1B in One Day on Buy Now, Pay Later",
    "duration": "PT41S",
    "privacy": "public",
    "stats": {
@@ -745,7 +745,7 @@
    "duration": "PT9M3S",
    "privacy": "public",
    "stats": {
-    "viewCount": "5",
+    "viewCount": "9",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -766,7 +766,7 @@
    "duration": "PT37S",
    "privacy": "public",
    "stats": {
-    "viewCount": "8",
+    "viewCount": "10",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -785,10 +785,10 @@
    "publish_at": "2026-12-05T17:00:00Z",
    "title": "Costco's Hot Dog Should Cost $4.70. It's Still $1.50",
    "duration": "PT33S",
-   "privacy": "private",
+   "privacy": "public",
    "stats": {
-    "viewCount": "0",
-    "likeCount": "0",
+    "viewCount": "38",
+    "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
@@ -806,6 +806,69 @@
    "publish_at": "2026-12-06T17:00:00Z",
    "title": "Chick-fil-A Sells Almost 2x a McDonald's, Closed on Sundays",
    "duration": "PT40S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "14",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "iNnI6bjPIY0",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/15-dollar-general",
+   "publish_at": "2026-12-07T17:00:00Z",
+   "title": "Dollar General Has 50% More U.S. Stores Than McDonald's",
+   "duration": "PT42S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "440",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "TwWRLSiHTpc",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/16-arizona-tea",
+   "publish_at": "2026-12-08T17:00:00Z",
+   "title": "AriZona Has Charged 99¢ for 34 Years. Inflation Says $2.38",
+   "duration": "PT38S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "3",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "mrS5tQwOcCY",
+   "kind": "long",
+   "folder": "videos/13-kroger",
+   "publish_at": "2026-12-11T15:00:00Z",
+   "title": "Kroger's Ad Sales Grew 27%. Its Store Sales Grew 0.1%",
+   "duration": "PT8M34S",
    "privacy": "private",
    "stats": {
     "viewCount": "0",
@@ -824,7 +887,7 @@
  "channel": [
   {
    "kind": "youtube#channel",
-   "etag": "3NAdl5U1fT9lW01VKW7rSyQlua8",
+   "etag": "W_OAHVWqyRozUBFa6CzTT0aNPqA",
    "id": "UC9jo-GByFScs7WJmBfq8nSg",
    "snippet": {
     "title": "The Cost Curve",
@@ -856,10 +919,10 @@
     "country": "FR"
    },
    "statistics": {
-    "viewCount": "3449",
+    "viewCount": "3971",
     "subscriberCount": "14",
     "hiddenSubscriberCount": false,
-    "videoCount": "36"
+    "videoCount": "40"
    }
   }
  ],
@@ -906,19 +969,19 @@
    "rows": [
     [
      "7u5rmYz2k-M",
-     1034,
-     531,
-     151,
-     20.56,
+     1035,
+     544,
+     154,
+     20.96,
      1,
      7
     ],
     [
      "9FgVT2qzy7o",
-     881,
+     883,
      228,
      73,
-     153.98,
+     152.36,
      0,
      9
     ],
@@ -951,19 +1014,19 @@
     ],
     [
      "wTI0-V7peZQ",
-     106,
-     199,
-     253,
-     30.740000000000002,
+     109,
+     213,
+     266,
+     32.31,
      0,
      1
     ],
     [
      "RHi3KcfUbWs",
-     97,
+     98,
      175,
-     265,
-     35.05,
+     258,
+     34.2,
      0,
      2
     ],
@@ -1004,6 +1067,15 @@
      0
     ],
     [
+     "mfO0YeGr16g",
+     35,
+     2,
+     14,
+     43.52,
+     0,
+     1
+    ],
+    [
      "FGzGglp-YKg",
      26,
      5,
@@ -1014,10 +1086,10 @@
     ],
     [
      "VXVrAVBo0Uw",
-     13,
+     15,
      21,
-     158,
-     19.94,
+     141,
+     17.82,
      1,
      1
     ],
@@ -1058,6 +1130,15 @@
      0
     ],
     [
+     "nW19cBQ_-i0",
+     10,
+     0,
+     35,
+     94.95,
+     0,
+     0
+    ],
+    [
      "nm-oGn4lrZY",
      9,
      1,
@@ -1085,6 +1166,15 @@
      1
     ],
     [
+     "VmsXW9IVPpw",
+     8,
+     0,
+     8,
+     1.6099999999999999,
+     0,
+     0
+    ],
+    [
      "dRFCKP3rZ4w",
      8,
      2,
@@ -1099,6 +1189,15 @@
      43,
      466,
      79.31,
+     0,
+     0
+    ],
+    [
+     "TDbv5RtNxL4",
+     7,
+     0,
+     0,
+     0,
      0,
      0
     ],
@@ -1202,6 +1301,15 @@
      0
     ],
     [
+     "s2F0DyBIWjs",
+     1,
+     0,
+     24,
+     63.35000000000001,
+     0,
+     0
+    ],
+    [
      "HfdxtZrA6YQ",
      0,
      0,
@@ -1234,23 +1342,28 @@
    "rows": [
     [
      "SHORTS",
-     1780,
-     399
+     1827,
+     402
     ],
     [
      "SUBSCRIBER",
-     1315,
-     668
+     1316,
+     669
     ],
     [
      "YT_SEARCH",
-     139,
-     53
+     148,
+     66
     ],
     [
      "RELATED_VIDEO",
-     89,
-     432
+     96,
+     447
+    ],
+    [
+     "YT_OTHER_PAGE",
+     51,
+     14
     ],
     [
      "YT_CHANNEL",
@@ -1258,13 +1371,8 @@
      12
     ],
     [
-     "YT_OTHER_PAGE",
-     48,
-     13
-    ],
-    [
      "NO_LINK_OTHER",
-     25,
+     26,
      34
     ],
     [
@@ -1602,6 +1710,30 @@
      11,
      24,
      0
+    ],
+    [
+     "2026-12-03",
+     1,
+     0,
+     0
+    ],
+    [
+     "2026-12-04",
+     15,
+     1,
+     0
+    ],
+    [
+     "2026-12-05",
+     31,
+     28,
+     0
+    ],
+    [
+     "2026-12-06",
+     23,
+     1,
+     0
     ]
    ]
   },
@@ -1693,8 +1825,8 @@
     ],
     [
      "YT_SEARCH",
-     21,
-     9
+     22,
+     21
     ],
     [
      "NO_LINK_OTHER",
@@ -1948,7 +2080,7 @@
     ],
     [
      "NO_LINK_OTHER",
-     5,
+     6,
      21
     ],
     [
@@ -1990,8 +2122,8 @@
    "rows": [
     [
      "RELATED_VIDEO",
-     6,
-     20
+     8,
+     21
     ],
     [
      "YT_SEARCH",
@@ -2042,8 +2174,8 @@
     ],
     [
      "RELATED_VIDEO",
-     32,
-     154
+     33,
+     168
     ],
     [
      "NO_LINK_OTHER",
@@ -2051,12 +2183,12 @@
      4
     ],
     [
-     "YT_CHANNEL",
-     1,
+     "YT_SEARCH",
+     3,
      0
     ],
     [
-     "YT_SEARCH",
+     "YT_CHANNEL",
      1,
      0
     ]
@@ -2164,6 +2296,48 @@
    ]
   },
   "sources_VmsXW9IVPpw": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "estimatedMinutesWatched",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "RELATED_VIDEO",
+     4,
+     0
+    ],
+    [
+     "YT_SEARCH",
+     3,
+     0
+    ],
+    [
+     "SUBSCRIBER",
+     1,
+     0
+    ],
+    [
+     "NO_LINK_OTHER",
+     0,
+     0
+    ]
+   ]
+  },
+  "sources_mrS5tQwOcCY": {
    "kind": "youtubeAnalytics#resultTable",
    "columnHeaders": [
     {
