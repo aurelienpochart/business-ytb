@@ -1,4 +1,9 @@
 {
   "_doc": "Réponses aux commentaires, écrites par la boucle (pipeline/BOUCLE.md, « Commentaires ») et publiées par channel.yml au push. thread_id = id du fil dans analytics/comments.json. Une réponse publiée reçoit « posted » (id et date) et n'est jamais renvoyée.",
-  "replies": []
+  "replies": [
+    {
+      "thread_id": "UgwGkgYzRyLaZDEiD6J4AaABAg",
+      "text": "Thanks for watching! The storage part surprised us too: about 15x more deployments in five years, while the regulatory credits that once carried Tesla's profit are a much smaller slice today. Which one do you think matters more for Tesla over the next five years?"
+    }
+  ]
 }
