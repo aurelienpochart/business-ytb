@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T09:37:49Z",
+ "generated_at": "2026-12-12T09:29:12Z",
  "videos": [
   {
    "id": "7u5rmYz2k-M",
@@ -14,7 +14,7 @@
     "likeCount": "7",
     "dislikeCount": "0",
     "favoriteCount": "0",
-    "commentCount": "1"
+    "commentCount": "2"
    },
    "upload_status": "processed",
    "rejection": null,
@@ -94,7 +94,7 @@
    "duration": "PT48S",
    "privacy": "public",
    "stats": {
-    "viewCount": "402",
+    "viewCount": "403",
     "likeCount": "5",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -535,7 +535,7 @@
    "duration": "PT11M27S",
    "privacy": "public",
    "stats": {
-    "viewCount": "4",
+    "viewCount": "5",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -619,7 +619,7 @@
    "duration": "PT11M",
    "privacy": "public",
    "stats": {
-    "viewCount": "3",
+    "viewCount": "4",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -657,7 +657,7 @@
    "kind": "short",
    "folder": "videos/10-red-lobster/shorts/1",
    "publish_at": "2026-11-29T17:00:00Z",
-   "title": "What Really Sank Red Lobster",
+   "title": "Red Lobster's Rent Hit $190M a Year After It Sold Its Buildings",
    "duration": "PT40S",
    "privacy": "public",
    "stats": {
@@ -678,11 +678,11 @@
    "kind": "short",
    "folder": "videos/shorts-originaux/11-christmas-tree",
    "publish_at": "2026-11-30T17:00:00Z",
-   "title": "Why Your Christmas Tree Costs More Every Year",
+   "title": "Christmas Trees Jumped 31% to $84. Blame 2008",
    "duration": "PT42S",
    "privacy": "public",
    "stats": {
-    "viewCount": "5",
+    "viewCount": "6",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -787,7 +787,7 @@
    "duration": "PT33S",
    "privacy": "public",
    "stats": {
-    "viewCount": "38",
+    "viewCount": "39",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -808,7 +808,7 @@
    "duration": "PT40S",
    "privacy": "public",
    "stats": {
-    "viewCount": "14",
+    "viewCount": "19",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -850,7 +850,28 @@
    "duration": "PT38S",
    "privacy": "public",
    "stats": {
-    "viewCount": "3",
+    "viewCount": "12",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "umt7dcdwjxw",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/17-walmart-seconds",
+   "publish_at": "2026-12-10T17:00:00Z",
+   "title": "Walmart Sells a Typical Year's Pay Every 3 Seconds",
+   "duration": "PT34S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "9",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -869,6 +890,48 @@
    "publish_at": "2026-12-11T15:00:00Z",
    "title": "Kroger's Ad Sales Grew 27%. Its Store Sales Grew 0.1%",
    "duration": "PT8M34S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "1",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "8QGo4hxZRgM",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/18-netflix-price",
+   "publish_at": "2026-12-11T17:00:00Z",
+   "title": "Netflix Is Up 150% Since 2011. Inflation Says $11.97",
+   "duration": "PT33S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "1",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "3qzSiCYgtQ0",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/19-gas-station-profit",
+   "publish_at": "2026-12-12T17:00:00Z",
+   "title": "Gas Is 65% of Gas Station Sales but Just 39% of Profit",
+   "duration": "PT32S",
    "privacy": "private",
    "stats": {
     "viewCount": "0",
@@ -887,7 +950,7 @@
  "channel": [
   {
    "kind": "youtube#channel",
-   "etag": "W_OAHVWqyRozUBFa6CzTT0aNPqA",
+   "etag": "94bqCnKtr80JJdslMwW38roLBzw",
    "id": "UC9jo-GByFScs7WJmBfq8nSg",
    "snippet": {
     "title": "The Cost Curve",
@@ -919,10 +982,10 @@
     "country": "FR"
    },
    "statistics": {
-    "viewCount": "3971",
+    "viewCount": "3997",
     "subscriberCount": "14",
     "hiddenSubscriberCount": false,
-    "videoCount": "40"
+    "videoCount": "43"
    }
   }
  ],
@@ -986,11 +1049,20 @@
      9
     ],
     [
+     "iNnI6bjPIY0",
+     440,
+     21,
+     21,
+     50.93,
+     0,
+     0
+    ],
+    [
      "t_Na39nFVpg",
-     402,
-     96,
+     403,
+     97,
      29,
-     62.01,
+     62.2,
      1,
      5
     ],
@@ -1068,7 +1140,7 @@
     ],
     [
      "mfO0YeGr16g",
-     35,
+     38,
      2,
      14,
      43.52,
@@ -1092,6 +1164,15 @@
      17.82,
      1,
      1
+    ],
+    [
+     "TDbv5RtNxL4",
+     14,
+     0,
+     6,
+     15.09,
+     0,
+     0
     ],
     [
      "gYGStBTm6Hk",
@@ -1139,6 +1220,15 @@
      0
     ],
     [
+     "VmsXW9IVPpw",
+     9,
+     1,
+     17,
+     3.25,
+     0,
+     0
+    ],
+    [
      "nm-oGn4lrZY",
      9,
      1,
@@ -1166,15 +1256,6 @@
      1
     ],
     [
-     "VmsXW9IVPpw",
-     8,
-     0,
-     8,
-     1.6099999999999999,
-     0,
-     0
-    ],
-    [
      "dRFCKP3rZ4w",
      8,
      2,
@@ -1189,15 +1270,6 @@
      43,
      466,
      79.31,
-     0,
-     0
-    ],
-    [
-     "TDbv5RtNxL4",
-     7,
-     0,
-     0,
-     0,
      0,
      0
     ],
@@ -1247,6 +1319,24 @@
      0
     ],
     [
+     "TwWRLSiHTpc",
+     4,
+     0,
+     9,
+     25.2,
+     0,
+     0
+    ],
+    [
+     "rRZyWC4Q5TI",
+     4,
+     0,
+     8,
+     1.28,
+     0,
+     0
+    ],
+    [
      "sOiLMcA4evs",
      4,
      0,
@@ -1270,15 +1360,6 @@
      0,
      40,
      97.61,
-     0,
-     0
-    ],
-    [
-     "rRZyWC4Q5TI",
-     3,
-     0,
-     3,
-     0.58,
      0,
      0
     ],
@@ -1342,18 +1423,18 @@
    "rows": [
     [
      "SHORTS",
-     1827,
-     402
+     2266,
+     424
     ],
     [
      "SUBSCRIBER",
-     1316,
+     1317,
      669
     ],
     [
      "YT_SEARCH",
-     148,
-     66
+     161,
+     67
     ],
     [
      "RELATED_VIDEO",
@@ -1362,7 +1443,7 @@
     ],
     [
      "YT_OTHER_PAGE",
-     51,
+     54,
      14
     ],
     [
@@ -1381,14 +1462,14 @@
      6
     ],
     [
+     "EXT_URL",
+     3,
+     1
+    ],
+    [
      "SHORTS_CONTENT_LINKS",
      3,
      2
-    ],
-    [
-     "EXT_URL",
-     2,
-     0
     ]
    ]
   },
@@ -1731,7 +1812,25 @@
     ],
     [
      "2026-12-06",
-     23,
+     22,
+     1,
+     0
+    ],
+    [
+     "2026-12-07",
+     448,
+     22,
+     0
+    ],
+    [
+     "2026-12-08",
+     6,
+     0,
+     0
+    ],
+    [
+     "2026-12-09",
+     4,
      1,
      0
     ]
@@ -1754,7 +1853,11 @@
    "rows": [
     [
      "US",
-     1100
+     1183
+    ],
+    [
+     "IQ",
+     148
     ],
     [
      "IN",
@@ -1773,7 +1876,15 @@
      0
     ],
     [
+     "ID",
+     0
+    ],
+    [
      "IT",
+     0
+    ],
+    [
+     "KR",
      0
     ],
     [
@@ -2252,6 +2363,11 @@
      0
     ],
     [
+     "SUBSCRIBER",
+     1,
+     0
+    ],
+    [
      "NO_LINK_OTHER",
      0,
      0
@@ -2327,6 +2443,11 @@
     ],
     [
      "SUBSCRIBER",
+     1,
+     0
+    ],
+    [
+     "EXT_URL",
      1,
      0
     ],
