@@ -14,7 +14,14 @@ Règle : chaque lancement lit `analytics/bilan.md`, met à jour ce fichier (ce q
 - **Shorts du quotidien sans chiffre choc** : Thanksgiving 8 vues, popcorn 3, Black Friday 3, sapin 2. (04/12/2026)
 - **Shorts extraits** : 3 à 95 vues hors Nvidia. Arrêtés le 02/12. (04/12/2026)
 
-- **Réemballer une vidéo longue morte** : les 5 réemballées le 02/12 sont restées à plat à J+7 (Costco 8 vues, Starbucks 7, Intel 4, Œufs 4, Red Lobster 3). Le réemballage ne relance pas une vidéo longue que YouTube a cessé de proposer ; le garder pour les Shorts, à mesurer le 12/12. (09/12/2026)
+- **Réemballer une vidéo longue morte** : les 5 réemballées le 02/12 sont restées à plat à J+7 (Costco 8 vues, Starbucks 7, Intel 4, Œufs 4, Red Lobster 3). Le réemballage ne relance pas une vidéo longue que YouTube a cessé de proposer. (09/12/2026)
+- **Réemballer un Short mort** : les 16 Shorts et 2 longues réemballés le 05/12 n'ont pas gagné une seule vue en 7 jours (ex. Ryanair 42 → 42, Netflix 41 → 41, Boeing 26 → 26, Disney 2 → 2). YouTube ne redistribue pas une vidéo déjà testée parce que son titre change. **Réemballage arrêté** (règle de BOUCLE.md modifiée le 12/12/2026). (12/12/2026)
+- **Nouvelles règles du 02/12 seules (titre avant script, 8-10 min, miniature choc)** : Hershey 9 vues et 3 % regardé à J+7 (durée vue 0:17), pire que Boeing (32 %) et Temu (34 %) faits avec l'ancienne méthode. L'emballage ne suffit pas ; le problème est la première minute et l'absence d'impressions. (12/12/2026)
+
+## Observations sans conclusion (12/12/2026)
+
+- Kroger (accroche à la 2e personne) : 1 vue le jour de sa sortie ; bilan le 18/12.
+- Chick-fil-A 15 % regardé (0:06) malgré la formule duel : l'image d'ouverture compte autant que le titre.
 
 ## Observations sans conclusion (09/12/2026)
 
@@ -30,8 +37,10 @@ Règle : chaque lancement lit `analytics/bilan.md`, met à jour ce fichier (ce q
 | Date | Vidéo | Variable changée | Hypothèse | Résultat à J+7 |
 |---|---|---|---|---|
 | 02/12 | 03, 04, 09, 10, 11 | Réemballage (titre « fait + chiffre », miniature choc/duel) | Plus de vues que l'ancien emballage | **ne marche pas** (09/12) : 3 à 8 vues chacune à J+7 |
-| 04/12 | 12 Hershey | Nouvelles règles (titre avant script, 8-10 min, miniature choc) | Part regardée > 30 % et vues/jour > Boeing (6,6) | à mesurer le 11/12 (J+1 : 5 vues) |
+| 04/12 | 12 Hershey | Nouvelles règles (titre avant script, 8-10 min, miniature choc) | Part regardée > 30 % et vues/jour > Boeing (6,6) | **ne marche pas** (12/12) : 9 vues, 1,3 vue/jour, 3 % regardé |
 | 05/12 | 13 Kroger | Accroche à la 2e personne (« if you shop at Kroger… »), duel chiffré dans les 10 premières secondes, miniature duel | Part regardée > 30 % ; à comparer à Hershey (même règles, accroche à la 3e personne) | à mesurer le 18/12 |
-| 05/12 | 16 Shorts, 05 Ryanair, 07 Netflix | Réemballage titre « marque + fait chiffré » (miniature choc pour les 2 longues) | Plus de vues à J+7 qu'avant le réemballage | à mesurer le 12/12 |
+| 05/12 | 16 Shorts, 05 Ryanair, 07 Netflix | Réemballage titre « marque + fait chiffré » (miniature choc pour les 2 longues) | Plus de vues à J+7 qu'avant le réemballage | **ne marche pas** (12/12) : 0 vue de plus sur les 18 |
 | 05/12 | Shorts 15 Dollar General, 16 AriZona | Série « marque + chiffre » sans lien avec une vidéo longue (carte « More on the channel ») | ≥ 100 vues à J+7 | à mesurer le 14-15/12 |
 | 09/12 | Shorts 17 Walmart, 18 Netflix, 19 station-service | Comparaison à une référence personnelle du spectateur (un an de salaire, l'inflation, son plein d'essence), comme DG vs McDonald's | ≥ 100 vues à J+7 pour au moins 2 des 3 | à mesurer le 17-19/12 |
+| 12/12 | 14 Children's Place | Boucle ouverte annoncée dans les 20 premières secondes (« pourquoi le prêteur rachète le nom ? »), rappelée à chaque tiers, résolue à la fin ; actualité de 15 jours ; gabarit Timeline | Part regardée > 30 % et vues/jour > médiane des longues (Kroger = témoin) | à mesurer le 25/12 |
+| 12/12 | Shorts 20 Coca-Cola/Pepsi, 21 Subway/McDonald's | Retour au duel « marque A contre marque B » chiffré (comme Ferrari/Toyota 883 vues, DG/McDonald's 440) | ≥ 100 vues à J+7 pour les deux | à mesurer le 20-21/12 |
