@@ -20,5 +20,13 @@
  "q_cargo": "shipping containers stacked port",
  "q_giftcard": "gift card",
  "q_emptyshelves": "empty store shelves fixtures",
- "q_school": "back to school shopping"
+ "q_school": "back to school shopping",
+ "q_tcp1": "\"Children's Place\" mall",
+ "q_tcp2": "\"The Children's Place\"",
+ "q_tcp3": "Childrens Place store",
+ "q_tcp4": "Children's Place outlet",
+ "q_crazy8": "Crazy 8 store",
+ "q_mallclosed": "closed store mall gate",
+ "q_sale": "clearance sale sign clothing store",
+ "q_rack": "clothing racks store interior"
 }
