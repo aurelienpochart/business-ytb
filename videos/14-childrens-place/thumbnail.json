@@ -1,8 +1,11 @@
 {
-  "variant": "fleche",
-  "words": "*All gone*",
-  "number": "1,117 → 0",
-  "numberLabel": "stores",
-  "photo": "store",
+  "variant": "duel",
+  "words": "*Then this*",
+  "number": "1,117",
+  "numberLabel": "stores, 2014",
+  "photo": "store.jpg",
+  "photo2": "store_vacant.jpg",
+  "number2": "0",
+  "label2": "stores, 2027",
   "color": "#1E6BFF"
 }
