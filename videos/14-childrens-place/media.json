@@ -1,118 +1,263 @@
 [
  {
   "id": "store",
-  "title": "File:The Children's Place, (15042801907).jpg"
+  "title": "File:The Children's Place, (15042801907).jpg",
+  "file": "media/store.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Mike Mozart from Funny YouTube, USA",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Children%27s_Place,_(15042801907).jpg"
  },
  {
   "id": "store2",
-  "title": "File:CHILDREN'S PLACE.jpg"
+  "title": "File:CHILDREN'S PLACE.jpg",
+  "file": "media/store2.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "唐戈",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:CHILDREN%27S_PLACE.jpg"
  },
  {
   "id": "store_sale",
-  "title": "File:The Children's Place, Tifton Mall.JPG"
+  "title": "File:The Children's Place, Tifton Mall.JPG",
+  "file": "media/store_sale.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Michael Rivera",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Children%27s_Place,_Tifton_Mall.JPG"
  },
  {
   "id": "store_outlet",
-  "title": "File:The Children's Place Outlet, Tanger Outlets Savannah.jpg"
+  "title": "File:The Children's Place Outlet, Tanger Outlets Savannah.jpg",
+  "file": "media/store_outlet.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Michael Rivera",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Children%27s_Place_Outlet,_Tanger_Outlets_Savannah.jpg"
  },
  {
   "id": "store_vacant",
-  "title": "File:Former The Children’s Place; Midway Mall; Elyria OH.jpg"
+  "title": "File:Former The Children’s Place; Midway Mall; Elyria OH.jpg",
+  "file": "media/store_vacant.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Larry Hachucka",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Former_The_Children%E2%80%99s_Place;_Midway_Mall;_Elyria_OH.jpg"
  },
  {
   "id": "store_vacant2",
-  "title": "File:Former Children’s place; Chapel Hill Mall; Akron OH.jpg"
+  "title": "File:Former Children’s place; Chapel Hill Mall; Akron OH.jpg",
+  "file": "media/store_vacant2.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Larry Hachucka",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Former_Children%E2%80%99s_place;_Chapel_Hill_Mall;_Akron_OH.jpg"
  },
  {
   "id": "tcp_orange",
-  "title": "File:The Children's Place, Orange Park Mall.JPG"
+  "title": "File:The Children's Place, Orange Park Mall.JPG",
+  "file": "media/tcp_orange.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Michael Rivera",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Children%27s_Place,_Orange_Park_Mall.JPG"
  },
  {
   "id": "tcp_xmas",
-  "title": "File:The Children's Place, Governor's Square.JPG"
+  "title": "File:The Children's Place, Governor's Square.JPG",
+  "file": "media/tcp_xmas.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Michael Rivera",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Children%27s_Place,_Governor%27s_Square.JPG"
  },
  {
   "id": "crazy8",
-  "title": "File:Crazy 8 Store (15225763301).jpg"
+  "title": "File:Crazy 8 Store (15225763301).jpg",
+  "file": "media/crazy8.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Mike Mozart from Funny YouTube, USA",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Crazy_8_Store_(15225763301).jpg"
  },
  {
   "id": "gym_store",
-  "title": "File:A Gymboree retail store.tif"
+  "title": "File:A Gymboree retail store.tif",
+  "file": "media/gym_store.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "InaHuang",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Gymboree_retail_store.tif"
  },
  {
   "id": "gym_closing",
-  "title": "File:Gymboree Going Out Of Business Sale Dadeland Mall Miami (46907682592).jpg"
+  "title": "File:Gymboree Going Out Of Business Sale Dadeland Mall Miami (46907682592).jpg",
+  "file": "media/gym_closing.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Phillip Pessar from Miami, USA",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Gymboree_Going_Out_Of_Business_Sale_Dadeland_Mall_Miami_(46907682592).jpg"
  },
  {
   "id": "mall_busy",
-  "title": "File:The interior of Hamilton Place Mall in Chattanooga, Tennessee.jpg"
+  "title": "File:The interior of Hamilton Place Mall in Chattanooga, Tennessee.jpg",
+  "file": "media/mall_busy.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Harrison Keely",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_interior_of_Hamilton_Place_Mall_in_Chattanooga,_Tennessee.jpg"
  },
  {
   "id": "mall_empty",
-  "title": "File:Interior of Hudson Valley Mall (2024).jpg"
+  "title": "File:Interior of Hudson Valley Mall (2024).jpg",
+  "file": "media/mall_empty.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Chew",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Interior_of_Hudson_Valley_Mall_(2024).jpg"
  },
  {
   "id": "mall_dead",
-  "title": "File:Century III Mall interior.jpg"
+  "title": "File:Century III Mall interior.jpg",
+  "file": "media/mall_dead.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Ii2nmd",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Century_III_Mall_interior.jpg"
  },
  {
   "id": "closing_banner",
-  "title": "File:Hudson's Bay - Store closing sale - 20250524 - 11.jpg"
+  "title": "File:Hudson's Bay - Store closing sale - 20250524 - 11.jpg",
+  "file": "media/closing_banner.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Sikander Iqbal",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hudson%27s_Bay_-_Store_closing_sale_-_20250524_-_11.jpg"
  },
  {
   "id": "last_chance",
-  "title": "File:Store Closing Sale Banner.jpg"
+  "title": "File:Store Closing Sale Banner.jpg",
+  "file": "media/last_chance.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Rick Obst",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Store_Closing_Sale_Banner.jpg"
  },
  {
   "id": "target",
-  "title": "File:Target exterior in Northern Virginia - November 2019.jpg"
+  "title": "File:Target exterior in Northern Virginia - November 2019.jpg",
+  "file": "media/target.jpg",
+  "license": "Public domain",
+  "artist": "Brainulator9",
+  "restrictions": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Target_exterior_in_Northern_Virginia_-_November_2019.jpg"
  },
  {
   "id": "target2",
-  "title": "File:Target Store Georgia and Eastern - Washington, DC.jpg"
+  "title": "File:Target Store Georgia and Eastern - Washington, DC.jpg",
+  "file": "media/target2.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Farragutful",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Target_Store_Georgia_and_Eastern_-_Washington,_DC.jpg"
  },
  {
   "id": "disney",
-  "title": "File:Disney Store, Serramonte 1.JPG"
+  "title": "File:Disney Store, Serramonte 1.JPG",
+  "file": "media/disney.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "BrokenSphere",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Disney_Store,_Serramonte_1.JPG"
  },
  {
   "id": "hartford",
-  "title": "File:Hartford Skyline October 2025.jpg"
+  "title": "File:Hartford Skyline October 2025.jpg",
+  "file": "media/hartford.jpg",
+  "license": "CC0",
+  "artist": "Wobbanight",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hartford_Skyline_October_2025.jpg"
  },
  {
   "id": "riyadh",
-  "title": "File:Riyadh Skyline showing the King Abdullah Financial District (KAFD) and the famous Kingdom Tower .jpg"
+  "title": "File:Riyadh Skyline showing the King Abdullah Financial District (KAFD) and the famous Kingdom Tower .jpg",
+  "file": "media/riyadh.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "B.alotaby",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline_showing_the_King_Abdullah_Financial_District_(KAFD)_and_the_famous_Kingdom_Tower_.jpg"
  },
  {
   "id": "riyadh2",
-  "title": "File:King Abdullah Financial District (KAFD), Riyadh, Saudi Arabia, 2026.jpg"
+  "title": "File:King Abdullah Financial District (KAFD), Riyadh, Saudi Arabia, 2026.jpg",
+  "file": "media/riyadh2.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Unknown authorUnknown author",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:King_Abdullah_Financial_District_(KAFD),_Riyadh,_Saudi_Arabia,_2026.jpg"
  },
  {
   "id": "container",
-  "title": "File:Container ship NYK Themis at the Port of Los Angeles.jpg"
+  "title": "File:Container ship NYK Themis at the Port of Los Angeles.jpg",
+  "file": "media/container.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Downtowngal",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Container_ship_NYK_Themis_at_the_Port_of_Los_Angeles.jpg"
  },
  {
   "id": "cargo",
-  "title": "File:Shipping container stacks - Port of Rotterdam - 2017 - 5.jpg"
+  "title": "File:Shipping container stacks - Port of Rotterdam - 2017 - 5.jpg",
+  "file": "media/cargo.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "AgainErick",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_5.jpg"
  },
  {
   "id": "giftcards",
-  "title": "File:Gift card assortment.jpg"
+  "title": "File:Gift card assortment.jpg",
+  "file": "media/giftcards.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Tom Eppenberger Jr.  Color-corrected and cropped by Daniel Case",
+  "restrictions": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Gift_card_assortment.jpg"
  },
  {
   "id": "baby_clothes",
-  "title": "File:Baby Clothes Clothes my parents sent.jpg"
+  "title": "File:Baby Clothes Clothes my parents sent.jpg",
+  "file": "media/baby_clothes.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "nadimre",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Baby_Clothes_Clothes_my_parents_sent.jpg"
  },
  {
   "id": "courthouse",
-  "title": "File:Martin Luther King Building & U.S. Courthouse (55184176685).jpg"
+  "title": "File:Martin Luther King Building & U.S. Courthouse (55184176685).jpg",
+  "file": "media/courthouse.jpg",
+  "license": "CC BY 4.0",
+  "artist": "ajay_suresh",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Martin_Luther_King_Building_%26_U.S._Courthouse_(55184176685).jpg"
  },
  {
   "id": "racks",
-  "title": "File:Burkes Outlet Store.jpg"
+  "title": "File:Burkes Outlet Store.jpg",
+  "file": "media/racks.jpg",
+  "license": "Public domain",
+  "artist": "Ente75",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Burkes_Outlet_Store.jpg"
  },
  {
   "id": "store_strip",
-  "title": "File:TheChildrensPlaceSouthEdmontonCommon.jpg"
+  "title": "File:TheChildrensPlaceSouthEdmontonCommon.jpg",
+  "file": "media/store_strip.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Rowanlovescars",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:TheChildrensPlaceSouthEdmontonCommon.jpg"
  }
 ]
