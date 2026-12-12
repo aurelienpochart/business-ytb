@@ -282,6 +282,12 @@
       "folder": "videos/shorts-originaux/21-subway-mcdonalds",
       "video_id": "R0hKR7lHGeo",
       "publish_at": "2026-12-14T17:00:00Z"
+    },
+    {
+      "kind": "long",
+      "folder": "videos/14-childrens-place",
+      "video_id": "edblD8uH3qE",
+      "publish_at": "2026-12-18T15:00:00Z"
     }
   ]
 }
