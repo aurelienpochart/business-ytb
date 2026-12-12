@@ -20,6 +20,7 @@ Piliers : The Business Model, The Supply Chain, Rise & Fall, The Hidden Economic
 - [ ] Spirit Airlines : la chute de la compagnie la moins chère d'Amérique (Rise & Fall, Timeline)
 - [x] 12 Hershey : le cacao a chuté de 60 %, le bénéfice chocolat de Hershey +66 % (Hidden Economics, Question ; 2/12)
 - [x] 13 Kroger : la pub +27 % contre les magasins +0,1 %, la carte de fidélité (Business Model, Teardown ; 5/12, actualité du 3/12)
+- [x] 14 The Children's Place : record de 187 M$ en 2021, tous les magasins fermés en 2026, marques mises à prix 31 M$ par l'actionnaire-prêteur (Rise & Fall, Timeline ; 12/12, actualité du 3/12)
 - [ ] Amazon Prime : ce que rapportent vraiment 139 $ par an (Business Model, Teardown)
 - [ ] L'assurance auto : pourquoi la prime a explosé (Hidden Economics, Question)
 - [ ] Dollar General : l'empire des petites villes et ses problèmes (Rise & Fall, Timeline)
@@ -51,3 +52,6 @@ Formule obligatoire (BOUCLE.md, « Shorts ») : marque connue + comparaison chif
 - [x] 18 Netflix +150 % depuis 2011 (7,99 $ → 19,99 $), l'inflation dit 11,97 $
 - [ ] Les cartes cadeaux : Walmart et Starbucks gardent chacun plus de 1 Md$ de cartes non utilisées (Bankrate) ; attendre que Starbucks ne soit plus récent
 - [ ] Costco poulet rôti à 4,99 $ depuis 2009 (pas avant fin décembre : Costco hot-dog le 5/12)
+- [x] 20 Coca-Cola fait plus de bénéfice d'exploitation que PepsiCo avec la moitié des ventes (13,7 Md$ contre 11,5 Md$, 2025)
+- [x] 21 Subway a perdu ≈ 8 000 restaurants américains depuis 2015 et en a encore plus que McDonald's (< 19 000 contre 13 706)
+- [ ] Starbucks contre McDonald's : nombre de restaurants aux États-Unis (vérifier les chiffres 2025)

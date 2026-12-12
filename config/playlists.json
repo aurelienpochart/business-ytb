@@ -1,10 +1,67 @@
 {
-  "_doc": "Playlists de la chaîne, tenues à jour par pipeline/channel_upkeep.py (workflow channel.yml). La boucle ajoute chaque nouvelle vidéo dans la playlist de son thème (items = dossiers). Créées en public si absentes ; jamais supprimées.",
-  "playlists": [
-    {"title": "Where Your Food Money Really Goes", "description": "Eggs, coffee, chocolate, seafood: who actually gets paid when food prices go up.", "items": ["videos/09-eggs", "videos/10-red-lobster", "videos/11-starbucks", "videos/12-hershey"]},
-    {"title": "Big Tech, Explained by the Numbers", "description": "How Tesla, Nvidia, Intel and Netflix really make (and lose) their money.", "items": ["videos/01-tesla", "videos/02-nvidia", "videos/04-intel", "videos/07-netflix"]},
-    {"title": "Airlines & Planes: The Real Economics", "description": "Why flights cost what they cost, and what went wrong at the planemakers.", "items": ["videos/05-ryanair", "videos/08-boeing"]},
-    {"title": "Retail Secrets: Costco, Temu & More", "description": "The business models behind the stores Americans shop at every week.", "items": ["videos/03-costco", "videos/06-temu", "videos/13-kroger"]},
-    {"title": "Shocking Numbers (Shorts)", "description": "One famous brand, one number you won't believe, under a minute.", "items": ["videos/shorts-originaux/05-ferrari", "videos/shorts-originaux/02-big-mac", "videos/02-nvidia/shorts/1", "videos/shorts-originaux/07-big-mac-minutes", "videos/shorts-originaux/12-chick-fil-a", "videos/shorts-originaux/13-airline-bags", "videos/shorts-originaux/14-costco-hot-dog", "videos/shorts-originaux/01-apple-services", "videos/shorts-originaux/03-disney", "videos/shorts-originaux/06-lego"]}
-  ]
+ "_doc": "Playlists de la chaîne, tenues à jour par pipeline/channel_upkeep.py (workflow channel.yml). La boucle ajoute chaque nouvelle vidéo dans la playlist de son thème (items = dossiers). Créées en public si absentes ; jamais supprimées.",
+ "playlists": [
+  {
+   "title": "Where Your Food Money Really Goes",
+   "description": "Eggs, coffee, chocolate, seafood: who actually gets paid when food prices go up.",
+   "items": [
+    "videos/09-eggs",
+    "videos/10-red-lobster",
+    "videos/11-starbucks",
+    "videos/12-hershey"
+   ]
+  },
+  {
+   "title": "Big Tech, Explained by the Numbers",
+   "description": "How Tesla, Nvidia, Intel and Netflix really make (and lose) their money.",
+   "items": [
+    "videos/01-tesla",
+    "videos/02-nvidia",
+    "videos/04-intel",
+    "videos/07-netflix"
+   ]
+  },
+  {
+   "title": "Airlines & Planes: The Real Economics",
+   "description": "Why flights cost what they cost, and what went wrong at the planemakers.",
+   "items": [
+    "videos/05-ryanair",
+    "videos/08-boeing"
+   ]
+  },
+  {
+   "title": "Retail Secrets: Costco, Temu & More",
+   "description": "The business models behind the stores Americans shop at every week.",
+   "items": [
+    "videos/03-costco",
+    "videos/06-temu",
+    "videos/13-kroger"
+   ]
+  },
+  {
+   "title": "How Famous Chains Fell Apart",
+   "description": "Red Lobster, The Children's Place: the numbers behind the closing signs.",
+   "items": [
+    "videos/10-red-lobster",
+    "videos/14-childrens-place"
+   ]
+  },
+  {
+   "title": "Shocking Numbers (Shorts)",
+   "description": "One famous brand, one number you won't believe, under a minute.",
+   "items": [
+    "videos/shorts-originaux/05-ferrari",
+    "videos/shorts-originaux/02-big-mac",
+    "videos/shorts-originaux/15-dollar-general",
+    "videos/02-nvidia/shorts/1",
+    "videos/shorts-originaux/07-big-mac-minutes",
+    "videos/shorts-originaux/12-chick-fil-a",
+    "videos/shorts-originaux/13-airline-bags",
+    "videos/shorts-originaux/14-costco-hot-dog",
+    "videos/shorts-originaux/01-apple-services",
+    "videos/shorts-originaux/03-disney",
+    "videos/shorts-originaux/06-lego"
+   ]
+  }
+ ]
 }
