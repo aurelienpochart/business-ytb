@@ -1,30 +1,65 @@
 [
  {
   "id": "duel",
-  "title": "File:COCA-COLA CAN & PEPSI-COLA CAN CHINESE VERSION.jpg"
+  "title": "File:COCA-COLA CAN & PEPSI-COLA CAN CHINESE VERSION.jpg",
+  "file": "media/duel.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Dinkun Chen",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:COCA-COLA_CAN_%26_PEPSI-COLA_CAN_CHINESE_VERSION.jpg"
  },
  {
   "id": "coke",
-  "title": "File:Coca-Cola Bottles Alaska 2010.jpg"
+  "title": "File:Coca-Cola Bottles Alaska 2010.jpg",
+  "file": "media/coke.jpg",
+  "license": "CC0",
+  "artist": "Rowanswiki",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Coca-Cola_Bottles_Alaska_2010.jpg"
  },
  {
   "id": "coke_can",
-  "title": "File:Coca-cola 50cl can - Italia.jpg"
+  "title": "File:Coca-cola 50cl can - Italia.jpg",
+  "file": "media/coke_can.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "M0tty",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Coca-cola_50cl_can_-_Italia.jpg"
  },
  {
   "id": "pepsi",
-  "title": "File:Pepsi Truck in London, Ontario.jpg"
+  "title": "File:Pepsi Truck in London, Ontario.jpg",
+  "file": "media/pepsi.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Gogerr",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Pepsi_Truck_in_London,_Ontario.jpg"
  },
  {
   "id": "pepsi_truck",
-  "title": "File:Pepsi truck 20180228.jpg"
+  "title": "File:Pepsi truck 20180228.jpg",
+  "file": "media/pepsi_truck.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "SecretName101",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Pepsi_truck_20180228.jpg"
  },
  {
   "id": "fritolay",
-  "title": "File:Frito-Lay Lay's branded Ford E-350 truck in Rawlins, Wyoming.jpg"
+  "title": "File:Frito-Lay Lay's branded Ford E-350 truck in Rawlins, Wyoming.jpg",
+  "file": "media/fritolay.jpg",
+  "license": "CC0",
+  "artist": "Mr. Satterly",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Frito-Lay_Lay%27s_branded_Ford_E-350_truck_in_Rawlins,_Wyoming.jpg"
  },
  {
   "id": "bottling",
-  "title": "File:Vintage Coca-Cola Soda Fountain.jpg"
+  "title": "File:Vintage Coca-Cola Soda Fountain.jpg",
+  "file": "media/bottling.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Myotus",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Vintage_Coca-Cola_Soda_Fountain.jpg"
  }
 ]
