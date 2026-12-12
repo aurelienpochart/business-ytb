@@ -270,6 +270,12 @@
       "folder": "videos/shorts-originaux/19-gas-station-profit",
       "video_id": "3qzSiCYgtQ0",
       "publish_at": "2026-12-12T17:00:00Z"
+    },
+    {
+      "kind": "short",
+      "folder": "videos/shorts-originaux/20-coke-pepsi",
+      "video_id": "FSb7kd09xnE",
+      "publish_at": "2026-12-13T17:00:00Z"
     }
   ]
 }
