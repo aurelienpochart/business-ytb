@@ -1,0 +1,150 @@
+[
+ {
+  "at": "p0",
+  "type": "shot",
+  "props": {
+   "photo": "coke",
+   "dim": 0.66,
+   "kicker": "Coca-Cola vs. PepsiCo, 2025",
+   "text": "*More profit.* Half the sales."
+  }
+ },
+ {
+  "at": "p1",
+  "type": "shot",
+  "props": {
+   "photo": "pepsi",
+   "dim": 0.66,
+   "icon": "ShoppingCart",
+   "kicker": "PepsiCo sales, 2025",
+   "number": "$93.9B",
+   "numberDelay": {
+    "$t": "ninety-four billion",
+    "offset": -0.1
+   },
+   "color": "teal",
+   "label": "drinks and snacks",
+   "source": "PepsiCo Q4 2025 release (Feb. 3, 2026)"
+  }
+ },
+ {
+  "at": "p1",
+  "after": "Coca-Cola sold",
+  "type": "shot",
+  "props": {
+   "photo": "coke_can",
+   "dim": 0.66,
+   "icon": "CupSoda",
+   "kicker": "Coca-Cola sales, 2025",
+   "number": "$47.9B",
+   "numberDelay": {
+    "$t": "forty-eight billion",
+    "offset": -0.1
+   },
+   "color": "gold",
+   "label": "about half",
+   "source": "Coca-Cola 2025 results (Feb. 10, 2026)"
+  }
+ },
+ {
+  "at": "p2",
+  "type": "shot",
+  "props": {
+   "photo": "pepsi_truck",
+   "dim": 0.66,
+   "icon": "Coins",
+   "kicker": "PepsiCo operating profit",
+   "number": "$11.5B",
+   "numberDelay": {
+    "$t": "eleven and a half",
+    "offset": -0.1
+   },
+   "color": "teal",
+   "label": "in 2025",
+   "source": "PepsiCo Q4 2025 release"
+  }
+ },
+ {
+  "at": "p2",
+  "after": "Coca-Cola made about",
+  "type": "shot",
+  "props": {
+   "photo": "coke",
+   "dim": 0.66,
+   "icon": "Coins",
+   "kicker": "Coca-Cola operating profit",
+   "number": "$13.7B",
+   "numberDelay": {
+    "$t": "thirteen point seven",
+    "offset": -0.1
+   },
+   "color": "gold",
+   "label": "in 2025",
+   "source": "Coca-Cola 2025 results; 28.7% × $47.9B (our calculation)"
+  }
+ },
+ {
+  "at": "p3",
+  "type": "shot",
+  "props": {
+   "photo": "bottling",
+   "dim": 0.66,
+   "kicker": "Coca-Cola",
+   "text": "Sells *concentrate*. Bottlers do the rest."
+  }
+ },
+ {
+  "at": "p3",
+  "after": "Pepsi makes",
+  "type": "shot",
+  "props": {
+   "photo": "fritolay",
+   "dim": 0.66,
+   "kicker": "PepsiCo",
+   "text": "Makes and delivers *its own chips.*"
+  }
+ },
+ {
+  "at": "p4",
+  "type": "shot",
+  "props": {
+   "photo": "coke_can",
+   "dim": 0.66,
+   "icon": "Percent",
+   "kicker": "Kept from each $1 of sales",
+   "number": "29¢",
+   "numberDelay": {
+    "$t": "twenty-nine cents",
+    "offset": -0.1
+   },
+   "color": "gold",
+   "label": "Coca-Cola",
+   "source": "Operating margin 2025: 28.7%"
+  }
+ },
+ {
+  "at": "p4",
+  "after": "Pepsi keeps",
+  "type": "shot",
+  "props": {
+   "photo": "pepsi",
+   "dim": 0.66,
+   "icon": "Percent",
+   "kicker": "Kept from each $1 of sales",
+   "number": "12¢",
+   "numberDelay": {
+    "$t": "twelve",
+    "offset": -0.1
+   },
+   "color": "teal",
+   "label": "PepsiCo",
+   "source": "$11.5B ÷ $93.9B (our calculation)"
+  }
+ },
+ {
+  "at": "p4",
+  "after": "Half the sales. More",
+  "type": "endcard",
+  "props": {}
+ }
+]

@@ -1,0 +1,10 @@
+[
+ {"at": "p0", "type": "shot", "props": {"photo": "subway", "dim": 0.66, "icon": "TrendingDown", "kicker": "Subway, U.S., 2015 → 2025", "number": "−8,000", "numberDelay": {"$t": "eight thousand", "offset": -0.1}, "color": "brick", "label": "restaurants, about", "source": "QSR Magazine; FOX Business (May 2026)"}},
+ {"at": "p0", "after": "And it still has", "type": "shot", "props": {"photo": "mcd", "dim": 0.66, "kicker": "Subway vs. McDonald's", "text": "Still *more than McDonald's.*"}},
+ {"at": "p1", "type": "shot", "props": {"photo": "subway_sign", "dim": 0.66, "icon": "Store", "kicker": "Subway, U.S., 2015 peak", "number": "27,000+", "numberDelay": {"$t": "twenty-seven thousand", "offset": -0.1}, "color": "gold", "label": "restaurants", "source": "QSR Magazine, via Food Republic (2025)"}},
+ {"at": "p2", "type": "shot", "props": {"photo": "closed", "dim": 0.66, "icon": "DoorClosed", "kicker": "Net closures in 2025", "number": "729", "numberDelay": {"$t": "seven hundred twenty-nine", "offset": -0.1}, "color": "brick", "label": "in one year", "source": "Franchise filing via FOX Business (May 6, 2026)"}},
+ {"at": "p2", "after": "It ended 2025", "type": "shot", "props": {"photo": "subway_inside", "dim": 0.66, "icon": "Store", "kicker": "Subway, U.S., end of 2025", "number": "< 19,000", "numberDelay": {"$t": "nineteen thousand", "offset": -0.1}, "color": "gold", "label": "restaurants", "source": "FOX Business (May 6, 2026)"}},
+ {"at": "p3", "type": "shot", "props": {"photo": "mcd_sign", "dim": 0.66, "icon": "Utensils", "kicker": "McDonald's, U.S., end of 2025", "number": "13,706", "numberDelay": {"$t": "Thirteen thousand", "offset": -0.1}, "color": "teal", "label": "restaurants, and growing", "source": "Restaurant Business (Apr. 21, 2026)"}},
+ {"at": "p4", "type": "shot", "props": {"photo": "strip", "dim": 0.66, "kicker": "Subway's lead", "text": "About *5,000* ahead. *Shrinking.*"}},
+ {"at": "p4", "after": "Eight thousand gone", "type": "endcard", "props": {}}
+]

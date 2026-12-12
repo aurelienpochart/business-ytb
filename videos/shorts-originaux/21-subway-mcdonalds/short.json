@@ -1,0 +1,12 @@
+{
+  "format": "One Number",
+  "angle": "Subway peaked at more than 27,000 U.S. restaurants in 2015 and ended 2025 below 19,000 after closing a net 729 that year: about 8,000 fewer. McDonald's ended 2025 with 13,706 and grew. Subway is still bigger by count.",
+  "hook": "Subway lost *8,000 stores.* Still more than McDonald's",
+  "paragraphs": [
+    "Subway has lost about {eight thousand|8,000} American restaurants. And it still has more than McDonald's.",
+    "In 2015, Subway had more than {twenty-seven thousand|27,000} restaurants in the U.S.",
+    "Last year alone, it closed a net {seven hundred twenty-nine|729}. It ended 2025 just under {nineteen thousand|19,000}.",
+    "McDonald's? {Thirteen thousand seven hundred|13,706}. And it's growing, with its most new U.S. restaurants since 2002.",
+    "Subway is still about five thousand restaurants ahead. But every year, the gap gets smaller. Eight thousand gone. Still more than McDonald's."
+  ]
+}
