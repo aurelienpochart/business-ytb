@@ -1,0 +1,1173 @@
+[
+ {
+  "at": "c0p0",
+  "type": "hero",
+  "props": {
+   "photo": "store",
+   "number": "$187M",
+   "label": "profit in 2021, a record",
+   "kicker": "The Children's Place, 2021",
+   "numberAt": 3.6,
+   "source": "Children's Place FY2021 results (Mar. 9, 2022)"
+  }
+ },
+ {
+  "at": "c0p1",
+  "type": "photo",
+  "props": {
+   "photo": "store_sale",
+   "kicker": "December 2026",
+   "text": "*Every store* closing.",
+   "focus": "50% 50%",
+   "source": "NBC Chicago (Dec. 3, 2026)"
+  }
+ },
+ {
+  "at": "c0p1",
+  "type": "statement",
+  "props": {
+   "kicker": "Gift cards and store credits",
+   "text": "Last day: *Dec. 12*.",
+   "icon": "CreditCard",
+   "source": "WRAL; NBC Chicago (Dec. 3, 2026)"
+  },
+  "after": "And if you were holding",
+  "bg": "giftcards"
+ },
+ {
+  "at": "c0p2",
+  "type": "bars",
+  "props": {
+   "title": "The Children's Place stores",
+   "bars": [
+    {
+     "label": "2014",
+     "value": 1117,
+     "display": "1,117",
+     "color": "slate"
+    },
+    {
+     "label": "2026",
+     "value": 512,
+     "display": "512",
+     "color": "amber",
+     "note": "all closing"
+    },
+    {
+     "label": "2027",
+     "value": 0,
+     "display": "0",
+     "color": "brick"
+    }
+   ],
+   "delays": [
+    0.3,
+    1.4,
+    2.6
+   ],
+   "source": "Chapter 11 first-day declaration"
+  }
+ },
+ {
+  "at": "c0p2",
+  "type": "statement",
+  "props": {
+   "kicker": "The opening bid for the brand",
+   "text": "*$31 million*. From its lender.",
+   "icon": "Gavel",
+   "source": "The Credit Terrain (Nov. 24, 2026)"
+  },
+  "after": "And why is the company",
+  "bg": "courthouse"
+ },
+ {
+  "at": "c0p2",
+  "type": "list",
+  "props": {
+   "title": "Year by year",
+   "items": [
+    {
+     "label": "The record",
+     "sub": "2021",
+     "icon": "Trophy"
+    },
+    {
+     "label": "The slide",
+     "sub": "2022–2025",
+     "icon": "TrendingDown"
+    },
+    {
+     "label": "The takeover",
+     "sub": "2024",
+     "icon": "Zap",
+     "highlight": true
+    },
+    {
+     "label": "The end",
+     "sub": "2026",
+     "icon": "DoorClosed"
+    }
+   ],
+   "stagger": 0.9,
+   "start": 0.3
+  },
+  "after": "Let's walk through it",
+  "bg": "mall_busy"
+ },
+ {
+  "at": "c1p0",
+  "type": "chrono",
+  "props": {
+   "title": "The Children's Place",
+   "from": 1965,
+   "to": 2026,
+   "events": [
+    {
+     "year": 1969,
+     "date": "1969",
+     "label": "First store",
+     "sub": "Hartford, Connecticut",
+     "level": 1,
+     "at": 0.4,
+     "color": "amber",
+     "big": true
+    }
+   ],
+   "source": "Wikipedia; company history"
+  },
+  "bg": "hartford"
+ },
+ {
+  "at": "c1p0",
+  "type": "photo",
+  "props": {
+   "photo": "mall_busy",
+   "kicker": "The model",
+   "text": "Cheap, cute kids' clothes. *In malls.*",
+   "focus": "50% 50%"
+  },
+  "after": "For decades it did"
+ },
+ {
+  "at": "c1p1",
+  "type": "photo",
+  "props": {
+   "photo": "disney",
+   "kicker": "2004 to 2008",
+   "text": "Running *the Disney Stores*.",
+   "focus": "50% 50%",
+   "source": "Wikipedia; company filings"
+  }
+ },
+ {
+  "at": "c1p1",
+  "type": "chrono",
+  "props": {
+   "title": "The Disney detour",
+   "from": 2003,
+   "to": 2009,
+   "events": [
+    {
+     "year": 2004.85,
+     "date": "Nov. 2004",
+     "label": "Takes over Disney Stores",
+     "sub": "North America",
+     "level": 1,
+     "at": 0.3,
+     "color": "amber"
+    },
+    {
+     "year": 2008.23,
+     "date": "Mar. 2008",
+     "label": "Subsidiary files Chapter 11",
+     "level": -1,
+     "at": 2.6,
+     "color": "brick",
+     "big": true
+    },
+    {
+     "year": 2008.33,
+     "date": "Apr. 2008",
+     "label": "Disney takes the stores back",
+     "level": 1,
+     "at": 4.4
+    }
+   ],
+   "source": "Wikipedia; company filings"
+  },
+  "after": "Four years later"
+ },
+ {
+  "at": "c1p1",
+  "type": "statement",
+  "props": {
+   "kicker": "The lesson",
+   "text": "Stick to *kids' basics*.",
+   "icon": "Shirt"
+  },
+  "after": "The lesson the company",
+  "bg": "racks"
+ },
+ {
+  "at": "c1p2",
+  "type": "numbers",
+  "props": {
+   "title": "Fiscal 2021",
+   "items": [
+    {
+     "value": 1.9,
+     "prefix": "$",
+     "suffix": "B",
+     "decimals": 1,
+     "label": "sales, +26%",
+     "color": "slate",
+     "icon": "ShoppingBag"
+    },
+    {
+     "value": 187,
+     "prefix": "$",
+     "suffix": "M",
+     "label": "profit, a record",
+     "color": "amber",
+     "icon": "Trophy"
+    }
+   ],
+   "source": "Children's Place FY2021 results (Mar. 9, 2022)"
+  },
+  "bg": "tcp_orange"
+ },
+ {
+  "at": "c1p2",
+  "type": "cascade",
+  "props": {
+   "title": "One dollar of sales, 2021",
+   "total": {
+    "label": "Sales",
+    "display": "$1.00",
+    "value": 100
+   },
+   "parts": [
+    {
+     "label": "Clothes, stores, staff, shipping",
+     "value": 85,
+     "display": "85¢",
+     "color": "slate"
+    },
+    {
+     "label": "Operating profit (adjusted)",
+     "value": 15,
+     "display": "15¢",
+     "color": "amber"
+    }
+   ],
+   "bill": {
+    "value": "$1",
+    "top": "at The Children's Place",
+    "bottom": "2021"
+   },
+   "delays": [
+    0.3,
+    1.8,
+    3.6
+   ],
+   "focus": 2,
+   "source": "FY2021 results: adjusted operating margin 15.1%"
+  },
+  "after": "Fifteen cents of every"
+ },
+ {
+  "at": "c1p3",
+  "type": "statement",
+  "props": {
+   "kicker": "Buybacks in 2021",
+   "text": "*$85.8M* on its own shares.",
+   "icon": "RefreshCcw",
+   "source": "Children's Place FY2021 results"
+  },
+  "bg": "tcp_xmas"
+ },
+ {
+  "at": "c1p3",
+  "type": "tiles",
+  "props": {
+   "kicker": "After the record year",
+   "items": [
+    {
+     "icon": "RefreshCcw",
+     "label": "$85.8M spent",
+     "sub": "buying back stock",
+     "color": "amber"
+    },
+    {
+     "icon": "Stamp",
+     "label": "$257.3M more",
+     "sub": "still approved",
+     "color": "slate"
+    }
+   ],
+   "delays": [
+    0.3,
+    2.4
+   ],
+   "source": "Children's Place FY2021 results"
+  },
+  "after": "with two hundred fifty seven"
+ },
+ {
+  "at": "c1p3",
+  "type": "statement",
+  "props": {
+   "kicker": "Two years later",
+   "text": "Almost *out of cash*.",
+   "icon": "Wallet"
+  },
+  "after": "Remember that number",
+  "bg": "mall_empty"
+ },
+ {
+  "at": "c2p0",
+  "type": "bars",
+  "props": {
+   "title": "The Children's Place stores",
+   "bars": [
+    {
+     "label": "2014",
+     "value": 1117,
+     "display": "1,117",
+     "color": "slate"
+    },
+    {
+     "label": "2019",
+     "value": 972,
+     "display": "972",
+     "color": "slate"
+    },
+    {
+     "label": "2021",
+     "value": 672,
+     "display": "672",
+     "color": "amber",
+     "note": "record year"
+    }
+   ],
+   "delays": [
+    0.6,
+    3.8,
+    6.4
+   ],
+   "source": "First-day declaration; FY2021 results"
+  }
+ },
+ {
+  "at": "c2p0",
+  "type": "numbers",
+  "props": {
+   "title": "Fiscal 2021",
+   "items": [
+    {
+     "value": 78,
+     "label": "stores closed in the record year",
+     "color": "brick",
+     "icon": "DoorClosed"
+    }
+   ],
+   "source": "Children's Place FY2021 results"
+  },
+  "after": "It closed seventy eight",
+  "bg": "mall_dead"
+ },
+ {
+  "at": "c2p1",
+  "type": "photo",
+  "props": {
+   "photo": "store_vacant2",
+   "kicker": "The mall problem",
+   "text": "Fewer shoppers. *More online.*",
+   "focus": "50% 50%"
+  }
+ },
+ {
+  "at": "c2p1",
+  "type": "statement",
+  "props": {
+   "kicker": "The bet",
+   "text": "Smaller. *Digital.*",
+   "icon": "Smartphone"
+  },
+  "after": "But it also meant",
+  "bg": "mall_dead"
+ },
+ {
+  "at": "c2p2",
+  "type": "photo",
+  "props": {
+   "photo": "target",
+   "kicker": "Target, 2016",
+   "text": "Launches *Cat & Jack*.",
+   "focus": "50% 50%",
+   "source": "Target (Oct. 7, 2026)"
+  }
+ },
+ {
+  "at": "c2p2",
+  "type": "numbers",
+  "props": {
+   "title": "Cat & Jack, Target's kids' brand",
+   "items": [
+    {
+     "value": 2,
+     "prefix": "$",
+     "suffix": "B",
+     "label": "first-year sales",
+     "color": "slate",
+     "icon": "Target"
+    },
+    {
+     "value": 3,
+     "prefix": "≈ $",
+     "suffix": "B",
+     "label": "today, per Target",
+     "color": "amber",
+     "icon": "TrendingUp"
+    }
+   ],
+   "source": "Licensing International (Aug. 16, 2017); Target (Oct. 7, 2026)"
+  },
+  "after": "In its first year"
+ },
+ {
+  "at": "c2p2",
+  "type": "bars",
+  "props": {
+   "title": "Kids' clothing sales, latest year",
+   "bars": [
+    {
+     "label": "Cat & Jack",
+     "value": 3.0,
+     "display": "≈ $3B",
+     "color": "brick"
+    },
+    {
+     "label": "The Children's Place",
+     "value": 1.209,
+     "display": "$1.2B",
+     "color": "slate",
+     "note": "fiscal 2025"
+    }
+   ],
+   "delays": [
+    0.3,
+    1.6
+   ],
+   "source": "Target (Oct. 2026); first-day declaration"
+  },
+  "after": "That's more than twice"
+ },
+ {
+  "at": "c2p3",
+  "type": "statement",
+  "props": {
+   "kicker": "Same parent. Same budget.",
+   "text": "*Bigger* store.",
+   "icon": "ShoppingCart"
+  },
+  "bg": "target2"
+ },
+ {
+  "at": "c3p0",
+  "type": "line",
+  "props": {
+   "title": "The Children's Place net sales ($B)",
+   "points": [
+    {
+     "x": "2021",
+     "y": 1.915
+    },
+    {
+     "x": "2022",
+     "y": 1.708
+    },
+    {
+     "x": "2023",
+     "y": 1.603
+    },
+    {
+     "x": "2024",
+     "y": 1.386
+    },
+    {
+     "x": "2025",
+     "y": 1.209
+    }
+   ],
+   "decimals": 1,
+   "name": "Sales",
+   "source": "Company results; first-day declaration",
+   "draw": [
+    0.5,
+    12
+   ]
+  }
+ },
+ {
+  "at": "c3p0",
+  "type": "statement",
+  "props": {
+   "kicker": "2021 to 2025",
+   "text": "*−37%* of sales.",
+   "icon": "TrendingDown",
+   "source": "Our calculation"
+  },
+  "after": "That's thirty seven",
+  "bg": "mall_empty"
+ },
+ {
+  "at": "c3p1",
+  "type": "bars",
+  "props": {
+   "title": "Net income",
+   "bars": [
+    {
+     "label": "2021",
+     "value": 187.2,
+     "display": "+$187M",
+     "color": "teal"
+    },
+    {
+     "label": "2022",
+     "value": -1.1,
+     "display": "−$1M",
+     "color": "slate"
+    },
+    {
+     "label": "2023",
+     "value": -154.5,
+     "display": "−$154M",
+     "color": "brick"
+    }
+   ],
+   "delays": [
+    0.3,
+    2.0,
+    3.6
+   ],
+   "source": "Company results (2022, 2023, 2024)"
+  }
+ },
+ {
+  "at": "c3p2",
+  "type": "statement",
+  "props": {
+   "kicker": "In two years",
+   "text": "*+$187M* → *−$154M*",
+   "icon": "ArrowDownRight"
+  },
+  "bg": "gym_closing"
+ },
+ {
+  "at": "c3p2",
+  "type": "statement",
+  "props": {
+   "kicker": "Costs stayed",
+   "text": "Stores, warehouses, *leases*.",
+   "icon": "Building2"
+  },
+  "after": "The stores, the warehouses",
+  "bg": "mall_dead"
+ },
+ {
+  "at": "c3p3",
+  "type": "tiles",
+  "props": {
+   "kicker": "February 3, 2024",
+   "items": [
+    {
+     "icon": "Wallet",
+     "label": "$13.6M",
+     "sub": "cash left",
+     "color": "brick"
+    },
+    {
+     "icon": "Landmark",
+     "label": "$226.7M",
+     "sub": "owed on its credit line",
+     "color": "slate"
+    },
+    {
+     "icon": "RefreshCcw",
+     "label": "$85.8M",
+     "sub": "spent on buybacks in 2021",
+     "color": "amber"
+    }
+   ],
+   "delays": [
+    1.5,
+    4.8,
+    0.3
+   ],
+   "source": "Children's Place FY2023 results (May 6, 2024)"
+  }
+ },
+ {
+  "at": "c3p3",
+  "type": "statement",
+  "props": {
+   "kicker": "500 stores",
+   "text": "*A few weeks* of air.",
+   "icon": "Hourglass"
+  },
+  "after": "For a company with",
+  "bg": "mall_empty"
+ },
+ {
+  "at": "c4p0",
+  "type": "photo",
+  "props": {
+   "photo": "riyadh",
+   "kicker": "February 2024",
+   "text": "*Mithaq Capital* moves in.",
+   "focus": "50% 50%",
+   "source": "Semafor (Feb. 14, 2024)"
+  }
+ },
+ {
+  "at": "c4p0",
+  "type": "chrono",
+  "props": {
+   "title": "Three trading days, February 2024",
+   "from": 0.5,
+   "to": 3.5,
+   "events": [
+    {
+     "year": 1.5,
+     "date": "Days 1–2",
+     "label": "Buys 46% of the stock",
+     "level": 1,
+     "at": 0.3,
+     "color": "amber",
+     "big": true
+    },
+    {
+     "year": 3,
+     "date": "Day 3",
+     "label": "8% more: control",
+     "level": -1,
+     "at": 2.6,
+     "color": "amber"
+    }
+   ],
+   "source": "Semafor (Feb. 14, 2024), from filings"
+  },
+  "after": "bought forty six percent"
+ },
+ {
+  "at": "c4p0",
+  "type": "quote",
+  "props": {
+   "text": "An unheard-of blitz for even the most aggressive of hostile bidders.",
+   "by": "Semafor columnist, Feb. 14, 2024",
+   "source": "Semafor (Feb. 14, 2024)"
+  },
+  "after": "One columnist called"
+ },
+ {
+  "at": "c4p1",
+  "type": "statement",
+  "props": {
+   "kicker": "The loan's fine print",
+   "text": "Over *25%* of the stock? The loan comes due.",
+   "icon": "FileExclamationPoint",
+   "source": "Semafor (Feb. 14, 2024)"
+  },
+  "bg": "courthouse"
+ },
+ {
+  "at": "c4p1",
+  "type": "statement",
+  "props": {
+   "kicker": "So",
+   "text": "Keep the company *alive*.",
+   "icon": "HeartPulse"
+  },
+  "after": "So Mithaq didn't just",
+  "bg": "store2"
+ },
+ {
+  "at": "c4p2",
+  "type": "timeline",
+  "props": {
+   "title": "Mithaq's loans",
+   "events": [
+    {
+     "date": "Feb. 2024",
+     "text": "*$78.6M*, interest-free"
+    },
+    {
+     "date": "Apr. 2024",
+     "text": "*$90M*"
+    },
+    {
+     "date": "May 2024",
+     "text": "CEO leaves",
+     "color": "slate"
+    },
+    {
+     "date": "July 2026",
+     "text": "*$15M*"
+    },
+    {
+     "date": "Sept. 2026",
+     "text": "*$25M*"
+    }
+   ],
+   "stagger": 3.4,
+   "start": 0.4,
+   "source": "Company filings, via chapter11cases.com; Wikipedia"
+  }
+ },
+ {
+  "at": "c4p3",
+  "type": "tiles",
+  "props": {
+   "kicker": "Mithaq, at the bankruptcy",
+   "items": [
+    {
+     "icon": "ChartPie",
+     "label": "≈ 61%",
+     "sub": "of the shares",
+     "color": "amber"
+    },
+    {
+     "icon": "Landmark",
+     "label": "≈ $151M",
+     "sub": "of loans owed to it",
+     "color": "teal"
+    }
+   ],
+   "delays": [
+    0.3,
+    2.2
+   ],
+   "source": "First-day declaration, via chapter11cases.com"
+  }
+ },
+ {
+  "at": "c4p3",
+  "type": "statement",
+  "props": {
+   "kicker": "Mithaq",
+   "text": "Owner. *And lender.*",
+   "icon": "Users"
+  },
+  "after": "Keep that in mind",
+  "bg": "riyadh2"
+ },
+ {
+  "at": "c5p0",
+  "type": "bars",
+  "props": {
+   "title": "Q2 2026 vs. a year earlier",
+   "bars": [
+    {
+     "label": "Net sales",
+     "value": -18.9,
+     "display": "−18.9%",
+     "color": "brick"
+    },
+    {
+     "label": "Same-store sales",
+     "value": -16.7,
+     "display": "−16.7%",
+     "color": "brick"
+    }
+   ],
+   "delays": [
+    0.4,
+    1.8
+   ],
+   "source": "Children's Place Q2 2026 results (10-Q)"
+  }
+ },
+ {
+  "at": "c5p0",
+  "type": "numbers",
+  "props": {
+   "title": "First half of 2026",
+   "items": [
+    {
+     "value": 84,
+     "prefix": "−$",
+     "suffix": "M",
+     "label": "net loss",
+     "color": "brick",
+     "icon": "TrendingDown"
+    }
+   ],
+   "source": "First-day declaration"
+  },
+  "after": "In the first half",
+  "bg": "mall_empty"
+ },
+ {
+  "at": "c5p1",
+  "type": "photo",
+  "props": {
+   "photo": "container",
+   "kicker": "2025–2026",
+   "text": "≈ *$40M* in tariffs.",
+   "focus": "50% 50%",
+   "source": "First-day declaration"
+  }
+ },
+ {
+  "at": "c5p1",
+  "type": "list",
+  "props": {
+   "title": "The choice",
+   "items": [
+    {
+     "label": "Raise prices",
+     "sub": "parents go to Target, Walmart, an app",
+     "icon": "ArrowUp"
+    },
+    {
+     "label": "Hold prices",
+     "sub": "lose money on every shirt",
+     "icon": "Minus",
+     "highlight": true
+    }
+   ],
+   "columns": 1,
+   "stagger": 2.4,
+   "start": 0.3
+  },
+  "after": "Raise prices, and parents",
+  "bg": "cargo"
+ },
+ {
+  "at": "c5p2",
+  "type": "list",
+  "props": {
+   "title": "Reasons in the court filing",
+   "items": [
+    {
+     "label": "Weaker demand",
+     "icon": "TrendingDown"
+    },
+    {
+     "label": "Inflation and tariffs",
+     "icon": "Ship"
+    },
+    {
+     "label": "Discounts from big-box, off-price, online",
+     "icon": "Tag",
+     "highlight": true
+    },
+    {
+     "label": "Costs built for a bigger company",
+     "icon": "Building2"
+    }
+   ],
+   "stagger": 1.6,
+   "start": 0.4,
+   "source": "Chapter 11 first-day declaration"
+  },
+  "bg": "courthouse"
+ },
+ {
+  "at": "c6p0",
+  "type": "chrono",
+  "props": {
+   "title": "The end",
+   "from": 2026.83,
+   "to": 2026.97,
+   "events": [
+    {
+     "year": 2026.85,
+     "date": "Nov. 6",
+     "label": "Closing sales begin",
+     "level": 1,
+     "at": 0.3
+    },
+    {
+     "year": 2026.856,
+     "date": "Nov. 8",
+     "label": "Chapter 11",
+     "sub": "≈ $881M of debts",
+     "level": -1,
+     "at": 2.6,
+     "color": "brick",
+     "big": true
+    },
+    {
+     "year": 2026.92,
+     "date": "Dec. 3",
+     "label": "Every store closing",
+     "level": 1,
+     "at": 8,
+     "color": "brick"
+    },
+    {
+     "year": 2026.945,
+     "date": "Dec. 12",
+     "label": "Gift cards end",
+     "level": -1,
+     "at": 9.5
+    }
+   ],
+   "source": "chapter11cases.com; NBC Chicago (Dec. 3, 2026)"
+  },
+  "bg": "closing_banner"
+ },
+ {
+  "at": "c6p1",
+  "type": "photo",
+  "props": {
+   "photo": "last_chance",
+   "kicker": "In stores now",
+   "text": "*50–70%* off. All sales final.",
+   "focus": "50% 40%",
+   "source": "WRAL (Dec. 3, 2026)"
+  }
+ },
+ {
+  "at": "c6p1",
+  "type": "numbers",
+  "props": {
+   "title": "Gift cards and store credits at filing",
+   "items": [
+    {
+     "value": 17.4,
+     "prefix": "$",
+     "suffix": "M",
+     "decimals": 1,
+     "label": "still outstanding",
+     "color": "amber",
+     "icon": "CreditCard"
+    }
+   ],
+   "source": "First-day declaration"
+  },
+  "after": "About seventeen million",
+  "bg": "giftcards"
+ },
+ {
+  "at": "c6p2",
+  "type": "donut",
+  "props": {
+   "title": "U.S. store sales, 2025",
+   "parts": [
+    {
+     "label": "Loyalty members and cardholders",
+     "value": 80,
+     "color": "amber"
+    },
+    {
+     "label": "Everyone else",
+     "value": 20,
+     "color": "slate"
+    }
+   ],
+   "center": "80%+",
+   "centerLabel": "loyal",
+   "suffix": "%",
+   "start": 0.5,
+   "stagger": 1.4,
+   "focus": 0,
+   "source": "First-day declaration (\"more than 80%\")"
+  }
+ },
+ {
+  "at": "c6p2",
+  "type": "statement",
+  "props": {
+   "kicker": "The loyal ones stayed",
+   "text": "There just weren't *enough*.",
+   "icon": "Users"
+  },
+  "after": "The customers who stayed",
+  "bg": "baby_clothes"
+ },
+ {
+  "at": "c7p0",
+  "type": "receipt",
+  "props": {
+   "header": "THE CHILDREN'S PLACE",
+   "subheader": "what the $31M bid covers",
+   "lines": [
+    {
+     "label": "The Children's Place brand",
+     "value": "✓"
+    },
+    {
+     "label": "Gymboree, Crazy 8, more",
+     "value": "✓"
+    },
+    {
+     "label": "Websites and customer data",
+     "value": "✓",
+     "mark": true
+    },
+    {
+     "label": "500 stores",
+     "value": "✗",
+     "strong": true
+    }
+   ],
+   "delays": [
+    0.3,
+    3.0,
+    5.0,
+    1.6
+   ],
+   "kicker": "For sale",
+   "text": "The *name*, not the stores.",
+   "source": "The Credit Terrain (Nov. 24, 2026)"
+  },
+  "bg": "crazy8"
+ },
+ {
+  "at": "c7p1",
+  "type": "bars",
+  "props": {
+   "title": "What the brands were worth",
+   "bars": [
+    {
+     "label": "Gymboree alone, 2019",
+     "value": 76,
+     "display": "$76M",
+     "color": "slate"
+    },
+    {
+     "label": "All the brands, 2026 bid",
+     "value": 31,
+     "display": "$31M",
+     "color": "brick"
+    }
+   ],
+   "delays": [
+    0.4,
+    4.0
+   ],
+   "source": "chapter11cases.com; The Credit Terrain (Nov. 24, 2026)"
+  },
+  "bg": "gym_store"
+ },
+ {
+  "at": "c7p2",
+  "type": "tiles",
+  "props": {
+   "kicker": "The opening bid",
+   "items": [
+    {
+     "icon": "Landmark",
+     "label": "$881M",
+     "sub": "of debts",
+     "color": "slate"
+    },
+    {
+     "icon": "Gavel",
+     "label": "$31M",
+     "sub": "cash bid from Mithaq",
+     "color": "amber"
+    }
+   ],
+   "delays": [
+    0.3,
+    1.8
+   ],
+   "source": "NBC Chicago; The Credit Terrain"
+  }
+ },
+ {
+  "at": "c7p2",
+  "type": "statement",
+  "props": {
+   "kicker": "Per dollar owed",
+   "text": "About *3.5¢*.",
+   "icon": "Coins",
+   "source": "$31M ÷ $881M (our calculation)"
+  },
+  "after": "That's about three",
+  "bg": "courthouse"
+ },
+ {
+  "at": "c7p2",
+  "type": "timeline",
+  "props": {
+   "title": "What's next",
+   "events": [
+    {
+     "date": "Dec. 14",
+     "text": "*Auction*"
+    },
+    {
+     "date": "Dec. 15",
+     "text": "*Court hearing*"
+    }
+   ],
+   "stagger": 1.5,
+   "start": 0.3,
+   "source": "Case update, Dec. 10, 2026"
+  },
+  "after": "An auction was set"
+ },
+ {
+  "at": "c7p3",
+  "type": "list",
+  "props": {
+   "title": "From record to zero",
+   "items": [
+    {
+     "label": "Record year, spent on buybacks",
+     "sub": "2021"
+    },
+    {
+     "label": "Cat & Jack, next to the milk",
+     "sub": "Target"
+    },
+    {
+     "label": "Malls emptying, sales falling",
+     "sub": "−37%",
+     "highlight": true
+    },
+    {
+     "label": "Cash crunch, three-day takeover",
+     "sub": "2024"
+    },
+    {
+     "label": "Tariffs",
+     "sub": "≈ $40M"
+    },
+    {
+     "label": "The owner became the lender",
+     "sub": "$31M bid",
+     "highlight": true
+    }
+   ],
+   "stagger": 2.2,
+   "start": 0.3
+  }
+ },
+ {
+  "at": "c7p3",
+  "type": "photo",
+  "props": {
+   "photo": "store_vacant",
+   "kicker": "After the auction",
+   "text": "The logo may live on. *The stores won't.*",
+   "focus": "50% 50%"
+  },
+  "after": "Whoever ends up holding"
+ },
+ {
+  "at": "c7p4",
+  "type": "statement",
+  "props": {
+   "kicker": "Your turn",
+   "text": "Where do you buy *kids' clothes* now?",
+   "icon": "MessageCircle"
+  },
+  "bg": "store_outlet"
+ }
+]
