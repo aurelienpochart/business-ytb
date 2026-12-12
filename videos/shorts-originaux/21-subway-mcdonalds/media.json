@@ -1,30 +1,65 @@
 [
  {
   "id": "subway",
-  "title": "File:A Subway restaurant in a strip mall in Franklin, North Carolina, United States.jpg"
+  "title": "File:A Subway restaurant in a strip mall in Franklin, North Carolina, United States.jpg",
+  "file": "media/subway.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Harrison Keely",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Subway_restaurant_in_a_strip_mall_in_Franklin,_North_Carolina,_United_States.jpg"
  },
  {
   "id": "subway_sign",
-  "title": "File:Subway Sandwich Shop - Farr West - Utah (52472626793).jpg"
+  "title": "File:Subway Sandwich Shop - Farr West - Utah (52472626793).jpg",
+  "file": "media/subway_sign.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Tony Webster",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Subway_Sandwich_Shop_-_Farr_West_-_Utah_(52472626793).jpg"
  },
  {
   "id": "subway_inside",
-  "title": "File:Subway restaurant in Honolulu, January 2018.jpg"
+  "title": "File:Subway restaurant in Honolulu, January 2018.jpg",
+  "file": "media/subway_inside.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Mr. Blue MauMau from USA",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Subway_restaurant_in_Honolulu,_January_2018.jpg"
  },
  {
   "id": "closed",
-  "title": "File:COVID-19 pandemic closure sign on a Subway restaurant, March 2020.jpg"
+  "title": "File:COVID-19 pandemic closure sign on a Subway restaurant, March 2020.jpg",
+  "file": "media/closed.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "No Swan So Fine",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:COVID-19_pandemic_closure_sign_on_a_Subway_restaurant,_March_2020.jpg"
  },
  {
   "id": "mcd",
-  "title": "File:McDonald's in Broad Ripple.jpg"
+  "title": "File:McDonald's in Broad Ripple.jpg",
+  "file": "media/mcd.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Jeremy Eades",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:McDonald%27s_in_Broad_Ripple.jpg"
  },
  {
   "id": "mcd_sign",
-  "title": "File:McDonald's in Indianapolis - Everett 01.jpg"
+  "title": "File:McDonald's in Indianapolis - Everett 01.jpg",
+  "file": "media/mcd_sign.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Valerie Everett",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:McDonald%27s_in_Indianapolis_-_Everett_01.jpg"
  },
  {
   "id": "strip",
-  "title": "File:Strip Mall in Millburn NJ 01.jpg"
+  "title": "File:Strip Mall in Millburn NJ 01.jpg",
+  "file": "media/strip.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "SeichanGant",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Strip_Mall_in_Millburn_NJ_01.jpg"
  }
 ]
