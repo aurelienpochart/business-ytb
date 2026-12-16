@@ -50,8 +50,10 @@ Formule obligatoire (BOUCLE.md, « Shorts ») : marque connue + comparaison chif
 - [ ] Dollar Tree : la fin du tout à 1 $
 - [x] 17 Walmart vend un an de salaire médian en moins de 3 secondes (713 Md$)
 - [x] 18 Netflix +150 % depuis 2011 (7,99 $ → 19,99 $), l'inflation dit 11,97 $
-- [ ] Les cartes cadeaux : Walmart et Starbucks gardent chacun plus de 1 Md$ de cartes non utilisées (Bankrate) ; attendre que Starbucks ne soit plus récent
+- [x] 24 Starbucks : 222 M$ de cartes jamais dépensées (breakage FY2025), ~8 % du résultat d'exploitation
 - [ ] Costco poulet rôti à 4,99 $ depuis 2009 (pas avant fin décembre : Costco hot-dog le 5/12)
 - [x] 20 Coca-Cola fait plus de bénéfice d'exploitation que PepsiCo avec la moitié des ventes (13,7 Md$ contre 11,5 Md$, 2025)
 - [x] 21 Subway a perdu ≈ 8 000 restaurants américains depuis 2015 et en a encore plus que McDonald's (< 19 000 contre 13 706)
 - [ ] Starbucks contre McDonald's : nombre de restaurants aux États-Unis (vérifier les chiffres 2025)
+- [x] 22 Toyota vend 7x plus de voitures que Tesla (11,3 M contre 1,64 M en 2025), Tesla vaut 5x plus (1,43 T$ contre 272 Md$, mi-déc. 2026)
+- [x] 23 Amazon gagne plus avec la pub (68,6 Md$) qu'avec Prime et tous ses abonnements (49,6 Md$) en 2025
