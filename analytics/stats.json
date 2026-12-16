@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T09:29:12Z",
+ "generated_at": "2026-12-16T09:30:51Z",
  "videos": [
   {
    "id": "7u5rmYz2k-M",
@@ -703,7 +703,7 @@
    "duration": "PT9M48S",
    "privacy": "public",
    "stats": {
-    "viewCount": "7",
+    "viewCount": "8",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -808,7 +808,7 @@
    "duration": "PT40S",
    "privacy": "public",
    "stats": {
-    "viewCount": "19",
+    "viewCount": "22",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -871,7 +871,7 @@
    "duration": "PT34S",
    "privacy": "public",
    "stats": {
-    "viewCount": "9",
+    "viewCount": "11",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -892,7 +892,7 @@
    "duration": "PT8M34S",
    "privacy": "public",
    "stats": {
-    "viewCount": "1",
+    "viewCount": "3",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -913,7 +913,7 @@
    "duration": "PT33S",
    "privacy": "public",
    "stats": {
-    "viewCount": "1",
+    "viewCount": "8",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -932,6 +932,69 @@
    "publish_at": "2026-12-12T17:00:00Z",
    "title": "Gas Is 65% of Gas Station Sales but Just 39% of Profit",
    "duration": "PT32S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "6",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "FSb7kd09xnE",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/20-coke-pepsi",
+   "publish_at": "2026-12-13T17:00:00Z",
+   "title": "Coca-Cola Makes More Profit Than Pepsi on Half the Sales",
+   "duration": "PT42S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "3",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "R0hKR7lHGeo",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/21-subway-mcdonalds",
+   "publish_at": "2026-12-14T17:00:00Z",
+   "title": "Subway Lost 8,000 U.S. Stores. Still More Than McDonald's",
+   "duration": "PT40S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "11",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "edblD8uH3qE",
+   "kind": "long",
+   "folder": "videos/14-childrens-place",
+   "publish_at": "2026-12-18T15:00:00Z",
+   "title": "Children's Place Made $187M in 2021. Now Every Store Is Closing",
+   "duration": "PT8M29S",
    "privacy": "private",
    "stats": {
     "viewCount": "0",
@@ -950,7 +1013,7 @@
  "channel": [
   {
    "kind": "youtube#channel",
-   "etag": "94bqCnKtr80JJdslMwW38roLBzw",
+   "etag": "lo9ZgkIx-Ts5wXvqAFaKuIJShlI",
    "id": "UC9jo-GByFScs7WJmBfq8nSg",
    "snippet": {
     "title": "The Cost Curve",
@@ -982,10 +1045,10 @@
     "country": "FR"
    },
    "statistics": {
-    "viewCount": "3997",
+    "viewCount": "4037",
     "subscriberCount": "14",
     "hiddenSubscriberCount": false,
-    "videoCount": "43"
+    "videoCount": "46"
    }
   }
  ],
@@ -1140,7 +1203,7 @@
     ],
     [
      "mfO0YeGr16g",
-     38,
+     39,
      2,
      14,
      43.52,
@@ -1157,6 +1220,15 @@
      0
     ],
     [
+     "TDbv5RtNxL4",
+     20,
+     2,
+     14,
+     35.29,
+     0,
+     0
+    ],
+    [
      "VXVrAVBo0Uw",
      15,
      21,
@@ -1166,11 +1238,11 @@
      1
     ],
     [
-     "TDbv5RtNxL4",
-     14,
+     "TwWRLSiHTpc",
+     12,
      0,
-     6,
-     15.09,
+     12,
+     33.29,
      0,
      0
     ],
@@ -1211,6 +1283,15 @@
      0
     ],
     [
+     "umt7dcdwjxw",
+     11,
+     0,
+     12,
+     37.64,
+     0,
+     0
+    ],
+    [
      "nW19cBQ_-i0",
      10,
      0,
@@ -1234,6 +1315,24 @@
      1,
      23,
      45.01,
+     0,
+     0
+    ],
+    [
+     "8QGo4hxZRgM",
+     8,
+     0,
+     18,
+     56.67,
+     0,
+     0
+    ],
+    [
+     "97Ia6PY1e5Q",
+     8,
+     43,
+     466,
+     79.31,
      0,
      0
     ],
@@ -1265,15 +1364,6 @@
      0
     ],
     [
-     "97Ia6PY1e5Q",
-     7,
-     43,
-     466,
-     79.31,
-     0,
-     0
-    ],
-    [
      "zqVKg8ns0h8",
      7,
      1,
@@ -1283,11 +1373,29 @@
      0
     ],
     [
+     "3qzSiCYgtQ0",
+     6,
+     0,
+     8,
+     25.25,
+     0,
+     0
+    ],
+    [
      "GCdW0YU9Q8A",
-     5,
+     6,
      0,
      42,
      100.46,
+     0,
+     0
+    ],
+    [
+     "I6nW2N785AI",
+     5,
+     2,
+     38,
+     5.57,
      0,
      0
     ],
@@ -1306,24 +1414,6 @@
      0,
      15,
      31.71,
-     0,
-     0
-    ],
-    [
-     "I6nW2N785AI",
-     4,
-     2,
-     45,
-     6.58,
-     0,
-     0
-    ],
-    [
-     "TwWRLSiHTpc",
-     4,
-     0,
-     9,
-     25.2,
      0,
      0
     ],
@@ -1355,11 +1445,29 @@
      0
     ],
     [
+     "FSb7kd09xnE",
+     3,
+     0,
+     6,
+     15.71,
+     0,
+     0
+    ],
+    [
      "kJEmJ_Dd1Kk",
      3,
      0,
      40,
      97.61,
+     0,
+     0
+    ],
+    [
+     "mrS5tQwOcCY",
+     3,
+     0,
+     4,
+     0.8500000000000001,
      0,
      0
     ],
@@ -1423,18 +1531,18 @@
    "rows": [
     [
      "SHORTS",
-     2266,
-     424
+     2296,
+     425
     ],
     [
      "SUBSCRIBER",
-     1317,
+     1318,
      669
     ],
     [
      "YT_SEARCH",
-     161,
-     67
+     175,
+     70
     ],
     [
      "RELATED_VIDEO",
@@ -1443,7 +1551,7 @@
     ],
     [
      "YT_OTHER_PAGE",
-     54,
+     55,
      14
     ],
     [
@@ -1453,7 +1561,7 @@
     ],
     [
      "NO_LINK_OTHER",
-     26,
+     27,
      34
     ],
     [
@@ -1463,7 +1571,7 @@
     ],
     [
      "EXT_URL",
-     3,
+     5,
      1
     ],
     [
@@ -1832,6 +1940,30 @@
      "2026-12-09",
      4,
      1,
+     0
+    ],
+    [
+     "2026-12-10",
+     17,
+     1,
+     0
+    ],
+    [
+     "2026-12-11",
+     11,
+     2,
+     0
+    ],
+    [
+     "2026-12-12",
+     13,
+     0,
+     0
+    ],
+    [
+     "2026-12-13",
+     8,
+     0,
      0
     ]
    ]
@@ -2332,7 +2464,7 @@
     ],
     [
      "YT_SEARCH",
-     1,
+     2,
      0
     ]
    ]
@@ -2401,7 +2533,7 @@
     ],
     [
      "YT_SEARCH",
-     2,
+     3,
      9
     ],
     [
@@ -2459,6 +2591,38 @@
    ]
   },
   "sources_mrS5tQwOcCY": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "estimatedMinutesWatched",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "EXT_URL",
+     2,
+     0
+    ],
+    [
+     "NO_LINK_OTHER",
+     1,
+     0
+    ]
+   ]
+  },
+  "sources_edblD8uH3qE": {
    "kind": "youtubeAnalytics#resultTable",
    "columnHeaders": [
     {
