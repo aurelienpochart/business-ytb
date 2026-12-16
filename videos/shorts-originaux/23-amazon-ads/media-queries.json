@@ -1,10 +1,10 @@
 {
-  "amazon_boxes": "Amazon boxes delivery porch",
-  "prime_van": "Amazon Prime delivery van",
+  "amazon_boxes": "Amazon package",
+  "prime_van": "Amazon Prime van",
   "amazon_truck": "Amazon Prime truck",
-  "warehouse": "Amazon fulfillment center",
-  "phone_shopping": "online shopping smartphone",
-  "laptop": "laptop shopping website",
-  "amazon_hq": "Amazon Spheres Seattle",
-  "tv": "living room television streaming"
+  "warehouse": "Amazon warehouse",
+  "phone_shopping": "online shopping",
+  "laptop": "laptop computer",
+  "amazon_hq": "Amazon Spheres",
+  "tv": "television living room"
 }
