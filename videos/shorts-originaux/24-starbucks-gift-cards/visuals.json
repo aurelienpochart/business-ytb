@@ -1,0 +1,11 @@
+[
+ {"at": "p0", "type": "shot", "props": {"photo": "gift_card", "dim": 0.7, "icon": "CreditCard", "kicker": "Starbucks, fiscal 2025", "number": "$222M", "numberDelay": 0.05, "color": "gold", "label": "from money nobody spent", "source": "Starbucks 10-K, FY2025 (breakage)"}},
+ {"at": "p1", "type": "shot", "props": {"photo": "starbucks_app", "dim": 0.66, "icon": "Smartphone", "kicker": "Loaded on cards and the app, FY2025", "number": "$15.2B", "numberDelay": {"$t": "fifteen point two", "offset": -0.1}, "color": "teal", "label": "in one year, rewards included", "source": "Starbucks 10-K, Note 11"}},
+ {"at": "p2", "type": "shot", "props": {"photo": "starbucks_counter", "dim": 0.66, "icon": "Wallet", "kicker": "Still held by Starbucks, Sept. 2025", "number": "$1.75B", "numberDelay": {"$t": "one point seven five", "offset": -0.1}, "color": "gold", "label": "of customers' money", "source": "Starbucks 10-K, Note 11"}},
+ {"at": "p2", "after": "Your balance is", "type": "shot", "props": {"photo": "starbucks_cup", "dim": 0.7, "kicker": "Your balance", "text": "An *interest-free loan* to Starbucks."}},
+ {"at": "p3", "type": "shot", "props": {"photo": "gift_cards_rack", "dim": 0.7, "icon": "CreditCard", "kicker": "Never redeemed", "text": "Forgotten cards. *Leftover dollars.*"}},
+ {"at": "p3", "after": "Starbucks books that", "type": "shot", "props": {"photo": "starbucks_store", "dim": 0.66, "icon": "Coins", "kicker": "Booked as revenue, FY2025", "number": "$222M", "numberDelay": 0.1, "color": "gold", "label": "$200M stores + $22M licensed", "source": "Starbucks 10-K, Note 1"}},
+ {"at": "p4", "type": "shot", "props": {"photo": "starbucks_holiday", "dim": 0.72, "icon": "Percent", "kicker": "Share of operating profit ($2.94B)", "number": "~8%", "numberDelay": {"$t": "eight percent", "offset": -0.1}, "color": "teal", "label": "with no coffee made", "source": "$222.4M ÷ $2,936.6M (our calculation)"}},
+ {"at": "p4", "after": "Got a card under", "type": "shot", "props": {"photo": "christmas_tree", "dim": 0.7, "kicker": "Gift card season", "text": "Got one under the tree? *Spend it.*"}},
+ {"at": "p4", "after": "Two hundred twenty-two million dollars nobody", "type": "endcard", "props": {}}
+]
