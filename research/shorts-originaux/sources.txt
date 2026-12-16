@@ -1,5 +1,6 @@
+sbux-10k-fy2025.pdf https://s203.q4cdn.com/326826266/files/doc_financials/2025/q4/SBUX-9-28-2025-10-K-FINAL.pdf
 # Shorts originaux (semaine du 14/12/2026) : Starbucks cartes non utilisées
-sbux-10k-fy2025.htm https://www.sec.gov/Archives/edgar/data/829224/000082922425000114/sbux-20250928.htm
+# 403 : sbux-10k-fy2025.htm https://www.sec.gov/Archives/edgar/data/829224/000082922425000114/sbux-20250928.htm
 # Shorts originaux (semaine du 9/11/2026) : Disney (One Number) et café (The Map)
 # Shorts originaux (semaine du 2/11/2026) : Apple (Myth vs Reality) et Big Mac (Then vs Now)
 # 8-K Apple : nouvel essai après échec du push (course avec un autre workflow)
@@ -16,5 +17,5 @@ sbux-10k-fy2025.htm https://www.sec.gov/Archives/edgar/data/829224/0000829224250
 # fait/essayé (Apple) : aapl-q1fy26-pr.htm https://www.sec.gov/Archives/edgar/data/320193/000032019326000005/a8-kex991q1202612272025.htm
 # fait/essayé (Apple) : aapl-q2fy26-pr.htm https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000011/a8-kex991q2202603282026.htm
 # fait/essayé (Apple) : aapl-q3fy26-pr.htm https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm
-dis-q3fy26-pr.htm https://www.sec.gov/Archives/edgar/data/0001744489/000174448926000056/fy2026_q3xerxex991.htm
-usda-coffee-2026-07.pdf https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+# fait : dis-q3fy26-pr.htm https://www.sec.gov/Archives/edgar/data/0001744489/000174448926000056/fy2026_q3xerxex991.htm
+# fait : usda-coffee-2026-07.pdf https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
