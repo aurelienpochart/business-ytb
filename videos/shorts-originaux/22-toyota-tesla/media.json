@@ -1,30 +1,65 @@
 [
  {
   "id": "toyota_lot",
-  "title": "File:Kendall Toyota in Eugene, Oregon (50228982161).jpg"
+  "title": "File:Kendall Toyota in Eugene, Oregon (50228982161).jpg",
+  "file": "media/toyota_lot.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Rick Obst",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Kendall_Toyota_in_Eugene,_Oregon_(50228982161).jpg"
  },
  {
   "id": "toyota_dealer",
-  "title": "File:Burien Toyota 6123.jpg"
+  "title": "File:Burien Toyota 6123.jpg",
+  "file": "media/toyota_dealer.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Chris Light",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Burien_Toyota_6123.jpg"
  },
  {
   "id": "tesla_store",
-  "title": "File:Tesla Model Y 2025 at Santana Row dllu 02.jpg"
+  "title": "File:Tesla Model Y 2025 at Santana Row dllu 02.jpg",
+  "file": "media/tesla_store.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Dllu",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_2025_at_Santana_Row_dllu_02.jpg"
  },
  {
   "id": "model_y",
-  "title": "File:Алматы, Tesla Model Y на Каримова.jpg"
+  "title": "File:Алматы, Tesla Model Y на Каримова.jpg",
+  "file": "media/model_y.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Nikolai Bulykin",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B,_Tesla_Model_Y_%D0%BD%D0%B0_%D0%9A%D0%B0%D1%80%D0%B8%D0%BC%D0%BE%D0%B2%D0%B0.jpg"
  },
  {
   "id": "nasdaq",
-  "title": "File:Nasdaq MarketSite (51494550508).jpg"
+  "title": "File:Nasdaq MarketSite (51494550508).jpg",
+  "file": "media/nasdaq.jpg",
+  "license": "CC BY 2.0",
+  "artist": "ajay_suresh",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Nasdaq_MarketSite_(51494550508).jpg"
  },
  {
   "id": "tesla_factory",
-  "title": "File:Tesla Model Y 2025 at Santana Row dllu 01.jpg"
+  "title": "File:Tesla Model Y 2025 at Santana Row dllu 01.jpg",
+  "file": "media/tesla_factory.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Dllu",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_2025_at_Santana_Row_dllu_01.jpg"
  },
  {
   "id": "supercharger",
-  "title": "File:Tesla - Innsbruck Supercharger-charging point top PNr°0765.jpg"
+  "title": "File:Tesla - Innsbruck Supercharger-charging point top PNr°0765.jpg",
+  "file": "media/supercharger.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "D-Kuru",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Tesla_-_Innsbruck_Supercharger-charging_point_top_PNr%C2%B00765.jpg"
  }
 ]
