@@ -1,26 +1,56 @@
 [
  {
   "id": "amazon_boxes",
-  "title": "File:Amazon Prime Delivery Van, Camp Street, New Orleans, 2020.jpg"
+  "title": "File:Amazon Prime Delivery Van, Camp Street, New Orleans, 2020.jpg",
+  "file": "media/amazon_boxes.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Tony Webster from Minneapolis, Minnesota, United States",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Amazon_Prime_Delivery_Van,_Camp_Street,_New_Orleans,_2020.jpg"
  },
  {
   "id": "prime_van",
-  "title": "File:Amazon Prime van - 7 July 2025.jpg"
+  "title": "File:Amazon Prime van - 7 July 2025.jpg",
+  "file": "media/prime_van.jpg",
+  "license": "CC0",
+  "artist": "Aethonatic",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Amazon_Prime_van_-_7_July_2025.jpg"
  },
  {
   "id": "warehouse",
-  "title": "File:Amazon Fulfillment Warehouse, Baton Rouge Louisiana April 2025.jpg"
+  "title": "File:Amazon Fulfillment Warehouse, Baton Rouge Louisiana April 2025.jpg",
+  "file": "media/warehouse.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Paul Lowry",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Amazon_Fulfillment_Warehouse,_Baton_Rouge_Louisiana_April_2025.jpg"
  },
  {
   "id": "tv",
-  "title": "File:Amazon Prime electric delivery vans in East Barnet Road.jpg"
+  "title": "File:Amazon Prime electric delivery vans in East Barnet Road.jpg",
+  "file": "media/tv.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Philafrenzy",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Amazon_Prime_electric_delivery_vans_in_East_Barnet_Road.jpg"
  },
  {
   "id": "phone_shopping",
-  "title": "File:MSI laptop with English Wikipedia screenshot 20100614 (2).jpg"
+  "title": "File:MSI laptop with English Wikipedia screenshot 20100614 (2).jpg",
+  "file": "media/phone_shopping.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Kristoferb at English Wikipedia",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:MSI_laptop_with_English_Wikipedia_screenshot_20100614_(2).jpg"
  },
  {
   "id": "laptop",
-  "title": "File:Amazon warehouse, Garner.jpg"
+  "title": "File:Amazon warehouse, Garner.jpg",
+  "file": "media/laptop.jpg",
+  "license": "CC0",
+  "artist": "Indy beetle",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Amazon_warehouse,_Garner.jpg"
  }
 ]
