@@ -1,0 +1,10 @@
+[
+ {"at": "p0", "type": "shot", "props": {"photo": "toyota_lot", "dim": 0.7, "icon": "Car", "kicker": "Toyota vs. Tesla, cars sold in 2025", "number": "7x", "numberDelay": 0.05, "color": "gold", "label": "more cars from Toyota", "source": "Toyota group; Tesla deliveries (2026)"}},
+ {"at": "p0", "after": "Tesla is worth", "type": "shot", "props": {"photo": "tesla_store", "dim": 0.7, "icon": "TrendingUp", "kicker": "Stock-market value, Dec. 2026", "number": "5x", "numberDelay": {"$t": "five times", "offset": -0.1}, "color": "teal", "label": "more for Tesla", "source": "Nasdaq via CompaniesMarketCap"}},
+ {"at": "p1", "type": "shot", "props": {"photo": "toyota_dealer", "dim": 0.66, "icon": "Car", "kicker": "Toyota group, 2025", "number": "11.3M", "numberDelay": {"$t": "eleven point three", "offset": -0.1}, "color": "gold", "label": "vehicles sold, a record", "source": "Bloomberg (Jan. 29, 2026)"}},
+ {"at": "p2", "type": "shot", "props": {"photo": "model_y", "dim": 0.66, "icon": "TrendingDown", "kicker": "Tesla, 2025", "number": "1.64M", "numberDelay": {"$t": "one point six", "offset": -0.1}, "color": "teal", "label": "deliveries, down again", "source": "Tesla Q4 2025 deliveries (Jan. 2, 2026)"}},
+ {"at": "p3", "type": "shot", "props": {"photo": "nasdaq", "dim": 0.78, "kicker": "Stock-market value, mid-Dec. 2026", "compare": [{"label": "Tesla", "value": 1432, "display": "$1.43T", "color": "teal", "strong": true, "delay": {"$t": "one point four", "offset": -0.15}}, {"label": "Toyota", "value": 272, "display": "$272B", "color": "gold", "delay": {"$t": "two hundred seventy", "offset": -0.15}}], "source": "Nasdaq via CompaniesMarketCap (Dec. 14-15, 2026)"}},
+ {"at": "p4", "type": "shot", "props": {"photo": "tesla_factory", "dim": 0.7, "kicker": "What investors pay for", "text": "Not today's cars. *What comes next.*"}},
+ {"at": "p4", "after": "Seven times the cars", "type": "shot", "props": {"photo": "supercharger", "dim": 0.7, "kicker": "Toyota vs. Tesla", "text": "*7x* the cars. *A fifth* of the value."}},
+ {"at": "p4", "after": "A fifth of the", "type": "endcard", "props": {}}
+]

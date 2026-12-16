@@ -1,0 +1,12 @@
+{
+  "format": "One Number",
+  "angle": "In 2025 the Toyota group sold a record 11.3 million vehicles (with Daihatsu and Hino) while Tesla delivered 1,636,129, its second yearly decline: about 7x more cars for Toyota. In mid-December 2026 Tesla's stock-market value was about $1.43 trillion against about $272 billion for Toyota: more than 5x. Investors price Tesla on what they expect next, not on cars sold today.",
+  "hook": "Toyota sells *7x more cars.* Tesla is worth *5x more.*",
+  "paragraphs": [
+    "Toyota sells seven times more cars than Tesla. Tesla is worth five times more.",
+    "In {twenty twenty-five|2025}, the Toyota group sold a record {eleven point three million|11.3M} vehicles.",
+    "Tesla delivered {one point six million|1.64M}. Its sales fell for the second year in a row.",
+    "Now the stock market. This week, Tesla was worth about {one point four trillion dollars|$1.43T}. Toyota? About {two hundred seventy billion|$272B}.",
+    "Investors aren't paying for the cars Tesla sells today. They're paying for what they think comes next. Seven times the cars. A fifth of the value."
+  ]
+}
