@@ -1,26 +1,56 @@
 [
  {
   "id": "chicken",
-  "title": "File:Max's Roasted Chicken - Evan Swigart.jpg"
+  "title": "File:Max's Roasted Chicken - Evan Swigart.jpg",
+  "file": "media/chicken.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Evan Swigart from Chicago, USA",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Max%27s_Roasted_Chicken_-_Evan_Swigart.jpg"
  },
  {
   "id": "chicken2",
-  "title": "File:Roasted Chicken with Potato.jpg"
+  "title": "File:Roasted Chicken with Potato.jpg",
+  "file": "media/chicken2.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Onny Nagathan",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Roasted_Chicken_with_Potato.jpg"
  },
  {
   "id": "costco_counter",
-  "title": "File:Costco (79939).jpg"
+  "title": "File:Costco (79939).jpg",
+  "file": "media/costco_counter.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "EvanCarroll",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Costco_(79939).jpg"
  },
  {
   "id": "costco_aisles",
-  "title": "File:Costco (14965).jpg"
+  "title": "File:Costco (14965).jpg",
+  "file": "media/costco_aisles.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "EvanCarroll",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Costco_(14965).jpg"
  },
  {
   "id": "costco_aisles2",
-  "title": "File:Costco (64642).jpg"
+  "title": "File:Costco (64642).jpg",
+  "file": "media/costco_aisles2.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "EvanCarroll",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Costco_(64642).jpg"
  },
  {
   "id": "nebraska",
-  "title": "File:Aerial view of Fremont, Nebraska, June 2017.JPG"
+  "title": "File:Aerial view of Fremont, Nebraska, June 2017.JPG",
+  "file": "media/nebraska.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Pi.1415926535",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Fremont,_Nebraska,_June_2017.JPG"
  }
 ]
