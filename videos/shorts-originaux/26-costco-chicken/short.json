@@ -1,0 +1,12 @@
+{
+  "format": "One Number",
+  "angle": "Costco sold 157.4M rotisserie chickens in fiscal 2025 (annual report, via Tasting Table, July 2026): 157.4M / 31.5M seconds in a year = about 5 a second, around the clock. Still $4.99 in the U.S., unchanged since 2009; CFO Richard Galanti said in 2015 Costco would give up $30-40M a year of gross margin to keep it there; $450M poultry complex in Fremont, Nebraska; chickens placed at the back of the warehouse (KSL/AP, Oct. 2019).",
+  "hook": "Costco sells *5 chickens* every second",
+  "paragraphs": [
+    "Costco sold {one hundred fifty-seven million|157M} rotisserie chickens last year. That's about {five every second|5 a second}, day and night.",
+    "The price in America? {Four ninety-nine|$4.99}. The same since {two thousand nine|2009}.",
+    "Costco once said it would give up {thirty to forty million dollars|$30-40M} a year of margin to keep it there. It even built a {four hundred fifty million dollar|$450M} chicken plant in Nebraska.",
+    "Why? Look where the chickens are: at the back of the store. To grab one, you walk past everything else.",
+    "Five chickens a second. Five dollars each."
+  ]
+}
