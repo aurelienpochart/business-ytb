@@ -17,7 +17,7 @@ Picture a twenty dollar shirt. To get it back from you, the store can spend thir
 
 So sometimes Amazon just says: keep it. Here's your refund. [R5] And this week, the timing matters. If you opened presents this morning, stores expect almost one in five holiday purchases to come back. [R1]
 
-> Parcours : salon → dépôt → camion → centre de retours → rayon → palette → décharge.
+> Parcours : salon → dépôt → camion → centre de retours → seconde vie → décharge → « keep it ».
 
 So today, we're going to follow one returned gift, from your living room to wherever it ends up. And by the end, you'll see why for some stores, the cheapest return is the one that never comes back.
 
@@ -43,7 +43,7 @@ Stop one is the easy part, for you. You print a code, walk into a store, and han
 
 > Énoncé : « Free for you. Not free for them. »
 
-But free for you doesn't mean free. From this moment, the store is paying. Someone has to pack it, label it, and put it on a truck going the wrong way. [R8] Shipping a return is the opposite of shipping an order. Instead of one warehouse sending millions of boxes out, millions of single boxes come back, one at a time, from everywhere.
+But free for you doesn't mean free. From this moment, the store is paying. Stop two is a truck going the wrong way. Someone has to pack your item, label it, and haul it back. [R8] Shipping a return is the opposite of shipping an order. Instead of one warehouse sending millions of boxes out, millions of single boxes come back, one at a time, from everywhere.
 
 > Statement : « 33% → 41% of retailers charge for return shipping (2022) ».
 

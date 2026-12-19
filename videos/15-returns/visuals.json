@@ -1,0 +1,1188 @@
+[
+ {
+  "at": "c0p0",
+  "type": "hero",
+  "props": {
+   "photo": "box",
+   "number": "$20",
+   "label": "a shirt you send back",
+   "kicker": "One return",
+   "numberAt": 1.0,
+   "source": "AP via PBS NewsHour (Nov. 4, 2024)"
+  }
+ },
+ {
+  "at": "c0p0",
+  "type": "numbers",
+  "props": {
+   "title": "What it can cost the store to get it back",
+   "items": [
+    {
+     "value": 30,
+     "prefix": "$",
+     "label": "shipping and handling",
+     "color": "brick",
+     "icon": "Truck"
+    }
+   ],
+   "source": "AP via PBS NewsHour (Nov. 4, 2024)"
+  },
+  "after": "To get it back",
+  "bg": "ups_truck"
+ },
+ {
+  "at": "c0p1",
+  "type": "statement",
+  "props": {
+   "text": "*Keep it.*",
+   "kicker": "Amazon, sometimes",
+   "icon": "HandCoins",
+   "source": "AP via PBS NewsHour (Nov. 4, 2024)",
+   "sub": "Here's your refund."
+  },
+  "bg": "van"
+ },
+ {
+  "at": "c0p1",
+  "type": "photo",
+  "props": {
+   "photo": "gifts_tree",
+   "text": "Almost *1 in 5* comes back.",
+   "kicker": "Holiday 2026, retailers expect",
+   "source": "NRF and ReturnPro, via Supply Chain Xchange (Dec. 18, 2026)"
+  },
+  "after": "If you opened presents"
+ },
+ {
+  "at": "c0p2",
+  "type": "journey",
+  "props": {
+   "stops": [
+    {
+     "icon": "Gift",
+     "label": "Your living room"
+    },
+    {
+     "icon": "Store",
+     "label": "The drop-off"
+    },
+    {
+     "icon": "Truck",
+     "label": "The truck"
+    },
+    {
+     "icon": "ScanSearch",
+     "label": "The returns center"
+    },
+    {
+     "icon": "RefreshCw",
+     "label": "A second life"
+    },
+    {
+     "icon": "Trash2",
+     "label": "The landfill"
+    },
+    {
+     "icon": "HandCoins",
+     "label": "Keep it"
+    }
+   ],
+   "current": -1,
+   "travelAt": 99,
+   "travel": 1.8,
+   "traveler": "Package",
+   "kicker": "Follow one returned gift"
+  },
+  "after": "So today"
+ },
+ {
+  "at": "c0p2",
+  "type": "statement",
+  "props": {
+   "text": "The cheapest return *never comes back.*",
+   "kicker": "By the end",
+   "icon": "Undo2"
+  },
+  "after": "And by the end",
+  "bg": "gift_box"
+ },
+ {
+  "at": "c1p0",
+  "type": "journey",
+  "props": {
+   "stops": [
+    {
+     "icon": "Gift",
+     "label": "Your living room"
+    },
+    {
+     "icon": "Store",
+     "label": "The drop-off"
+    },
+    {
+     "icon": "Truck",
+     "label": "The truck"
+    },
+    {
+     "icon": "ScanSearch",
+     "label": "The returns center"
+    },
+    {
+     "icon": "RefreshCw",
+     "label": "A second life"
+    },
+    {
+     "icon": "Trash2",
+     "label": "The landfill"
+    },
+    {
+     "icon": "HandCoins",
+     "label": "Keep it"
+    }
+   ],
+   "current": 0,
+   "travelAt": 0.3,
+   "travel": 1.8,
+   "traveler": "Package"
+  }
+ },
+ {
+  "at": "c1p0",
+  "type": "numbers",
+  "props": {
+   "title": "Holiday purchases expected back",
+   "items": [
+    {
+     "value": 16.8,
+     "decimals": 1,
+     "suffix": "%",
+     "label": "2025",
+     "color": "slate",
+     "icon": "Gift"
+    },
+    {
+     "value": 18.6,
+     "decimals": 1,
+     "suffix": "%",
+     "label": "2026",
+     "color": "brick",
+     "icon": "Undo2"
+    }
+   ],
+   "source": "NRF and ReturnPro, via Supply Chain Xchange (Dec. 18, 2026)"
+  },
+  "after": "Retailers expect",
+  "bg": "tree"
+ },
+ {
+  "at": "c1p1",
+  "type": "numbers",
+  "props": {
+   "title": "Holiday sales forecast, Nov.–Dec. 2026",
+   "items": [
+    {
+     "value": 1.013,
+     "decimals": 3,
+     "prefix": "$",
+     "suffix": "T",
+     "label": "spent",
+     "color": "amber",
+     "icon": "ShoppingCart"
+    }
+   ],
+   "source": "NRF (Oct. 15, 2026)"
+  },
+  "bg": "store_aisles"
+ },
+ {
+  "at": "c1p1",
+  "type": "numbers",
+  "props": {
+   "title": "Our estimate: 18.6% of $1.013T",
+   "items": [
+    {
+     "value": 188,
+     "prefix": "≈ $",
+     "suffix": "B",
+     "label": "headed back",
+     "color": "brick",
+     "icon": "Undo2"
+    }
+   ],
+   "source": "The Cost Curve calculation from NRF data"
+  },
+  "after": "Apply that return rate",
+  "bg": "pallets"
+ },
+ {
+  "at": "c1p2",
+  "type": "bars",
+  "props": {
+   "title": "Share of U.S. retail sales returned",
+   "bars": [
+    {
+     "label": "2020",
+     "value": 10.6,
+     "display": "10.6%",
+     "color": "slate"
+    },
+    {
+     "label": "2023",
+     "value": 14.5,
+     "display": "14.5%",
+     "color": "slate"
+    },
+    {
+     "label": "2024",
+     "value": 16.9,
+     "display": "16.9%",
+     "color": "amber"
+    },
+    {
+     "label": "2025",
+     "value": 15.8,
+     "display": "15.8%",
+     "color": "amber",
+     "note": "$849.9B"
+    }
+   ],
+   "delays": [
+    0.3,
+    1.2,
+    2.1,
+    3.0
+   ],
+   "source": "NRF, via AP (2024) and NRF (Oct. 15, 2025)"
+  }
+ },
+ {
+  "at": "c1p2",
+  "type": "statement",
+  "props": {
+   "text": "What happens *next?*",
+   "kicker": "You hand the box back",
+   "icon": "PackageOpen"
+  },
+  "after": "So what actually happens",
+  "bg": "box"
+ },
+ {
+  "at": "c2p0",
+  "type": "journey",
+  "props": {
+   "stops": [
+    {
+     "icon": "Gift",
+     "label": "Your living room"
+    },
+    {
+     "icon": "Store",
+     "label": "The drop-off"
+    },
+    {
+     "icon": "Truck",
+     "label": "The truck"
+    },
+    {
+     "icon": "ScanSearch",
+     "label": "The returns center"
+    },
+    {
+     "icon": "RefreshCw",
+     "label": "A second life"
+    },
+    {
+     "icon": "Trash2",
+     "label": "The landfill"
+    },
+    {
+     "icon": "HandCoins",
+     "label": "Keep it"
+    }
+   ],
+   "current": 1,
+   "travelAt": 0.3,
+   "travel": 1.8,
+   "traveler": "Package"
+  }
+ },
+ {
+  "at": "c2p0",
+  "type": "photo",
+  "props": {
+   "photo": "ups_counter",
+   "text": "No box. No label. *No questions.*",
+   "kicker": "Stop one: the drop-off"
+  },
+  "after": "You print a code"
+ },
+ {
+  "at": "c2p1",
+  "type": "statement",
+  "props": {
+   "text": "Free for you. *Not free for them.*",
+   "kicker": "From this moment",
+   "icon": "CircleDollarSign"
+  },
+  "bg": "ups_store"
+ },
+ {
+  "at": "c2p1",
+  "type": "journey",
+  "props": {
+   "stops": [
+    {
+     "icon": "Gift",
+     "label": "Your living room"
+    },
+    {
+     "icon": "Store",
+     "label": "The drop-off"
+    },
+    {
+     "icon": "Truck",
+     "label": "The truck"
+    },
+    {
+     "icon": "ScanSearch",
+     "label": "The returns center"
+    },
+    {
+     "icon": "RefreshCw",
+     "label": "A second life"
+    },
+    {
+     "icon": "Trash2",
+     "label": "The landfill"
+    },
+    {
+     "icon": "HandCoins",
+     "label": "Keep it"
+    }
+   ],
+   "current": 2,
+   "travelAt": 0.3,
+   "travel": 1.8,
+   "traveler": "Package"
+  },
+  "after": "Stop two"
+ },
+ {
+  "at": "c2p1",
+  "type": "photo",
+  "props": {
+   "photo": "box_tape",
+   "text": "Pack it. Label it. *Haul it back.*",
+   "kicker": "Someone pays for every step"
+  },
+  "after": "Someone has to pack"
+ },
+ {
+  "at": "c2p1",
+  "after": "Shipping a return is the opposite",
+  "type": "chain",
+  "props": {
+   "kicker": "Backward",
+   "rows": [
+    {
+     "nodes": [
+      {
+       "label": "Millions of homes",
+       "sub": "one box each",
+       "icon": "House"
+      },
+      {
+       "label": "Thousands of drop-offs",
+       "sub": "stores, lockers",
+       "icon": "Store"
+      },
+      {
+       "label": "One returns center",
+       "sub": "everything, all at once",
+       "icon": "Warehouse",
+       "strong": true
+      }
+     ]
+    }
+   ],
+   "start": 0.1,
+   "stagger": 0.6
+  }
+ },
+ {
+  "at": "c2p2",
+  "type": "numbers",
+  "props": {
+   "title": "Retailers charging for return shipping",
+   "items": [
+    {
+     "value": 33,
+     "suffix": "%",
+     "label": "2021",
+     "color": "slate",
+     "icon": "Store"
+    },
+    {
+     "value": 41,
+     "suffix": "%",
+     "label": "2022",
+     "color": "brick",
+     "icon": "Receipt"
+    }
+   ],
+   "source": "Narvar, via The Conversation, via Fortune (June 14, 2023)"
+  },
+  "bg": "truck"
+ },
+ {
+  "at": "c2p2",
+  "type": "statement",
+  "props": {
+   "text": "Just the *start of the bill.*",
+   "kicker": "The truck",
+   "icon": "Truck"
+  },
+  "after": "But the truck",
+  "bg": "truck"
+ },
+ {
+  "at": "c3p0",
+  "type": "journey",
+  "props": {
+   "stops": [
+    {
+     "icon": "Gift",
+     "label": "Your living room"
+    },
+    {
+     "icon": "Store",
+     "label": "The drop-off"
+    },
+    {
+     "icon": "Truck",
+     "label": "The truck"
+    },
+    {
+     "icon": "ScanSearch",
+     "label": "The returns center"
+    },
+    {
+     "icon": "RefreshCw",
+     "label": "A second life"
+    },
+    {
+     "icon": "Trash2",
+     "label": "The landfill"
+    },
+    {
+     "icon": "HandCoins",
+     "label": "Keep it"
+    }
+   ],
+   "current": 3,
+   "travelAt": 0.3,
+   "travel": 1.8,
+   "traveler": "Package"
+  }
+ },
+ {
+  "at": "c3p0",
+  "type": "photo",
+  "props": {
+   "photo": "sorting",
+   "text": "New? Open box? *Damaged?*",
+   "kicker": "Stop three: the returns center"
+  },
+  "after": "Here, a worker"
+ },
+ {
+  "at": "c3p0",
+  "type": "numbers",
+  "props": {
+   "title": "Processing a return vs. shipping the order",
+   "items": [
+    {
+     "value": 3,
+     "prefix": "2–",
+     "suffix": "×",
+     "label": "as long",
+     "color": "amber",
+     "icon": "Clock"
+    }
+   ],
+   "source": "Shopify, via The Conversation, via Fortune (June 14, 2023)"
+  },
+  "after": "Processing a return can take",
+  "bg": "sorting"
+ },
+ {
+  "at": "c3p1",
+  "type": "statement",
+  "props": {
+   "text": "It depends on *what's in the box.*",
+   "kicker": "So what does it cost?",
+   "icon": "Scale"
+  },
+  "bg": "fc"
+ },
+ {
+  "at": "c3p1",
+  "after": "Retailers told the federation",
+  "type": "bars",
+  "props": {
+   "title": "Cost of handling a return, % of the item's price",
+   "bars": [
+    {
+     "label": "Retailers' average (NRF)",
+     "value": 15,
+     "display": "15%",
+     "color": "slate"
+    },
+    {
+     "label": "Optoro average",
+     "value": 30,
+     "display": "30%",
+     "color": "amber"
+    },
+    {
+     "label": "$50 item (CBRE)",
+     "value": 66,
+     "display": "66%",
+     "color": "amber"
+    },
+    {
+     "label": "Cheap items (goTRG)",
+     "value": 100,
+     "display": "100%+",
+     "color": "brick"
+    }
+   ],
+   "delays": [
+    0.2,
+    5.0,
+    9.0,
+    13.0
+   ],
+   "source": "NRF/ReturnPro (Dec. 2026); CNBC (2025); CBRE via The Conversation (2023); CBS (2023)"
+  }
+ },
+ {
+  "at": "c3p2",
+  "type": "bars",
+  "props": {
+   "title": "Illustration: the same $10 handling cost",
+   "bars": [
+    {
+     "label": "$100 headphones",
+     "value": 10,
+     "display": "10% of price",
+     "color": "teal"
+    },
+    {
+     "label": "$40 sweater",
+     "value": 25,
+     "display": "25%",
+     "color": "amber"
+    },
+    {
+     "label": "$10 phone case",
+     "value": 100,
+     "display": "100%",
+     "color": "brick"
+    }
+   ],
+   "delays": [
+    0.4,
+    1.6,
+    2.8
+   ],
+   "source": "Illustrative example, The Cost Curve"
+  },
+  "bg": "headphones"
+ },
+ {
+  "at": "c3p2",
+  "type": "statement",
+  "props": {
+   "text": "The cheaper the gift, *the worse the math.*",
+   "kicker": "The pattern",
+   "icon": "TrendingDown"
+  },
+  "after": "So the cheaper the gift",
+  "bg": "gift_box"
+ },
+ {
+  "at": "c4p0",
+  "type": "journey",
+  "props": {
+   "stops": [
+    {
+     "icon": "Gift",
+     "label": "Your living room"
+    },
+    {
+     "icon": "Store",
+     "label": "The drop-off"
+    },
+    {
+     "icon": "Truck",
+     "label": "The truck"
+    },
+    {
+     "icon": "ScanSearch",
+     "label": "The returns center"
+    },
+    {
+     "icon": "RefreshCw",
+     "label": "A second life"
+    },
+    {
+     "icon": "Trash2",
+     "label": "The landfill"
+    },
+    {
+     "icon": "HandCoins",
+     "label": "Keep it"
+    }
+   ],
+   "current": 4,
+   "travelAt": 0.3,
+   "travel": 1.8,
+   "traveler": "Package"
+  }
+ },
+ {
+  "at": "c4p0",
+  "type": "numbers",
+  "props": {
+   "title": "Returned goods that can go back on a shelf",
+   "items": [
+    {
+     "value": 85,
+     "prefix": "> ",
+     "suffix": "%",
+     "label": "per Optoro",
+     "color": "teal",
+     "icon": "RefreshCw"
+    }
+   ],
+   "source": "CNBC (June 25, 2025)"
+  },
+  "after": "More than eighty five percent",
+  "bg": "store_aisles"
+ },
+ {
+  "at": "c4p1",
+  "type": "list",
+  "props": {
+   "title": "Where it goes next",
+   "items": [
+    {
+     "label": "Back on the shelf",
+     "sub": "full price",
+     "icon": "Store"
+    },
+    {
+     "label": "Open box",
+     "sub": "marked down",
+     "icon": "PackageOpen",
+     "highlight": true
+    },
+    {
+     "label": "Sold by the pallet",
+     "sub": "to resellers",
+     "icon": "Boxes",
+     "highlight": true
+    }
+   ],
+   "stagger": 1.4,
+   "start": 0.4
+  },
+  "bg": "sweater"
+ },
+ {
+  "at": "c4p1",
+  "type": "photo",
+  "props": {
+   "photo": "sweater",
+   "text": "No tags. *Out of season.*",
+   "kicker": "Hard to resell"
+  },
+  "after": "A sweater with no tags"
+ },
+ {
+  "at": "c4p2",
+  "type": "numbers",
+  "props": {
+   "title": "One truckload of Sam's Club returns",
+   "items": [
+    {
+     "value": 85000,
+     "prefix": "up to $",
+     "label": "retail value",
+     "color": "amber",
+     "icon": "Truck"
+    }
+   ],
+   "source": "Marketplace (Jan. 27, 2023)"
+  },
+  "bg": "pallets2"
+ },
+ {
+  "at": "c4p2",
+  "type": "statement",
+  "props": {
+   "text": "Bought for *a fraction.*",
+   "kicker": "The reseller pays",
+   "icon": "Tag"
+  },
+  "after": "and pays a fraction",
+  "bg": "pallets"
+ },
+ {
+  "at": "c4p2",
+  "type": "photo",
+  "props": {
+   "photo": "thrift",
+   "text": "Someone's *bargain.*",
+   "kicker": "Bin stores, flea markets, online"
+  },
+  "after": "Those boxes end up"
+ },
+ {
+  "at": "c5p0",
+  "type": "journey",
+  "props": {
+   "stops": [
+    {
+     "icon": "Gift",
+     "label": "Your living room"
+    },
+    {
+     "icon": "Store",
+     "label": "The drop-off"
+    },
+    {
+     "icon": "Truck",
+     "label": "The truck"
+    },
+    {
+     "icon": "ScanSearch",
+     "label": "The returns center"
+    },
+    {
+     "icon": "RefreshCw",
+     "label": "A second life"
+    },
+    {
+     "icon": "Trash2",
+     "label": "The landfill"
+    },
+    {
+     "icon": "HandCoins",
+     "label": "Keep it"
+    }
+   ],
+   "current": 5,
+   "travelAt": 0.3,
+   "travel": 1.8,
+   "traveler": "Package"
+  }
+ },
+ {
+  "at": "c5p0",
+  "type": "numbers",
+  "props": {
+   "title": "Returns sent to U.S. landfills, 2022",
+   "items": [
+    {
+     "value": 9.5,
+     "decimals": 1,
+     "suffix": "B lbs",
+     "label": "per Optoro",
+     "color": "brick",
+     "icon": "Trash2"
+    }
+   ],
+   "source": "Optoro, via The Conversation, via Fortune (June 14, 2023)"
+  },
+  "after": "In 2022",
+  "bg": "landfill"
+ },
+ {
+  "at": "c5p0",
+  "after": "That's nearly double",
+  "type": "bars",
+  "props": {
+   "title": "Return waste in landfills (billion pounds)",
+   "bars": [
+    {
+     "label": "2019",
+     "value": 5,
+     "display": "5",
+     "color": "slate"
+    },
+    {
+     "label": "2022",
+     "value": 9.5,
+     "display": "9.5",
+     "color": "brick"
+    }
+   ],
+   "delays": [
+    0.2,
+    1.0
+   ],
+   "source": "Optoro, via The Conversation, via Fortune (June 14, 2023)"
+  },
+  "bg": "dump"
+ },
+ {
+  "at": "c5p1",
+  "type": "numbers",
+  "props": {
+   "title": "CO₂ from returns, 2022",
+   "items": [
+    {
+     "value": 24,
+     "suffix": "M t",
+     "label": "metric tons",
+     "color": "brick",
+     "icon": "Cloud"
+    }
+   ],
+   "source": "Optoro, via The Conversation, via Fortune (June 14, 2023)"
+  },
+  "bg": "truck"
+ },
+ {
+  "at": "c5p1",
+  "after": "For a cheap item",
+  "type": "list",
+  "props": {
+   "title": "For a cheap item, the store…",
+   "items": [
+    {
+     "label": "Pays to ship it",
+     "icon": "Truck"
+    },
+    {
+     "label": "Pays to inspect it",
+     "icon": "ScanSearch"
+    },
+    {
+     "label": "May still throw it away",
+     "icon": "Trash2",
+     "highlight": true
+    }
+   ],
+   "stagger": 1.3,
+   "start": 0.3
+  },
+  "bg": "landfill"
+ },
+ {
+  "at": "c6p0",
+  "type": "journey",
+  "props": {
+   "stops": [
+    {
+     "icon": "Gift",
+     "label": "Your living room"
+    },
+    {
+     "icon": "Store",
+     "label": "The drop-off"
+    },
+    {
+     "icon": "Truck",
+     "label": "The truck"
+    },
+    {
+     "icon": "ScanSearch",
+     "label": "The returns center"
+    },
+    {
+     "icon": "RefreshCw",
+     "label": "A second life"
+    },
+    {
+     "icon": "Trash2",
+     "label": "The landfill"
+    },
+    {
+     "icon": "HandCoins",
+     "label": "Keep it"
+    }
+   ],
+   "current": 6,
+   "travelAt": 0.3,
+   "travel": 1.8,
+   "traveler": "Package"
+  }
+ },
+ {
+  "at": "c6p0",
+  "type": "statement",
+  "props": {
+   "text": "Your money. *Keep the item.*",
+   "kicker": "The returnless refund",
+   "icon": "HandCoins"
+  },
+  "after": "Enter the returnless",
+  "bg": "van"
+ },
+ {
+  "at": "c6p0",
+  "type": "numbers",
+  "props": {
+   "title": "Amazon, outside sellers using its warehouses (2024)",
+   "items": [
+    {
+     "value": 75,
+     "prefix": "under $",
+     "label": "items eligible",
+     "color": "amber",
+     "icon": "Package"
+    }
+   ],
+   "source": "AP via PBS NewsHour (Nov. 4, 2024)"
+  },
+  "after": "and in 2024",
+  "bg": "fc"
+ },
+ {
+  "at": "c6p0",
+  "after": "Walmart gave",
+  "type": "list",
+  "props": {
+   "title": "Also offering it",
+   "items": [
+    {
+     "label": "Walmart",
+     "sub": "marketplace sellers",
+     "icon": "Store"
+    },
+    {
+     "label": "Target",
+     "icon": "Target"
+    },
+    {
+     "label": "Chewy",
+     "sub": "sometimes: donate it to a shelter",
+     "icon": "PawPrint",
+     "highlight": true
+    }
+   ],
+   "stagger": 1.2,
+   "start": 0.3,
+   "source": "AP via PBS NewsHour (Nov. 4, 2024)"
+  },
+  "bg": "target"
+ },
+ {
+  "at": "c6p1",
+  "type": "numbers",
+  "props": {
+   "title": "Businesses with a “keep it” option",
+   "items": [
+    {
+     "value": 59,
+     "suffix": "%",
+     "label": "per goTRG",
+     "color": "amber",
+     "icon": "HandCoins"
+    }
+   ],
+   "source": "CBS MoneyWatch (Dec. 1, 2023)"
+  },
+  "after": "fifty nine percent",
+  "bg": "walmart"
+ },
+ {
+  "at": "c6p1",
+  "type": "statement",
+  "props": {
+   "text": "Think *big bags of dog food.*",
+   "kicker": "Not worth the trip back",
+   "icon": "Dog",
+   "source": "AlixPartners, via CBS MoneyWatch (Dec. 1, 2023)"
+  },
+  "after": "Think big bags",
+  "bg": "box"
+ },
+ {
+  "at": "c6p2",
+  "type": "statement",
+  "props": {
+   "text": "Not a loophole. *An algorithm.*",
+   "kicker": "Don't count on it",
+   "icon": "Cpu"
+  },
+  "bg": "fc"
+ },
+ {
+  "at": "c6p2",
+  "after": "Software decides",
+  "type": "list",
+  "props": {
+   "title": "What the software weighs",
+   "items": [
+    {
+     "label": "Your history",
+     "sub": "buying and returning",
+     "icon": "History"
+    },
+    {
+     "label": "Shipping cost",
+     "icon": "Truck"
+    },
+    {
+     "label": "Demand for the item",
+     "icon": "TrendingUp"
+    }
+   ],
+   "stagger": 1.1,
+   "start": 0.2,
+   "source": "AP via PBS NewsHour (Nov. 4, 2024)"
+  }
+ },
+ {
+  "at": "c6p2",
+  "after": "as Optoro's CEO",
+  "type": "quote",
+  "props": {
+   "text": "Oftentimes, your most profitable customers tend to be high returners.",
+   "by": "Amena Ali, CEO of Optoro, to AP (Nov. 2024)",
+   "source": "AP via PBS NewsHour (Nov. 4, 2024)"
+  }
+ },
+ {
+  "at": "c7p0",
+  "type": "numbers",
+  "props": {
+   "title": "Returns that are fraudulent",
+   "items": [
+    {
+     "value": 9,
+     "suffix": "%",
+     "label": "per the NRF",
+     "color": "brick",
+     "icon": "ShieldAlert"
+    }
+   ],
+   "source": "NRF and Happy Returns (Oct. 15, 2025)"
+  },
+  "after": "About nine percent",
+  "bg": "ups_store"
+ },
+ {
+  "at": "c7p0",
+  "type": "numbers",
+  "props": {
+   "title": "Our estimate: 9% of $849.9B",
+   "items": [
+    {
+     "value": 76,
+     "prefix": "≈ $",
+     "suffix": "B",
+     "label": "a year",
+     "color": "brick",
+     "icon": "ShieldAlert"
+    }
+   ],
+   "source": "The Cost Curve calculation from NRF data"
+  },
+  "after": "On eight hundred fifty",
+  "bg": "pallets"
+ },
+ {
+  "at": "c7p1",
+  "after": "Then it decides",
+  "type": "list",
+  "props": {
+   "title": "Where the cost goes",
+   "items": [
+    {
+     "label": "Return fees",
+     "icon": "Receipt"
+    },
+    {
+     "label": "Stricter rules",
+     "sub": "shorter windows, receipts",
+     "icon": "Clock"
+    },
+    {
+     "label": "Prices",
+     "sub": "everyone pays",
+     "icon": "Tag",
+     "highlight": true
+    }
+   ],
+   "stagger": 1.2,
+   "start": 0.2
+  }
+ },
+ {
+  "at": "c7p1",
+  "type": "statement",
+  "props": {
+   "text": "The hidden price tag on *free returns.*",
+   "kicker": "Someone always pays",
+   "icon": "Tag"
+  },
+  "after": "That's the hidden price",
+  "bg": "store_aisles"
+ },
+ {
+  "at": "c7p2",
+  "type": "list",
+  "props": {
+   "title": "The journey of a returned gift",
+   "items": [
+    {
+     "label": "A free drop-off",
+     "sub": "that isn't free",
+     "icon": "Store"
+    },
+    {
+     "label": "A returns center",
+     "sub": "the box can cost more than what's inside",
+     "icon": "ScanSearch"
+    },
+    {
+     "label": "A pallet or a landfill",
+     "icon": "Trash2"
+    },
+    {
+     "label": "Or: keep it",
+     "icon": "HandCoins",
+     "highlight": true
+    }
+   ],
+   "stagger": 2.0,
+   "start": 0.3
+  },
+  "bg": "gifts_hands"
+ },
+ {
+  "at": "c7p2",
+  "type": "statement",
+  "props": {
+   "text": "The cheapest return is the one that *never comes back.*",
+   "icon": "Undo2"
+  },
+  "after": "And for a growing number",
+  "bg": "gift_box"
+ },
+ {
+  "at": "c7p3",
+  "type": "statement",
+  "props": {
+   "text": "What are you *returning this year?*",
+   "kicker": "Tell us in the comments",
+   "icon": "MessageCircle"
+  },
+  "bg": "tree"
+ }
+]

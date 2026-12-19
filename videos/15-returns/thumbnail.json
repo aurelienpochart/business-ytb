@@ -1,0 +1,11 @@
+{
+  "variant": "duel",
+  "words": "*Keep it*",
+  "number": "$20",
+  "numberLabel": "the gift",
+  "photo": "gift_box.jpg",
+  "photo2": "ups_truck.jpg",
+  "number2": "$30",
+  "label2": "to send it back",
+  "color": "#FF9900"
+}
