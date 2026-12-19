@@ -1,0 +1,112 @@
+[
+ {
+  "at": "p0",
+  "type": "shot",
+  "props": {
+   "photo": "box",
+   "dim": 0.62,
+   "icon": "Undo2",
+   "kicker": "Returned by Americans, 2025",
+   "number": "$850B",
+   "numberDelay": 0.05,
+   "color": "brick",
+   "label": "of stuff sent back",
+   "source": "NRF and Happy Returns (Oct. 15, 2025)"
+  }
+ },
+ {
+  "at": "p1",
+  "type": "shot",
+  "props": {
+   "photo": "apple_store",
+   "dim": 0.66,
+   "icon": "Smartphone",
+   "kicker": "Apple, fiscal 2025",
+   "number": "$416B",
+   "numberDelay": {
+    "$t": "four hundred sixteen",
+    "offset": -0.1
+   },
+   "color": "teal",
+   "label": "everything it sold",
+   "source": "Apple Q4 FY2025 results (Oct. 30, 2025)"
+  }
+ },
+ {
+  "at": "p1",
+  "type": "shot",
+  "props": {
+   "photo": "iphone_box",
+   "dim": 0.66,
+   "icon": "Package",
+   "kicker": "iPhones, Macs, subscriptions",
+   "text": "The *whole company*."
+  },
+  "after": "every iPhone"
+ },
+ {
+  "at": "p2",
+  "type": "shot",
+  "props": {
+   "photo": "box_open",
+   "dim": 0.66,
+   "icon": "Scale",
+   "kicker": "$849.9B ÷ $416B",
+   "number": "2x",
+   "numberDelay": {
+    "$t": "twice",
+    "offset": -0.1
+   },
+   "color": "gold",
+   "label": "what Apple sold in a year",
+   "source": "Our calculation from NRF and Apple"
+  }
+ },
+ {
+  "at": "p3",
+  "type": "shot",
+  "props": {
+   "photo": "presents",
+   "dim": 0.66,
+   "icon": "Gift",
+   "kicker": "Holiday 2026, retailers expect",
+   "number": "1 in 5",
+   "numberDelay": {
+    "$t": "one in five",
+    "offset": -0.1
+   },
+   "color": "brick",
+   "label": "holiday purchases back (18.6%)",
+   "source": "NRF and ReturnPro (Dec. 2026)"
+  }
+ },
+ {
+  "at": "p4",
+  "type": "shot",
+  "props": {
+   "photo": "box",
+   "dim": 0.7,
+   "icon": "HandCoins",
+   "kicker": "Returnless refunds",
+   "text": "Refunded. *Keep it.*",
+   "source": "AP (Nov. 4, 2024)"
+  }
+ },
+ {
+  "at": "p4",
+  "type": "shot",
+  "props": {
+   "photo": "apple_store2",
+   "dim": 0.7,
+   "kicker": "This week",
+   "text": "Returning *anything?*"
+  },
+  "after": "Returning anything"
+ },
+ {
+  "at": "p4",
+  "after": "this week",
+  "type": "endcard",
+  "props": {}
+ }
+]

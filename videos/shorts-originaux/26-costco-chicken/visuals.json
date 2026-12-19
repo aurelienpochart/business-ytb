@@ -1,0 +1,132 @@
+[
+ {
+  "at": "p0",
+  "type": "shot",
+  "props": {
+   "photo": "chicken",
+   "dim": 0.6,
+   "icon": "Drumstick",
+   "kicker": "Costco, fiscal 2025",
+   "number": "157M",
+   "numberDelay": 0.05,
+   "color": "gold",
+   "label": "rotisserie chickens sold",
+   "source": "Costco annual report, via Tasting Table (July 2026)"
+  }
+ },
+ {
+  "at": "p0",
+  "type": "shot",
+  "props": {
+   "photo": "costco_aisles",
+   "dim": 0.66,
+   "icon": "Timer",
+   "kicker": "157.4M ÷ 31.5M seconds",
+   "number": "5/sec",
+   "numberDelay": {
+    "$t": "five every second",
+    "offset": -0.1
+   },
+   "color": "teal",
+   "label": "day and night, all year",
+   "source": "Our calculation"
+  },
+  "after": "That's about"
+ },
+ {
+  "at": "p1",
+  "type": "shot",
+  "props": {
+   "photo": "chicken2",
+   "dim": 0.64,
+   "icon": "Tag",
+   "kicker": "U.S. price",
+   "number": "$4.99",
+   "numberDelay": {
+    "$t": "Four ninety-nine",
+    "offset": -0.1
+   },
+   "color": "gold",
+   "label": "the same since 2009",
+   "source": "AP via KSL (Oct. 13, 2019)"
+  }
+ },
+ {
+  "at": "p2",
+  "type": "shot",
+  "props": {
+   "photo": "costco_counter",
+   "dim": 0.66,
+   "icon": "TrendingDown",
+   "kicker": "Margin given up, per its CFO (2015)",
+   "number": "$30-40M",
+   "numberDelay": {
+    "$t": "thirty to forty million",
+    "offset": -0.1
+   },
+   "color": "brick",
+   "label": "a year, to keep $4.99",
+   "source": "AP via KSL (Oct. 13, 2019)"
+  }
+ },
+ {
+  "at": "p2",
+  "type": "shot",
+  "props": {
+   "photo": "nebraska",
+   "dim": 0.62,
+   "icon": "Factory",
+   "kicker": "Fremont, Nebraska",
+   "number": "$450M",
+   "numberDelay": {
+    "$t": "four hundred fifty million",
+    "offset": -0.1
+   },
+   "color": "teal",
+   "label": "its own chicken plant",
+   "source": "AP via KSL; NPR (2018)"
+  },
+  "after": "It even built"
+ },
+ {
+  "at": "p3",
+  "type": "shot",
+  "props": {
+   "photo": "costco_aisles2",
+   "dim": 0.66,
+   "icon": "Footprints",
+   "kicker": "Where the chickens are",
+   "text": "At the *back of the store.*",
+   "source": "AP via KSL (Oct. 13, 2019)"
+  }
+ },
+ {
+  "at": "p3",
+  "type": "shot",
+  "props": {
+   "photo": "costco_aisles",
+   "dim": 0.66,
+   "icon": "ShoppingCart",
+   "kicker": "On the way",
+   "text": "Past *everything else.*"
+  },
+  "after": "To grab one"
+ },
+ {
+  "at": "p4",
+  "type": "shot",
+  "props": {
+   "photo": "chicken",
+   "dim": 0.64,
+   "icon": "Drumstick",
+   "kicker": "Costco's chicken",
+   "text": "*5 a second.* $5 each."
+  }
+ },
+ {
+  "at": "p4",
+  "after": "Five dollars each",
+  "type": "endcard",
+  "props": {}
+ }
+]
