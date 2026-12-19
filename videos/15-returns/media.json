@@ -1,110 +1,245 @@
 [
  {
   "id": "van",
-  "title": "File:Rivian EDV-700 front.jpg"
+  "title": "File:Rivian EDV-700 front.jpg",
+  "file": "media/van.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Jay8g",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Rivian_EDV-700_front.jpg"
  },
  {
   "id": "ups_counter",
-  "title": "File:UPS Store Downtown Miami, June 2024 - Behind the Counter.jpg"
+  "title": "File:UPS Store Downtown Miami, June 2024 - Behind the Counter.jpg",
+  "file": "media/ups_counter.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Phillip Pessar",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:UPS_Store_Downtown_Miami,_June_2024_-_Behind_the_Counter.jpg"
  },
  {
   "id": "ups_store",
-  "title": "File:UPS Store 2.jpg"
+  "title": "File:UPS Store 2.jpg",
+  "file": "media/ups_store.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "JBTHEMILKER",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:UPS_Store_2.jpg"
  },
  {
   "id": "ups_truck",
-  "title": "File:HTS Systems UPS Ground.jpg"
+  "title": "File:HTS Systems UPS Ground.jpg",
+  "file": "media/ups_truck.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "MobiusDaXter",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:HTS_Systems_UPS_Ground.jpg"
  },
  {
   "id": "truck",
-  "title": "File:Amazon truck in Oakville, Ontario 20260626.jpg"
+  "title": "File:Amazon truck in Oakville, Ontario 20260626.jpg",
+  "file": "media/truck.jpg",
+  "license": "CC BY 4.0",
+  "artist": "VynedJ",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Amazon_truck_in_Oakville,_Ontario_20260626.jpg"
  },
  {
   "id": "sorting",
-  "title": "File:DPD Kontrollraum-und-Linemaster.jpg"
+  "title": "File:DPD Kontrollraum-und-Linemaster.jpg",
+  "file": "media/sorting.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "DPD de (Diskussion)",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:DPD_Kontrollraum-und-Linemaster.jpg"
  },
  {
   "id": "box",
-  "title": "File:Cardboard box.jpg"
+  "title": "File:Cardboard box.jpg",
+  "file": "media/box.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "MrBeastRapper",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cardboard_box.jpg"
  },
  {
   "id": "box_tape",
-  "title": "File:Sticking a label onto a parcel for shipping.jpg"
+  "title": "File:Sticking a label onto a parcel for shipping.jpg",
+  "file": "media/box_tape.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Meanwell Packaging",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Sticking_a_label_onto_a_parcel_for_shipping.jpg"
  },
  {
   "id": "landfill",
-  "title": "File:Quibdo Garbage dump.jpg"
+  "title": "File:Quibdo Garbage dump.jpg",
+  "file": "media/landfill.jpg",
+  "license": "CC0",
+  "artist": "Mussi Katz",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Quibdo_Garbage_dump.jpg"
  },
  {
   "id": "dump",
-  "title": "File:Garbage dump at Uyo.jpg"
+  "title": "File:Garbage dump at Uyo.jpg",
+  "file": "media/dump.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Andikan Efiok Eduok",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Garbage_dump_at_Uyo.jpg"
  },
  {
   "id": "headphones",
-  "title": "File:Bose QuietComfort 25 Acoustic Noise Cancelling Headphones with Carry Case.jpg"
+  "title": "File:Bose QuietComfort 25 Acoustic Noise Cancelling Headphones with Carry Case.jpg",
+  "file": "media/headphones.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Florian Fuchs",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Bose_QuietComfort_25_Acoustic_Noise_Cancelling_Headphones_with_Carry_Case.jpg"
  },
  {
   "id": "logo_amazon",
-  "title": "File:Amazon logo.svg"
+  "title": "File:Amazon logo.svg",
+  "file": "media/logo_amazon.svg",
+  "license": "Public domain",
+  "artist": "Amazon.com, Inc.",
+  "restrictions": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Amazon_logo.svg"
  },
  {
   "id": "fc",
-  "title": "File:Amazon Fulfillment Warehouse, Baton Rouge Louisiana April 2025.jpg"
+  "title": "File:Amazon Fulfillment Warehouse, Baton Rouge Louisiana April 2025.jpg",
+  "file": "media/fc.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Paul Lowry",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Amazon_Fulfillment_Warehouse,_Baton_Rouge_Louisiana_April_2025.jpg"
  },
  {
   "id": "gifts_tree",
-  "title": "File:Christmas gifts under Christmas tree in Brisbane, 2020.jpg"
+  "title": "File:Christmas gifts under Christmas tree in Brisbane, 2020.jpg",
+  "file": "media/gifts_tree.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Chris Olszewski",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Christmas_gifts_under_Christmas_tree_in_Brisbane,_2020.jpg"
  },
  {
   "id": "gifts_hands",
-  "title": "File:Couple sharing christmas presents.jpg"
+  "title": "File:Couple sharing christmas presents.jpg",
+  "file": "media/gifts_hands.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Nenad Stojkovic",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Couple_sharing_christmas_presents.jpg"
  },
  {
   "id": "gift_box",
-  "title": "File:Brown gift box with red ribbon and bow.jpg"
+  "title": "File:Brown gift box with red ribbon and bow.jpg",
+  "file": "media/gift_box.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Shixart1985",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Brown_gift_box_with_red_ribbon_and_bow.jpg"
  },
  {
   "id": "store_aisles",
-  "title": "File:Interior of The Warehouse 13.jpg"
+  "title": "File:Interior of The Warehouse 13.jpg",
+  "file": "media/store_aisles.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Panamitsu",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Interior_of_The_Warehouse_13.jpg"
  },
  {
   "id": "pallets",
-  "title": "File:Two stacks of wooden pallets in Damansara Utama, December 2026.jpg"
+  "title": "File:Two stacks of wooden pallets in Damansara Utama, December 2026.jpg",
+  "file": "media/pallets.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Countryball mys123",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Two_stacks_of_wooden_pallets_in_Damansara_Utama,_December_2026.jpg"
  },
  {
   "id": "pallets2",
-  "title": "File:Wooden-pallets stacked 8.jpg"
+  "title": "File:Wooden-pallets stacked 8.jpg",
+  "file": "media/pallets2.jpg",
+  "license": "CC0",
+  "artist": "W.carter",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Wooden-pallets_stacked_8.jpg"
  },
  {
   "id": "sweater",
-  "title": "File:Christmas Sweater.jpg"
+  "title": "File:Christmas Sweater.jpg",
+  "file": "media/sweater.jpg",
+  "license": "CC BY 2.0",
+  "artist": "TheUglySweaterShop.com",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Christmas_Sweater.jpg"
  },
  {
   "id": "target",
-  "title": "File:Target2398.jpg"
+  "title": "File:Target2398.jpg",
+  "file": "media/target.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Skinner2398",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Target2398.jpg"
  },
  {
   "id": "walmart",
-  "title": "File:Walmart 7.jpg"
+  "title": "File:Walmart 7.jpg",
+  "file": "media/walmart.jpg",
+  "license": "CC0",
+  "artist": "Wikideas1",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Walmart_7.jpg"
  },
  {
   "id": "logo_chewy",
-  "title": "File:Chewy pet food logo.svg"
+  "title": "File:Chewy pet food logo.svg",
+  "file": "media/logo_chewy.svg",
+  "license": "Public domain",
+  "artist": "Chewy, Inc.",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Chewy_pet_food_logo.svg"
  },
  {
   "id": "thrift",
-  "title": "File:Pahrump, Nevada - Make an Offer Shoppe thrift store kitchen.jpg"
+  "title": "File:Pahrump, Nevada - Make an Offer Shoppe thrift store kitchen.jpg",
+  "file": "media/thrift.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Alexis Jazz",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Pahrump,_Nevada_-_Make_an_Offer_Shoppe_thrift_store_kitchen.jpg"
  },
  {
   "id": "fleamarket",
-  "title": "File:Rth Schoeneberg 08 flea market.jpg"
+  "title": "File:Rth Schoeneberg 08 flea market.jpg",
+  "file": "media/fleamarket.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "A.Savin",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Rth_Schoeneberg_08_flea_market.jpg"
  },
  {
   "id": "liquidation",
-  "title": "File:Vroom en Dreesmann opheffingsuitverkoop in 2016.jpg"
+  "title": "File:Vroom en Dreesmann opheffingsuitverkoop in 2016.jpg",
+  "file": "media/liquidation.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Alexis Jazz",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Vroom_en_Dreesmann_opheffingsuitverkoop_in_2016.jpg"
  },
  {
   "id": "tree",
-  "title": "File:Christmas Tree and Presents.jpg"
+  "title": "File:Christmas Tree and Presents.jpg",
+  "file": "media/tree.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Alhill42",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Christmas_Tree_and_Presents.jpg"
  }
 ]
