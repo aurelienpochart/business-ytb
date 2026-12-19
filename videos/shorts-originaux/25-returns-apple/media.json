@@ -1,30 +1,65 @@
 [
  {
   "id": "apple_store",
-  "title": "File:Apple Store LA.jpg"
+  "title": "File:Apple Store LA.jpg",
+  "file": "media/apple_store.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Flickr user Butz.2013",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Apple_Store_LA.jpg"
  },
  {
   "id": "apple_store2",
-  "title": "File:Apple Store Omotesando P9230569.jpg"
+  "title": "File:Apple Store Omotesando P9230569.jpg",
+  "file": "media/apple_store2.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Kestrel",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Apple_Store_Omotesando_P9230569.jpg"
  },
  {
   "id": "iphone_box",
-  "title": "File:IPhone 16 packaging (2025-12-01).jpg"
+  "title": "File:IPhone 16 packaging (2025-12-01).jpg",
+  "file": "media/iphone_box.jpg",
+  "license": "CC0",
+  "artist": "Olgierd Rudak",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:IPhone_16_packaging_(2025-12-01).jpg"
  },
  {
   "id": "iphone",
-  "title": "File:Back view of iPhone 16 Ultramarine.jpg"
+  "title": "File:Back view of iPhone 16 Ultramarine.jpg",
+  "file": "media/iphone.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "メイド理世",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Back_view_of_iPhone_16_Ultramarine.jpg"
  },
  {
   "id": "box",
-  "title": "File:Cardboard box.jpg"
+  "title": "File:Cardboard box.jpg",
+  "file": "media/box.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "MrBeastRapper",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cardboard_box.jpg"
  },
  {
   "id": "box_open",
-  "title": "File:Box.agr.jpg"
+  "title": "File:Box.agr.jpg",
+  "file": "media/box_open.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "ArnoldReinhold",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Box.agr.jpg"
  },
  {
   "id": "presents",
-  "title": "File:Couple sharing christmas presents.jpg"
+  "title": "File:Couple sharing christmas presents.jpg",
+  "file": "media/presents.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Nenad Stojkovic",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Couple_sharing_christmas_presents.jpg"
  }
 ]
