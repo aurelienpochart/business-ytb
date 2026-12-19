@@ -18,6 +18,16 @@ Règle : chaque lancement lit `analytics/bilan.md`, met à jour ce fichier (ce q
 - **Réemballer un Short mort** : les 16 Shorts et 2 longues réemballés le 05/12 n'ont pas gagné une seule vue en 7 jours (ex. Ryanair 42 → 42, Netflix 41 → 41, Boeing 26 → 26, Disney 2 → 2). YouTube ne redistribue pas une vidéo déjà testée parce que son titre change. **Réemballage arrêté** (règle de BOUCLE.md modifiée le 12/12/2026). (12/12/2026)
 - **Nouvelles règles du 02/12 seules (titre avant script, 8-10 min, miniature choc)** : Hershey 9 vues et 3 % regardé à J+7 (durée vue 0:17), pire que Boeing (32 %) et Temu (34 %) faits avec l'ancienne méthode. L'emballage ne suffit pas ; le problème est la première minute et l'absence d'impressions. (12/12/2026)
 
+## Observations sans conclusion (19/12/2026)
+
+- Kroger à J+8 : 3 vues, 1 % regardé (0:04). L'accroche à la 2e personne est contredite (1 vidéo) ; les deux longues faites aux règles du 02/12 (Hershey, Kroger) sont les pires de la chaîne en part regardée.
+- Shorts 17-19 (référence personnelle : un an de salaire, l'inflation, son plein) à J+7-9 : Walmart 11, Netflix 8, station-service 6. 0 sur 3 au-dessus de 100 vues : **ne marche pas**.
+- Shorts 15-16 à J+11 : Dollar General 440, AriZona 12 : 1 pour, 1 contre, hypothèse close sans conclusion.
+- Duels 20-21 à J+5-6 : Coca/Pepsi 3, Subway/McDonald's 11. Très probablement un échec à J+7 (20-21/12).
+- Toyota/Tesla (Short 22, chiffre du duel dès la 1re image) : 34 vues en 1 jour, meilleur départ depuis Dollar General. Amazon pub (23) : 2 vues le jour même.
+- Children's Place : 11 vues le jour de sortie (bilan le 25/12).
+- Vidéo 15 (retours de cadeaux) : on teste la durée (≈ 6 min au lieu de 8-10), seule variable changée.
+
 ## Observations sans conclusion (16/12/2026)
 
 - Kroger (accroche à la 2e personne) à J+5 : 3 vues, 1 % regardé (0:04), source principale « externe ». Pire que Hershey ; l'accroche à la 2e personne ne retient pas. Bilan formel le 18/12.
@@ -46,10 +56,12 @@ Règle : chaque lancement lit `analytics/bilan.md`, met à jour ce fichier (ce q
 |---|---|---|---|---|
 | 02/12 | 03, 04, 09, 10, 11 | Réemballage (titre « fait + chiffre », miniature choc/duel) | Plus de vues que l'ancien emballage | **ne marche pas** (09/12) : 3 à 8 vues chacune à J+7 |
 | 04/12 | 12 Hershey | Nouvelles règles (titre avant script, 8-10 min, miniature choc) | Part regardée > 30 % et vues/jour > Boeing (6,6) | **ne marche pas** (12/12) : 9 vues, 1,3 vue/jour, 3 % regardé |
-| 05/12 | 13 Kroger | Accroche à la 2e personne (« if you shop at Kroger… »), duel chiffré dans les 10 premières secondes, miniature duel | Part regardée > 30 % ; à comparer à Hershey (même règles, accroche à la 3e personne) | à mesurer le 18/12 |
+| 05/12 | 13 Kroger | Accroche à la 2e personne (« if you shop at Kroger… »), duel chiffré dans les 10 premières secondes, miniature duel | Part regardée > 30 % ; à comparer à Hershey (même règles, accroche à la 3e personne) | **contredite** (19/12) : 3 vues, 1 % regardé à J+8 |
 | 05/12 | 16 Shorts, 05 Ryanair, 07 Netflix | Réemballage titre « marque + fait chiffré » (miniature choc pour les 2 longues) | Plus de vues à J+7 qu'avant le réemballage | **ne marche pas** (12/12) : 0 vue de plus sur les 18 |
-| 05/12 | Shorts 15 Dollar General, 16 AriZona | Série « marque + chiffre » sans lien avec une vidéo longue (carte « More on the channel ») | ≥ 100 vues à J+7 | à mesurer le 14-15/12 |
-| 09/12 | Shorts 17 Walmart, 18 Netflix, 19 station-service | Comparaison à une référence personnelle du spectateur (un an de salaire, l'inflation, son plein d'essence), comme DG vs McDonald's | ≥ 100 vues à J+7 pour au moins 2 des 3 | à mesurer le 17-19/12 |
+| 05/12 | Shorts 15 Dollar General, 16 AriZona | Série « marque + chiffre » sans lien avec une vidéo longue (carte « More on the channel ») | ≥ 100 vues à J+7 | sans conclusion (19/12) : DG 440, AriZona 12 |
+| 09/12 | Shorts 17 Walmart, 18 Netflix, 19 station-service | Comparaison à une référence personnelle du spectateur (un an de salaire, l'inflation, son plein d'essence), comme DG vs McDonald's | ≥ 100 vues à J+7 pour au moins 2 des 3 | **ne marche pas** (19/12) : Walmart 11, Netflix 8, station-service 6 |
 | 12/12 | 14 Children's Place | Boucle ouverte annoncée dans les 20 premières secondes (« pourquoi le prêteur rachète le nom ? »), rappelée à chaque tiers, résolue à la fin ; actualité de 15 jours ; gabarit Timeline | Part regardée > 30 % et vues/jour > médiane des longues (Kroger = témoin) | à mesurer le 25/12 |
 | 12/12 | Shorts 20 Coca-Cola/Pepsi, 21 Subway/McDonald's | Retour au duel « marque A contre marque B » chiffré (comme Ferrari/Toyota 883 vues, DG/McDonald's 440) | ≥ 100 vues à J+7 pour les deux | à mesurer le 20-21/12 |
 | 16/12 | Shorts 22 Toyota/Tesla, 23 Amazon pub/Prime, 24 Starbucks cartes | Chiffre choc à l'écran dès la 1re image (jamais une phrase), duel de deux géants ou référence personnelle (sa carte cadeau) | ≥ 100 vues à J+7 et ≥ 60 % regardé pour au moins 2 des 3 | à mesurer le 24-26/12 |
+| 19/12 | 15 Retours de cadeaux (« keep it ») | Durée courte : ≈ 6 min de narration (1 030 mots) au lieu de 8-10 min ; gabarit Journey, sortie le jour de Noël | Part regardée > 30 % et vues/jour au-dessus de la médiane des longues | à mesurer le 01/01 |
+| 19/12 | Shorts 25 retours/Apple, 26 poulet Costco | Chiffre géant en 1re image (comme Toyota/Tesla) + comparaison à un géant connu (Apple) ou à une unité concrète (5 par seconde) | ≥ 100 vues à J+7 pour au moins 1 des 2 | à mesurer le 27-28/12 |

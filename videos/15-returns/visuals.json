@@ -4,31 +4,12 @@
   "type": "hero",
   "props": {
    "photo": "box",
-   "number": "$20",
-   "label": "a shirt you send back",
-   "kicker": "One return",
-   "numberAt": 1.0,
+   "number": "$30",
+   "label": "to take back a $20 shirt",
+   "kicker": "What a store can spend",
+   "numberAt": 0.1,
    "source": "AP via PBS NewsHour (Nov. 4, 2024)"
   }
- },
- {
-  "at": "c0p0",
-  "type": "numbers",
-  "props": {
-   "title": "What it can cost the store to get it back",
-   "items": [
-    {
-     "value": 30,
-     "prefix": "$",
-     "label": "shipping and handling",
-     "color": "brick",
-     "icon": "Truck"
-    }
-   ],
-   "source": "AP via PBS NewsHour (Nov. 4, 2024)"
-  },
-  "after": "To get it back",
-  "bg": "ups_truck"
  },
  {
   "at": "c0p1",
@@ -533,7 +514,7 @@
    "title": "Cost of handling a return, % of the item's price",
    "bars": [
     {
-     "label": "Retailers' average (NRF)",
+     "label": "NRF average",
      "value": 15,
      "display": "15%",
      "color": "slate"
@@ -545,13 +526,13 @@
      "color": "amber"
     },
     {
-     "label": "$50 item (CBRE)",
+     "label": "$50 item",
      "value": 66,
      "display": "66%",
      "color": "amber"
     },
     {
-     "label": "Cheap items (goTRG)",
+     "label": "Cheap items",
      "value": 100,
      "display": "100%+",
      "color": "brick"
@@ -563,7 +544,7 @@
     9.0,
     13.0
    ],
-   "source": "NRF/ReturnPro (Dec. 2026); CNBC (2025); CBRE via The Conversation (2023); CBS (2023)"
+   "source": "NRF/ReturnPro (Dec. 2026); Optoro via CNBC (2025); CBRE via The Conversation (2023); goTRG via CBS (2023)"
   }
  },
  {

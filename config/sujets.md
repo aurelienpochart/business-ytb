@@ -28,6 +28,7 @@ Piliers : The Business Model, The Supply Chain, Rise & Fall, The Hidden Economic
 - [ ] Uber : pourquoi une course coûte plus cher qu'un taxi aujourd'hui (Hidden Economics, Question)
 - [ ] Le pourboire : comment la tablette à 25 % a changé l'Amérique (Hidden Economics, Question)
 - [ ] L'iPhone : ce que coûte vraiment un iPhone à 1 199 $ (Supply Chain, Journey)
+- [x] 15 Retours de cadeaux : Amazon dit « keep it », un retour de 20 $ peut coûter 30 $ ; 18,6 % des achats des fêtes attendus en retour (Supply Chain, Journey ; 19/12, rapport NRF du 18/12)
 
 ## Shorts originaux
 
@@ -51,9 +52,10 @@ Formule obligatoire (BOUCLE.md, « Shorts ») : marque connue + comparaison chif
 - [x] 17 Walmart vend un an de salaire médian en moins de 3 secondes (713 Md$)
 - [x] 18 Netflix +150 % depuis 2011 (7,99 $ → 19,99 $), l'inflation dit 11,97 $
 - [x] 24 Starbucks : 222 M$ de cartes jamais dépensées (breakage FY2025), ~8 % du résultat d'exploitation
-- [ ] Costco poulet rôti à 4,99 $ depuis 2009 (pas avant fin décembre : Costco hot-dog le 5/12)
+- [x] 26 Costco : 157 M de poulets rôtis en 2025, 5 par seconde, toujours 4,99 $ depuis 2009
 - [x] 20 Coca-Cola fait plus de bénéfice d'exploitation que PepsiCo avec la moitié des ventes (13,7 Md$ contre 11,5 Md$, 2025)
 - [x] 21 Subway a perdu ≈ 8 000 restaurants américains depuis 2015 et en a encore plus que McDonald's (< 19 000 contre 13 706)
 - [ ] Starbucks contre McDonald's : nombre de restaurants aux États-Unis (vérifier les chiffres 2025)
 - [x] 22 Toyota vend 7x plus de voitures que Tesla (11,3 M contre 1,64 M en 2025), Tesla vaut 5x plus (1,43 T$ contre 272 Md$, mi-déc. 2026)
 - [x] 23 Amazon gagne plus avec la pub (68,6 Md$) qu'avec Prime et tous ses abonnements (49,6 Md$) en 2025
+- [x] 25 Les Américains ont renvoyé 850 Md$ de marchandises en 2025, deux fois le chiffre d'affaires d'Apple (416 Md$)
