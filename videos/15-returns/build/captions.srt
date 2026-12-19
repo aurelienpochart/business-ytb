@@ -1,0 +1,487 @@
+1
+00:00:00,300 --> 00:00:02,121
+Picture a twenty dollar shirt.
+
+2
+00:00:02,121 --> 00:00:04,792
+To get it back from you, the store can spend
+
+3
+00:00:04,792 --> 00:00:07,220
+thirty dollars on shipping and handling.
+
+4
+00:00:07,670 --> 00:00:10,351
+So sometimes Amazon just says: keep it.
+
+5
+00:00:10,351 --> 00:00:11,658
+Here's your refund.
+
+6
+00:00:11,658 --> 00:00:13,995
+And this week, the timing matters.
+
+7
+00:00:13,995 --> 00:00:17,432
+If you opened presents this morning, stores expect
+
+8
+00:00:17,432 --> 00:00:20,870
+almost one in five holiday purchases to come back.
+
+9
+00:00:21,320 --> 00:00:23,915
+So today, we're going to follow one returned gift,
+
+10
+00:00:23,915 --> 00:00:26,250
+from your living room to wherever it ends up.
+
+11
+00:00:26,250 --> 00:00:28,689
+And by the end, you'll see why for some stores,
+
+12
+00:00:28,689 --> 00:00:31,440
+the cheapest return is the one that never comes back.
+
+13
+00:00:35,040 --> 00:00:39,520
+The National Retail Federation published its holiday forecast last week.
+
+14
+00:00:39,520 --> 00:00:43,627
+Retailers expect eighteen point six percent of what we bought this
+
+15
+00:00:43,627 --> 00:00:47,920
+season to be returned, up from sixteen point eight percent last year.
+
+16
+00:00:48,370 --> 00:00:51,456
+Americans are expected to spend about one point
+
+17
+00:00:51,456 --> 00:00:54,806
+zero one trillion dollars in November and December.
+
+18
+00:00:54,806 --> 00:00:58,352
+Apply that return rate, and that's roughly one hundred
+
+19
+00:00:58,352 --> 00:01:01,635
+eighty eight billion dollars of stuff headed back.
+
+20
+00:01:01,635 --> 00:01:05,050
+That's our estimate, but it's in the right ballpark.
+
+21
+00:01:05,500 --> 00:01:08,048
+Over a whole year, it's even bigger.
+
+22
+00:01:08,048 --> 00:01:11,233
+Americans sent back about eight hundred fifty
+
+23
+00:01:11,233 --> 00:01:13,994
+billion dollars of merchandise in 2025.
+
+24
+00:01:13,994 --> 00:01:19,019
+That's almost sixteen cents of every dollar spent in a store or online.
+
+25
+00:01:19,019 --> 00:01:21,425
+Back in 2020, it was under eleven.
+
+26
+00:01:21,425 --> 00:01:25,248
+So what actually happens after you hand that box back?
+
+27
+00:01:25,248 --> 00:01:26,380
+Let's follow it.
+
+28
+00:01:27,480 --> 00:01:30,258
+Stop one is the easy part, for you.
+
+29
+00:01:30,258 --> 00:01:34,543
+You print a code, walk into a store, and hand it over.
+
+30
+00:01:34,543 --> 00:01:37,480
+Often no box, no label, no questions.
+
+31
+00:01:37,930 --> 00:01:40,251
+But free for you doesn't mean free.
+
+32
+00:01:40,251 --> 00:01:42,771
+From this moment, the store is paying.
+
+33
+00:01:42,771 --> 00:01:45,424
+Stop two is a truck going the wrong way.
+
+34
+00:01:45,424 --> 00:01:49,271
+Someone has to pack your item, label it, and haul it back.
+
+35
+00:01:49,271 --> 00:01:52,919
+Shipping a return is the opposite of shipping an order.
+
+36
+00:01:52,919 --> 00:01:56,566
+Instead of one warehouse sending millions of boxes out,
+
+37
+00:01:56,566 --> 00:02:01,010
+millions of single boxes come back, one at a time, from everywhere.
+
+38
+00:02:01,460 --> 00:02:04,821
+That's why more retailers have started charging for it.
+
+39
+00:02:04,821 --> 00:02:08,182
+In 2022, forty one percent charged for return shipping,
+
+40
+00:02:08,182 --> 00:02:10,931
+up from thirty three percent the year before.
+
+41
+00:02:10,931 --> 00:02:13,620
+But the truck is just the start of the bill.
+
+42
+00:02:14,720 --> 00:02:17,014
+Stop three is a returns center.
+
+43
+00:02:17,014 --> 00:02:22,933
+Here, a worker opens your box, checks what's inside, and decides what it is now.
+
+44
+00:02:22,933 --> 00:02:23,229
+New?
+
+45
+00:02:23,229 --> 00:02:23,895
+Open box?
+
+46
+00:02:23,895 --> 00:02:24,487
+Damaged?
+
+47
+00:02:24,487 --> 00:02:25,597
+Missing a part?
+
+48
+00:02:25,597 --> 00:02:28,630
+Processing a return can take two to three
+
+49
+00:02:28,630 --> 00:02:31,960
+times as long as shipping the original order.
+
+50
+00:02:32,410 --> 00:02:33,920
+So what does it cost?
+
+51
+00:02:33,920 --> 00:02:37,658
+It depends on who you ask, and on what's in the box.
+
+52
+00:02:37,658 --> 00:02:41,037
+Retailers told the federation that, on average,
+
+53
+00:02:41,037 --> 00:02:45,782
+they spend fifteen percent of an item's price handling its return.
+
+54
+00:02:45,782 --> 00:02:50,239
+The returns company Optoro puts the average at thirty percent.
+
+55
+00:02:50,239 --> 00:02:55,919
+For a fifty dollar item, the real estate firm CBRE estimated sixty six percent.
+
+56
+00:02:55,919 --> 00:03:00,376
+And for cheap things, the boss of one returns company says the
+
+57
+00:03:00,376 --> 00:03:04,690
+cost can hit a hundred percent of the item's value, or more.
+
+58
+00:03:05,140 --> 00:03:06,547
+Notice the pattern.
+
+59
+00:03:06,547 --> 00:03:09,657
+The cost of handling a box barely changes.
+
+60
+00:03:09,657 --> 00:03:11,287
+The value inside does.
+
+61
+00:03:11,287 --> 00:03:14,545
+So the cheaper the gift, the worse the math.
+
+62
+00:03:14,545 --> 00:03:18,100
+Hold on to that, because it explains the ending.
+
+63
+00:03:19,200 --> 00:03:20,422
+Now the good news.
+
+64
+00:03:20,422 --> 00:03:23,612
+More than eighty five percent of returned goods
+
+65
+00:03:23,612 --> 00:03:26,599
+can go back on a shelf, according to Optoro.
+
+66
+00:03:26,599 --> 00:03:28,160
+Some do, at full price.
+
+67
+00:03:28,610 --> 00:03:29,611
+But many don't.
+
+68
+00:03:29,611 --> 00:03:32,948
+A sweater with no tags, a gadget in an opened box,
+
+69
+00:03:32,948 --> 00:03:36,619
+the wrong size in a style that's already out of season.
+
+70
+00:03:36,619 --> 00:03:40,290
+Those get marked down as open box, or sold off in bulk.
+
+71
+00:03:40,740 --> 00:03:42,568
+That's the pallet business.
+
+72
+00:03:42,568 --> 00:03:47,780
+One reseller told Marketplace he buys whole truckloads of Sam's Club returns,
+
+73
+00:03:47,780 --> 00:03:53,195
+worth up to eighty five thousand dollars at retail, and pays a fraction of that.
+
+74
+00:03:53,195 --> 00:03:57,189
+Those boxes end up at bin stores, flea markets, and online.
+
+75
+00:03:57,189 --> 00:04:00,506
+So your returned gift might be someone's bargain.
+
+76
+00:04:00,506 --> 00:04:02,740
+Or it might not make it that far.
+
+77
+00:04:03,840 --> 00:04:06,756
+Some returns aren't worth even a pallet.
+
+78
+00:04:06,756 --> 00:04:10,910
+In 2022, about nine and a half billion pounds of returned
+
+79
+00:04:10,910 --> 00:04:15,065
+goods went to landfills in the U.S., according to Optoro.
+
+80
+00:04:15,065 --> 00:04:16,960
+That's nearly double 2019.
+
+81
+00:04:17,410 --> 00:04:21,158
+And all those trucks going backward added about twenty
+
+82
+00:04:21,158 --> 00:04:24,836
+four million metric tons of carbon dioxide that year.
+
+83
+00:04:24,836 --> 00:04:26,571
+So now the math is clear.
+
+84
+00:04:26,571 --> 00:04:29,625
+For a cheap item, the store pays to ship it,
+
+85
+00:04:29,625 --> 00:04:33,650
+pays to inspect it, and may still end up throwing it away.
+
+86
+00:04:33,650 --> 00:04:36,010
+Which brings us back to the start.
+
+87
+00:04:37,110 --> 00:04:39,045
+Enter the returnless refund.
+
+88
+00:04:39,045 --> 00:04:42,570
+You ask to send something back, and instead you get
+
+89
+00:04:42,570 --> 00:04:45,818
+your money and a message: no need to return it.
+
+90
+00:04:45,818 --> 00:04:50,379
+Amazon has done this for years, and in 2024 it let outside sellers
+
+91
+00:04:50,379 --> 00:04:54,940
+who use its warehouses do it for items under seventy five dollars.
+
+92
+00:04:54,940 --> 00:04:58,672
+Walmart gave its marketplace sellers a similar option.
+
+93
+00:04:58,672 --> 00:05:00,538
+Target and Chewy do it too.
+
+94
+00:05:00,538 --> 00:05:05,790
+Some Chewy customers were even told to donate the item to an animal shelter.
+
+95
+00:05:06,240 --> 00:05:08,385
+It's more common than you'd think.
+
+96
+00:05:08,385 --> 00:05:12,361
+One returns company found that fifty nine percent of businesses
+
+97
+00:05:12,361 --> 00:05:16,336
+have a keep it option for returns that aren't worth collecting.
+
+98
+00:05:16,336 --> 00:05:18,040
+Think big bags of dog food.
+
+99
+00:05:18,490 --> 00:05:19,958
+But don't count on it.
+
+100
+00:05:19,958 --> 00:05:22,161
+Stores almost never advertise it.
+
+101
+00:05:22,161 --> 00:05:26,432
+Software decides, based on your history of buying and returning,
+
+102
+00:05:26,432 --> 00:05:30,504
+the shipping cost, and how much demand there is for the item.
+
+103
+00:05:30,504 --> 00:05:33,774
+And as Optoro's CEO put it, often, a store's most
+
+104
+00:05:33,774 --> 00:05:37,712
+profitable customers are also the ones who return the most.
+
+105
+00:05:37,712 --> 00:05:41,650
+Keeping them happy is cheaper than one more box on a truck.
+
+106
+00:05:42,750 --> 00:05:44,460
+There's a dark side too.
+
+107
+00:05:44,460 --> 00:05:50,019
+About nine percent of all returns are fraudulent, according to the federation.
+
+108
+00:05:50,019 --> 00:05:52,869
+Empty boxes, worn clothes, stolen goods.
+
+109
+00:05:52,869 --> 00:05:57,430
+On eight hundred fifty billion dollars, that's tens of billions.
+
+110
+00:05:57,880 --> 00:06:01,280
+So who pays for all of it, the trucks, the inspections,
+
+111
+00:06:01,280 --> 00:06:04,927
+the pallets, the landfill and the refunds without a return?
+
+112
+00:06:04,927 --> 00:06:06,225
+The store pays first.
+
+113
+00:06:06,225 --> 00:06:09,440
+Then it decides where to put that cost: return fees,
+
+114
+00:06:09,440 --> 00:06:12,160
+stricter rules, or the prices everyone pays.
+
+115
+00:06:12,160 --> 00:06:14,880
+That's the hidden price tag on free returns.
+
+116
+00:06:15,330 --> 00:06:17,865
+So, the journey of a returned gift.
+
+117
+00:06:17,865 --> 00:06:20,183
+A free drop-off that isn't free.
+
+118
+00:06:20,183 --> 00:06:24,456
+A warehouse where the box can cost more than what's inside.
+
+119
+00:06:24,456 --> 00:06:27,281
+A pallet, a bargain bin, or a landfill.
+
+120
+00:06:27,281 --> 00:06:30,251
+And for a growing number of cheap things,
+
+121
+00:06:30,251 --> 00:06:34,090
+the cheapest return is the one that never comes back.
+
+122
+00:06:34,540 --> 00:06:37,900
+Tell us in the comments: what's the one gift you're returning this year?
