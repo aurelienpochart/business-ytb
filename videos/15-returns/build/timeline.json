@@ -1,6 +1,6 @@
 {
-  "duration": 398.9,
-  "ident": 31.74,
+  "duration": 396.02,
+  "ident": 31.78,
   "segments": [
     {
       "id": "c0p0",
@@ -8,191 +8,191 @@
       "chapter_title": "Keep it",
       "text": "Picture a twenty dollar shirt. To get it back from you, the store can spend thirty dollars on shipping and handling.",
       "start": 0.3,
-      "end": 7.22
+      "end": 7.86
     },
     {
       "id": "c0p1",
       "chapter": 0,
       "chapter_title": "Keep it",
       "text": "So sometimes Amazon just says: keep it. Here's your refund. And this week, the timing matters. If you opened presents this morning, stores expect almost one in five holiday purchases to come back.",
-      "start": 7.67,
-      "end": 20.87
+      "start": 8.31,
+      "end": 20.91
     },
     {
       "id": "c0p2",
       "chapter": 0,
       "chapter_title": "Keep it",
       "text": "So today, we're going to follow one returned gift, from your living room to wherever it ends up. And by the end, you'll see why for some stores, the cheapest return is the one that never comes back.",
-      "start": 21.32,
-      "end": 31.44
+      "start": 21.36,
+      "end": 31.48
     },
     {
       "id": "c1p0",
       "chapter": 1,
       "chapter_title": "One in five",
       "text": "The National Retail Federation published its holiday forecast last week. Retailers expect eighteen point six percent of what we bought this season to be returned, up from sixteen point eight percent last year.",
-      "start": 35.04,
-      "end": 47.92
+      "start": 35.08,
+      "end": 47.8
     },
     {
       "id": "c1p1",
       "chapter": 1,
       "chapter_title": "One in five",
       "text": "Americans are expected to spend about one point zero one trillion dollars in November and December. Apply that return rate, and that's roughly one hundred eighty eight billion dollars of stuff headed back. That's our estimate, but it's in the right ballpark.",
-      "start": 48.37,
-      "end": 65.05
+      "start": 48.25,
+      "end": 63.85
     },
     {
       "id": "c1p2",
       "chapter": 1,
       "chapter_title": "One in five",
       "text": "Over a whole year, it's even bigger. Americans sent back about eight hundred fifty billion dollars of merchandise in 2025. That's almost sixteen cents of every dollar spent in a store or online. Back in 2020, it was under eleven. So what actually happens after you hand that box back? Let's follow it.",
-      "start": 65.5,
-      "end": 86.38
+      "start": 64.3,
+      "end": 84.18
     },
     {
       "id": "c2p0",
       "chapter": 2,
       "chapter_title": "The drop-off",
       "text": "Stop one is the easy part, for you. You print a code, walk into a store, and hand it over. Often no box, no label, no questions.",
-      "start": 87.48,
-      "end": 97.48
+      "start": 85.28,
+      "end": 94.2
     },
     {
       "id": "c2p1",
       "chapter": 2,
       "chapter_title": "The drop-off",
       "text": "But free for you doesn't mean free. From this moment, the store is paying. Stop two is a truck going the wrong way. Someone has to pack your item, label it, and haul it back. Shipping a return is the opposite of shipping an order. Instead of one warehouse sending millions of boxes out, millions of single boxes come back, one at a time, from everywhere.",
-      "start": 97.93,
-      "end": 121.01
+      "start": 94.65,
+      "end": 117.65
     },
     {
       "id": "c2p2",
       "chapter": 2,
       "chapter_title": "The drop-off",
       "text": "That's why more retailers have started charging for it. In 2022, forty one percent charged for return shipping, up from thirty three percent the year before. But the truck is just the start of the bill.",
-      "start": 121.46,
-      "end": 133.62
+      "start": 118.1,
+      "end": 130.98
     },
     {
       "id": "c3p0",
       "chapter": 3,
       "chapter_title": "The returns center",
       "text": "Stop three is a returns center. Here, a worker opens your box, checks what's inside, and decides what it is now. New? Open box? Damaged? Missing a part? Processing a return can take two to three times as long as shipping the original order.",
-      "start": 134.72,
-      "end": 151.96
+      "start": 132.08,
+      "end": 149.72
     },
     {
       "id": "c3p1",
       "chapter": 3,
       "chapter_title": "The returns center",
       "text": "So what does it cost? It depends on who you ask, and on what's in the box. Retailers told the federation that, on average, they spend fifteen percent of an item's price handling its return. The returns company Optoro puts the average at thirty percent. For a fifty dollar item, the real estate firm CBRE estimated sixty six percent. And for cheap things, the boss of one returns company says the cost can hit a hundred percent of the item's value, or more.",
-      "start": 152.41,
-      "end": 184.69
+      "start": 150.17,
+      "end": 181.01
     },
     {
       "id": "c3p2",
       "chapter": 3,
       "chapter_title": "The returns center",
       "text": "Notice the pattern. The cost of handling a box barely changes. The value inside does. So the cheaper the gift, the worse the math. Hold on to that, because it explains the ending.",
-      "start": 185.14,
-      "end": 198.1
+      "start": 181.46,
+      "end": 195.54
     },
     {
       "id": "c4p0",
       "chapter": 4,
       "chapter_title": "A second life",
       "text": "Now the good news. More than eighty five percent of returned goods can go back on a shelf, according to Optoro. Some do, at full price.",
-      "start": 199.2,
-      "end": 208.16
+      "start": 196.64,
+      "end": 205.4
     },
     {
       "id": "c4p1",
       "chapter": 4,
       "chapter_title": "A second life",
       "text": "But many don't. A sweater with no tags, a gadget in an opened box, the wrong size in a style that's already out of season. Those get marked down as open box, or sold off in bulk.",
-      "start": 208.61,
-      "end": 220.29
+      "start": 205.85,
+      "end": 217.53
     },
     {
       "id": "c4p2",
       "chapter": 4,
       "chapter_title": "A second life",
       "text": "That's the pallet business. One reseller told Marketplace he buys whole truckloads of Sam's Club returns, worth up to eighty five thousand dollars at retail, and pays a fraction of that. Those boxes end up at bin stores, flea markets, and online. So your returned gift might be someone's bargain. Or it might not make it that far.",
-      "start": 220.74,
-      "end": 242.74
+      "start": 217.98,
+      "end": 239.98
     },
     {
       "id": "c5p0",
       "chapter": 5,
       "chapter_title": "The dead end",
       "text": "Some returns aren't worth even a pallet. In 2022, about nine and a half billion pounds of returned goods went to landfills in the U.S., according to Optoro. That's nearly double 2019.",
-      "start": 243.84,
-      "end": 256.96
+      "start": 241.08,
+      "end": 254.8
     },
     {
       "id": "c5p1",
       "chapter": 5,
       "chapter_title": "The dead end",
       "text": "And all those trucks going backward added about twenty four million metric tons of carbon dioxide that year. So now the math is clear. For a cheap item, the store pays to ship it, pays to inspect it, and may still end up throwing it away. Which brings us back to the start.",
-      "start": 257.41,
-      "end": 276.01
+      "start": 255.25,
+      "end": 273.97
     },
     {
       "id": "c6p0",
       "chapter": 6,
       "chapter_title": "Keep it",
       "text": "Enter the returnless refund. You ask to send something back, and instead you get your money and a message: no need to return it. Amazon has done this for years, and in 2024 it let outside sellers who use its warehouses do it for items under seventy five dollars. Walmart gave its marketplace sellers a similar option. Target and Chewy do it too. Some Chewy customers were even told to donate the item to an animal shelter.",
-      "start": 277.11,
-      "end": 305.79
+      "start": 275.07,
+      "end": 301.79
     },
     {
       "id": "c6p1",
       "chapter": 6,
       "chapter_title": "Keep it",
       "text": "It's more common than you'd think. One returns company found that fifty nine percent of businesses have a keep it option for returns that aren't worth collecting. Think big bags of dog food.",
-      "start": 306.24,
-      "end": 318.04
+      "start": 302.24,
+      "end": 312.52
     },
     {
       "id": "c6p2",
       "chapter": 6,
       "chapter_title": "Keep it",
       "text": "But don't count on it. Stores almost never advertise it. Software decides, based on your history of buying and returning, the shipping cost, and how much demand there is for the item. And as Optoro's CEO put it, often, a store's most profitable customers are also the ones who return the most. Keeping them happy is cheaper than one more box on a truck.",
-      "start": 318.49,
-      "end": 341.65
+      "start": 312.97,
+      "end": 336.13
     },
     {
       "id": "c7p0",
       "chapter": 7,
       "chapter_title": "Who pays",
       "text": "There's a dark side too. About nine percent of all returns are fraudulent, according to the federation. Empty boxes, worn clothes, stolen goods. On eight hundred fifty billion dollars, that's tens of billions.",
-      "start": 342.75,
-      "end": 357.43
+      "start": 337.23,
+      "end": 351.91
     },
     {
       "id": "c7p1",
       "chapter": 7,
       "chapter_title": "Who pays",
       "text": "So who pays for all of it, the trucks, the inspections, the pallets, the landfill and the refunds without a return? The store pays first. Then it decides where to put that cost: return fees, stricter rules, or the prices everyone pays. That's the hidden price tag on free returns.",
-      "start": 357.88,
-      "end": 374.88
+      "start": 352.36,
+      "end": 372.36
     },
     {
       "id": "c7p2",
       "chapter": 7,
       "chapter_title": "Who pays",
       "text": "So, the journey of a returned gift. A free drop-off that isn't free. A warehouse where the box can cost more than what's inside. A pallet, a bargain bin, or a landfill. And for a growing number of cheap things, the cheapest return is the one that never comes back.",
-      "start": 375.33,
-      "end": 394.09
+      "start": 372.81,
+      "end": 390.57
     },
     {
       "id": "c7p3",
       "chapter": 7,
       "chapter_title": "Who pays",
       "text": "Tell us in the comments: what's the one gift you're returning this year?",
-      "start": 394.54,
-      "end": 397.9
+      "start": 391.02,
+      "end": 395.02
     }
   ]
 }
