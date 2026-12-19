@@ -312,6 +312,12 @@
       "folder": "videos/shorts-originaux/26-costco-chicken",
       "video_id": "l9VQkANQAoU",
       "publish_at": "2026-12-20T17:00:00Z"
+    },
+    {
+      "kind": "long",
+      "folder": "videos/15-returns",
+      "video_id": "TSAHpT6gja0",
+      "publish_at": "2026-12-25T15:00:00Z"
     }
   ]
 }
