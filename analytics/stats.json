@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:30:51Z",
+ "generated_at": "2026-12-19T09:31:11Z",
  "videos": [
   {
    "id": "7u5rmYz2k-M",
@@ -808,7 +808,7 @@
    "duration": "PT40S",
    "privacy": "public",
    "stats": {
-    "viewCount": "22",
+    "viewCount": "23",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -989,12 +989,75 @@
    "region_restriction": null
   },
   {
+   "id": "4f0fBeQMuWU",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/22-toyota-tesla",
+   "publish_at": "2026-12-17T17:00:00Z",
+   "title": "Toyota Sells 7x More Cars Than Tesla. Tesla Is Worth 5x More",
+   "duration": "PT40S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "34",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
    "id": "edblD8uH3qE",
    "kind": "long",
    "folder": "videos/14-childrens-place",
    "publish_at": "2026-12-18T15:00:00Z",
    "title": "Children's Place Made $187M in 2021. Now Every Store Is Closing",
    "duration": "PT8M29S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "11",
+    "likeCount": "1",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "AWpWJMI-vhk",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/23-amazon-ads",
+   "publish_at": "2026-12-18T17:00:00Z",
+   "title": "Amazon Makes More From Ads Than From Prime: $68.6B vs $49.6B",
+   "duration": "PT42S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "2",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "0-E1nDxh_Ys",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/24-starbucks-gift-cards",
+   "publish_at": "2026-12-19T17:00:00Z",
+   "title": "Starbucks Made $222M From Gift Card Money Nobody Spent",
+   "duration": "PT38S",
    "privacy": "private",
    "stats": {
     "viewCount": "0",
@@ -1013,7 +1076,7 @@
  "channel": [
   {
    "kind": "youtube#channel",
-   "etag": "lo9ZgkIx-Ts5wXvqAFaKuIJShlI",
+   "etag": "9pywG72FCsvSYY915ECRW5VTwvI",
    "id": "UC9jo-GByFScs7WJmBfq8nSg",
    "snippet": {
     "title": "The Cost Curve",
@@ -1045,10 +1108,10 @@
     "country": "FR"
    },
    "statistics": {
-    "viewCount": "4037",
+    "viewCount": "4072",
     "subscriberCount": "14",
     "hiddenSubscriberCount": false,
-    "videoCount": "46"
+    "videoCount": "49"
    }
   }
  ],
@@ -1221,10 +1284,10 @@
     ],
     [
      "TDbv5RtNxL4",
-     20,
+     23,
      2,
-     14,
-     35.29,
+     12,
+     30.48,
      0,
      0
     ],
@@ -1252,6 +1315,15 @@
      1,
      22,
      39.52,
+     0,
+     0
+    ],
+    [
+     "R0hKR7lHGeo",
+     11,
+     0,
+     9,
+     24.79,
      0,
      0
     ],
@@ -1531,8 +1603,8 @@
    "rows": [
     [
      "SHORTS",
-     2296,
-     425
+     2307,
+     426
     ],
     [
      "SUBSCRIBER",
@@ -1541,7 +1613,7 @@
     ],
     [
      "YT_SEARCH",
-     175,
+     178,
      70
     ],
     [
@@ -1963,6 +2035,24 @@
     [
      "2026-12-13",
      8,
+     0,
+     0
+    ],
+    [
+     "2026-12-14",
+     8,
+     0,
+     0
+    ],
+    [
+     "2026-12-15",
+     5,
+     0,
+     0
+    ],
+    [
+     "2026-12-16",
+     1,
      0,
      0
     ]
