@@ -1,0 +1,49 @@
+{
+  "_doc": "Veille « ce qui cartonne » (analytics/veille.py, workflow veille.yml). Chaînes de référence suivies + recherches YouTube des vidéos les plus vues du mois. La boucle peut ajouter une chaîne qui sort souvent dans les recherches, ou retirer une recherche qui ne ramène que du hors-sujet (pipeline/BOUCLE.md, étape Veille). Une chaîne peut être donnée par son @handle ou son ID UC…; les chaînes hors pays anglophones (champ country) et les titres visant l'Inde sont écartés des recherches.",
+  "region": "US",
+  "days": 30,
+  "channels": [
+    "UCQMyhrt92_8XM0KgZH6VnRg",
+    "@modernmba",
+    "@MagnatesMedia",
+    "@BusinessCasual",
+    "@EconomicsExplained",
+    "@HowMoneyWorks",
+    "@LogicallyAnswered",
+    "@ColdFusion",
+    "@Wendoverproductions",
+    "@CNBCMakeIt",
+    "@CNBC",
+    "UCOwywQzlbTTWdZA0Oxwhf9w",
+    "UC1bju5oNdtBEod9jBjVgLDw",
+    "UC0-C8k4WDmeEY9Gk-XgvHmA"
+  ],
+  "queries_long": [
+    "decline of what happened",
+    "fast food chain struggling",
+    "why chain is closing stores",
+    "why is so expensive now",
+    "grocery prices america",
+    "costco walmart target",
+    "how company makes money",
+    "restaurant chain collapse",
+    "shrinkflation prices",
+    "business documentary brand"
+  ],
+  "queries_short": [
+    "costco",
+    "mcdonalds price",
+    "walmart",
+    "starbucks",
+    "fast food prices",
+    "company facts",
+    "money facts usa",
+    "price comparison usa"
+  ],
+  "_channels_notes": {
+    "UCQMyhrt92_8XM0KgZH6VnRg": "Company Man",
+    "UCOwywQzlbTTWdZA0Oxwhf9w": "Mr. Company (chaînes de fast-food en crise)",
+    "UC1bju5oNdtBEod9jBjVgLDw": "rooked.",
+    "UC0-C8k4WDmeEY9Gk-XgvHmA": "Economics Decoded"
+  }
+}

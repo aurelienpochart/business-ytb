@@ -27,6 +27,7 @@ Une vidéo déjà envoyée reste programmée : pour l'empêcher de sortir, la re
    - Dans `analytics/stats.json` (étape 3), une vidéo avec `rejection`, `failure`, `upload_status` = rejected/failed, `age_restricted` ou `region_restriction` compte comme un signal négatif ci-dessous.
    - Un échec d'envoi, une réclamation Content ID, un avertissement, une monétisation limitée ou un refus YPP signalé dans le dépôt ou la mémoire du projet : mettre `active` à `false`, ne rien envoyer, prévenir aurelien (retour à la validation manuelle, checklist de conformité).
 3. **Statistiques** : lancer le workflow `stats.yml` (lecture seule) sur la branche de production et lire `analytics/stats.json` (vues de chaque vidéo ; impressions, CTR, rétention et sources de trafic quand le jeton a le droit `yt-analytics.readonly`). S'en servir pour les étapes 4 à 6 : refaire ce qui marche, abandonner ce qui ne marche pas.
+3 ter. **Veille « ce qui cartonne »** (section « Veille », demande d'aurelien du 21/12/2026) : lancer `veille.yml`, lire `analytics/veille.md` et regarder les planches `analytics/veille-miniatures.jpg` et `analytics/veille-shorts.jpg`, faire 3 à 5 recherches web, puis mettre à jour `config/veille.md` et en tirer ce que la production du jour change.
 3 bis. **Apprendre** (section « Apprendre de chaque vidéo ») : lire `analytics/bilan.md`, mettre à jour `config/lecons.md`, et décider ce que la prochaine vidéo change.
 4. **Réemballage : arrêté le 12/12/2026.** Preuve : les 5 longues réemballées le 02/12 et les 18 vidéos réemballées le 05/12 n'ont gagné aucune vue à J+7 (config/lecons.md). Ne plus réemballer ; `repackage.yml` reste disponible pour corriger un titre fautif.
 5. **Vidéo longue** : seulement si aucune entrée `kind: long` de `config/calendar.json` n'a de `publish_at` dans le futur (sinon passer à l'étape 6). Au plus 1 par semaine.
@@ -36,7 +37,25 @@ Une vidéo déjà envoyée reste programmée : pour l'empêcher de sortir, la re
 6. **Shorts originaux** : 3 le mercredi, 2 le samedi (5 par semaine), `videos/shorts-originaux/<n>`, `publish_at` = `auto` (un par jour, 17 h UTC). Ne pas en produire si 6 Shorts ou plus sont déjà programmés dans le futur. Formule : section « Shorts ».
 7. Commiter les IDs YouTube (les workflows le font) et cocher les sujets dans `config/sujets.md`.
 7 bis. **Entretien de la chaîne** (section plus bas) : ajouter chaque nouvelle vidéo dans la bonne playlist de `config/playlists.json` (le push lance `channel.yml`), lire `analytics/comments.json` et répondre aux commentaires sans réponse dans `config/replies.json`.
-8. Compte rendu final court : titres, dates de sortie (heure de Paris), liens YouTube, miniature retenue, réemballages faits, 3 chiffres de la semaine (vues totales, meilleure vidéo, part regardée médiane), la leçon apprise et l'expérience lancée.
+8. Compte rendu final court : titres, dates de sortie (heure de Paris), liens YouTube, miniature retenue, réemballages faits, 3 chiffres de la semaine (vues totales, meilleure vidéo, part regardée médiane), la leçon apprise, l'expérience lancée et ce que la veille a fait changer (avec l'exemple dont on s'est inspiré).
+
+## Veille : prendre exemple sur ce qui fait des millions de vues (depuis le 21/12/2026)
+
+Demande d'aurelien : « adapte la chaîne au fur et à mesure avec ce qui fonctionne sur YouTube, renseigne-toi à chaque boucle sur ce qui fait des millions de vues et prends exemple ». Nos propres chiffres (section « Apprendre ») disent ce qui marche chez nous ; la veille dit ce qui marche chez les autres, à une échelle où les chiffres sont fiables.
+
+À chaque lancement, après `stats.yml` :
+1. Lancer `veille.yml` (lecture seule, ~1 500 unités de quota) sur la branche de production et attendre le commit. Il écrit `analytics/veille.md` : outliers des chaînes de référence (vidéo à 1,5x et plus la médiane de sa chaîne, le meilleur signal de ce qui plaît au-delà du public habituel), vidéos longues et Shorts les plus vus du mois aux États-Unis, repères chiffrés sur les titres, et deux planches de miniatures.
+2. Lire les planches (outil Read sur les .jpg) et les tableaux. Compléter par 3 à 5 recherches web : actualité de la semaine sur les marques du quotidien américain, et ce qu'on dit des formats qui montent (Shorts, durées, accroches).
+3. Écrire dans `config/veille.md` une entrée datée : 3 à 6 constats concrets (sujet, angle, structure de titre, miniature, durée, rythme des Shorts), chacun avec ses exemples chiffrés (titre, chaîne, vues, multiple), et ce que la boucle en fait aujourd'hui.
+4. Appliquer à la production du jour :
+   - **Sujet et angle** : préférer un sujet de la même famille qu'un outlier récent (même catégorie de marque, même tension), traité sous un angle et avec des faits à nous. Un sujet qui vient de cartonner chez une grosse chaîne est pris si notre angle est différent (autre chiffre, autre question) ; jamais le même angle.
+   - **Titre** : reprendre la **structure** qui marche (ex. « [Marque] Has 90% Margins. Most Still Go Broke. », « Why [habitude] Suddenly Disappeared »), avec nos mots. Au moins 3 des 10 titres candidats de `titres.md` suivent une structure vue dans la veille, en notant laquelle.
+   - **Miniature** : comparer la nôtre, réduite, à la planche ; corriger ce qui la rend moins lisible ou moins intrigante (taille de l'objet, contraste, nombre de mots).
+   - **Durée et format** : si la veille montre durablement autre chose que nos règles (durée, rythme), le tester comme variable de la vidéo (`experience.json`, une seule à la fois) avant d'en faire une règle.
+5. Quand un constat de veille se vérifie sur nos propres vidéos (section « Apprendre »), le passer dans `config/lecons.md` et modifier la règle concernée de ce fichier, avec la date et la preuve.
+6. Tous les mois environ : retirer de `config/veille.json` une chaîne qui ne publie plus, ajouter une chaîne qui revient souvent dans les recherches (push de `config/veille.json` = nouvelle veille).
+
+Limites : s'inspirer n'est pas copier. Jamais de titre repris mot pour mot, de script paraphrasé, d'extrait, de miniature ou d'image d'une autre chaîne (règle YouTube sur le contenu réutilisé et inauthentique, checklist de conformité). Les règles de conformité et de la charte passent avant ce qui fait des vues (pas de sensationnalisme faux, pas d'accusation non sourcée, pas de politique partisane).
 
 ## Emballage d'abord (vidéo longue)
 

@@ -1,0 +1,24 @@
+# Veille : ce qui fait des millions de vues (journal)
+
+Tenu par la boucle à chaque lancement (pipeline/BOUCLE.md, section « Veille »). Une entrée datée par lancement, la plus récente en haut : constats chiffrés tirés de `analytics/veille.md` et des recherches web, puis ce que la production du jour en fait. Un constat qui se vérifie sur nos propres vidéos passe dans `config/lecons.md`.
+
+## 21/12/2026 (première veille, faite à la demande d'aurelien)
+
+Sources : analytics/veille.md du 21/12 (14 chaînes de référence, 10 recherches longues et 8 recherches Shorts aux États-Unis sur 30 jours), pages OutlierKit et NexLev de Company Man, Modern MBA, MagnatesMedia, Economics Explained.
+
+### Constats
+
+1. **Le gagnant le plus proche de nous est une petite chaîne sans visage** : Economics Decoded, « How All Inclusive Resorts Make Money When It's All Free », 1,9 M vues en 30 jours, plus de 1 000 fois sa médiane ; « How Luxury Hotels Make Money When the Rooms Are Empty », 494 k. La formule : **l'économie cachée d'une expérience que le spectateur connaît, posée comme un paradoxe** (« gagner de l'argent quand c'est gratuit / vide »). Leurs titres avec un seul chiffre précis font peu (« Marriott Owns Less Than 1% of Its Hotels » 11 k, « Your Costco Card Has a Break-Even Number » 26 k).
+2. **Les chaînes de fast-food et de restauration en difficulté, au présent**, sont le sujet qui cartonne le plus ce mois-ci : CNBC « Why Big Pizza Chains Are Struggling » 2,1 M (6x sa médiane, 6 min 26) ; Mr. Company « The Shocking Collapse of Wingstop » 692 k en 3 jours, et sa série « [Wendy's / McDonald's / Five Guys] Is (Finally) Getting What They Deserve… » 614 k à 838 k chacune (13 à 18x) ; rooked. « The (Overdue) Collapse of Bullsh*t Restaurants » 1,7 M ; Modern MBA « Why Buffets Suddenly Disappeared » 858 k ; Company Man « The Decline of Fazoli's… », « Popeyes - The Rise and Fall? », « The Root Beer Wars » 874 k.
+3. **Les titres gagnants sont courts et posent une tension, pas un chiffre** : 47 caractères en moyenne, 20 % seulement avec un chiffre, 0 % en question. Structures qui reviennent : « Why [catégorie familière] Is Struggling / Suddenly Disappeared », « The [X] Situation Gets Worse… », « [Marque] Is (Finally) Getting What They Deserve… », « [Industrie] Has 90% Margins. Most Still Go Broke. », « How [X] Makes Money When [paradoxe] ». Nos titres empilent deux chiffres (« Kroger's Ad Sales Grew 27%. Its Store Sales Grew 0.1% ») : à l'opposé de la tendance.
+4. **Sujet au niveau d'une catégorie** plutôt que d'une seule entreprise : « Big Pizza Chains », « Buffets », « Bars », « Cheaper Car Sales », « All Inclusive Resorts ». Le spectateur s'y reconnaît sans connaître la marque.
+5. **Miniatures** (planche analytics/veille-miniatures.jpg) : une photo pleine image (patron connu, produit ou lieu), 2 à 5 mots énormes qui disent l'émotion ou la tension (« It's getting worse. », « WTF happened to Microsoft? », « Why big pizza is struggling »), pas de duel de chiffres. Le texte de la miniature complète le titre au lieu de le répéter.
+6. **Shorts** : sur les marques du quotidien (Costco, Walmart, Starbucks, McDonald's), ce qui fait des millions est du divertissement, de l'astuce ou du « POV » (Zack D. Films « The Chipotle Bowl Ordering Hack » 34 M en 9 jours ; « Costco's $300 Arcade Cabinet Has an AMAZING Hack! » 2,6 M ; « World's Most Expensive McDonald's Burger » 2 M en 4 jours). Aucun Short « chiffre de bilan financier » dans le top. L'angle utile au spectateur (astuce, piège, ce que la marque ne dit pas) l'emporte sur le chiffre d'entreprise.
+7. Durée : médiane 12 min 30 pour les outliers longs, mais CNBC fait 2 M en 6 min sur une catégorie de fast-food. Pas de signal net contre notre test à 6 min.
+
+### Ce que la boucle en fait (à partir du 23/12/2026)
+
+- **Vidéo longue** : choisir en priorité un sujet « catégorie familière en difficulté ou paradoxe économique du quotidien » (ex. chaînes de restaurants, buffets, abonnements, cinémas, centres commerciaux, salles de sport, croisières), avec un angle et des faits à nous. Au moins 3 des 10 titres candidats sur une structure du constat 3 ; tester comme variable de la vidéo un **titre sans chiffre, en tension** (un chiffre reste possible dans la miniature).
+- **Miniature** : tester une photo pleine image + 2 à 5 mots d'émotion, à côté de la variante duel ; garder la plus lisible à 320 x 180.
+- **Shorts** : sur une série de 3, en faire au moins 1 « astuce ou piège côté client expliqué par l'économie » (ce que la marque ne dit pas, comment payer moins), toujours sourcé et sans conseil financier.
+- Règle « Emballage d'abord » de BOUCLE.md : elle interdit « What Really Went Wrong at X » et « Rise and Fall ». La veille montre que ces formats marchent encore chez Company Man et Mr. Company, mais ce sont leurs séries : on prend la tension au présent (« is struggling », « gets worse »), pas leur formule.
