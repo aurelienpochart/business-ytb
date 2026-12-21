@@ -8,6 +8,7 @@ on:
     paths:
       - config/veille.json
       - analytics/veille.py
+      - .github/workflows/veille.yml
   workflow_dispatch:
 
 permissions:
