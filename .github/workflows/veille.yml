@@ -1,0 +1,37 @@
+name: Veille (ce qui cartonne sur YouTube)
+
+# Lecture seule : vidéos les plus vues du mois et outliers des chaînes de référence (config/veille.json).
+# Commite analytics/veille.md, veille.json et les planches de miniatures. Lancé à chaque boucle (pipeline/BOUCLE.md).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: commit-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installer Pillow
+        run: pip install --quiet pillow
+      - name: Veille
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 analytics/veille.py
+      - name: Commiter le résultat
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for f in analytics/veille.md analytics/veille.json analytics/veille-miniatures.jpg analytics/veille-shorts.jpg; do
+            [ -f "$f" ] && git add "$f"
+          done
+          git commit -m "Veille YouTube" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

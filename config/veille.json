@@ -1,0 +1,41 @@
+{
+  "_doc": "Veille « ce qui cartonne » (analytics/veille.py, workflow veille.yml). Chaînes de référence suivies + recherches YouTube des vidéos les plus vues du mois. La boucle peut ajouter une chaîne qui sort souvent dans les recherches, ou retirer une recherche qui ne ramène que du hors-sujet (pipeline/BOUCLE.md, étape Veille).",
+  "region": "US",
+  "days": 30,
+  "channels": [
+    "@companyman",
+    "@modernmba",
+    "@MagnatesMedia",
+    "@BusinessCasual",
+    "@EconomicsExplained",
+    "@HowMoneyWorks",
+    "@LogicallyAnswered",
+    "@ColdFusion",
+    "@Wendoverproductions",
+    "@CNBCMakeIt",
+    "@CNBC",
+    "@TheHustle",
+    "@BloombergOriginals",
+    "@Patrickboyle",
+    "@SundayRebel"
+  ],
+  "queries_long": [
+    "decline of what happened",
+    "rise and fall company",
+    "why is so expensive now",
+    "fast food prices",
+    "how does make money business",
+    "bankruptcy closing stores",
+    "costco walmart target business",
+    "grocery prices economy",
+    "business documentary brand",
+    "secret business model"
+  ],
+  "queries_short": [
+    "business facts",
+    "money facts",
+    "company facts",
+    "fast food facts",
+    "price comparison"
+  ]
+}
