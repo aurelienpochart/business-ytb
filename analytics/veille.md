@@ -21,20 +21,20 @@ Généré par analytics/veille.py (workflow veille.yml). À lire à chaque boucl
 | # | Titre | Chaîne | Vues | Vues/jour | Durée | Âge (j) | Multiple |
 |---|---|---|---|---|---|---|---|
 | 1 | [How All Inclusive Resorts Make Money When It's All Free](https://youtu.be/DDDOSfNNxRQ) | Economics Decoded | 1.9M | 63k | 12:51 | 30 | 1346.24x |
-| 2 | [How Luxury Hotels Make Money When the Rooms Are Empty](https://youtu.be/qfa0SS2OXcA) | Economics Decoded | 494k | 19k | 13:00 | 26 | 352.04x |
-| 3 | [Winning a Car on The Price Is Right Comes With a Bill](https://youtu.be/5ACgYAUgbcM) | Economics Decoded | 65k | 13k | 8:11 | 5 | 46.35x |
+| 2 | [How Luxury Hotels Make Money When the Rooms Are Empty](https://youtu.be/qfa0SS2OXcA) | Economics Decoded | 494k | 19k | 13:00 | 26 | 352.05x |
+| 3 | [Winning a Car on The Price Is Right Comes With a Bill](https://youtu.be/5ACgYAUgbcM) | Economics Decoded | 65k | 13k | 8:11 | 5 | 46.62x |
 | 4 | [Cruise Lines Lose Money on the Fare and Win It Back on Board](https://youtu.be/DrSj_dmdBho) | Economics Decoded | 30k | 494 | 12:52 | 60 | 21.15x |
 | 5 | [Your Costco Card Has a Break-Even Number](https://youtu.be/N5YlMxfysyQ) | Economics Decoded | 26k | 4k | 8:18 | 7 | 18.78x |
-| 6 | [Five Guys Is (Finally) Getting What They Deserve…](https://youtu.be/2kHyyIuY7MY) | Mr. Company | 838k | 29k | 17:32 | 29 | 17.75x |
+| 6 | [Five Guys Is (Finally) Getting What They Deserve…](https://youtu.be/2kHyyIuY7MY) | Mr. Company | 838k | 29k | 17:32 | 29 | 17.76x |
 | 7 | [Disney Turned a Free Fast Lane Into a $724 Million Toll](https://youtu.be/SSSrnKa3Y-g) | Economics Decoded | 21k | 961 | 12:18 | 22 | 15.08x |
-| 8 | [The Shocking Collapse of Wingstop](https://youtu.be/OVT1hauxgAg) | Mr. Company | 692k | 213k | 18:20 | 3 | 14.66x |
+| 8 | [The Shocking Collapse of Wingstop](https://youtu.be/OVT1hauxgAg) | Mr. Company | 692k | 213k | 18:20 | 3 | 14.67x |
 | 9 | [Wendy’s Is (Finally) Getting What They Deserve…](https://youtu.be/jEP82oycGLs) | Mr. Company | 636k | 19k | 17:54 | 33 | 13.47x |
 | 10 | [McDonald's Is (Finally) Getting What They Deserve...](https://youtu.be/mBoOBEGEA6A) | Mr. Company | 614k | 16k | 15:55 | 37 | 13.01x |
 | 11 | [Marriott Owns Less Than 1% of Its Hotels](https://youtu.be/Js1JWrhg_R0) | Economics Decoded | 11k | 162 | 11:49 | 68 | 7.84x |
 | 12 | [The Truth About How Data Centers Use Water And Power To Keep Cool](https://youtu.be/qxB2eeHud6Q) | CNBC | 2.6M | 57k | 12:01 | 46 | 7.82x |
 | 13 | [I Bought An Abandoned Church For $45K & Spent $194K Making It A Home](https://youtu.be/u9KB8U9r_Wg) | CNBC Make It | 2.1M | 27k | 9:22 | 76 | 6.2x |
 | 14 | [Why Big Pizza Chains Are Struggling](https://youtu.be/-7_-eckjzfI) | CNBC | 2.1M | 71k | 6:26 | 29 | 6.12x |
-| 15 | [I Bought A $12K Home Near Hiroshima, Japan](https://youtu.be/7jWv2pUEPwU) | CNBC Make It | 1.8M | 113k | 10:25 | 16 | 5.42x |
+| 15 | [I Bought A $12K Home Near Hiroshima, Japan](https://youtu.be/7jWv2pUEPwU) | CNBC Make It | 1.8M | 112k | 10:25 | 16 | 5.42x |
 | 16 | [Small businesses are obsessed with AI slop...](https://youtu.be/fYOQ97gyGCA) | Logically Answered | 733k | 12k | 14:56 | 63 | 5.37x |
 | 17 | [Why Your Popcorn Is More Expensive Than The Movie](https://youtu.be/ES2pjh49pjU) | Economics Decoded | 7k | 88 | 15:45 | 83 | 5.17x |
 | 18 | [The Root Beer Wars](https://youtu.be/-nALpjW4QyE) | Company Man | 874k | 26k | 11:21 | 33 | 5.12x |
@@ -43,7 +43,7 @@ Généré par analytics/veille.py (workflow veille.yml). À lire à chaque boucl
 | 21 | [The Temu Situation Gets Worse…](https://youtu.be/JQqLCcgOxfo) | Logically Answered | 595k | 59k | 14:15 | 10 | 4.36x |
 | 22 | [The (Overdue) Collapse of Bullsh*t Restaurants](https://youtu.be/6cez5OjbJOQ) | rooked. | 1.7M | 36k | 12:20 | 47 | 3.9x |
 | 23 | [Gatorade vs. Powerade](https://youtu.be/P2V-vFct8FY) | Company Man | 636k | 5k | 12:32 | 117 | 3.73x |
-| 24 | [Cartels Don't Clean Their Money. They Sell It.](https://youtu.be/lsshIUbuhe8) | Economics Decoded | 5k | 275 | 12:32 | 19 | 3.73x |
+| 24 | [Cartels Don't Clean Their Money. They Sell It.](https://youtu.be/lsshIUbuhe8) | Economics Decoded | 5k | 274 | 12:32 | 19 | 3.73x |
 | 25 | [Why A National Debt Default Now Looks Genuinely Possible... (sort of)](https://youtu.be/QmWyQ-BCD8E) | How Money Works | 3.1M | 30k | 18:38 | 105 | 3.58x |
 
 ## Vidéos longues les plus vues des 30 derniers jours (recherches US)
@@ -56,15 +56,15 @@ Généré par analytics/veille.py (workflow veille.yml). À lire à chaque boucl
 | 4 | [Why Big Pizza Chains Are Struggling](https://youtu.be/-7_-eckjzfI) | CNBC | 2.1M | 71k | 6:26 | 29 | fast food chain struggling |
 | 5 | [Build A Million-Dollar Business Using AI Agents & Automations / Vaibhav Sisinty / FO602 Raj Shamani](https://youtu.be/Vq4w8JAWjtE) | Raj Shamani | 1.9M | 438k | 110:51 | 4 | how company makes money |
 | 6 | [It's Unsexy, But It Will Make You Rich](https://youtu.be/rRI0iH-cpjg) | Alex Hormozi | 1.6M | 56k | 15:47 | 29 | how company makes money |
-| 7 | [How a 60-Year-Old Woman Took On Isha Ambani and Ananya Birla / NYKAA vs TIRA / Case Study / ANIMONEY](https://youtu.be/EPPkYaDoD_k) | AniMoney | 1.6M | 214k | 22:43 | 7 | business documentary brand |
+| 7 | [How a 60-Year-Old Woman Took On Isha Ambani and Ananya Birla / NYKAA vs TIRA / Case Study / ANIMONEY](https://youtu.be/EPPkYaDoD_k) | AniMoney | 1.6M | 213k | 22:43 | 7 | business documentary brand |
 | 8 | [The Business Lessons I Learned From Scaling Major Startups / Varun Jha / FO598 Raj Shamani](https://youtu.be/jrb8kR-Uw7c) | Raj Shamani | 1.5M | 117k | 145:57 | 13 | how company makes money |
 | 9 | [Target vs. Walmart - $500 Winter Survival Challenge (-9° Degrees C)](https://youtu.be/4F9QQ7w-Ze0) | Dude Life | 1.4M | 87k | 67:15 | 16 | costco walmart target |
 | 10 | [The EASIEST Ways to Make Money With AI in 2027](https://youtu.be/8XAN_LmliG0) | Mark Tilbury | 1.2M | 128k | 24:07 | 9 | how company makes money |
 | 11 | [Give Me 21 Minutes and I'll Make You Disgustingly Good at Making Money](https://youtu.be/oUmxbNB6BH0) | Alex Hormozi | 1.0M | 47k | 20:46 | 22 | how company makes money |
 | 12 | [The NEXT Wave of Making Money Online](https://youtu.be/Tw4lcW3oNLQ) | GaryVee | 962k | 56k | 5:29 | 17 | how company makes money |
 | 13 | [When Dumb Americans Visit European Grocery Stores... *we are so cooked* ](https://youtu.be/l4AeEcjM8oQ) | JT Reacts | 836k | 45k | 19:48 | 18 | grocery prices america |
-| 14 | [How the Try Guys Survived their Biggest Scandal](https://youtu.be/nsHR8mtFp2c) | Colin and Samir | 811k | 57k | 107:11 | 14 | business documentary brand |
-| 15 | [$100 Million Investor vs 15 ANTI-Investors (FT Chris Camillo)](https://youtu.be/IbM1SKPyP1U) | Words of Rizdom | 767k | 42k | 219:39 | 18 | how company makes money |
+| 14 | [How the Try Guys Survived their Biggest Scandal](https://youtu.be/nsHR8mtFp2c) | Colin and Samir | 812k | 57k | 107:11 | 14 | business documentary brand |
+| 15 | [$100 Million Investor vs 15 ANTI-Investors (FT Chris Camillo)](https://youtu.be/IbM1SKPyP1U) | Words of Rizdom | 768k | 42k | 219:39 | 18 | how company makes money |
 | 16 | [Americans Are Suddenly Ditching SODA And Snacks... And Grocery Stores Are in CHAOS](https://youtu.be/Oi6_y0gNnE4) | Checkout Revolt | 701k | 36k | 19:51 | 19 | grocery prices america |
 | 17 | [The Shocking Collapse of Wingstop](https://youtu.be/OVT1hauxgAg) | Mr. Company | 692k | 213k | 18:20 | 3 | restaurant chain collapse |
 | 18 | [Bars Have 90% Margins. Most Still Go Broke.](https://youtu.be/qxm2ZViNfiE) | Modern MBA | 689k | 24k | 61:25 | 29 | how company makes money |
@@ -72,16 +72,16 @@ Généré par analytics/veille.py (workflow veille.yml). À lire à chaque boucl
 | 20 | [The Anthropic IPO Was Never About the Money](https://youtu.be/jAqT7bZdIbE) | Casual Finance | 643k | 24k | 15:49 | 27 | how company makes money |
 | 21 | [Walmart Just Changed How Prices Work. Most Shoppers Have No Idea.](https://youtu.be/nrkGIXViOfQ) | Becoming a Farm Girl | 595k | 21k | 31:52 | 29 | grocery prices america |
 | 22 | [What the heck is happening to our groceries?](https://youtu.be/ysUV2QB8S9M) | Lillie Kane | 583k | 38k | 17:15 | 15 | shrinkflation prices |
-| 23 | [Making Money Isn't Hard. It's Misunderstood.](https://youtu.be/tHSsOquoU5U) | Alex Hormozi | 578k | 79k | 38:02 | 7 | how company makes money |
+| 23 | [Making Money Isn't Hard. It's Misunderstood.](https://youtu.be/tHSsOquoU5U) | Alex Hormozi | 579k | 79k | 38:02 | 7 | how company makes money |
 | 24 | [“I Started my ACHAR BUSINESS -step by step-Profit?”](https://youtu.be/w_yo8QKdcxk) | Saransh Universe | 512k | 23k | 20:47 | 22 | how company makes money |
-| 25 | [When Employees Turn AI Against the Company](https://youtu.be/dX2Tk0NDMuE) | Bloomberg Originals | 437k | 64k | 13:54 | 7 | business documentary brand |
+| 25 | [When Employees Turn AI Against the Company](https://youtu.be/dX2Tk0NDMuE) | Bloomberg Originals | 437k | 63k | 13:54 | 7 | business documentary brand |
 | 26 | [The Weirdest Fast Food Items Ever Sold](https://youtu.be/pYcoZNLtw_s) | Steve Talks Food | 432k | 24k | 16:41 | 18 | fast food chain struggling |
 | 27 | [Restaurants Got TOO EXPENSIVE... Now They're Paying The Price.](https://youtu.be/0rnqZMiv6lU) | Casey Simpson | 398k | 17k | 38:03 | 24 | why is so expensive now |
 | 28 | [Why Is This OLD Razer Blade SO EXPENSIVE?](https://youtu.be/h6S0N1GFeao) | Dawid Does Tech Stuff | 394k | 31k | 12:53 | 13 | why is so expensive now |
 | 29 | [PRICE SHOCK: Costly McDonald's upgrades may hit customers' wallets](https://youtu.be/IjbJRKDbOLM) | Fox News Clips | 380k | 71k | 3:53 | 5 | mcdonalds price |
 | 30 | [Walmart vs. Target](https://youtu.be/dL49ohWlfiQ) | Company Man | 355k | 19k | 11:21 | 19 | costco walmart target |
 | 31 | [Why is our food lowkey gross now 🤢](https://youtu.be/lmWX3-kR7Mw) | Ashley Embers | 352k | 17k | 32:28 | 21 | shrinkflation prices |
-| 32 | [Why Costco and Walmart Started Running Their Own Ships?](https://youtu.be/3ef5lP1uKfM) | Neu | 342k | 18k | 27:15 | 19 | costco walmart target |
+| 32 | [Why Costco and Walmart Started Running Their Own Ships?](https://youtu.be/3ef5lP1uKfM) | Neu | 343k | 18k | 27:15 | 19 | costco walmart target |
 | 33 | [Every Restaurant Chain That Completely Self-Destructed](https://youtu.be/QyzhDwfAOIM) | Hungerwise | 340k | 14k | 18:51 | 24 | restaurant chain collapse |
 | 34 | [He Makes $25K/Month From Google Reviews](https://youtu.be/5E5B3Gq-zdY) | Chris Koerner on The Koerner Office Podcast | 322k | 22k | 49:52 | 15 | how company makes money |
 | 35 | [The $7 Bag of Air That Backfired on Doritos](https://youtu.be/rQNBy1Lo4Bw) | MarketMajors | 294k | 12k | 9:40 | 25 | shrinkflation prices |
@@ -116,7 +116,7 @@ Généré par analytics/veille.py (workflow veille.yml). À lire à chaque boucl
 | 3 | [I Took a Walmart Employee on the Longest Walk Ever 😂](https://youtu.be/l5TCiJ_Mm78) | Mr Fester | 6.9M | 237k | 0:23 | 29 | walmart |
 | 4 | [She wanted a $60 Starbucks bear… I made THIS 😱 #starbucks #bearcup #teddybear](https://youtu.be/aqx0nWAZKk4) | Dima VS Hacks | 5.7M | 206k | 0:44 | 28 | starbucks |
 | 5 | [Pepsi Roasting Starbucks Coffee ☕😭](https://youtu.be/oU1OOabeuD4) | Gigglix-yt07 | 5.4M | 338k | 0:06 | 16 | starbucks |
-| 6 | [This didn’t end the way I wanted it to… #shopping #haul #starbucks #funny #relatable](https://youtu.be/Jx9HsVwiOg0) | Sarah and Chyler Emery | 5.3M | 881k | 0:16 | 6 | starbucks |
+| 6 | [This didn’t end the way I wanted it to… #shopping #haul #starbucks #funny #relatable](https://youtu.be/Jx9HsVwiOg0) | Sarah and Chyler Emery | 5.3M | 880k | 0:16 | 6 | starbucks |
 | 7 | [Open the ​⁠@starbucks bearista cups with us…I a little late but worth the wait! #unboxing #surprise](https://youtu.be/h3c5VZsNyQk) | Yolande Kelly | 5.0M | 184k | 1:49 | 27 | starbucks |
 | 8 | [Winner eats - Losers run 🤣 COSTCO FOOD EDITION 😳](https://youtu.be/AL0t_NAeRu0) | Joshua Flanagan | 5.0M | 247k | 2:32 | 20 | costco |
 | 9 | [$12 jar → $60 Starbucks Bearista cup 😱🎁 #starbucks #bearista #bearistacup](https://youtu.be/YDfwpwGzxcY) | Dima VS Hacks | 4.8M | 242k | 0:42 | 20 | starbucks |
@@ -138,9 +138,9 @@ Généré par analytics/veille.py (workflow veille.yml). À lire à chaque boucl
 | 25 | [Balloon VS Walmart 😭 #shorts](https://youtu.be/Lu_HKqfDYnc) | Kaedobrien | 2.2M | 313k | 0:51 | 7 | walmart |
 | 26 | [Costco META GLASSES 👓🤓](https://youtu.be/oSEIwpN8QTI) | ShoPhoCho | 2.1M | 90k | 1:14 | 23 | costco |
 | 27 | [Balloon vs Walmart 😭 #shorts](https://youtu.be/CZgPui4FvrE) | Kaedobrien | 2.0M | 225k | 0:36 | 9 | walmart |
-| 28 | [Her Costco Mac Reheat Rule 😳🧀](https://youtu.be/JZFgc7eVnxY) | Outback Caravan Guide | 2.0M | 738k | 0:35 | 3 | costco |
+| 28 | [Her Costco Mac Reheat Rule 😳🧀](https://youtu.be/JZFgc7eVnxY) | Outback Caravan Guide | 2.0M | 736k | 0:35 | 3 | costco |
 | 29 | [Christmas Caroling On Top Walmart Coolers! 😂😂](https://youtu.be/FzutckswcrE) | D’Aydrian Harding Clips | 2.0M | 143k | 0:18 | 14 | walmart |
-| 30 | [World’s Most Expensive McDonald’s Burger](https://youtu.be/ztgQCOwi9Rk) | Addie Bowley | 2.0M | 473k | 0:49 | 4 | mcdonalds price |
+| 30 | [World’s Most Expensive McDonald’s Burger](https://youtu.be/ztgQCOwi9Rk) | Addie Bowley | 2.0M | 472k | 0:49 | 4 | mcdonalds price |
 
 ## Chaînes suivies
 
