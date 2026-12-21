@@ -192,6 +192,9 @@ def montage(vs, path, cols=4):
     for k, v in enumerate(vs):
         x, y = (k % cols) * W, (k // cols) * (H + T)
         try:
+            # Seules les miniatures servies par YouTube sont téléchargées.
+            if urllib.parse.urlparse(v["thumb"]).hostname != "i.ytimg.com":
+                raise ValueError("miniature hors i.ytimg.com")
             with urllib.request.urlopen(v["thumb"], timeout=30) as r:
                 im = Image.open(io.BytesIO(r.read())).convert("RGB")
             # Les miniatures « high » sont en 4:3 avec bandes noires : recadrer au 16:9.

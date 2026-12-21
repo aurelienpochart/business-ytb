@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: commit-${{ github.ref }}
@@ -21,11 +21,13 @@ concurrency:
 jobs:
   veille:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write  # commit des résultats de la veille
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - name: Installer Pillow
-        run: pip install --quiet pillow
+        run: pip install --quiet pillow==11.3.0
       - name: Veille
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
