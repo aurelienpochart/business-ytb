@@ -2,6 +2,32 @@
 
 Tenu par la boucle à chaque lancement (pipeline/BOUCLE.md, section « Veille »). Une entrée datée par lancement, la plus récente en haut : constats chiffrés tirés de `analytics/veille.md` et des recherches web, puis ce que la production du jour en fait. Un constat qui se vérifie sur nos propres vidéos passe dans `config/lecons.md`.
 
+## Comment elles sont écrites (dissection du 21/12/2026, demande d'aurelien : « absolument tout »)
+
+Méthode : transcriptions lues et analysées (pas recopiées) de 7 vidéos : Economics Decoded (hôtels de luxe 494 k, resorts tout compris 1,9 M), CNBC (pizzas 2,1 M), Mr. Company (Wingstop 692 k, Five Guys 838 k), Company Man (Root Beer Wars 874 k), Logically Answered (Temu 596 k), Zack D. Films (Short Chipotle 34 M). YouTube bloque le téléchargement depuis les serveurs GitHub : le montage et le son n'ont pas pu être analysés, seulement le texte et les miniatures.
+
+**Première phrase.** Jamais un bilan chiffré. Trois ouvertures qui marchent :
+- une **scène concrète au présent**, comme un plan de film : « Early in the pandemic, a five-star hotel in Manhattan locks its front doors » ; un bar de piscine à Cancún ; « a single receipt lit up the internet » ;
+- une **phrase courte qui pose la marque ou le décor**, puis un contraste : « Pizza dominated delivery for decades. » puis « But… » ; « At Wingstop, it's all about flavor. Cooked fresh. » puis une croissance record « Yet… » ;
+- une **question nue de 4 mots** : « What happened to Temu? ».
+Le chiffre arrive en 2e ou 3e phrase, seul, et sert le contraste (« $50,000 a night », « no paying guest for four years »). La question centrale tombe en 20 à 45 secondes, en une phrase simple (« So if the owner isn't living off the rooms, who is? »).
+
+**Phrases et rythme.** Phrases courtes (6 à 15 mots chez Economics Decoded, 15-18 chez Mr. Company), beaucoup de **phrases d'une ligne isolées** pour frapper (« Yet, no profit. », « Not by a long shot. », « The celebration didn't last. »). Alternance : explication de 2-3 phrases, puis une phrase-choc courte. Fragments assumés.
+
+**Personne.** Le narrateur sans visage ne dit ni « I » ni « we » (Economics Decoded, Mr. Company) ; « you » sert à faire **imaginer une scène ou un budget au spectateur** (« picture a vintage sports car », « Try the math a family actually faces today »), avec parcimonie. Les chaînes qui disent « I » ont un vrai narrateur connu (Company Man) : pas pour nous.
+
+**Ton et langue.** Anglais parlé, simple, sec et ironique par la litote, jamais criard : « He could afford to wait. », « That's the Temu quality. », « the name on the door never has to buy the door ». Mots du métier (same-store sales, royalty, margins) toujours expliqués en mots simples juste après (« Basically, … », « In other words, … »). Mots qui reviennent : quietly, on paper, almost, ironically, bet, lever, here's.
+
+**Chiffres.** Peu à la fois, jamais deux dans la même phrase ; chacun avec **une comparaison** (avant/après, multiple, un concurrent connu) et souvent **ramené à l'échelle humaine** (« $290,000 less revenue through a typical store every year », « 20 years of sold-out nights just to earn back its price »). Arrondis annoncés (roughly, about). Pour une décomposition, un seul montant de base découpé en parts (« sur 1 500 $, … »).
+
+**Structure et transitions.** Fil chronologique ou « question → mécanisme → exemples → retour à la scène du début ». Transitions courtes à l'oral : « So, what happened? », « But we're not even done. », « Which leaves a question. », « Here's where most explanations get it wrong. », « Step back and… ». **Boucles ouvertes avec rappel annoncé** : « Keep that Wyoming resort in mind. It comes back twice. », « Remember that weakness. Years later it would become the whole story. » Une **formule-signature** répétée (« Decoded: a luxury hotel is a building for sale. ») résume chaque idée.
+
+**Fin.** Retour à l'image du début (le bar de piscine, le burger, la porte de l'hôtel) + une phrase-verdict courte (« Five Guys never made a worse burger. »). Puis **une question précise aux spectateurs** (« when did you last eat at Five Guys? What did your receipt say? ») et « watch this next » vers une vidéo liée. L'appel à l'abonnement se place souvent au milieu, après un moment fort, pas à la fin.
+
+**Shorts qui font des millions (Zack D. Films 34 M).** Impératif dès le premier mot (« Order a bowl, but when they ask… »), « you » d'un bout à l'autre, une astuce contre-intuitive puis des gains qui montent, un « parce que » à chaque étape, ton complice de secret partagé, vocabulaire de tous les jours.
+
+**Écart avec nos scripts (vidéos 12 à 15).** Nos ouvertures commencent par un bilan chiffré (« In 2021, The Children's Place had the best year in its history. One hundred eighty seven million dollars of profit. »), avec 2 à 4 chiffres dans les 20 premières secondes ; c'est là qu'on perd 70 à 99 % des spectateurs. Nos rappels (« Remember that number », « Hold on to that ») et nos questions de tiers vont dans le bon sens. Il nous manque : la scène d'ouverture, les phrases-chocs isolées, l'ironie sèche, la conversion des chiffres à l'échelle humaine, la formule-signature, le retour à l'image du début et la question précise aux spectateurs.
+
 ## 21/12/2026 (première veille, faite à la demande d'aurelien)
 
 Sources : analytics/veille.md du 21/12 (14 chaînes de référence, 10 recherches longues et 8 recherches Shorts aux États-Unis sur 30 jours), pages OutlierKit et NexLev de Company Man, Modern MBA, MagnatesMedia, Economics Explained.

@@ -46,6 +46,7 @@ Demande d'aurelien : « adapte la chaîne au fur et à mesure avec ce qui foncti
 À chaque lancement, après `stats.yml` :
 1. Lancer `veille.yml` (lecture seule, ~1 500 unités de quota) sur la branche de production et attendre le commit. Il écrit `analytics/veille.md` : outliers des chaînes de référence (vidéo à 1,5x et plus la médiane de sa chaîne, le meilleur signal de ce qui plaît au-delà du public habituel), vidéos longues et Shorts les plus vus du mois aux États-Unis, repères chiffrés sur les titres, et deux planches de miniatures.
 2. Lire les planches (outil Read sur les .jpg) et les tableaux. Compléter par 3 à 5 recherches web : actualité de la semaine sur les marques du quotidien américain, et ce qu'on dit des formats qui montent (Shorts, durées, accroches).
+2 bis. **Disséquer l'écriture** de 3 à 4 vidéos de la veille (les plus gros multiples, dont au moins 1 Short) : WebFetch sur `https://youtubetotranscript.com/transcript?v=<id>` (YouTube bloque le téléchargement depuis GitHub Actions et le conteneur) avec la consigne « analyse sans recopier, citations de 12 mots au plus : première phrase, ce que font les 3 premières, délai avant la question centrale ; qui parle et emploi de you/I/we ; longueur des phrases et rythme ; ton, humour, registre, tournures récurrentes ; façon d'amener les chiffres ; structure, transitions, boucles ouvertes ; fin et appel à l'action ». Si le site ne répond pas, essayer une autre vidéo, puis passer. Compléter la section « Comment elles sont écrites » de `config/veille.md` quand un procédé nouveau revient sur au moins 2 vidéos.
 3. Écrire dans `config/veille.md` une entrée datée : 3 à 6 constats concrets (sujet, angle, structure de titre, miniature, durée, rythme des Shorts), chacun avec ses exemples chiffrés (titre, chaîne, vues, multiple), et ce que la boucle en fait aujourd'hui.
 4. Appliquer à la production du jour :
    - **Sujet et angle** : préférer un sujet de la même famille qu'un outlier récent (même catégorie de marque, même tension), traité sous un angle et avec des faits à nous. Un sujet qui vient de cartonner chez une grosse chaîne est pris si notre angle est différent (autre chiffre, autre question) ; jamais le même angle.
@@ -72,6 +73,14 @@ Le titre et la miniature décident des vues ; on les écrit avant le script.
 
 - 8 à 10 minutes (environ 1 300 à 1 600 mots), plus 12-14.
 - Les 30 premières secondes : le fait surprenant du titre, l'enjeu pour le spectateur et la promesse de la vidéo. Pas d'introduction de chaîne, pas de contexte historique avant 0:45.
+- **Écriture des vidéos qui cartonnent (depuis le 21/12/2026, détail et exemples dans `config/veille.md`, « Comment elles sont écrites »)** :
+  - Première phrase : une scène concrète au présent, ou une phrase courte sur la marque suivie d'un « But… », ou une question nue de 4 mots. Jamais un bilan chiffré. Un seul chiffre dans les 15 premières secondes, au service d'un contraste ; question centrale avant 0:45, en une phrase simple.
+  - Phrases de 6 à 15 mots ; après 2-3 phrases d'explication, une phrase-choc d'une ligne isolée. Pas de « I » ni de « we » ; « you » pour faire imaginer une scène ou un budget.
+  - Ton sec et ironique par la litote, anglais parlé simple ; un mot du métier est toujours suivi de son explication (« In other words, … »).
+  - Jamais deux chiffres dans la même phrase ; chaque chiffre a une comparaison et, si possible, sa traduction à l'échelle d'un magasin, d'une famille ou d'un client.
+  - Au moins 2 boucles ouvertes avec rappel annoncé (« Keep that in mind. It comes back. ») et une formule-signature répétée qui résume chaque idée (ex. « The cost curve: … »).
+  - Fin : retour à la scène du début, verdict en une phrase courte, une question précise aux spectateurs pour les commentaires, puis « watch next ». Appel à l'abonnement au milieu, après un moment fort.
+  - Avant d'envoyer la voix : relire les 30 premières secondes à voix haute contre ces règles et les réécrire si elles commencent par un chiffre.
 - Une question ouverte relancée à chaque tiers ; chaque section finit sur ce qui pousse à regarder la suivante.
 - Plus de mouvement à l'image : photos animées, cartes et graphiques qui bougent ; éviter les plans fixes de plus de 6 s.
 
