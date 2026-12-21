@@ -3,6 +3,11 @@ name: Veille (ce qui cartonne sur YouTube)
 # Lecture seule : vidéos les plus vues du mois et outliers des chaînes de référence (config/veille.json).
 # Commite analytics/veille.md, veille.json et les planches de miniatures. Lancé à chaque boucle (pipeline/BOUCLE.md).
 on:
+  # Se lance aussi quand la liste des chaînes ou des recherches change.
+  push:
+    paths:
+      - config/veille.json
+      - analytics/veille.py
   workflow_dispatch:
 
 permissions:
