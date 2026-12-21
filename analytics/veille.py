@@ -88,7 +88,8 @@ def english(v):
 # 1. Chaînes de référence
 channels = []
 for handle in cfg["channels"]:
-    c = get("channels", part="snippet,statistics,contentDetails", forHandle=handle)
+    key = {"id": handle} if handle.startswith("UC") else {"forHandle": handle}
+    c = get("channels", part="snippet,statistics,contentDetails", **key)
     if not c.get("items"):
         errors.append(f"chaîne introuvable : {handle}")
         continue
@@ -123,6 +124,19 @@ for kind, queries in (("long", cfg["queries_long"]), ("short", cfg["queries_shor
             v["query"] = q
             if v["category"] not in EXCLUDED_CATEGORIES and english(v):
                 found[v["id"]] = v
+
+# Pays des chaînes trouvées : on garde le public visé (pays anglophones, ou pays non renseigné).
+KEEP = {"US", "GB", "CA", "AU", "NZ", "IE"}
+cids = sorted({v["channel_id"] for v in found.values()})
+country = {}
+for k in range(0, len(cids), 50):
+    for c in get("channels", part="snippet", id=",".join(cids[k:k + 50])).get("items", []):
+        country[c["id"]] = c["snippet"].get("country")
+INDIA = re.compile(r"india|₹|lakh|crore|rupee|\bka\b|\bhai\b", re.I)
+found = {i: v for i, v in found.items()
+         if (country.get(v["channel_id"]) in KEEP or not country.get(v["channel_id"])) and not INDIA.search(v["title"])}
+for v in found.values():
+    v["country"] = country.get(v["channel_id"])
 
 search_long = sorted([v for v in found.values() if v["kind"] == "long"], key=lambda v: -v["views"])[:40]
 search_short = sorted([v for v in found.values() if v["kind"] == "short"], key=lambda v: -v["views"])[:30]
@@ -163,7 +177,8 @@ def montage(vs, path, cols=4):
     except ImportError:
         errors.append("Pillow absent : pas de planche")
         return
-    vs = [v for v in vs if v.get("thumb")][:16]
+    seen = set()
+    vs = [v for v in vs if v.get("thumb") and not (v["id"] in seen or seen.add(v["id"]))][:16]
     if not vs:
         return
     W, H, T = 480, 270, 64
@@ -187,8 +202,8 @@ def montage(vs, path, cols=4):
             sheet.paste(im.resize((W, H)), (x, y))
         except Exception as e:  # noqa: BLE001
             errors.append(f"miniature {v['id']} : {e}")
-        label = f"{k + 1}. {fmt(v['views'])} vues · {v['channel']}"
-        title = v["title"] if len(v["title"]) <= 52 else v["title"][:50] + "…"
+        label = f"{k + 1}. {fmt(v['views'])} vues · {v['channel']}"[:46]
+        title = v["title"] if len(v["title"]) <= 44 else v["title"][:42] + "…"
         draw.text((x + 8, y + H + 6), label, fill=(255, 200, 80), font=font)
         draw.text((x + 8, y + H + 32), title, fill=(235, 235, 235), font=font)
     sheet.save(path, quality=82)
