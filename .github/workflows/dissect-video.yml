@@ -1,0 +1,50 @@
+name: Dissection image et son (Gemini)
+
+# Lecture seule : Gemini (Vertex AI) regarde et écoute des vidéos YouTube publiques et décrit plan par plan
+# l'ouverture (5 images/s) puis la vidéo entière (1 image/s). Écrit analytics/dissection/. Voir pipeline/BOUCLE.md.
+on:
+  push:
+    paths:
+      - analytics/video_dissect.py
+      - .github/workflows/dissect-video.yml
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: IDs YouTube séparés par des espaces (vide = choix automatique depuis la veille)
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: commit-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  dissect:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write  # commit des analyses
+      id-token: write  # fédération d'identité vers Google Cloud
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - id: auth
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/22144321243/locations/global/workloadIdentityPools/github/providers/business-ytb
+          service_account: pipeline@business-ytb.iam.gserviceaccount.com
+          token_format: access_token
+      - name: Analyser
+        env:
+          GOOGLE_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          IDS: ${{ inputs.ids }}
+        run: python3 analytics/video_dissect.py $IDS
+      - name: Commiter le résultat
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add analytics/dissection
+          git commit -m "Dissection image et son (Gemini)" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
