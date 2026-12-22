@@ -1,0 +1,18 @@
+{
+ "_doc": "Plans animés (pipeline/cartoon_motion.py, Veo image -> vidéo). Test du 22/12/2026 sur 3 plans pour mesurer qualité et coût.",
+ "seconds": 4,
+ "clips": [
+  {
+   "id": "counter",
+   "prompt": "The manager smiles and slides the big popcorn bucket and two sodas across the counter toward Maya and Sam; Maya reaches out and takes the popcorn, Sam laughs."
+  },
+  {
+   "id": "walk",
+   "prompt": "Maya and Sam keep walking across the lobby toward the snack counter, Sam points at the counter, Maya nods and smiles."
+  },
+  {
+   "id": "rent",
+   "prompt": "The manager laughs and squeezes the giant popcorn bucket while banknotes and coins keep bursting out of it and fluttering down like confetti."
+  }
+ ]
+}

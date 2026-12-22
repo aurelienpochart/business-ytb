@@ -130,8 +130,11 @@ for s in scenes:
     if out.exists() and (not ONLY or s["id"] not in ONLY):
         continue
     who = " ".join(v for k, v in chars.items() if re.search(rf"\b{re.escape(k)}\b", s["prompt"], re.I))
-    prompt = (f"{style} Use exactly the same character designs as in the reference sheets (same faces, hair, clothes, "
-              f"colors). Characters: {who or 'none of the reference characters unless described'} Scene: {s['prompt']}")
+    prompt = (f"{style} The reference images are character model sheets: use them ONLY for how the characters look "
+              f"(same faces, hair, clothes, colors). Do NOT copy their layout: no line-up of characters standing side by "
+              f"side, no plain sheet background, no border or frame around the picture. Draw only the characters named "
+              f"in the scene, each one exactly once, acting in a real setting. Characters: "
+              f"{who or 'none of the reference characters unless described'} Scene: {s['prompt']}")
     try:
         png, model = generate(prompt, refs=refs, aspect=s.get("aspect", cfg.get("aspect", "16:9")))
     except Exception as e:  # noqa: BLE001 - on continue : les images faites sont commitées, on relance pour le reste

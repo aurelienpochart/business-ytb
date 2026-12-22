@@ -51,7 +51,7 @@
   },
   {
    "id": "bite",
-   "prompt": "The studio exec takes a huge comic bite out of a giant movie ticket held like a sandwich, crumbs flying, while the manager watches holding only a tiny corner of the ticket, dismayed. Medium shot."
+   "prompt": "The studio exec, alone on the left, takes a huge comic bite out of a giant golden movie ticket held like a sandwich, crumbs flying; on the right the manager holds only a tiny torn corner of the ticket, dismayed. Exactly two characters. Medium shot in a cinema lobby."
   },
   {
    "id": "openline",
@@ -71,7 +71,7 @@
   },
   {
    "id": "landlord",
-   "prompt": "In a corridor behind the cinema, the manager hands a big heavy bag of money to a stern tall landlord in a grey suit holding a ring of keys, the landlord taps a big wall clock. Medium shot, comic."
+   "prompt": "In a narrow corridor behind the cinema, the manager reluctantly hands a big heavy money bag to THE LANDLORD, a stern tall woman with a grey bun and a long brown coat holding a ring of keys, who taps a big wall clock. Comic. Medium shot."
   },
   {
    "id": "crowd",
@@ -79,7 +79,7 @@
   },
   {
    "id": "emptyseat",
-   "prompt": "Close-up of one empty red cinema seat in a dark theater with an untouched, lonely popcorn bucket sitting on it, a single spotlight, melancholic and slightly funny."
+   "prompt": "Close-up of one empty red cinema seat in a dark theater with an untouched, lonely popcorn bucket sitting on it, a single spotlight, melancholic and slightly funny. Full-bleed: the illustration fills the entire frame edge to edge, no border, no rounded frame, no vignette card."
   },
   {
    "id": "rain",
@@ -95,11 +95,11 @@
   },
   {
    "id": "phone",
-   "prompt": "Close-up of Sam's hands holding a smartphone, buying movie tickets, the screen shows only colorful ticket icons and a small extra coin icon (no words), Sam raising an eyebrow."
+   "prompt": "Close-up over Sam's shoulder: his hands hold a smartphone showing colorful cartoon ticket icons and one small extra coin icon, Sam raising an eyebrow, cinema lobby blurred behind. Only Sam in the picture."
   },
   {
    "id": "upsize",
-   "prompt": "The manager hands Maya a comically enormous soda cup, bigger than her head, Maya wide-eyed and laughing, Sam giggling next to her at the snack counter. Medium shot."
+   "prompt": "At the snack counter, the manager hands Maya a comically enormous soda cup, bigger than her head; Maya wide-eyed and laughing, Sam giggling beside her. Exactly three characters: Maya, Sam, the manager. Medium shot."
   },
   {
    "id": "refill",
@@ -107,7 +107,7 @@
   },
   {
    "id": "reel",
-   "prompt": "The studio exec holds up a shiny film reel like a trophy in a luxurious office with movie posters without any text, very proud. Medium shot."
+   "prompt": "The studio exec alone in a luxurious office, holding up a shiny film reel like a trophy, very proud, big window with city view behind. Only the exec in the picture."
   },
   {
    "id": "invite",
@@ -115,7 +115,7 @@
   },
   {
    "id": "halfticket",
-   "prompt": "One half of a torn movie ticket flies out of the cinema's front doors toward a black limousine waiting outside at night, the studio exec reaching out of the limo window to catch it. Comic, dynamic. Wide shot."
+   "prompt": "One half of a torn movie ticket flies out of the cinema's front doors toward a black limousine waiting outside at night, the studio exec reaching out of the limo window to catch it. Comic, dynamic. Wide shot. Full-bleed: the illustration fills the entire frame edge to edge, no border, no rounded frame, no vignette card."
   },
   {
    "id": "ask",
@@ -123,6 +123,6 @@
   }
  ],
  "thumbnail": {
-  "prompt": "Maya hugs a gigantic overflowing popcorn bucket, shocked happy face, while Sam beside her holds a tiny movie ticket between two fingers looking unimpressed; plain warm cream background at the top; bright and punchy."
+  "prompt": "Inside a cinema lobby, Maya hugs a gigantic overflowing popcorn bucket with a shocked happy face; next to her Sam holds up one tiny movie ticket between two fingers, unimpressed. Exactly two characters, each drawn once. Close framing, bright and punchy, plain warm cream wall at the top."
  }
 }
