@@ -1,0 +1,59 @@
+name: Prototype dessin animé (illustrations et voix)
+
+# Génère les illustrations (Gemini image, Vertex AI) et la voix d'un cartoon.json, puis les commite.
+# Prototype demandé par aurelien le 22/12/2026 ; rien n'est envoyé sur YouTube.
+on:
+  push:
+    paths:
+      - videos/proto-cartoon/cartoon.json
+      - pipeline/cartoon_assets.py
+      - .github/workflows/cartoon-proto.yml
+  workflow_dispatch:
+    inputs:
+      video:
+        description: Dossier contenant cartoon.json
+        default: videos/proto-cartoon
+      scenes:
+        description: Scènes à refaire (IDs séparés par des espaces, vide = seulement les manquantes)
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: commit-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  assets:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write  # commit des illustrations et de la voix
+      id-token: write  # fédération d'identité vers Google Cloud
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - id: auth
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/22144321243/locations/global/workloadIdentityPools/github/providers/business-ytb
+          service_account: pipeline@business-ytb.iam.gserviceaccount.com
+          token_format: access_token
+      - name: Générer
+        env:
+          GOOGLE_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          VIDEO: ${{ inputs.video || 'videos/proto-cartoon' }}
+          SCENES: ${{ inputs.scenes }}
+        run: |
+          if [ -n "$SCENES" ]; then for s in $SCENES; do rm -f "$VIDEO/illus/$s.png"; done; fi
+          python3 pipeline/cartoon_assets.py "$VIDEO" $SCENES
+      - name: Commiter le résultat
+        if: always()
+        env:
+          VIDEO: ${{ inputs.video || 'videos/proto-cartoon' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "$VIDEO"
+          git commit -m "Prototype dessin animé : illustrations et voix" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

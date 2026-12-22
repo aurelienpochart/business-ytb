@@ -1,0 +1,130 @@
+{
+ "_doc": "Prototype 60 s en dessin animé (demande d'aurelien du 22/12/2026, carte « Oui, prototype d'abord »). Ne pas envoyer sur YouTube.",
+ "style": "Flat 2D vector cartoon illustration for an economics explainer video: clean thick dark-brown outlines, simple rounded shapes, expressive simple faces with small dot eyes and clear emotions, warm bright palette (cream background tones, mustard yellow, teal, coral red, soft navy), flat colors with one soft shadow tone, uncluttered background, cinematic 16:9 framing with room at the top for a caption. Absolutely no text, no letters, no numbers, no signs with writing, no brand logos, no watermark.",
+ "characters": {
+  "maya": "MAYA: woman in her late 20s, warm brown skin, dark curly hair in a high puff, mustard-yellow bomber jacket, white t-shirt, blue jeans, white sneakers",
+  "sam": "SAM: man in his late 20s, pale skin with freckles, short ginger hair, round black glasses, teal hoodie, grey chinos",
+  "manager": "THE MANAGER: cheerful round middle-aged man, bald head, thick grey mustache, coral-red vest over a white shirt, small gold name badge without text, black bow tie",
+  "exec": "THE STUDIO EXEC: tall slim man, slicked-back silver hair, black suit, black sunglasses, confident smirk"
+ },
+ "scenes": [
+  {
+   "id": "lobby",
+   "prompt": "Maya and Sam walk arm in arm into a glowing movie theater lobby at night, red carpet, warm marquee lights, excited faces. Wide shot."
+  },
+  {
+   "id": "counter",
+   "prompt": "Maya and Sam at the theater snack counter; the manager hands them an enormous popcorn bucket and two giant sodas, they look delighted. Medium shot."
+  },
+  {
+   "id": "ticket",
+   "prompt": "Close-up of Sam's hand holding two paper movie tickets, Maya smiling behind him slightly out of focus."
+  },
+  {
+   "id": "tray",
+   "prompt": "Maya carefully carrying a cardboard tray piled high with popcorn, sodas, nachos and candy, comically overloaded. Medium shot."
+  },
+  {
+   "id": "dark",
+   "prompt": "Maya and Sam seated in a dark cinema, faces lit by the blue glow of the screen, popcorn between them. Atmospheric, darker palette."
+  },
+  {
+   "id": "exec",
+   "prompt": "The studio exec stands in a sleek office and pulls one half of a giant torn movie ticket toward himself, smirking. The other half floats away. Medium shot."
+  },
+  {
+   "id": "popcorn",
+   "prompt": "The manager proudly stands next to a glowing popcorn machine overflowing with popcorn, arms open wide, very happy. Medium shot."
+  },
+  {
+   "id": "gate",
+   "prompt": "Maya and Sam handing their tickets to a young usher at the entrance of a cinema hallway, polite and quick. Medium shot."
+  },
+  {
+   "id": "rent",
+   "prompt": "The manager hugs a giant popcorn bucket while banknotes and coins fly out of it like confetti in a small office, joyful. Medium shot."
+  },
+  {
+   "id": "question",
+   "prompt": "The manager stands alone in an empty cinema in front of the big bright screen, scratching his head and looking puzzled at the screen. Wide shot from behind."
+  }
+ ],
+ "lines": [
+  {
+   "text": "You're at the movies. Saturday night.",
+   "scene": "lobby",
+   "caption": "SATURDAY NIGHT AT THE MOVIES",
+   "sfx": "crowd"
+  },
+  {
+   "text": "Two tickets, a large popcorn, two sodas.",
+   "scene": "counter",
+   "caption": null,
+   "sfx": "pop"
+  },
+  {
+   "text": "On average, an AMC customer pays about twelve dollars to get in.",
+   "scene": "ticket",
+   "caption": "$12.09 TO GET IN",
+   "sfx": "cash",
+   "source": "AMC, 2025 annual results"
+  },
+  {
+   "text": "And almost eight more at the snack counter.",
+   "scene": "tray",
+   "caption": "+ $7.62 AT THE COUNTER",
+   "sfx": "pop",
+   "source": "AMC, 2025 annual results"
+  },
+  {
+   "text": "Here's the strange part.",
+   "scene": "dark",
+   "caption": null,
+   "music": "cut",
+   "pause_after": 0.9
+  },
+  {
+   "text": "Of every ticket dollar, about half goes straight back to the studio that made the movie.",
+   "scene": "exec",
+   "caption": "≈ 50¢ GOES TO THE STUDIO",
+   "sfx": "rip",
+   "source": "AMC 10-Q, quarter to Sept. 30, 2026"
+  },
+  {
+   "text": "The popcorn is a different story.",
+   "scene": "popcorn",
+   "caption": null,
+   "sfx": "pop"
+  },
+  {
+   "text": "For every dollar of snacks and drinks, the food itself cost AMC about eighteen cents.",
+   "card": "calc",
+   "sfx": "tick",
+   "source": "AMC 10-Q, quarter to Sept. 30, 2026"
+  },
+  {
+   "text": "So the theater keeps roughly eighty-two cents, before staff and rent.",
+   "card": "bars",
+   "sfx": "whoosh",
+   "source": "AMC 10-Q, quarter to Sept. 30, 2026"
+  },
+  {
+   "text": "In other words, the ticket gets you in.",
+   "scene": "gate",
+   "caption": "THE TICKET GETS YOU IN",
+   "sfx": "click"
+  },
+  {
+   "text": "The popcorn pays the rent.",
+   "scene": "rent",
+   "caption": "THE POPCORN PAYS THE RENT",
+   "sfx": "cash"
+  },
+  {
+   "text": "Which leaves a question. If the snack bar pays the bills, what is the movie really for?",
+   "scene": "question",
+   "caption": "SO WHAT IS THE MOVIE FOR?",
+   "sfx": "whoosh"
+  }
+ ]
+}
