@@ -98,13 +98,17 @@ def main():
     rate = voice["sample_rate_hertz"]
     frame_bytes = 2
 
+    # Ident de 3 s après l'accroche : coupé depuis le 22/12/2026 (config/montage.json, dissection des vidéos
+    # qui cartonnent : aucune ne coupe sa première minute par un logo). Fichier absent = ancien comportement.
+    montage = Path("config/montage.json")
+    ident_on = json.loads(montage.read_text()).get("ident", True) if montage.exists() else True
     pcm, timeline, cursor, ident_start = bytearray(), [], 0.0, None
     pcm += bytes(int(LEAD_IN * rate) * frame_bytes)
     cursor = LEAD_IN
     for i, seg in enumerate(segments):
         if i:
             pause = PAUSE_CHAPTER if seg["chapter"] != segments[i - 1]["chapter"] else PAUSE_SEGMENT
-            if segments[i - 1]["chapter"] == 0 and seg["chapter"] != 0:
+            if ident_on and segments[i - 1]["chapter"] == 0 and seg["chapter"] != 0:
                 pause = IDENT
                 ident_start = round(cursor + 0.3, 3)
             pcm += bytes(int(pause * rate) * frame_bytes)

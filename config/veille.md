@@ -2,6 +2,28 @@
 
 Tenu par la boucle à chaque lancement (pipeline/BOUCLE.md, section « Veille »). Une entrée datée par lancement, la plus récente en haut : constats chiffrés tirés de `analytics/veille.md` et des recherches web, puis ce que la production du jour en fait. Un constat qui se vérifie sur nos propres vidéos passe dans `config/lecons.md`.
 
+## Comment elles sont montées et sonorisées (dissection image + son du 22/12/2026)
+
+Méthode : Gemini 3.5 Flash (Vertex AI) a regardé et écouté les vidéos directement sur YouTube : ouverture (0:00-1:30) à 5 images/s, plan par plan, puis vidéo entière à 1 image/s. Analyses complètes dans `analytics/dissection/` (workflow `dissect-video.yml`). Vidéos : Economics Decoded « All Inclusive Resorts » (1,9 M), « Luxury Hotels » (494 k), « Price Is Right car » (65 k en 5 jours), et notre Children's Place pour comparer. Limite : Gemini dit « voix humaine » pour toutes, y compris la nôtre (synthétique) : son avis sur la nature de la voix ne vaut rien.
+
+**Image.**
+- **100 % dessin animé 2D** (80 à 100 % des plans), personnages simples et expressifs, **personnages récurrents** (le couple de touristes, le directeur en costume, l'employé « Tico ») qui portent l'histoire ; aucune photo, aucune vidéo d'archive. Nous : 30 % photos animées, 25 % vidéos d'illustration, 35 % graphiques, aucun personnage.
+- **On est dans une scène dès la 1re seconde** : bar de piscine à Cancún, plateau de jeu télévisé, hôtel qui verrouille ses portes. Le spectateur est mis dans la scène (« You're at a pool bar in Cancun »).
+- **Palette claire et vive** (fonds beiges ou colorés, code couleur constant : vert = gains/salaires, rouge = pertes, jaune = prix, orange = nourriture). Nous : bleu nuit et or, sombre.
+- **Texte à l'écran** : 2 à 5 mots en capitales grasses sans-serif, dans une bulle ou un encadré, qui résume la phrase dite (« NOBODY ASKS FOR MONEY », « WHY NOT HERE? », « TAX DUE »). Source en tout petit en bas à gauche quand un chiffre est montré (« Source: Playa 10-K, 2024 »).
+- **Calcul montré ligne par ligne** (104,2 M$ ÷ 1,71 M nuits ≈ 61 $), puis donut ou barres côte à côte (« $61 food vs $114 wages : almost 2x »). Objets physiques pour l'argent : liasse qui monte, billet découpé, rouleau de facture qui se déroule, tampon « TAXED ».
+- **Rythme** : ≈ 5 s par plan dans l'ouverture (8 plans en 30 s), ≈ 2,5 s en moyenne sur la vidéo, aucun plan fixe de plus de 5-6 s ; zoom lent permanent. Nous : 6 s par plan dans l'ouverture, 3,5 s en moyenne : l'écart est moins dans la vitesse que dans ce qu'on montre.
+- **Humour visuel muet** en fond (pile d'assiettes ridicule, poches vides, clin d'œil de l'animateur) pendant les passages techniques.
+- **Pas de générique** : ni logo ni sommaire avant la fin de la première scène. Nous : sommaire « Year by year » à 0:31 puis logo The Cost Curve de 3 s sans voix à 0:34, au moment où l'on perd le plus de monde.
+- **Fin** : le personnage tient lui-même le panneau de la vidéo suivante ; abonnement intégré à la scène.
+
+**Son.**
+- **Musique qui colle à la scène d'ouverture** (guitare acoustique à la plage, big band de jeu télévisé), puis un thème « enquête » discret ; **coupure nette de la musique sur la révélation** (« Except it isn't. » : silence 1 s, puis thème d'enquête) et silence dramatique sur le chiffre le plus dur (salaire de l'employé). Nous : une nappe synthé sombre du début à la fin.
+- **Bruitages réalistes calés sur chaque action** toutes les 3 à 5 s : shaker, tiroir-caisse sur le prix, feutre qui entoure un chiffre, page tournée, cadenas, klaxon, grésillement d'omelette. Nous en avons aussi (tic-tac, marteau, caisse), c'est un de nos points forts.
+- Voix très en avant (musique ≈ -18 dB dessous), proche, sans réverbération ; pauses juste avant le chiffre surprenant ; ≈ 140-150 mots/min.
+
+**Ce que ça veut dire pour nous.** Les procédés de son, de texte à l'écran, de calcul montré et de fin s'appliquent tout de suite dans notre pipeline (règles « Montage et son » de BOUCLE.md). Le passage au **dessin animé à personnages récurrents** est un changement de format de fond : décision d'aurelien, à prototyper avant de l'appliquer.
+
 ## Comment elles sont écrites (dissection du 21/12/2026, demande d'aurelien : « absolument tout »)
 
 Méthode : transcriptions lues et analysées (pas recopiées) de 7 vidéos : Economics Decoded (hôtels de luxe 494 k, resorts tout compris 1,9 M), CNBC (pizzas 2,1 M), Mr. Company (Wingstop 692 k, Five Guys 838 k), Company Man (Root Beer Wars 874 k), Logically Answered (Temu 596 k), Zack D. Films (Short Chipotle 34 M). YouTube bloque le téléchargement depuis les serveurs GitHub : le montage et le son n'ont pas pu être analysés, seulement le texte et les miniatures.
