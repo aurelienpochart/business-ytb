@@ -26,7 +26,9 @@ cfg = json.loads((V / "cartoon.json").read_text())
 TOKEN = os.environ["GOOGLE_ACCESS_TOKEN"]
 PROJECT = os.environ.get("GOOGLE_PROJECT", "business-ytb")
 MODELS = [m for m in os.environ.get("IMAGE_MODELS", "").split(",") if m] or [
-    "gemini-3-pro-image-preview", "gemini-3.1-flash-image-preview", "gemini-2.5-flash-image"]
+    "gemini-3-pro-image", "gemini-3-pro-image-preview", "gemini-3.1-flash-image", "gemini-3-flash-image",
+    "gemini-2.5-flash-image"]
+MISSING = set()  # modèles absents (404) : on ne les redemande pas
 IMG = V / "illus"
 IMG.mkdir(parents=True, exist_ok=True)
 
@@ -36,21 +38,33 @@ def generate(prompt, refs=(), aspect="16:9"):
     parts.append({"text": prompt})
     last = None
     for model in MODELS:
+        if model in MISSING:
+            continue
         for image_config in ({"aspectRatio": aspect, "imageSize": "2K"}, {"aspectRatio": aspect}):
             body = {"contents": [{"role": "user", "parts": parts}],
                     "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": image_config}}
             url = (f"https://aiplatform.googleapis.com/v1/projects/{PROJECT}/locations/global/publishers/google/models/"
                    f"{model}:generateContent")
-            req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
-                                         headers={"Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json"})
-            try:
-                with urllib.request.urlopen(req, timeout=300) as r:
-                    data = json.load(r)
-            except urllib.error.HTTPError as e:
-                last = f"{model} {image_config}: {e.code} {e.read().decode()[:300]}"
-                print("  ", last)
-                if e.code == 429:
-                    time.sleep(30)
+            data = None
+            for attempt in range(6):
+                req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
+                                             headers={"Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json"})
+                try:
+                    with urllib.request.urlopen(req, timeout=300) as r:
+                        data = json.load(r)
+                    break
+                except urllib.error.HTTPError as e:
+                    last = f"{model} {image_config}: {e.code} {e.read().decode()[:200]}"
+                    print("  ", last.splitlines()[0])
+                    if e.code == 429:
+                        time.sleep(40 + 20 * attempt)  # quota par minute : on attend
+                        continue
+                    if e.code == 404:
+                        MISSING.add(model)
+                    break
+            if model in MISSING:
+                break
+            if data is None:
                 continue
             for p in data["candidates"][0]["content"].get("parts", []):
                 if "inlineData" in p:
