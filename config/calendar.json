@@ -324,6 +324,12 @@
       "folder": "videos/shorts-originaux/25-returns-apple",
       "video_id": "Kc_j1Pa6-6Q",
       "publish_at": "2026-12-27T17:00:00Z"
+    },
+    {
+      "kind": "long",
+      "folder": "videos/16-cinema",
+      "video_id": "kUKm9KjAyU4",
+      "publish_at": "2027-01-01T15:00:00Z"
     }
   ]
 }
