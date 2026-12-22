@@ -1,0 +1,17 @@
+{
+ "counter": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The manager smiles and slides the big popcorn bucket and two sodas across the counter toward Maya and Sam; Maya reaches out and takes the popcorn, Sam laughs."
+ },
+ "walk": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya and Sam keep walking across the lobby toward the snack counter, Sam points at the counter, Maya nods and smiles."
+ },
+ "rent": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The manager laughs and squeezes the giant popcorn bucket while banknotes and coins keep bursting out of it and fluttering down like confetti."
+ }
+}
