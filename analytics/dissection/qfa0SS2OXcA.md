@@ -9,67 +9,66 @@ Voici une analyse détaillée de l'ouverture (0:00 à 1:30) de la vidéo.
 
 ## Ouverture plan par plan
 
-| Début (MM:SS) | Durée (s) | Ce qu'on voit (type d'image) | Texte à l'écran (mots exacts, taille, couleur, position) | Mouvement / Effet | Voix (idée dite, max 12 mots) | Musique et effets sonores |
+| Début (MM:SS) | Durée (s) | Ce qu'on voit (type d'image) | Texte à l'écran (mots exacts, taille, couleur, position) | Mouvement / Effet | Voix (idée principale, max 12 mots) | Musique et effets sonores |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 00:00 | 5,0 | Animation 2D : Un groom verrouille les portes d'un hôtel avec une chaîne et un cadenas, puis suspend un panneau "CLOSED". | "FIVE-STAR HOTEL. DOORS LOCKED." (Grand, blanc, centré haut) | Zoom avant lent | Un hôtel cinq étoiles de Manhattan a fermé ses portes. | Bruit de chaîne, clic de cadenas, bruit de panneau. Musique mystérieuse en fond. |
-| 00:05 | 4,0 | Animation 2D : Une suite de luxe avec piano et vue sur la ville. Une femme de chambre tient un plateau. | "$50,000 A NIGHT" (Grand, blanc, centré haut) | Zoom avant lent | La suite présidentielle se loue cinquante mille dollars la nuit. | Bruit de clochette ("ding"). Musique continue. |
-| 00:09 | 4,0 | Animation 2D : Hall d'hôtel vide avec meubles sous bâche. Un calendrier défile rapidement. | "EMPTY 4+ YEARS. WHY?" (Grand, blanc, centré haut) | Panoramique vers la droite | Aucun client n'y séjournera pendant plus de quatre ans. | Bruit de pages de calendrier qui défilent, bruits de pas. |
-| 00:13 | 4,0 | Animation 2D : Vue de la skyline de New York au crépuscule. Un seul gratte-ciel reste sombre. | "THIS ONE" (Noir, dans une bulle pointant le bâtiment) | Zoom rapide sur le bâtiment sombre | Ses concurrents ont rouvert, mais celui-ci est resté sombre. | Effet de transition ("whoosh"). |
-| 00:17 | 5,0 | Animation 2D : Bureau d'un homme d'affaires. Un homme en vert tend un contrat à un homme blond assis. | "THE OWNER" (Noir, dans une bulle pointant l'homme blond) | Plan fixe | Son propriétaire, le milliardaire des Beanie Babies, s'est disputé avec le gérant. | Bruit de papier glissé, grognement de mécontentement. |
-| 00:22 | 4,0 | Animation 2D : Gros plan sur le propriétaire qui hausse les épaules, déchire une facture et tapote une maquette. | "ONE NIGHT" (Sur le papier déchiré) | Zoom avant | Les chambres ne sont pas là où il gagne son argent. | Bruit de papier déchiré, bruit de tapotement plastique. |
-| 00:26 | 4,0 | Animation 2D : Extérieur de l'hôtel "Four Seasons". Le propriétaire se tient devant. | "THE BET" (Noir, dans une bulle pointant le bâtiment) | Zoom arrière | Un tel hôtel est un pari sur le bâtiment lui-même. | Effet de transition ("whoosh"). |
-| 00:30 | 6,0 | Animation 2D : Réception de l'hôtel. Une cliente donne sa carte bancaire. Un autre client attend derrière. | "PAYS FOR THE WAIT" (Blanc, moyen, à droite) | Plan fixe | Les clients paient principalement pour l'attente. Qui en profite ? | Bruit de carte bancaire glissée, bruit de caisse enregistreuse. |
-| 00:36 | 5,0 | Animation 2D : Extérieur de l'hôtel avec zoom sur le propriétaire. | "FOUR SEASONS HOTEL NEW YORK" (Blanc sur fond noir, haut gauche) ; "TY WARNER" (Bulle) | Zoom avant | L'hôtel est le Four Seasons et le propriétaire est Ty Warner. | Effet de transition ("whoosh"). |
-| 00:41 | 5,0 | Animation 2D : Deux hommes sur un tapis rouge s'échangent un titre de propriété et un accord de vente. | "1999" (Jaune, centre) ; "$275 MILLION" (Jaune, droite) | Plan fixe | Il l'a acheté en 1999 pour 275 millions de dollars. | Bruit de papier froissé. |
-| 00:46 | 5,0 | Animation 2D : Gros plan sur le vendeur choqué et Ty Warner souriant. | "-$200 MILLION" (Jaune, haut gauche) ; "REPORTED COST: $475M" (Blanc, haut milieu) | Zoom avant sur le vendeur | C'était 200 millions de moins que son coût de construction. | Soupir de choc, effet "whoosh". |
-| 00:51 | 5,0 | Animation 2D : Le vendeur s'en va tristement avec ses plans sous le bras. | "-$200 MILLION" (Reste à l'écran) | Zoom arrière | Les premiers propriétaires ont subi une perte avant même son arrivée. | Bruits de pas tristes, effet "whoosh". |
-| 00:56 | 4,0 | Animation 2D : Ty Warner dans son bureau ouvre un grand registre comptable. | "≈ $30M A YEAR (REPORTED)" (Jaune, haut droit) ; "SOURCE: New York Post, 2022" (Petit, blanc, bas gauche) | Zoom avant | À l'époque, l'hôtel rapportait environ 30 millions par an. | Bruit de livre qui s'ouvre, page qui se tourne. |
-| 01:00 | 9,0 | Animation 2D : Un homme en costume violet propose une offre d'achat écrite à Ty Warner, qui refuse. | "2012" (Jaune, haut droit) ; "$900 MILLION" (Jaune, centre) ; "3x WHAT HE PAID" (Jaune, haut gauche) | Plan fixe | En 2012, on lui a proposé 900 millions. Il a refusé. | Bruits de pas, froissement de papier. |
-| 01:09 | 5,0 | Animation 2D : Un client avec une valise entre dans la suite de luxe. | "$50,000 A NIGHT" (Jaune, haut gauche) | Plan fixe | Quelques années plus tard, avec cette suite à 50 000 dollars... | Bruit de roulettes de valise. |
-| 01:14 | 7,0 | Animation 2D : Ty Warner à son bureau, l'air inquiet, ouvre son registre qui affiche des lignes rouges. | "CITY RECORDS: A LOSS" (Blanc, haut droit) ; "2018", "2019" (Sur le registre) | Zoom avant sur le registre | L'hôtel perdait de l'argent avant même la pandémie. | Bruit de page tournée, note de musique grave et dramatique. |
-| 01:21 | 9,0 | Graphique comparatif : Deux colonnes, "THE BUILDING" (vert) et "THE BUSINESS INSIDE" (rouge), détaillant l'évolution financière. | Divers textes financiers (Vert/Rouge/Blanc) ; "SOURCE: Bloomberg..." (Petit, bas gauche) | Apparition progressive des éléments | Le bâtiment a triplé de valeur, mais l'activité perdait de l'argent. | Effets de glissement ("whoosh"), dings sonores pour les flèches. |
+| 00:00 | 4.0 | Animation 2D. Un groom verrouille les portes d'un hôtel de luxe. | "FIVE-STAR HOTEL. DOORS LOCKED." (Grand, blanc, centré haut) | Zoom avant lent, apparition d'un panneau "CLOSED". | Un hôtel cinq étoiles à Manhattan a fermé ses portes. | Bruit de chaîne et de cadenas. Musique synthétique mystérieuse (basse). |
+| 00:04 | 5.0 | Animation 2D. Une suite luxueuse avec piano, lit doré et une femme de chambre. | "$50,000 A NIGHT" (Grand, blanc, centré haut) | Zoom avant sur la cloche que soulève la femme de chambre. | La suite présidentielle se loue cinquante mille dollars la nuit. | Tintement métallique de la cloche. |
+| 00:09 | 4.0 | Animation 2D. Hall d'hôtel vide. Un calendrier défile rapidement. | "EMPTY 4+ YEARS. WHY?" (Grand, blanc, centré haut) | Panoramique horizontal droit, défilement rapide des pages du calendrier. | Aucun client n'y a séjourné depuis plus de quatre ans. | Bruit de pages de papier qui tournent rapidement. |
+| 00:13 | 4.0 | Animation 2D. Skyline de New York de nuit. Un seul gratte-ciel reste sombre. | "THIS ONE" (Bulle de dialogue pointant le bâtiment sombre) | Zoom avant lent sur l'immeuble éteint. | Ses concurrents ont rouvert, mais celui-ci est resté sombre. | Effet de transition "whoosh" discret. |
+| 00:17 | 4.0 | Animation 2D. Bureau d'un milliardaire rempli de peluches Beanie Babies. | "THE OWNER" (Bulle de dialogue) | Zoom avant sur un contrat posé sur le bureau. | Son propriétaire, le milliardaire des Beanie Babies, s'est disputé avec le gérant. | Bruit de papier claqué sur la table. |
+| 00:21 | 5.0 | Animation 2D. Gros plan sur le propriétaire souriant à son bureau. | "ONE NIGHT" (Sur une pile de dossiers) | Zoom avant sur son visage, puis panoramique vers sa main. | Il pouvait se permettre d'attendre, l'argent ne vient pas des chambres. | Bruit de papier qui glisse, léger clic plastique. |
+| 00:26 | 5.0 | Animation 2D. Extérieur du Four Seasons, puis transition vers une cliente payant par carte. | "THE BET" (Haut), "PAYS FOR THE WAIT" (Bulle sur le terminal) | Zoom avant rapide, puis coupe (cut) vers le comptoir. | Un tel hôtel est un pari sur la valeur du bâtiment. | Bruit de balayage de carte bancaire (bip). |
+| 00:31 | 4.0 | Animation 2D. Réception de l'hôtel. Un client reçoit une boîte mystère. | "?" (Dans un carré jaune) | Mouvement des personnages. | Si le propriétaire ne vit pas des chambres, qui le fait ? | Tintement mystérieux (clochette). |
+| 00:35 | 5.0 | Animation 2D. Ty Warner devant l'entrée du Four Seasons. | "FOUR SEASONS HOTEL NEW YORK" (Haut gauche), "TY WARNER" (Bulle) | Panoramique vertical vers le bas, zoom avant. | Cet hôtel est le Four Seasons, possédé par Ty Warner. | Effet "whoosh" de transition. |
+| 00:40 | 5.0 | Animation 2D. Tapis rouge en 1999. Échange de documents de vente. | "1999" (Centre), "$275 MILLION" (Droite, jaune) | Zoom avant sur les documents. | Il l'a acheté en 1999 pour 275 millions de dollars. | Bruit de déclencheur d'appareil photo (flash). |
+| 00:45 | 5.0 | Animation 2D. Gros plan sur le vendeur choqué. | "-$200 MILLION" (Haut gauche, jaune) | Zoom avant rapide sur les yeux écarquillés. | C'était 200 millions de moins que son coût de construction. | Bruit d'aspiration d'air (choc/surprise). |
+| 00:50 | 6.0 | Animation 2D. Le vendeur s'en va dépité avec ses plans sous le bras. | "REPORTED COST: $475M" (Au-dessus des plans) | Panoramique gauche suivant le vendeur. | Les premiers propriétaires ont enregistré une lourde perte avant son arrivée. | Bruit de pas lourds, musique légèrement plus triste. |
+| 00:56 | 4.0 | Animation 2D. Ty Warner à son bureau ouvrant un grand registre. | "≈ $30M A YEAR (REPORTED)" (Haut droit, jaune) | Zoom avant sur le registre. | À l'époque, l'hôtel rapportait environ 30 millions par an. | Bruit de tiroir-caisse ("cha-ching"). |
+| 01:00 | 9.0 | Animation 2D. En 2012, un acheteur propose une offre écrite. | "2012" (Haut droit), "OFFER TO BUY" / "$900 MILLION" (Sur le papier) | Zoom avant sur l'offre écrite. | En 2012, un acheteur lui a proposé 900 millions de dollars. | Effet "whoosh" de transition. |
+| 01:09 | 5.0 | Animation 2D. Ty Warner refuse l'offre d'un air dédaigneux. | "3x WHAT HE PAID" (Haut gauche, jaune) | Zoom avant sur son visage impassible. | C'était le triple de son prix d'achat. Il a dit non. | Son sourd et mat (impact de refus). |
+| 01:14 | 7.0 | Animation 2D. Suite vide, puis Ty Warner regarde ses comptes en baisse. | "$50,000 A NIGHT" (Gauche), "CITY RECORDS: A LOSS" (Droit), "2018", "2019" | Coupe rapide, puis zoom sur le registre aux pages rouges. | Les registres municipaux montraient que l'hôtel perdait de l'argent. | Bruit de vent qui siffle, pages qui tournent. |
+| 01:21 | 9.0 | Graphique comparatif stylisé (Infographie). | "THE BUILDING" (Vert) / "THE BUSINESS INSIDE" (Rouge) + chiffres | Apparition successive des blocs de texte avec flèches. | Le bâtiment triplait de valeur pendant que l'activité s'effondrait. | Bruits de pop/clics mécaniques à l'apparition des données. |
 
 ---
 
-## Analyse de l'engagement
+## Analyse globale de l'ouverture
 
 ### Rythme et montage
-*   **Nombre de plans entre 0:00 et 0:30 :** 7 plans.
-*   **Nombre de plans entre 0:30 et 1:30 :** 10 plans.
-*   **Durée moyenne d'un plan :** Environ 5,3 secondes. Ce rythme est relativement rapide pour de l'animation, maintenant une dynamique visuelle constante sans lasser le spectateur.
+*   **Nombre de plans (0:00 - 0:30) :** 7 plans.
+*   **Nombre de plans (0:30 - 1:30) :** 10 plans.
+*   **Durée moyenne d'un plan :** Environ 5,3 secondes. Le rythme est soutenu et régulier, maintenant constamment l'attention visuelle sans lasser le spectateur.
 
 ### La question / promesse centrale
-La question centrale est posée en deux temps :
-1.  **À la 10e seconde :** Le texte **"EMPTY 4+ YEARS. WHY?"** apparaît à l'écran tandis que le narrateur explique que l'hôtel est resté vide pendant plus de quatre ans.
-2.  **À la 34e seconde :** Le narrateur pose directement la question : *"So if the owner isn't living off the rooms, who is?"* (Si le propriétaire ne vit pas des chambres, qui le fait ?), accompagnée visuellement d'un point d'interrogation jaune mystérieux à l'écran.
+La question centrale est posée visuellement dès la **10e seconde** avec le texte *"EMPTY 4+ YEARS. WHY?"* associé au calendrier qui défile. Elle est reformulée oralement à la **34e seconde** : *"So if the owner isn't living off the rooms, who is?"* (Alors, si le propriétaire ne vit pas des chambres, qui le fait ?), illustrée par un client recevant un carton jaune marqué d'un point d'interrogation.
 
-### La voix
-*   **Profil :** Voix masculine, adulte (environ 30-40 ans).
-*   **Nature :** Humaine (on perçoit des variations naturelles d'intonation, des micro-pauses de respiration et une expressivité chaleureuse impossible à imiter parfaitement par une IA).
-*   **Débit :** Environ 135 mots par minute. Le débit est posé, clair et très articulé, ce qui facilite la compréhension d'informations économiques complexes.
-*   **Énergie et intonation :** Ton journalistique mais théâtral, type "storytelling". L'intonation monte sur les éléments de surprise (ex: "triple what he'd paid") et descend pour marquer la déception ou le mystère (ex: "losing money").
+### La voix off
+*   **Profil :** Voix masculine, d'âge mûr (environ 35-45 ans), chaleureuse et posée.
+*   **Nature :** Humaine. On perçoit des micro-variations d'intonation naturelles, notamment une pointe d'ironie amusée à 1:09 (*"He said no"*).
+*   **Débit :** Environ 135 mots par minute. Le ton est clinique, narratif et très articulé, typique des documentaires d'investigation. Les pauses sont courtes mais marquées après les révélations clés (comme après le refus de l'offre à 900 millions).
 
 ### La musique
-*   **Style :** Musique d'ambiance synthétique et orchestrale, style "enquête/mystère" (basse continue, notes de piano légères et nappes de synthétiseur).
-*   **Tempo :** Modéré et régulier.
-*   **Volume :** Volontairement bas, agissant comme un tapis sonore pour laisser toute la place à la clarté de la voix.
-*   **Changements :** La musique devient légèrement plus sombre et dramatique à 1:18 lorsque les pertes financières de l'hôtel sont révélées.
+*   **Style :** Synthwave / Ambient minimaliste avec une ligne de basse électronique continue. Elle évoque le mystère et l'enquête financière.
+*   **Tempo :** Modéré (environ 105 BPM).
+*   **Volume :** Second plan, parfaitement mixée sous la voix pour donner du relief sans jamais la masquer. Elle s'assombrit légèrement à 1:18 lorsque les pertes financières de 2018-2019 sont évoquées.
 
 ### Les effets sonores (SFX)
-Les bruitages sont omniprésents et ultra-synchronisés avec l'animation pour donner du poids aux images :
-*   **Bruits physiques :** Chaînes et cadenas (0:02), clochette de service (0:07), défilement de papier (0:10, 0:19, 0:41, 0:56, 1:18), bruits de pas (0:11, 1:01), roulettes de valise (0:11).
-*   **Bruits d'interface/narratifs :** "Whooshes" de transition rapides lors des zooms (0:14, 0:28, 0:38, 0:48, 1:21) et "dings" de validation lors de l'apparition des flèches sur le graphique final (1:23, 1:25).
+Les bruitages sont systématiques et minutieusement synchronisés avec l'animation pour lui donner du poids :
+*   **0:02 :** Clic métallique du cadenas (crée un ancrage réel immédiat).
+*   **0:11 :** Froissement rapide de papier pour le calendrier.
+*   **0:30 :** Bip de carte bancaire (familier et satisfaisant).
+*   **0:58 :** Bruit de tiroir-caisse traditionnel pour souligner les gains de 30 millions.
+*   **1:22 :** Petits bruits de "pop" et de glissement pour l'apparition des éléments graphiques.
 
-### 5 procédés précis de rétention du spectateur
-1.  **Le paradoxe initial (Hook) :** Présenter un hôtel ultra-luxueux à 50 000 $ la nuit qui reste volontairement fermé et vide pendant 4 ans. Cela crée une dissonance cognitive immédiate chez le spectateur ("Pourquoi refuser autant d'argent ?").
-2.  **L'utilisation de questions textuelles directes :** Écrire "WHY?" en grand au milieu de l'écran force le cerveau du spectateur à chercher activement la réponse et à continuer de regarder.
-3.  **La personnalisation de l'histoire :** Introduire un personnage connu et excentrique (le créateur milliardaire des Beanie Babies, Ty Warner) ajoute une dimension humaine et "pop culture" à un sujet purement immobilier.
-4.  **Le contraste dramatique (Le "Cliffhanger" financier) :** Montrer que le propriétaire refuse une offre incroyable de 900 millions de dollars (3x le prix d'achat) alors que son hôtel perd de l'argent. Ce contraste visuel (Vert vs Rouge) pique la curiosité.
-5.  **La simplification visuelle (Le graphique de synthèse à 1:21) :** Diviser le problème en deux colonnes claires ("The Building" vs "The Business Inside") permet au spectateur de comprendre instantanément le cœur du sujet (la spéculation immobilière) sans effort intellectuel majeur, ce qui l'encourage à poursuivre la vidéo.
+### 5 procédés de rétention majeurs
+1.  **Le paradoxe de départ (Curiosity Gap) :** Présenter un hôtel ultra-luxueux à 50 000 $ la nuit qui reste volontairement fermé pendant 4 ans. Le cerveau du spectateur veut absolument résoudre cette anomalie économique.
+2.  **L'utilisation de mots-clés géants à l'écran :** Les chiffres clés ($50,000, 4+ YEARS, $900 MILLION) apparaissent en grand et en couleur contrastée (jaune/blanc), ce qui double l'impact de l'information audio.
+3.  **L'intégration de la pop-culture (Beanie Babies) :** Relier une affaire immobilière complexe à un jouet extrêmement célèbre des années 90 crée un point d'ancrage nostalgique et ludique immédiat.
+4.  **La narration par l'absurde (Le choc des chiffres) :** Expliquer que le propriétaire refuse de vendre pour 900 millions (le triple de son achat) alors que son hôtel perd de l'argent. Ce comportement irrationnel pousse à continuer l'écoute.
+5.  **La transition vers un schéma explicatif (1:21) :** Le passage d'une histoire animée à un tableau comparatif clair ("The Building" vs "The Business Inside") promet au spectateur une explication logique et intelligente, le valorisant intellectuellement.
 
 _Vidéo entière : 1 image/s, modèle gemini-3.5-flash, 71317 jetons._
 
-Voici une analyse approfondie de la vidéo, de son visuel, de sa structure et de sa conception sonore.
+Voici une analyse détaillée de la vidéo, de sa structure, de ses choix visuels et sonores, ainsi que des techniques de montage à retenir.
 
 ---
 
@@ -77,58 +76,70 @@ Voici une analyse approfondie de la vidéo, de son visuel, de sa structure et de
 
 | Section | Début–Fin (MM:SS) | Ce qui s'y passe | Nombre approx. de plans | Type d'images dominant | Musique |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Introduction** | 00:00–00:36 | Présentation du mystère : un hôtel de luxe fermé à New York pendant quatre ans. | 12 | Animation 2D | Thème mystérieux et rythmé |
-| **Chapitre 1 & 2** | 00:36–02:09 | Historique du Four Seasons et décomposition des coûts d'une nuitée. | 32 | Animation 2D + Graphiques | Électronique douce, continue |
-| **Chapitre 3** | 02:09–03:47 | L'analogie du taxi pour expliquer la différence entre l'actif et l'exploitation. | 28 | Animation 2D | Rythme stable, lo-fi |
-| **Chapitre 4 & 5** | 03:47–05:19 | La transition vers les résidences de marque (le cas du Peninsula). | 30 | Animation 2D + Graphiques | Transition plus dynamique |
-| **Chapitre 6 & 7** | 05:19–06:54 | Qui paie pour les années vides et l'histoire du rachat du Waldorf Astoria. | 35 | Animation 2D | Plus dramatique, tempo lent |
-| **Chapitre 8** | 06:54–08:18 | Les travaux pharaoniques du Waldorf et sa mise en vente finale. | 31 | Animation 2D + Graphiques | Musique de résolution |
-| **Outro** | 08:18–09:05 | Synthèse de la thèse, appel à l'abonnement et écran de fin. | 14 | Animation 2D + Écran fixe | Thème de fin (générique) |
+| **Intro** | 00:00–00:35 | Présentation du mystère de l'hôtel Four Seasons fermé à New York. | 10 | Animation 2D | Rythmique, intrigante |
+| **Partie 1** | 00:36–02:09 | Le profil du propriétaire (Ty Warner) et l'analogie du taxi de collection. | 35 | Animation et schémas | Lo-fi, constante |
+| **Partie 2** | 02:10–03:47 | Décomposition financière d'une nuitée à 1 500 $. | 25 | Graphiques animés | Lo-fi, explicative |
+| **Partie 3** | 03:48–05:18 | Pourquoi les hôtels ultra-luxe préfèrent rester vides. | 25 | Animation 2D | Lo-fi |
+| **Partie 4** | 05:19–06:54 | La transformation des chambres en appartements (Waldorf Astoria). | 30 | Animation et graphiques | Lo-fi |
+| **Partie 5** | 06:55–07:50 | Synthèse sur la valeur immobilière vs l'exploitation. | 15 | Animation 2D | Plus calme |
+| **Partie 6** | 07:51–09:04 | Les coûts réels d'une fermeture prolongée. | 20 | Animation 2D | Lo-fi |
+| **Partie 7** | 09:05–11:55 | L'histoire du rachat du Waldorf Astoria par Anbang et les coûts de reconstruction. | 45 | Animation et chronologies | Plus dramatique, puis lo-fi |
+| **Outro** | 11:56–13:00 | Réouverture, conclusion de la thèse et appel à l'action. | 15 | Animation 2D | Rythmique (générique) |
 
 ---
 
 ## Image
 
-- **Part de chaque type d'image :**
-  - **Animation 2D vectorielle :** 100%. La vidéo n'utilise aucune image réelle, archive vidéo ou photo. Tout est entièrement recréé sous forme de dessins animés minimalistes et colorés (style "stickman" amélioré).
-- **Habillage :** 
-  - **Polices :** Police grasse sans-serif blanche avec un contour noir prononcé pour les titres d'introduction et les chapitres.
-  - **Couleurs :** Palette contrastée mais harmonieuse. Les données financières utilisent des codes couleurs stricts : jaune pour les prix de vente, vert pour les profits/gains, rouge pour les pertes ou les coûts.
-  - **Graphiques :** Apparition fluide par glissement ou croissance (barres qui montent, camemberts qui se complètent).
-- **Rythme :** 
-  - Très dynamique. La durée moyenne d'un plan est de **2,5 secondes**. 
-  - Le plan fixe le plus long dure environ **6 secondes** (lors de l'explication du graphique de répartition des coûts à 02:32).
-- **Affichage des chiffres :** Les chiffres clés (millions, pourcentages) apparaissent toujours dans des bulles ou des encadrés colorés qui "popent" à l'écran pour attirer immédiatement l'œil.
-- **Visage humain :** Aucun vrai visage humain. Les personnages animés ont des visages extrêmement simplifiés (deux points pour les yeux, une ligne pour la bouche), mais leurs expressions (tristesse, colère, sourire) sont très claires.
+*   **Part des types d'images :**
+    *   **Animation 2D vectorielle :** 100 % (aucun plan filmé, aucune vraie photo, aucun visage réel).
+*   **Habillage visuel :**
+    *   **Polices :** Style sans-serif très gras, blanc avec un contour noir épais, style "meme" ou bande dessinée, extrêmement lisible.
+    *   **Couleurs :** Palette contrastée mais plate (flat design). Utilisation intensive du jaune vif pour surligner les chiffres clés et les données importantes.
+    *   **Graphiques :** Apparition dynamique de diagrammes à barres, de flux financiers (représentés par des billets qui se découpent) et de cartes simplifiées.
+*   **Rythme :**
+    *   Le rythme est très soutenu. La durée moyenne d'un plan est de **2 à 3 secondes**.
+    *   Le plus long plan fixe dure environ 5 secondes, mais il est toujours dynamisé par un mouvement de caméra (zoom lent) ou l'apparition d'un élément graphique.
+*   **Affichage des chiffres :** Les montants financiers et les dates apparaissent dans des encadrés jaunes ou blancs très contrastés, souvent accompagnés d'un effet sonore d'impact.
+*   **Présence humaine :** Uniquement sous forme d'avatars stylisés (personnages en "stickman" améliorés avec des expressions faciales simples).
 
 ---
 
 ## Son
 
-- **Voix :** Voix humaine masculine. Le ton est journalistique, calme, didactique et légèrement ironique. Le débit est posé et régulier, avec des pauses marquées juste avant les révélations de chiffres. L'enregistrement est très intimiste (effet de proximité de studio, sans aucune réverbération).
-- **Musique :** Un seul morceau principal (style synthwave/lo-fi minimaliste) qui tourne en boucle. Le volume baisse légèrement lors des explications complexes et remonte lors des transitions de chapitres. Il n'y a pas de silence complet, garantissant un flux audio ininterrompu.
-- **Effets sonores :** Très présents et synchronisés avec l'image. On entend des bruits de cadenas (00:03), de tiroir-caisse (00:31), de klaxon de taxi (01:30), de papier froissé (01:40) et de cloche d'hôtel (02:15).
-- **Mixage :** La voix off domine largement le mix (environ 75% du volume), la musique restant discrète en arrière-plan (25%) pour ne pas nuire à la clarté des explications économiques.
+*   **Voix off :**
+    *   Voix masculine humaine, très professionnelle, posée mais dynamique.
+    *   Le débit est régulier, avec des pauses marquées juste avant les révélations de chiffres importants.
+    *   L'enregistrement est très "sec" (studio traité, micro de proximité, aucune réverbération).
+*   **Musique :**
+    *   Style principal : Lo-fi hip-hop / Chillhop instrumental avec une ligne de basse marquée.
+    *   Changements de rythme discrets lors des transitions de chapitres. La musique s'atténue légèrement lors des explications complexes pour laisser toute la place à la voix.
+*   **Effets sonores (SFX) :** Très présents et exagérés pour donner du relief à l'animation (bruits de tiroir-caisse, froissement de papier, bruits de clés, cliquetis de cadenas, bruits de pas).
+*   **Mixage :** La voix off domine largement (autour de -6 dB), la musique est maintenue en arrière-plan (autour de -22 dB) et remonte légèrement pendant les silences de la voix.
 
 ---
 
-## Fin (08:20–09:05)
+## Fin (45 dernières secondes)
 
-- **Visuel :** Le personnage principal (l'investisseur) est assis à son bureau, puis l'animation montre les clients de l'hôtel. Un bouton "Subscribe" apparaît à l'écran (08:19). La vidéo se termine par un écran de fin noir et sobre affichant le logo "Economics Decoded" et des suggestions de vidéos à regarder ensuite.
-- **Son :** La voix off résume la philosophie de l'immobilier de luxe. La musique de fond augmente légèrement en volume une fois que la voix s'arrête, créant une transition fluide vers l'écran de fin.
-- **Appel à l'action :** Un appel visuel discret à s'abonner s'affiche à l'écran, accompagné d'une mention orale rapide du narrateur.
+*   **Visuel (12:15–13:00) :**
+    *   L'animation montre le propriétaire à son bureau, puis l'extérieur de l'hôtel avec des clients.
+    *   À 12:37, l'écran de fin s'intègre directement dans le décor : les suggestions de vidéos apparaissent sur des cadres photo accrochés au mur de l'animation.
+    *   Apparition d'un bouton "Like + Subscribe" animé.
+*   **Son :**
+    *   La voix off résume la morale de l'histoire (les clients louent les chambres, le propriétaire attend un acheteur).
+    *   La musique lo-fi augmente en volume pour clore la vidéo.
+    *   Appel à l'action verbal pour s'abonner et regarder la vidéo suivante sur Marriott.
 
 ---
 
 ## 10 procédés à copier en esprit
 
-1. **L'accroche par le mystère (00:01) :** Commencer directement par une énigme visuelle et textuelle ("Doors locked") pour piquer immédiatement la curiosité du spectateur.
-2. **La synchronisation bruitage-action (00:03) :** Ajouter un bruit de cadenas métallique au moment exact où le cadenas apparaît à l'écran pour renforcer l'impact visuel.
-3. **La décomposition visuelle d'un coût (02:32) :** Représenter un billet de banque qui se découpe physiquement en plusieurs morceaux pour expliquer où va l'argent d'une transaction.
-4. **L'analogie métaphorique (01:27) :** Utiliser l'exemple d'un taxi de collection pour expliquer un concept financier abstrait (la valeur de l'actif vs le coût d'exploitation).
-5. **Le code couleur sémantique (01:16) :** Utiliser systématiquement le rouge pour les pertes financières et le vert pour les gains afin de faciliter la lecture rapide des graphiques.
-6. **L'affichage des sources en direct (02:20) :** Placer une petite étiquette discrète "Source: CBRE" pour crédibiliser les données présentées sans alourdir le discours.
-7. **La personnification des concepts (03:49) :** Représenter une marque ou un contrat par un personnage en costume pour rendre l'explication plus humaine et moins théorique.
-8. **Le zoom dramatique sur les expressions (01:18) :** Zoomer rapidement sur le visage inquiet d'un personnage pour souligner visuellement une mauvaise nouvelle financière.
-9. **Les panneaux de transition de chapitre (02:13) :** Utiliser des cartons de titre ("Chapter 2") pour structurer la vidéo et offrir un point de repère visuel au spectateur.
-10. **L'intégration de l'appel à l'action dans l'histoire (08:19) :** Faire apparaître le bouton d'abonnement de manière organique à côté d'un personnage de l'animation plutôt que sur un écran noir générique.
+1.  **L'analogie concrète (01:29) :** Utiliser l'exemple d'un taxi de collection pour expliquer la différence entre la valeur d'un actif (l'immeuble) et ses revenus opérationnels (les nuitées).
+2.  **La découpe visuelle du budget (02:32) :** Représenter un billet de banque géant qui se fait découper en morceaux pour montrer visuellement la répartition des coûts d'une nuit d'hôtel.
+3.  **Le calendrier dynamique (00:10) :** Faire défiler les pages d'un calendrier en accéléré pour illustrer visuellement le passage de plusieurs années d'inactivité.
+4.  **Le texte d'accroche immédiat (00:01) :** Commencer la vidéo avec un texte court et percutant en haut de l'écran pour poser le contexte sans perdre de temps.
+5.  **La synchronisation bruitage/action (00:03) :** Ajouter un bruit métallique lourd au moment précis où le cadenas se ferme sur la porte de l'hôtel pour renforcer l'idée de fermeture définitive.
+6.  **Le comparatif côte à côte (01:22) :** Diviser l'écran en deux blocs de couleurs différentes (vert et rouge) pour comparer l'évolution de la valeur du bâtiment face aux pertes de l'entreprise.
+7.  **La personnification des données (01:03) :** Introduire un personnage dessiné spécifique pour représenter "l'acheteur anonyme", ce qui rend l'explication financière plus humaine et narrative.
+8.  **Le zoom dramatique sur expression (01:18) :** Zoomer rapidement sur le visage inquiet d'un personnage pour souligner un moment de tension financière.
+9.  **Le graphique à barres vivant (06:01) :** Faire grandir une barre de graphique de manière fluide avec un pourcentage qui défile en temps réel pour capter l'attention.
+10. **L'intégration diégétique de l'écran de fin (12:37) :** Intégrer les vignettes des suggestions YouTube à l'intérieur même du décor de l'animation (sur des tableaux au mur) plutôt que d'utiliser un écran noir classique.

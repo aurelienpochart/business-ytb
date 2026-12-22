@@ -5,152 +5,167 @@ Analyse Gemini du 22/12/2026 (vidéo lue par Gemini, image et son).
 
 _Ouverture : 0:00-1:30 à 5 images/s, modèle gemini-3.5-flash, 32310 jetons._
 
-Voici une analyse détaillée de l'ouverture (0:00 à 1:30) de la vidéo.
+Voici une analyse détaillée de l'ouverture de la vidéo (0:00 à 1:30).
 
 ## Ouverture plan par plan
 
-| Début (MM:SS) | Durée (s) | Ce qu'on voit (Type d'image) | Texte à l'écran (Mots exacts, taille, couleur, position) | Mouvement / Effet | Voix (Idée dite, max 12 mots) | Musique et effets sonores |
+| Début (MM:SS) | Durée (s) | Ce qu'on voit (type d'image) | Texte à l'écran (mots exacts, taille, couleur, position) | Mouvement / Effet | Voix (idée dite, max 12 mots) | Musique et effets sonores |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 00:00.000 | 3.4 | Animation 2D. Un couple au bar d'une piscine à Cancun. Le barman prépare un cocktail. | "ALL-INCLUSIVE: NOBODY ASKS FOR MONEY" (Moyen, Blanc, Haut-Milieu) | Léger zoom avant. | "You're at a pool bar in Cancun." | Musique acoustique joyeuse. Bruit de shaker. |
-| 00:03.400 | 1.2 | Animation 2D. Plan serré sur le barman qui ajoute un citron et sert le verre. | "ALL-INCLUSIVE: NOBODY ASKS FOR MONEY" (Moyen, Blanc, Haut-Milieu) | Cut. | "The bartender is mixing your next drink." | Musique continue. |
-| 00:04.600 | 2.2 | Animation 2D. Le couple boit joyeusement son cocktail. | "YOU PAID $450 A NIGHT" (Moyen, Blanc, Haut-Milieu) | Cut. | "You paid about $450 a night..." | Musique continue. |
-| 00:06.800 | 5.8 | Animation 2D. Plan large. Un chef apporte un steak. L'homme sort son portefeuille mais le barman refuse. | "YOU PAID $450 A NIGHT" (Moyen, Blanc, Haut-Milieu) | Zoom arrière. | "...for all of it. The steak, the show..." | Musique. Bruit de tiroir-caisse (0:07), cliquetis d'assiette. |
-| 00:12.600 | 7.6 | Animation 2D. Une cuisine professionnelle. Un directeur en costume montre un bloc-notes. | "WHAT DOES IT COST THEM?" (Moyen, Blanc, Haut-Droite) <br> "ABOUT $60" (Moyen, Jaune entouré de rouge, Milieu-Droite) | Cut. Un cercle rouge apparaît sur le bloc-notes. | "Here's what the resort spends on everything..." | Musique. Bruit de crayon qui entoure (0:17). |
-| 00:20.200 | 3.0 | Animation 2D. Retour au bar de la piscine. Le directeur passe derrière le couple. | "NOT WORRIED" (Petit, Noir dans bulle blanche, Haut-Gauche) | Cut. | "So, the resort isn't betting on your appetite." | Musique. Bruit de pas. |
-| 00:23.200 | 3.0 | Animation 2D. Extérieur de l'hôtel. Une femme de ménage et un cuisinier s'avancent. | "WHAT IT SELLS: THEIR TIME" (Petit, Noir dans bulle blanche, Milieu) | Cut. Les personnages lèvent leurs outils. | "What it really sells is other people's time." | Musique. Bruit de "ding" métallique (0:24). |
-| 00:26.200 | 4.6 | Animation 2D. Le cuisinier, la femme de ménage et le barman posent ensemble. | "≈ 3 WORKERS FOR EVERY 2 ROOMS" (Petit, Noir dans encadré jaune, Haut-Milieu) | Cut. | "Cooks, cleaners, bartenders." | Musique continue. |
-| 00:30.800 | 2.4 | Animation 2D. Plan serré sur les trois employés qui tiennent des enveloppes de salaire. | "A DAY OF WORK COSTS LITTLE" (Moyen, Noir, Bas-Milieu) | Cut. | "...hired where a day of work costs very little." | Musique. Bruit de papier froissé. |
-| 00:33.200 | 7.6 | Animation 2D. Carte de l'Amérique du Nord. Des repères rouges tombent sur les Caraïbes. Un point d'interrogation géant apparaît sur les USA. | "WHY NOT HERE?" (Moyen, Noir dans bulle blanche, Milieu) | Cut. Zoom avant sur la carte. | "...why can you barely find one in the United States?" | Musique. Bruits de "plop" (repères) et "whoosh" (point d'interrogation). |
-| 00:40.800 | 8.0 | Animation 2D. Un bureau de PDG. L'homme pose un livre bleu sur son bureau. | "PUBLIC UNTIL 2025" (Petit, Noir dans encadré jaune, Haut-Droite) <br> "PLAYA HOTELS & RESORTS" (Petit, Noir dans bulle, Gauche) | Cut. Zoom avant sur le livre. | "That $60 isn't a guess." | Musique. Bruit d'impact sourd du livre (0:43). |
-| 00:48.800 | 6.0 | Animation 2D. Carte des Caraïbes avec le livre de rapport annuel qui s'ouvre dans un coin. | "SOURCE: Playa Hotels & Resorts 10-K, 2024" (Très petit, Noir, Bas-Gauche) <br> "PLAYA'S RESORTS" (Petit, Noir dans bulle, Milieu) | Cut. Zoom sur la carte. | "...what its beach resorts... really spent." | Musique. Bruit de page tournée (0:49). |
-| 00:54.800 | 7.2 | Graphique textuel épuré sur fond beige. | "PLAYA, 2024" / "FOOD + DRINK BILL: $104.2 MILLION" / "÷ 1.71 MILLION ROOM NIGHTS" / "≈ $61 A ROOM, A NIGHT" (Moyen, Noir, Gauche) | Cut. Apparition successive des lignes de calcul. | "Take its food and drink bill for 2024..." | Musique. Bruits de "pop" à chaque apparition de texte. |
-| 01:02.000 | 3.4 | Animation 2D. Le couple entre dans sa chambre d'hôtel avec une valise. | "$451 A NIGHT" (Petit, Noir dans bulle jaune, Milieu-Droite) | Cut. | "The package for that room averaged $451." | Musique. Bruit de porte et de roulettes de valise. |
-| 01:05.400 | 7.6 | Graphique. Un diagramme circulaire (donut chart) se dessine. | "EACH $1 OF YOUR PACKAGE" (Moyen, Noir, Haut) <br> "FOOD + DRINK: LESS THAN 14¢" (Orange) <br> "EVERYTHING ELSE" (Gris) | Cut. Le diagramme se remplit de couleur. | "...use up less than 14 cents of each dollar..." | Musique. Bruit de tracé/whoosh pour le graphique. |
-| 01:13.000 | 3.2 | Animation 2D. Buffet de l'hôtel. L'homme porte une pile immense d'assiettes. | "BARELY MOVES THE BILL" (Petit, Noir dans bulle blanche, Milieu-Gauche) | Cut. | "You could order like it's a contest..." | Musique. Bruit de vaisselle qui s'entrechoque. |
-| 01:16.200 | 8.2 | Graphique. Un diagramme en barres compare la nourriture et les salaires. | "PER ROOM, PER NIGHT" / "$61 FOOD + DRINK" / "$114 WAGES" / "ALMOST 2x THE FOOD" (Moyen, Couleurs variées) | Cut. Les barres s'élèvent l'une après l'autre. | "The bigger bill is the people." | Musique. Bruit de ressort/whoosh pour la montée des barres. |
-| 01:24.400 | 5.6 | Animation 2D. Buffet de l'hôtel. L'homme demande une omelette au cuisinier. | "ONE JOB: OMELETS" (Petit, Noir dans bulle blanche, Milieu-Haut) | Cut. Le cuisinier verse l'œuf sur la poêle. | "There's someone whose whole job is omelets." | Musique. Bruit de grésillement de cuisson (0:26). |
+| 00:00.000 | 3.4 | Animation 2D : Un couple au bar d'une piscine à Cancun. | **ALL-INCLUSIVE: NOBODY ASKS FOR MONEY** (Moyen, Blanc, Haut) | Zoom avant lent | Vous êtes dans un bar de piscine à Cancun. | Musique tropicale/chill. Bruit de shaker à cocktail. |
+| 00:03.400 | 1.2 | Animation 2D : Plan serré sur le barman servant le verre. | **ALL-INCLUSIVE: NOBODY ASKS FOR MONEY** (Moyen, Blanc, Haut) | Cut | Le barman prépare votre prochain verre. | Musique continue. Bruit de verre posé. |
+| 00:04.600 | 2.2 | Animation 2D : Plan serré sur le couple qui trinque. | **YOU PAID $450 A NIGHT** (Moyen, Blanc, Haut) | Cut | Vous avez payé environ 450 dollars la nuit. | Musique continue. Bruit de trinquement. |
+| 00:06.800 | 1.2 | Animation 2D : Plan large du couple assis au bar. | **YOU PAID $450 A NIGHT** (Moyen, Blanc, Haut) | Cut | Pour l'ensemble des prestations. | Musique continue. Bruit de glissement de bol. |
+| 00:08.000 | 4.6 | Animation 2D : Un chef apporte un steak. L'homme sort son portefeuille. | Aucun | Cut | Le steak, le spectacle, chaque boisson. Personne ne demande de carte. | Musique continue. Bruit d'assiette. "Ding" (portefeuille). |
+| 00:12.600 | 1.4 | Animation 2D : Cuisine. Un homme en costume montre un dossier. | **WHAT DOES IT COST THEM?** (Moyen, Blanc, Haut) / **FOOD + DRINK** (sur dossier) | Cut + Zoom rapide | Voici ce que dépense le complexe hôtelier... | Musique continue. Effet de transition "Whoosh". |
+| 00:14.000 | 3.4 | Animation 2D : La cuisinière prépare plusieurs assiettes de steak. | **WHAT DOES IT COST THEM?** (Moyen, Blanc, Haut) | Cut | ...pour tout ce que vous consommez aujourd'hui. | Musique continue. Bruits de cuisine. |
+| 00:17.400 | 2.8 | Animation 2D : Plan serré sur le dossier du manager. | **FOOD + DRINK** / **ABOUT $60** (Moyen, Noir sur fond jaune, Droite) | Cut | Seulement environ 60 dollars par nuit en moyenne. | Musique continue. Bruit de feutre qui entoure. |
+| 00:20.200 | 3.0 | Animation 2D : Le manager passe devant le couple au bar. | **NOT WORRIED** (Petit, Noir sur fond blanc, Gauche) | Cut | L'hôtel ne parie donc pas sur votre appétit. | Musique continue. Bruits de pas. |
+| 00:23.200 | 3.0 | Animation 2D : Une femme de ménage et un cuisinier devant l'hôtel. | **WHAT IT SELLS: THEIR TIME** (Petit, Noir sur fond blanc, Droite) | Cut | Ce qu'il vend réellement, c'est le temps des autres. | Musique continue. Effet "Whoosh". |
+| 00:26.200 | 5.0 | Animation 2D : Trois employés alignés devant l'hôtel. | **≈ 3 WORKERS FOR EVERY 2 ROOMS** (Moyen, Noir sur fond jaune, Haut) | Cut | Environ trois employés pour deux chambres. | Musique continue. |
+| 00:31.200 | 1.8 | Animation 2D : Plan serré sur les employés tenant de petites boîtes. | **A DAY OF WORK COSTS LITTLE** (Moyen, Blanc, Bas) / **WAGES** (sur boîtes) | Cut | Embauchés là où le travail coûte très peu. | Musique continue. Bruit sourd de boîte. |
+| 00:33.000 | 7.8 | Graphique : Carte de l'Amérique du Nord avec des repères rouges. | **WHY NOT HERE?** (Moyen, Noir sur fond blanc, Centre) | Cut + Zoom sur les Caraïbes | Pourquoi ne trouve-t-on presque pas d'all-inclusive aux États-Unis ? | Musique continue. Bruits de "pop" (repères) et "whoosh". |
+| 00:40.800 | 8.0 | Animation 2D : Le narrateur à son bureau présente un rapport bleu. | **PUBLIC UNTIL 2025** (Jaune) / **PLAYA HOTELS & RESORTS** (Blanc) / **ANNUAL REPORT** | Cut + Zoom avant lent | Ces 60 dollars ne sont pas une supposition. | Transition musicale (ton plus corporatif). Bruit de papier. |
+| 00:48.800 | 6.0 | Graphique : Carte zoomée sur les Caraïbes. | **SOURCE: Playa Hotels & Resorts 10-K, 2024** (Bas gauche) / **PLAYA'S RESORTS** | Cut + Zoom | Une entreprise cotée a dû publier ses dépenses réelles. | Musique continue. Effet "Whoosh". |
+| 00:54.800 | 6.2 | Graphique : Texte explicatif sur fond beige. | **PLAYA, 2024** / **FOOD + DRINK BILL: $104.2 MILLION** / **÷ 1.71 MILLION ROOM NIGHTS** / **≈ $61 A ROOM, A NIGHT** | Cut | Divisez la facture de nourriture par les nuitées occupées. | Musique continue. Bruits de clics textuels. |
+| 01:01.000 | 4.4 | Animation 2D : Le couple entre dans sa chambre d'hôtel. | **$451 A NIGHT** (Moyen, Noir sur fond jaune, Droite) | Cut | Le forfait pour cette chambre était de 451 dollars. | Musique continue. Bruit de porte. |
+| 01:01.400 | 7.6 | Graphique : Diagramme circulaire en cours de tracé. | **EACH $1 OF YOUR PACKAGE** / **FOOD + DRINK: LESS THAN 14¢** / **EVERYTHING ELSE** | Cut | La nourriture représente moins de 14 centimes par dollar payé. | Musique continue. Bruit de tracé (swoosh). |
+| 01:13.000 | 3.2 | Animation 2D : Buffet. L'homme empile des assiettes de nourriture. | **BARELY MOVES THE BILL** (Petit, Noir sur fond blanc, Gauche) | Cut | Vous pourriez commander énormément sans faire bouger la facture. | Musique continue. Bruit d'assiettes qui s'entrechoquent. |
+| 01:16.200 | 8.2 | Graphique : Diagramme en barres (Nourriture vs Salaires). | **PER ROOM, PER NIGHT (PLAYA, 2024)** / **$61 FOOD + DRINK** / **$114 WAGES** / **ALMOST 2x THE FOOD** | Cut | Les salaires s'élèvent à 114 dollars par chambre. | Musique continue. Bruit de montée des barres. |
+| 01:24.400 | 4.6 | Animation 2D : Buffet. Un cuisinier prépare une omelette pour l'homme. | **ONE JOB: OMELETS** (Petit, Noir sur fond blanc, Haut) | Cut | Quelqu'un a pour unique travail de faire des omelettes. | Musique continue. Bruit de cuisson (grésillement). |
+| 01:29.000 | 1.0 | Animation 2D : Femme de ménage pliant une serviette dans la chambre. | Aucun | Cut | Et votre serviette revient... | Musique continue. |
 
 ---
 
-## Analyse de l'ouverture
+## Analyse de la structure et du rythme
 
-### 1. Rythme et découpage des plans
-*   **Nombre de plans (0:00 - 0:30) :** 8 plans.
-*   **Nombre de plans (0:30 - 1:30) :** 10 plans.
-*   **Durée moyenne d'un plan :** Environ 5 secondes par plan. Le rythme est très soutenu et régulier, ce qui maintient constamment l'œil en éveil sans créer de fatigue visuelle.
+### Rythme des plans
+*   **Entre 0:00 et 0:30 :** 11 plans.
+*   **Entre 0:30 et 1:30 :** 11 plans.
+*   **Nombre total de plans (90s) :** 22 plans.
+*   **Durée moyenne d'un plan :** Environ 4,1 secondes. Ce rythme rapide maintient constamment l'attention visuelle du spectateur sans le lasser.
 
-### 2. La question / promesse centrale
-La question centrale est posée à la **33e seconde** : *"Why can you barely find one [all-inclusive resort] in the United States?"* (Pourquoi ne trouve-t-on presque pas de complexes tout compris aux États-Unis ?). 
-À l'image, elle est illustrée par une carte de l'Amérique du Nord où les complexes des Caraïbes sont marqués par des repères rouges brillants, tandis qu'un immense point d'interrogation blanc apparaît sur le territoire des États-Unis avec la bulle *"WHY NOT HERE?"*.
+### La question / promesse centrale
+La question centrale est formulée à la **33e seconde** : *"Why can't you barely find one [all-inclusive resort] in the United States?"* (Pourquoi ne trouve-t-on presque pas de formule tout compris aux États-Unis ?). 
+À l'image, elle est illustrée par une carte de l'Amérique du Nord où un **énorme point d'interrogation** apparaît au centre des États-Unis, contrastant avec les repères rouges des complexes hôteliers situés dans les Caraïbes.
 
-### 3. La voix off
+### Caractéristiques de la voix
 *   **Profil :** Voix masculine, adulte (environ 30-40 ans).
-*   **Nature :** Humaine. On perçoit des micro-variations d'intonation naturelles, une excellente gestion des pauses dramatiques et une articulation parfaite impossible à imiter parfaitement par une IA standard.
-*   **Débit :** Environ 140 à 150 mots par minute. Le débit est posé mais dynamique.
-*   **Énergie et intonation :** Ton journalistique, explicatif et captivant. L'intonation est légèrement montante sur les fins de phrases pour susciter la curiosité, avec des accents marqués sur les chiffres clés (ex. "$60", "14 cents").
+*   **Nature :** Humaine (on perçoit des variations naturelles d'intonation, des respirations subtiles et un jeu d'acteur dynamique impossible à reproduire parfaitement par une IA).
+*   **Débit :** Rapide mais très articulé (environ 150 à 160 mots par minute).
+*   **Énergie et intonation :** Ton enthousiaste, curieux et explicatif. Il utilise des variations de hauteur pour souligner les chiffres clés (comme le contraste entre "450$" et "60$").
+*   **Pauses :** Courtes mais stratégiques, notamment juste avant de révéler le coût réel de 60 dollars pour créer un effet de surprise.
 
-### 4. La musique
-*   **Style :** Pop-folk acoustique légère (guitare acoustique, ukulélé, percussions douces).
-*   **Tempo :** Medium-up (environ 110 BPM), entraînant et positif.
-*   **Volume :** Volontairement bas (musique de fond), laissant toute la place à la clarté de la voix off. Elle ne s'arrête jamais durant ces 90 secondes, assurant la continuité du récit.
+### Analyse de la musique
+*   **Style :** Guitare acoustique rythmée avec des percussions légères au début (ambiance vacances/plage). À partir de 0:40 (lors du passage aux données financières), la musique transitionne subtilement vers un rythme synthétique plus neutre et analytique.
+*   **Tempo :** Medium-up (environ 110 BPM), entraînant mais pas agressif.
+*   **Volume :** Parfaitement dosé en arrière-plan (effet de "ducking" automatique sous la voix). Elle remonte légèrement lors des micro-pauses de narration.
 
-### 5. Les effets sonores (Sound Design)
-Les bruitages sont extrêmement riches et synchronisés avec l'animation pour renforcer le réalisme des actions :
-*   **0:01 :** Bruit de shaker métallique.
-*   **0:07 :** Bruit de tiroir-caisse ("cha-ching") pour souligner la dépense de 450 $.
-*   **0:17 :** Bruit de feutre qui entoure le chiffre sur le bloc-notes.
-*   **0:24 :** "Ding" de clochette lorsque les employés montrent leurs outils.
-*   **0:34 :** Bruits de "plop" d'eau pour l'apparition des repères sur la carte.
-*   **0:49 :** Bruit de page de livre que l'on tourne.
-*   **1:14 :** Bruit de vaisselle qui s'entrechoque pour la pile d'assiettes.
-*   **1:26 :** Grésillement réaliste d'un œuf qui cuit dans une poêle.
+### Effets sonores (Sound Design)
+Les effets sonores sont omniprésents et synchronisés avec les animations pour renforcer l'impact visuel :
+*   **Bruits diégétiques (réalistes) :** Shaker à cocktail (0:00), verres qui trinquent (0:04), assiette posée (0:08), bruits de pas (0:20), porte qui s'ouvre (0:01), assiettes qui s'entrechoquent (0:13), grésillement de cuisson (0:26).
+*   **Bruits d'interface / graphiques :** "Ding" de notification (0:10), bruit de feutre (0:17), transitions "Whoosh" (0:12, 0:23, 0:35, 0:49), bruits de "pop" pour l'apparition du texte et des repères sur la carte (0:36, 0:56), bruit de glissement pour les graphiques (0:06, 0:18).
 
-### 6. 5 procédés de rétention du spectateur
-1.  **Le paradoxe initial (Hook) :** Présenter une situation trop belle pour être vraie (manger et boire à volonté pour 450 $/nuit alors que cela ne coûte que 60 $ à l'hôtel) crée immédiatement une tension cognitive.
-2.  **La transparence des chiffres :** L'utilisation de sources réelles et officielles (le rapport financier de *Playa Hotels & Resorts*) crédibilise instantanément le propos et donne l'impression d'apprendre un "secret" d'initié.
-3.  **La déconstruction par le calcul visuel (0:54) :** Diviser une grosse somme (104 millions $) par le nombre de nuitées pour arriver à 61 $ rend les données macroéconomiques extrêmement digestes et concrètes pour le spectateur.
-4.  **L'humour visuel :** Le personnage qui porte une pile d'assiettes ridicule au buffet (1:13) apporte une touche de légèreté et illustre parfaitement l'idée que "s'empiffrer" ne ruine pas l'hôtel.
-5.  **Le "Donut Chart" explicatif (1:05) :** Montrer visuellement que la nourriture représente moins de 14 % du prix payé est un choc visuel efficace qui pousse à vouloir comprendre où va le reste de l'argent (les salaires).
+---
+
+## 5 procédés de rétention du spectateur
+
+1.  **Le paradoxe initial (L'accroche) :** La vidéo commence en présentant une situation de rêve (boire et manger à volonté dans un hôtel à 450$/nuit) pour immédiatement briser l'illusion en révélant que cela ne coûte que 60$ à l'hôtel. Ce contraste saisissant pique immédiatement la curiosité.
+2.  **La création d'un "Curiosity Gap" géographique :** À la 33e seconde, le narrateur pose une question inattendue : "Pourquoi ce modèle ultra-rentable n'existe-t-il pas aux USA ?". Cela transforme un simple sujet de vacances en une énigme économique captivante.
+3.  **La preuve par les données réelles (Crédibilité) :** L'introduction du rapport financier réel de "Playa Hotels & Resorts" (0:44) montre au spectateur que les chiffres ne sont pas inventés. L'utilisation de sources officielles renforce la confiance et donne envie de voir la démonstration mathématique.
+4.  **La visualisation dynamique des données :** Au lieu d'énumérer des chiffres, la vidéo utilise des graphiques animés très clairs (le diagramme circulaire à 1:06 et l'histogramme à 1:18). Le spectateur comprend instantanément la répartition des coûts (nourriture vs salaires).
+5.  **L'humour visuel et la simplification par l'animation :** Les personnages en stick-figures simples et expressifs (comme l'homme qui empile de manière ridicule ses assiettes au buffet à 1:13) rendent le sujet économique léger, amusant et très facile à suivre.
 
 _Vidéo entière : 1 image/s, modèle gemini-3.5-flash, 70422 jetons._
 
-Voici une analyse détaillée de la vidéo du point de vue d'un monteur et scénariste.
+Voici une analyse détaillée de la vidéo, conçue pour un monteur et scénariste YouTube.
 
 ---
 
 ## Structure
 
-| Section | Début–Fin | Ce qui s'y passe | Nombre approx. de plans | Type d'images dominant | Musique |
+| Section | Début–Fin (MM:SS) | Ce qui s'y passe | Nombre approx. de plans | Type d'images dominant | Musique |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Intro & Modèle** | 00:00–02:15 | Présentation du coût réel de la nourriture face au coût du travail. | 45 | Animation 2D, Graphiques | Synthé mystérieux, tempo moyen |
-| **Ch. 2 : Une chambre** | 02:15–03:29 | Décomposition des revenus et dépenses pour une nuitée à 520 $. | 25 | Animation 2D, Diagrammes | Continuité du thème de l'intro |
-| **Ch. 3 & 4 : Le temps** | 03:29–05:29 | Comparaison des salaires Mexique/USA. L'échec de Club Med aux USA. | 40 | Animation 2D, Cartes | Rythme plus soutenu, basse présente |
-| **Ch. 5 : Six semaines** | 05:29–07:41 | Le point de vue des employés. Grèves en Jamaïque. | 35 | Animation 2D, Cartes | Musique plus sombre, pauses dramatiques |
-| **Ch. 6 : L'ouragan** | 07:41–09:16 | Impact de l'ouragan Melissa et rachat de Playa par Hyatt. | 30 | Animation 2D (tempête) | Effets sonores dominants, musique en retrait |
-| **Ch. 7 & Conclusion** | 09:16–11:42 | Synthèse : pourquoi les boissons sont gratuites. Appel à l'action. | 45 | Animation 2D, Graphiques | Thème principal, conclusion positive |
+| **Introduction** | 00:00–02:15 | Accroche sur l'expérience client à Cancún et révélation du coût réel pour l'hôtel. | 45 | Animation 2D, graphiques | Rythmique, mystérieuse, tempo moyen |
+| **Chapitre 2** | 02:15–03:29 | Analyse financière d'une nuitée (répartition des coûts d'une chambre à 520 $). | 25 | Animation 2D, diagrammes | Continue, corporate, neutre |
+| **Chapitre 3** | 03:29–05:29 | Explication de la rentabilité : réservations anticipées et comparaison des salaires. | 35 | Cartes animées, split-screens | Plus rythmée, basse présente |
+| **Chapitre 4** | 05:29–07:41 | Le test américain : pourquoi le modèle échoue aux USA (Club Med, Miraval). | 40 | Animation 2D, graphiques comparatifs | Plus sombre, puis transition neutre |
+| **Chapitre 5** | 07:41–09:16 | Le point de vue des employés : grèves en Jamaïque et réalité des bas salaires. | 30 | Animation de personnages, cartes | Dramatique, tempo ralenti |
+| **Chapitre 6** | 09:16–11:42 | L'impact des catastrophes (Ouragan Melissa) et la revente des murs par Hyatt. | 45 | Animation de tempête, organigrammes | Sombre, bruitages météo dominants |
+| **Chapitre 7 & Conclusion** | 11:42–12:51 | Synthèse économique finale et transition vers l'appel à l'action. | 20 | Animation 2D, écrans de fin intégrés | Résolution, retour au thème principal |
 
 ---
 
 ## Image
 
 *   **Part des types d'images :**
-    *   **Animation 2D vectorielle :** ~85 % (personnages stylisés, décors d'hôtels, scènes de vie).
-    *   **Graphiques et cartes animées :** ~15 % (infographies financières, cartes géographiques de la Jamaïque et du Mexique).
-    *   **Vidéo réelle / Archives / Photos :** 0 % (choix d'une charte 100 % illustrée).
-    *   **Visages humains :** 0 % de vrais visages, mais les avatars animés expriment des émotions simples (sourire, colère, tristesse) tout au long de la vidéo.
+    *   **Animation 2D vectorielle (style cartoon) :** 85 % (personnages simplifiés, décors d'hôtels, de bureaux et de cuisines).
+    *   **Graphiques et cartes animés :** 15 % (cartes géographiques stylisées, diagrammes circulaires, graphiques en barres).
+    *   **Vidéo filmée / Archives / Photos réelles :** 0 %.
+    *   **Visages humains réels :** 0 % (uniquement des avatars dessinés).
 
 *   **Habillage :**
-    *   **Polices :** Sans-serif très grasse, moderne et lisible (style Montserrat ou Futura Bold), toujours en majuscules pour les titres et les chiffres clés.
-    *   **Couleurs :** Palette vive mais professionnelle. Les t-shirts des clients (violet, orange) contrastent avec les uniformes des employés (vert, bleu, rouge). Les graphiques utilisent des codes couleurs stricts (vert pour les salaires, orange pour la nourriture).
-    *   **Mouvement :** Les éléments textuels et les graphiques apparaissent avec des effets de rebond (*pop*) très dynamiques. Les cartes zooment de manière fluide pour lier le global au local.
+    *   **Polices :** Sans-serif très grasse, moderne et impactante (style Montserrat ou Futura Bold), principalement en majuscules pour les données clés.
+    *   **Couleurs :** Palette vive mais professionnelle. Jaune pour les données importantes, rouge pour les coûts/pertes, vert pour les gains/salaires.
+    *   **Mouvement des graphiques :** Apparition dynamique par "pop" ou glissement (slide). Les diagrammes circulaires se remplissent comme des horloges et les barres de croissance s'élèvent avec un effet de rebond fluide.
+    *   **Cartes :** Simplifiées à l'extrême, bicolores (terre orange/vert, mer bleue), avec des marqueurs rouges pulsatiles pour localiser les complexes hôteliers.
 
 *   **Rythme :**
-    *   **Durée moyenne d'un plan :** Très rapide, environ 2,5 secondes par plan.
-    *   **Variations :** Le rythme est soutenu du début à la fin. Le plan fixe le plus long ne dépasse pas 5 secondes (souvent lors de l'explication d'un graphique complexe, mais avec des éléments internes qui bougent).
-    *   **Mouvements de caméra :** Utilisation constante de zooms lents (*push-in*) et de panoramiques latéraux pour simuler du mouvement malgré l'animation 2D.
+    *   **Durée moyenne d'un plan :** Très rapide, environ 2,5 secondes par plan sur l'ensemble de la vidéo.
+    *   **Variations :** Plus rapide lors des explications de données (01:05) ; légèrement plus posé lors des transitions de chapitres.
+    *   **Plus long plan fixe :** Environ 5 secondes (généralement un graphique complexe ou une carte qui s'anime progressivement, comme à 08:18).
 
-*   **Affichage des chiffres :** Les données financières s'affichent en très grand au centre de l'écran, souvent accompagnées d'une animation physique (liasses de billets qui s'empilent, barres qui grandissent).
+*   **Affichage des chiffres :** Les montants financiers (ex: *450 $*, *61 $*) apparaissent en très grand, souvent superposés à des piles de billets de banque cartoon qui s'empilent physiquement pour matérialiser la valeur.
 
-*   **Présentateur :** Pas de présentateur réel. Un personnage récurrent en costume bleu incarne le "narrateur" ou l'analyste financier qui présente les documents.
+*   **Présence humaine :** Aucun présentateur réel. Les personnages animés ont des expressions faciales exagérées (yeux ronds, sourires, air triste) pour transmettre l'émotion du script.
 
 ---
 
 ## Son
 
 *   **Voix off :**
-    *   **Type :** Voix masculine humaine, chaleureuse et très professionnelle.
-    *   **Ton :** Didactique, légèrement ironique et engageant.
-    *   **Débit :** Modéré, très articulé. Le narrateur utilise des pauses stratégiques juste avant de révéler un chiffre surprenant.
-    *   **Enregistrement :** Très intimiste, voix "proche" (effet de proximité du micro), sans aucune réverbération, facilitant la compréhension.
+    *   **Type :** Humaine (voix masculine, chaleureuse et posée).
+    *   **Ton :** Didactique, captivant, presque théâtral lors des révélations économiques.
+    *   **Débit :** Modéré (environ 140 mots par minute), très articulé.
+    *   **Acoustique :** Enregistrement très sec, de type studio de podcast (micro très proche, aucune réverbération).
+    *   **Pauses :** Marquées juste avant les révélations de chiffres clés pour créer de la tension.
 
 *   **Musique :**
-    *   **Style :** Un seul thème principal de style *synthwave/lo-fi* d'investigation, basé sur des boucles de synthétiseur et une basse feutrée.
-    *   **Transitions :** La musique ne change pas de morceau mais s'adapte : elle s'atténue lors des explications complexes et s'arrête complètement (silence dramatique) lors de révélations clés (ex: à 08:03 sur le salaire de Tico).
+    *   **Style :** Musique électronique d'ambiance (synthétiseurs doux, beats lo-fi discrets).
+    *   **Changements :** La musique s'assombrit (accords mineurs) lorsque le sujet des grèves et des ouragans est abordé (07:42 et 09:42).
+    *   **Silences :** De micro-silences de moins d'une seconde coupent la musique lors de transitions majeures pour relancer l'attention.
 
 *   **Effets sonores (SFX) & Ambiances :**
-    *   Très riches et cartoon : bruits de tiroir-caisse, froissement de papier, bruit de vagues, vent violent pour l'ouragan, bruits de pas, "pop" lors de l'apparition du texte. Ils soutiennent chaque action visuelle pour maintenir l'attention.
+    *   Très riches et omniprésents. Chaque mouvement à l'écran est sonorisé.
+    *   *Bruitages récurrents :* "Woosh" de transition rapide, cliquetis de machine à écrire pour le texte, bruit de tiroir-caisse ("ding") pour l'argent, froissement de papier pour les contrats.
+    *   *Ambiances :* Bruit de vent et de pluie battante lors de la séquence de l'ouragan (09:42).
 
-*   **Mixage :** La voix off est ultra-dominante (placée au centre, très haute en volume). La musique est maintenue en arrière-plan (environ -18dB sous la voix) et remonte légèrement lors des transitions de chapitres.
+*   **Mixage :** La voix off est largement dominante (placée au centre, très présente dans les fréquences médiums/basses). La musique est fortement atténuée ("ducking") dès que la voix commence, et remonte légèrement pendant les silences de narration.
 
 ---
 
 ## Fin (45 dernières secondes)
 
-*   **Visuel :** À partir de 10:57, la vidéo résume la thèse (les heures sont bon marché). Le narrateur fait face caméra (en animation). À 11:25, un encart vidéo apparaît pour promouvoir la vidéo suivante sur Marriott. Les personnages saluent le spectateur.
-*   **Son :** La musique de fin (*outro*) prend de l'ampleur avec un rythme plus marqué.
-*   **Appel à l'action (CTA) :** Le narrateur invite à s'abonner et à cliquer sur la vidéo suggérée à l'écran. Le logo "Economics Decoded" s'affiche sur un fond flouté.
+*   **Visuel (12:06–12:51) :**
+    *   Synthèse visuelle des trois personnages clés (barman, cuisinier, femme de chambre) avec leurs enveloppes de salaire.
+    *   Zoom arrière montrant la carte du monde pour rappeler la dimension géographique du modèle.
+    *   Retour au bar de la piscine avec le couple de clients.
+    *   À 12:29, intégration de l'écran de fin : le barman pose un panneau "Watch Next" qui devient une vignette cliquable pour la vidéo suivante ("Marriott doesn't own its hotels").
+*   **Son :**
+    *   La voix off résume la thèse en une phrase percutante.
+    *   Appel à l'action oral discret ("like and subscribe") synchronisé avec des animations de pouce bleu.
+    *   La musique monte en volume (outro) tandis que la voix s'arrête, se terminant par un accord doux et résolu.
 
 ---
 
 ## 10 procédés à copier en esprit
 
-1.  **La métaphore visuelle concrète (01:58) :** Représenter les clients comme une "marchandise" dans une boîte en carton pour expliquer le concept d'importation de clients.
-2.  **L'empilement physique des coûts (02:18) :** Faire monter une pile de billets pour montrer l'accumulation des revenus avant de la diviser avec des flèches.
-3.  **Le zoom géographique fluide (03:52) :** Passer d'une carte globale des USA à un zoom précis sur Cancun pour situer l'action instantanément.
-4.  **La comparaison asymétrique (04:02) :** Comparer un salaire journalier à Cancun avec un salaire horaire en Floride sur deux panneaux côte à côte pour marquer les esprits.
-5.  **Le silence dramatique (08:03) :** Couper la musique au moment précis où l'on révèle le salaire dérisoire de l'employé pour créer un impact émotionnel.
-6.  **L'utilisation de personnages récurrents (08:08) :** Utiliser le même personnage d'employé (Tico) pour humaniser des données macroéconomiques.
-7.  **La transition par glissement d'écran (08:48) :** Diviser l'écran en deux pour montrer simultanément le client qui réserve en hiver et l'employé qui travaille en été.
-8.  **La personnification des concepts (09:31) :** Représenter les entreprises (Hyatt, Tortuga) par des personnages distincts qui s'échangent des documents physiques (les contrats).
-9.  **Le graphique "avant/après" dynamique (10:34) :** Faire grandir une barre rouge (coût des réparations) à côté d'une petite barre verte pour montrer l'impact financier d'une crise.
-10. **L'intégration organique de l'écran de fin (11:30) :** Intégrer le bouton de la vidéo suivante directement dans le décor animé (le personnage tient le panneau de la vidéo).
+1.  **L'accroche par l'empathie (00:00) :** Commencer par projeter le spectateur dans une situation agréable et familière (un bar de piscine en vacances) avant d'introduire le sujet économique complexe.
+2.  **La révélation de la "fausse croyance" (00:12) :** Poser une question rhétorique sur ce que le client pense gagner, puis briser immédiatement cette illusion avec un chiffre concret ($60).
+3.  **La métaphore visuelle de l'externalisation (01:38) :** Utiliser l'exemple d'un centre d'appels pour expliquer le concept de délocalisation des services, plus facile à comprendre pour le public.
+4.  **La matérialisation physique de l'argent (02:18) :** Faire s'empiler des liasses de billets à l'écran pour représenter visuellement un budget, plutôt que de simplement l'écrire.
+5.  **Le split-screen comparatif (04:02) :** Diviser l'écran en deux pour comparer instantanément le salaire minimum de deux régions (Cancún vs Floride) avec des codes couleurs clairs.
+6.  **L'humanisation des données (07:54) :** Donner un nom et un visage à un travailleur (Tico Johnson) pour incarner les statistiques salariales et susciter l'émotion.
+7.  **La transition par le design sonore (09:12) :** Utiliser le bruit du vent qui souffle pour introduire visuellement et auditivement le chapitre sur les tempêtes avant même que le narrateur n'en parle.
+8.  **Le concept du "What-if" visuel (07:06) :** Utiliser un graphique dynamique pour montrer instantanément ce qui se passerait si une variable (les salaires) doublait.
+9.  **L'intégration narrative de l'écran de fin (12:29) :** Intégrer la suggestion de la vidéo suivante directement dans l'univers animé (le personnage tient le panneau de la vidéo suivante), ce qui augmente considérablement le taux de clic.
+10. **Le résumé en une formule choc (12:21) :** Conclure par une phrase de synthèse ultra-simple qui résume 12 minutes de démonstration : *"les boissons sont gratuites parce que les heures sont bon marché"*.

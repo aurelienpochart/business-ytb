@@ -59,7 +59,7 @@ Sources
 ```
 </details>
 
-### How Luxury Hotels Make Money When the Rooms Are Empty — Economics Decoded (494,783 vues)
+### How Luxury Hotels Make Money When the Rooms Are Empty — Economics Decoded (494,854 vues)
 
 - Publiée mer. 25/11/2026 20:00 UTC, durée PT13M, catégorie 27, sous-titres true, 17 tags : how luxury hotels make money, how luxury hotels make money from empty rooms, how luxury hotels actually make money, luxury hotels, five star hotels, why luxury hotels are so expensive, how hotels make money, hotel business model, hotel economics, luxury hotel economics, luxury hotel business model, 5 star hotel business
 - Miniature : https://i.ytimg.com/vi/qfa0SS2OXcA/maxresdefault.jpg
@@ -90,19 +90,19 @@ Sources
 ```
 </details>
 
-### Winning a Car on The Price Is Right Comes With a Bill — Economics Decoded (83,666 vues)
+### Winning a Car on The Price Is Right Comes With a Bill — Economics Decoded (84,354 vues)
 
 - Publiée mer. 16/12/2026 19:00 UTC, durée PT8M11S, catégorie 27, sous-titres true, 7 tags : the price is right, price is right a new car, game show prizes, oprah car giveaway, game shows, the price is right show, the price is right prizes
 - Miniature : https://i.ytimg.com/vi/5ACgYAUgbcM/maxresdefault.jpg
 - Description : 2240 caractères, 5 chapitres, 13 liens, sources True, sponsor False, hashtags #thepriceisright #gameshowprizes #oprahcargiveaway
 - Première ligne : « Sales tax of $2,067, due before the keys, was line one of the bill when Aurora De Lucia won a Chevy Cruze on The Price Is Right. The car's $19,652 sticker then counted as taxable income, even though t »
-- 30 commentaires, 153 likes ; la chaîne commente : False
+- 31 commentaires, 154 likes ; la chaîne commente : False
 - Commentaires les plus pertinents :
   - (19 likes) Congrats! Pay California state income taxes as a tourist on a game show.
-  - (9 likes) if you have to PAY for something - you DIDN'T win it !!
+  - (0 likes) The government always wins, what a sweet deal and BTW without moving one finger. Talk about an absolute monopoly.
+  - (10 likes) if you have to PAY for something - you DIDN'T win it !!
   - (0 likes) Winning any prize on that particular game show Price Is Right comes with a bill including the destination trips.  Come On Down
   - (2 likes) No tax on prize or lotto winnings etc in Australia
-  - (14 likes) Because we have a crooked assed thieving government.
 
 <details><summary>Description (début)</summary>
 
@@ -194,13 +194,13 @@ Where the numbers come from
 ```
 </details>
 
-### Five Guys Is (Finally) Getting What They Deserve… — Mr. Company (850,981 vues)
+### Five Guys Is (Finally) Getting What They Deserve… — Mr. Company (851,241 vues)
 
 - Publiée dim. 22/11/2026 14:45 UTC, durée PT17M32S, catégorie 27, sous-titres false, 0 tags : 
 - Miniature : https://i.ytimg.com/vi/2kHyyIuY7MY/maxresdefault.jpg
 - Description : 1006 caractères, 0 chapitres, 0 liens, sources False, sponsor False, hashtags #FiveGuys #FastFood #Business
 - Première ligne : « Five Guys built its reputation on massive burgers, overflowing fries, and a loyal fanbase—but lately, the conversation around the brand has started to change. »
-- 713 commentaires, 3714 likes ; la chaîne commente : False
+- 713 commentaires, 3715 likes ; la chaîne commente : False
 - Commentaires les plus pertinents :
   - (643 likes) Ya, the topings are "free" after its baked into the price of the burger. Lol
   - (860 likes) I used to go there twice a month for years. I haven’t been back in around 1.5 years. Can’t justify the price at all.
@@ -258,22 +258,22 @@ Sources
 ```
 </details>
 
-### The Shocking Collapse of Wingstop — Mr. Company (712,291 vues)
+### The Shocking Collapse of Wingstop — Mr. Company (712,997 vues)
 
 - Publiée ven. 18/12/2026 15:10 UTC, durée PT18M20S, catégorie 27, sous-titres false, 0 tags : 
 - Miniature : https://i.ytimg.com/vi/OVT1hauxgAg/maxresdefault.jpg
 - Description : 823 caractères, 0 chapitres, 0 liens, sources False, sponsor False, hashtags #Wingstop #BusinessDocumentary #FastFood
 - Première ligne : « Discover the shocking collapse of Wingstop’s growth empire, from America's fastest-growing chicken wing chain to a business facing declining sales, struggling franchisees, and a devastating stock mark »
-- 460 commentaires, 3030 likes ; la chaîne commente : False
+- 460 commentaires, 3033 likes ; la chaîne commente : False
 - Commentaires les plus pertinents :
-  - (967 likes) “Sold the chain to private equity”
+  - (968 likes) “Sold the chain to private equity”
 I’ve heard enough, that’s what did it lol
   - (1431 likes) Wingstop is that type of food that looks and tastes great but immediately makes you feel like sh*t as soon as you are done eating.
-  - (449 likes) “Sold to private equity”
+  - (450 likes) “Sold to private equity”
 
 Thank you I’ll be leaving now
   - (301 likes) I ain't spending money on wings the size of Squirrel Ankles
-  - (499 likes) Their prices now are insane. $20 per person and it’s barely enough food to call a meal.
+  - (500 likes) Their prices now are insane. $20 per person and it’s barely enough food to call a meal.
 
 <details><summary>Description (début)</summary>
 
@@ -290,7 +290,7 @@ Watch until the end and subscribe for more fascinating business documentaries an
 ```
 </details>
 
-### Wendy’s Is (Finally) Getting What They Deserve… — Mr. Company (637,084 vues)
+### Wendy’s Is (Finally) Getting What They Deserve… — Mr. Company (637,134 vues)
 
 - Publiée mer. 18/11/2026 14:50 UTC, durée PT17M54S, catégorie 27, sous-titres false, 0 tags : 
 - Miniature : https://i.ytimg.com/vi/jEP82oycGLs/maxresdefault.jpg
@@ -323,13 +323,13 @@ Watch the full documentary to uncover the rise, greed, disastrous decisions, and
 ```
 </details>
 
-### McDonald's Is (Finally) Getting What They Deserve... — Mr. Company (616,419 vues)
+### McDonald's Is (Finally) Getting What They Deserve... — Mr. Company (616,527 vues)
 
 - Publiée sam. 14/11/2026 15:11 UTC, durée PT15M55S, catégorie 27, sous-titres false, 0 tags : 
 - Miniature : https://i.ytimg.com/vi/mBoOBEGEA6A/maxresdefault.jpg
 - Description : 1071 caractères, 0 chapitres, 0 liens, sources False, sponsor False, hashtags #McDonalds #FastFood #Business
 - Première ligne : « McDonald’s built one of the most powerful fast-food empires on Earth, but something is changing—and customers are starting to notice. »
-- 548 commentaires, 2824 likes ; la chaîne commente : False
+- 548 commentaires, 2825 likes ; la chaîne commente : False
 - Commentaires les plus pertinents :
   - (405 likes) I love the way the CEO referred to his sandwich as a “product.”
   - (402 likes) McDonald’s used to mean fast and cheap, and while it still might be fast, it’s no longer cheap,I can get a burger meal at a hometown variety store for less & honestly it’s fresher and more filling. So
@@ -382,13 +382,13 @@ That still does not explain $26 billion of reported revenue roughly three of eve
 ```
 </details>
 
-### The Truth About How Data Centers Use Water And Power To Keep Cool — CNBC (2,648,985 vues)
+### The Truth About How Data Centers Use Water And Power To Keep Cool — CNBC (2,649,066 vues)
 
 - Publiée jeu. 05/11/2026 15:00 UTC, durée PT12M1S, catégorie 25, sous-titres true, 24 tags : data center, water, power, AI, Meta, Amazon, Elon Musk, SpaceX, midterms, vote, Google, chips
 - Miniature : https://i.ytimg.com/vi/qxB2eeHud6Q/maxresdefault.jpg
 - Description : 2104 caractères, 0 chapitres, 10 liens, sources True, sponsor False, hashtags #cnbc
 - Première ligne : « U.S. voters passed 40 ballot measures putting limits on AI data centers this week, as huge 1GW AI data centers from OpenAI, Meta, SpaceXAI, Amazon, Google and more push up water and power bills and pu »
-- 1491 commentaires, 9056 likes ; la chaîne commente : False
+- 1491 commentaires, 9057 likes ; la chaîne commente : False
 - Commentaires les plus pertinents :
   - (407 likes) Thats where all our GPUs and RAMs ended up!
   - (170 likes) Data centers should be built near refineries and or power stations where the cooling stage for the water can serve as preheat for boiler feed water systems. Therefore saving on fuel in boilers.
