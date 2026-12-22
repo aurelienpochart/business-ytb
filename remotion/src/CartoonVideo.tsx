@@ -7,7 +7,7 @@
 // - cartes dessinées (calcul, barres, chiffre, duel, étapes) dans la même palette claire ;
 // - pas de carte de chapitre, pas de HUD, pas d'ident ; écran de fin dessiné.
 import React from 'react';
-import {AbsoluteFill, Audio, Easing, Img, interpolate, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, Easing, Img, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {FONT} from './theme';
 import {Segment, VideoProps, Visual} from './types';
 
@@ -79,7 +79,7 @@ const Side: React.FC<{id: string; delay?: number; focus?: [number, number]}> = (
 // ---------- blocs ----------
 
 type Move = 'in' | 'out' | 'left' | 'right' | 'up' | 'punch';
-type SceneProps = {id: string; caption?: string; move?: Move; focus?: [number, number]; source?: string; dur: number; k: number};
+type SceneProps = {id: string; caption?: string; move?: Move; focus?: [number, number]; source?: string; anim?: number; dur: number; k: number};
 
 const Shot: React.FC<{id: string; move: Move; focus: [number, number]; dur: number; base?: number}> = ({id, move, focus, dur, base = 1}) => {
   const frame = useCurrentFrame();
@@ -100,11 +100,43 @@ const Shot: React.FC<{id: string; move: Move; focus: [number, number]; dur: numb
   );
 };
 
+// Plan animé (videos/<v>/anim/<id>.mp4, pipeline/cartoon_motion.py) : les personnages bougent vraiment.
+// Ralenti au plus jusqu'à 0,67x pour couvrir le plan ; caméra presque fixe (le mouvement est dans l'image).
+const AnimShot: React.FC<{id: string; seconds: number; dur: number}> = ({id, seconds, dur}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const rate = Math.max(0.67, Math.min(1, seconds / Math.max(0.1, dur)));
+  const s = 1.02 + 0.03 * Math.min(1, frame / Math.max(1, dur * fps));
+  return (
+    <AbsoluteFill style={{background: CREAM, overflow: 'hidden'}}>
+      <OffthreadVideo src={staticFile(`anim/${id}.mp4`)} muted playbackRate={rate} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${s})`}} />
+    </AbsoluteFill>
+  );
+};
+
 const MOVES: Move[] = ['in', 'right', 'out', 'left', 'in', 'up'];
 
-const Scene: React.FC<SceneProps> = ({id, caption, move, focus = [0.5, 0.45], source, dur, k}) => {
+const Scene: React.FC<SceneProps> = ({id, caption, move, focus = [0.5, 0.45], source, anim, dur, k}) => {
   const {fps} = useVideoConfig();
   const m = move ?? MOVES[k % MOVES.length];
+  if (anim) {
+    // Le clip couvre jusqu'à anim / 0,67 s ; au-delà, on enchaîne sur l'illustration fixe en plan serré.
+    const cover = Math.min(dur, anim / 0.67);
+    return (
+      <AbsoluteFill>
+        <Sequence durationInFrames={Math.max(1, Math.round(cover * fps) + 1)} layout="none">
+          <AnimShot id={id} seconds={anim} dur={cover} />
+        </Sequence>
+        {dur > cover + 0.3 ? (
+          <Sequence from={Math.round(cover * fps)} layout="none">
+            <Shot id={id} move="in" focus={focus} dur={dur - cover} base={1.22} />
+          </Sequence>
+        ) : null}
+        {caption ? <Bubble text={caption} /> : null}
+        <Source text={source} />
+      </AbsoluteFill>
+    );
+  }
   // Plan trop long : recoupé en contrechamps resserrés (même image, cadre plus serré sur le point d'intérêt).
   const parts = Math.max(1, Math.ceil(dur / MAX_SHOT));
   const each = dur / parts;

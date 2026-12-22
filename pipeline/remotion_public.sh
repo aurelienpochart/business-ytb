@@ -15,6 +15,11 @@ if [ -d "$V/illus" ]; then
   mkdir -p public/illus
   cp "$V"/illus/*.png public/illus/
 fi
+rm -rf public/anim
+if [ -d "$V/anim" ]; then
+  mkdir -p public/anim
+  cp "$V"/anim/*.mp4 public/anim/ 2>/dev/null || true
+fi
 # Vidéo à voir ensuite (écran de fin) : next.json et sa miniature next-thumb.png.
 rm -f public/next.json public/next-thumb.png
 python3 ../pipeline/next_video.py "$V" public
