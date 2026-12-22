@@ -25,7 +25,7 @@ const Caption: React.FC<{text: string}> = ({text}) => {
   return (
     <div style={{position: 'absolute', top: 60, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
       <div style={{transform: `scale(${0.6 + 0.4 * p}) rotate(${(1 - p) * -3}deg)`, opacity: Math.min(1, p * 1.5), background: '#FFFFFF', border: `6px solid ${INK}`, borderRadius: 26, padding: '18px 38px', boxShadow: `0 10px 0 ${INK}`, fontFamily: FONT.title, fontWeight: 900, fontSize: 64, letterSpacing: 1, color: INK}}>
-        {text.split(' ').map((w, k) => (
+        {text.replace(/≈ /g, '≈\u00a0').split(' ').map((w, k) => (
           <span key={k} style={/[$¢%≈\d]/.test(w) ? {background: YELLOW, padding: '0 10px', borderRadius: 10, margin: '0 4px'} : {margin: '0 6px'}}>{w}</span>
         ))}
       </div>
