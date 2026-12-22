@@ -5,7 +5,8 @@
   "props": {
    "id": "lobby",
    "caption": "SATURDAY NIGHT",
-   "sfx": "crowd"
+   "sfx": "crowd",
+   "anim": 4
   }
  },
  {
@@ -15,7 +16,8 @@
    "id": "ticket",
    "caption": "2 TICKETS: $27.10",
    "source": "AMC Q3 2026 results",
-   "sfx": "tick"
+   "sfx": "tick",
+   "anim": 4
   },
   "after": "Two tickets"
  },
@@ -24,7 +26,8 @@
   "type": "scene",
   "props": {
    "id": "counter",
-   "sfx": "pop"
+   "sfx": "pop",
+   "anim": 4
   }
  },
  {
@@ -34,7 +37,8 @@
    "id": "tray",
    "caption": "+ $17.70 IN SNACKS",
    "source": "AMC Q3 2026 results",
-   "move": "in"
+   "move": "in",
+   "anim": 4
   },
   "after": "Almost eighteen"
  },
@@ -43,7 +47,8 @@
   "type": "scene",
   "props": {
    "id": "walk",
-   "caption": "THE AVERAGE AMC VISIT"
+   "caption": "THE AVERAGE AMC VISIT",
+   "anim": 4
   },
   "after": "That's what"
  },
@@ -52,7 +57,8 @@
   "type": "scene",
   "props": {
    "id": "popcorn",
-   "move": "in"
+   "move": "in",
+   "anim": 4
   }
  },
  {
@@ -63,7 +69,8 @@
    "caption": "THE POPCORN WINS",
    "move": "punch",
    "cut": true,
-   "sfx": "cash"
+   "sfx": "cash",
+   "anim": 4
   },
   "after": "the theater keeps more"
  },
@@ -72,7 +79,8 @@
   "type": "scene",
   "props": {
    "id": "menuboard",
-   "move": "up"
+   "move": "up",
+   "anim": 4
   }
  },
  {
@@ -80,7 +88,8 @@
   "type": "scene",
   "props": {
    "id": "dark",
-   "caption": "WHICH SCREEN MATTERS?"
+   "caption": "WHICH SCREEN MATTERS?",
+   "anim": 4
   },
   "after": "the most important screen"
  },
@@ -109,7 +118,8 @@
   "type": "scene",
   "props": {
    "id": "exec",
-   "sfx": "rip"
+   "sfx": "rip",
+   "anim": 4
   }
  },
  {
@@ -159,7 +169,8 @@
   "at": "c1p3",
   "type": "scene",
   "props": {
-   "id": "bite"
+   "id": "bite",
+   "anim": 4
   }
  },
  {
@@ -179,7 +190,8 @@
   "props": {
    "id": "openline",
    "caption": "OPENING WEEKEND",
-   "sfx": "crowd"
+   "sfx": "crowd",
+   "anim": 4
   }
  },
  {
@@ -187,7 +199,8 @@
   "type": "scene",
   "props": {
    "id": "gate",
-   "caption": "SMALLEST SHARE FOR THE THEATER"
+   "caption": "SMALLEST SHARE FOR THE THEATER",
+   "anim": 4
   },
   "after": "the theater keeps the smallest"
  },
@@ -234,7 +247,8 @@
   "type": "scene",
   "props": {
    "id": "kernels",
-   "move": "in"
+   "move": "in",
+   "anim": 4
   }
  },
  {
@@ -340,7 +354,8 @@
   "type": "scene",
   "props": {
    "id": "mall",
-   "move": "left"
+   "move": "left",
+   "anim": 4
   }
  },
  {
@@ -348,7 +363,8 @@
   "type": "scene",
   "props": {
    "id": "emptyroom",
-   "caption": "MOSTLY RENTED"
+   "caption": "MOSTLY RENTED",
+   "anim": 4
   },
   "after": "And most of them"
  },
@@ -357,7 +373,8 @@
   "type": "scene",
   "props": {
    "id": "landlord",
-   "sfx": "cash"
+   "sfx": "cash",
+   "anim": 4
   }
  },
  {
@@ -431,7 +448,8 @@
   "type": "scene",
   "props": {
    "id": "crowd",
-   "move": "right"
+   "move": "right",
+   "anim": 4
   }
  },
  {
@@ -440,7 +458,8 @@
   "props": {
    "id": "emptyseat",
    "caption": "MISSED TWICE",
-   "sfx": "tick"
+   "sfx": "tick",
+   "anim": 4
   }
  },
  {
@@ -493,7 +512,8 @@
   "at": "c4p3",
   "type": "scene",
   "props": {
-   "id": "rain"
+   "id": "rain",
+   "anim": 4
   }
  },
  {
@@ -552,14 +572,16 @@
   "props": {
    "id": "rush",
    "caption": "+10 MILLION SNACK RUNS",
-   "sfx": "pop"
+   "sfx": "pop",
+   "anim": 4
   }
  },
  {
   "at": "c5p0",
   "type": "scene",
   "props": {
-   "id": "ads"
+   "id": "ads",
+   "anim": 4
   }
  },
  {
@@ -612,7 +634,8 @@
   "props": {
    "id": "upsize",
    "caption": "BIGGER CUPS",
-   "sfx": "pop"
+   "sfx": "pop",
+   "anim": 4
   }
  },
  {
@@ -620,7 +643,8 @@
   "type": "scene",
   "props": {
    "id": "refill",
-   "caption": "REFILLS"
+   "caption": "REFILLS",
+   "anim": 4
   },
   "after": "Refills"
  },
@@ -647,7 +671,8 @@
   "type": "scene",
   "props": {
    "id": "reel",
-   "caption": "FOR THE STUDIO: THE PRODUCT"
+   "caption": "FOR THE STUDIO: THE PRODUCT",
+   "anim": 4
   }
  },
  {
@@ -655,7 +680,8 @@
   "type": "scene",
   "props": {
    "id": "invite",
-   "caption": "FOR THE THEATER: THE INVITATION"
+   "caption": "FOR THE THEATER: THE INVITATION",
+   "anim": 4
   },
   "after": "For the theater"
  },
@@ -665,7 +691,8 @@
   "props": {
    "id": "halfticket",
    "caption": "HALF THE TICKET LEFT",
-   "sfx": "rip"
+   "sfx": "rip",
+   "anim": 4
   }
  },
  {
@@ -683,7 +710,8 @@
   "props": {
    "id": "ask",
    "caption": "WHAT'S YOUR RECORD?",
-   "move": "in"
+   "move": "in",
+   "anim": 4
   }
  }
 ]

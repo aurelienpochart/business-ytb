@@ -79,7 +79,7 @@
   },
   {
    "id": "emptyseat",
-   "prompt": "Close-up of one empty red cinema seat in a dark theater with an untouched, lonely popcorn bucket sitting on it, a single spotlight, melancholic and slightly funny. Full-bleed: the illustration fills the entire frame edge to edge, no border, no rounded frame, no vignette card."
+   "prompt": "Inside a dark cinema auditorium, rows of dark seats fill the whole picture; one red seat in the middle is lit by a spotlight, with a lonely untouched popcorn bucket on it. The scene fills the entire 16:9 frame to every edge, no bands, no border."
   },
   {
    "id": "rain",
@@ -99,7 +99,7 @@
   },
   {
    "id": "upsize",
-   "prompt": "At the snack counter, the manager hands Maya a comically enormous soda cup, bigger than her head; Maya wide-eyed and laughing, Sam giggling beside her. Exactly three characters: Maya, Sam, the manager. Medium shot."
+   "prompt": "At the snack counter, the manager hands Maya a comically enormous soda cup, bigger than her head; Maya is wide-eyed and laughing. Only two characters: Maya and the manager. Medium shot."
   },
   {
    "id": "refill",
