@@ -39,11 +39,6 @@
   "seconds": 4,
   "prompt": "The manager points up at the glowing menu board and turns to smile, the board's pictures light up one after another."
  },
- "dark": {
-  "model": "veo-3.1-lite-generate-001",
-  "seconds": 4,
-  "prompt": "Maya and Sam watch the screen, the blue light flickers on their faces, Sam takes popcorn and eats it, Maya smiles."
- },
  "exec": {
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,

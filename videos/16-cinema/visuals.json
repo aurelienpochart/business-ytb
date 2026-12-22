@@ -88,8 +88,7 @@
   "type": "scene",
   "props": {
    "id": "dark",
-   "caption": "WHICH SCREEN MATTERS?",
-   "anim": 4
+   "caption": "WHICH SCREEN MATTERS?"
   },
   "after": "the most important screen"
  },
@@ -199,8 +198,7 @@
   "type": "scene",
   "props": {
    "id": "gate",
-   "caption": "SMALLEST SHARE FOR THE THEATER",
-   "anim": 4
+   "caption": "SMALLEST SHARE FOR THE THEATER"
   },
   "after": "the theater keeps the smallest"
  },
@@ -448,8 +446,7 @@
   "type": "scene",
   "props": {
    "id": "crowd",
-   "move": "right",
-   "anim": 4
+   "move": "right"
   }
  },
  {
@@ -572,8 +569,7 @@
   "props": {
    "id": "rush",
    "caption": "+10 MILLION SNACK RUNS",
-   "sfx": "pop",
-   "anim": 4
+   "sfx": "pop"
   }
  },
  {

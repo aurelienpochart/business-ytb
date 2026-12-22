@@ -1,5 +1,5 @@
 {
- "_doc": "Plans animés (pipeline/cartoon_motion.py, Veo 3.1 Lite image -> vidéo, 4 s, 1080p, muet). Une entrée par illustration utilisée en plan.",
+ "_doc": "Plans animés (pipeline/cartoon_motion.py, Veo 3.1 Lite image -> vidéo, 4 s, 1080p, muet). Une entrée par illustration utilisée en plan. Retirés le 22/12 : gate, crowd, rush (Veo refuse les images avec des enfants : réglage « allow_adult ») et dark (éclairs et texte inventés).",
  "seconds": 4,
  "clips": [
   {
@@ -35,10 +35,6 @@
    "prompt": "The manager points up at the glowing menu board and turns to smile, the board's pictures light up one after another."
   },
   {
-   "id": "dark",
-   "prompt": "Maya and Sam watch the screen, the blue light flickers on their faces, Sam takes popcorn and eats it, Maya smiles."
-  },
-  {
    "id": "exec",
    "prompt": "The studio exec pulls the half of the giant ticket toward himself with a smirk, the torn half floats away, banknotes flutter."
   },
@@ -49,10 +45,6 @@
   {
    "id": "openline",
    "prompt": "The crowd in line shuffles forward excitedly, people chat and point at the marquee, Maya and Sam bounce on their feet."
-  },
-  {
-   "id": "gate",
-   "prompt": "The usher takes the tickets from Maya and Sam, tears them quickly and gestures them inside with a smile."
   },
   {
    "id": "kernels",
@@ -71,20 +63,12 @@
    "prompt": "The manager reluctantly hands over the money bag, the landlord taps the clock twice and takes the bag."
   },
   {
-   "id": "crowd",
-   "prompt": "The lobby is busy: people walk across, kids run, the manager waves happily from behind the counter."
-  },
-  {
    "id": "emptyseat",
    "prompt": "The spotlight flickers slightly over the empty seat, a single popcorn kernel falls from the bucket."
   },
   {
    "id": "rain",
    "prompt": "The rain cloud drizzles on the manager, he slumps and sighs, papers on the desk flutter."
-  },
-  {
-   "id": "rush",
-   "prompt": "Staff scoop popcorn at top speed, popcorn flies, the manager juggles soda cups, the line moves forward."
   },
   {
    "id": "ads",
