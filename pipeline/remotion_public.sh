@@ -23,4 +23,4 @@ fi
 # Vidéo à voir ensuite (écran de fin) : next.json et sa miniature next-thumb.png.
 rm -f public/next.json public/next-thumb.png
 python3 ../pipeline/next_video.py "$V" public
-ls public public/media 2>/dev/null | head -50
+ls public public/media 2>/dev/null | head -50 || true
