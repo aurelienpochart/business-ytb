@@ -4,7 +4,20 @@
  "words": "IT'S NOT THE *MOVIE*",
  "titleAt": "top",
  "labels": [
-  {"text": "82¢ KEPT", "x": 70, "y": 520, "tx": 360, "ty": 430},
-  {"text": "50¢ TO STUDIO", "x": 860, "y": 540, "tx": 900, "ty": 420, "color": "#1FA39A"}
+  {
+   "text": "82¢ KEPT",
+   "x": 70,
+   "y": 520,
+   "tx": 360,
+   "ty": 430
+  },
+  {
+   "text": "50¢ TO STUDIO",
+   "x": 860,
+   "y": 540,
+   "tx": 872,
+   "ty": 300,
+   "color": "#1FA39A"
+  }
  ]
 }
