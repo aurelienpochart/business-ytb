@@ -9,6 +9,12 @@ if [ -f "$V/media.json" ]; then
   mkdir -p public/media
   find "$V/media" -maxdepth 1 -type f -exec cp {} public/media/ \;
 fi
+# Format dessin animé : illustrations générées (pipeline/cartoon_assets.py).
+rm -rf public/illus
+if [ -d "$V/illus" ]; then
+  mkdir -p public/illus
+  cp "$V"/illus/*.png public/illus/
+fi
 # Vidéo à voir ensuite (écran de fin) : next.json et sa miniature next-thumb.png.
 rm -f public/next.json public/next-thumb.png
 python3 ../pipeline/next_video.py "$V" public

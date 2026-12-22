@@ -61,6 +61,30 @@ def build_bed(clips, need, tmp):
     return bed
 
 
+def cut_times(folder):
+    """Instants de « coupure » de la musique (format dessin animé) : visuels de visuals.json avec "cut": true dans props.
+    La musique se tait net pendant CUT secondes sur la révélation, puis revient en fondu (règle Montage et son)."""
+    f = Path(folder)
+    try:
+        visuals = json.loads((f / "visuals.json").read_text())
+        segs = {s["id"]: s for s in json.loads((f / "build" / "timeline.json").read_text())["segments"]}
+    except (OSError, ValueError, KeyError):
+        return []
+    out = []
+    for v in visuals:
+        if not v.get("props", {}).get("cut") or v.get("at") not in segs:
+            continue
+        seg = segs[v["at"]]
+        t = seg["start"]
+        if v.get("after") and v["after"] in seg["text"]:
+            t += (seg["end"] - seg["start"]) * seg["text"].index(v["after"]) / len(seg["text"])
+        out.append(round(t, 2))
+    return out
+
+
+CUT = 1.6
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("src")
@@ -68,7 +92,9 @@ def main():
     ap.add_argument("track")
     ap.add_argument("--lufs", type=float, default=-28.0)
     ap.add_argument("--start", type=int, default=0)
+    ap.add_argument("--folder", default="", help="dossier de la vidéo : coupures de musique lues dans visuals.json")
     a = ap.parse_args()
+    cuts = cut_times(a.folder) if a.folder else []
 
     clips = sorted((ROOT / "music" / a.track).glob("clip-*.flac"))
     if not clips:
@@ -83,10 +109,13 @@ def main():
         bed = build_bed(clips, dur, tmp)
         gain = a.lufs - float(loudness(bed)["input_i"])
         fade_out = max(dur - 4.0, 0)
+        # Coupures : silence net sur [t, t+CUT], retour en fondu de 0,6 s.
+        mute = "".join(f",volume='if(between(t,{c:.2f},{c + CUT:.2f}),0,if(between(t,{c + CUT:.2f},{c + CUT + 0.6:.2f}),(t-{c + CUT:.2f})/0.6,1))':eval=frame"
+                       for c in cuts)
         # Voix + effets d'origine (non modifiés) ; musique calée, baissée sous la voix, fondus début/fin.
         mix = (
             "[0:a]aformat=sample_rates=48000:channel_layouts=stereo,asplit=2[voice][key];"
-            f"[1:a]volume={gain:.2f}dB[mus];"
+            f"[1:a]volume={gain:.2f}dB{mute}[mus];"
             "[mus][key]sidechaincompress=threshold=0.03:ratio=6:knee=6:attack=40:release=900:makeup=1[duck];"
             f"[duck]afade=t=in:d=1.5,afade=t=out:st={fade_out:.3f}:d=4[bg];"
             "[voice][bg]amix=inputs=2:normalize=0:duration=first[m]"
@@ -100,7 +129,7 @@ def main():
         run(["-i", a.src, "-i", str(raw), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", norm,
              "-c:a", "aac", "-b:a", "320k", "-ar", "48000", "-movflags", "+faststart", "-shortest", a.dst])
     print(json.dumps({"track": a.track, "start": k, "music_lufs": a.lufs, "gain_db": round(gain, 2),
-                      "duration": round(dur, 2)}))
+                      "duration": round(dur, 2), "cuts": cuts}))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,41 @@
+{
+ "title": "AMC Keeps More From Your Popcorn Than Your Ticket",
+ "summary": "The ticket gets you through the door. The snack bar is what keeps the theater alive. Using AMC's latest quarterly results, we follow one Saturday night at the movies: half of every ticket dollar goes to the studio, about 82 cents of every snack dollar stays, and the popcorn money covers the rent twice over. Facts as of Dec. 22, 2026.",
+ "chapter_titles": {
+  "0": "Saturday night",
+  "1": "The ticket",
+  "2": "The snack bar",
+  "3": "The rent",
+  "4": "The empty seat",
+  "5": "The other screen",
+  "6": "So what is the movie for?"
+ },
+ "sources": [
+  "AMC third-quarter 2026 results (Nov. 4, 2026): https://d1io3yog0oux5.cloudfront.net/_4a67c329a2bc36e12bd6e5a09ad3d41e/amctheatres/db/2294/23207/earnings_release/FINAL_AMC_Q3_2026_Earnings_Release_20261104_1330.pdf",
+  "AMC annual report (10-K): https://sec.gov/Archives/edgar/data/1411579/000141157924000021/amc-20231231x10k.htm",
+  "RogerEbert.com, how your ticket price is divided: https://www.rogerebert.com/roger-ebert/how-your-ticket-price-is-divided",
+  "Axios, 2025 domestic box office (Jan. 2, 2026): https://www.axios.com/2026/01/02/domestic-box-office-2025-movie-theaters"
+ ],
+ "credits": [
+  "Illustrations generated with AI for this video. Fonts: Inter (OFL)."
+ ],
+ "hashtags": ["#AMC", "#MovieTheater", "#BusinessExplained", "#TheCostCurve"],
+ "subject_company": "AMC",
+ "tags": [
+  "AMC",
+  "AMC Theatres",
+  "movie theater popcorn",
+  "why is movie popcorn so expensive",
+  "how movie theaters make money",
+  "box office split",
+  "movie ticket prices",
+  "concessions",
+  "business explained",
+  "The Cost Curve"
+ ],
+ "category_id": "27",
+ "contains_synthetic_media": true,
+ "made_for_kids": false,
+ "style": "cartoon",
+ "next_video": "videos/11-starbucks"
+}

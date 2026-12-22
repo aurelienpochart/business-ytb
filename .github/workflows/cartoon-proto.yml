@@ -1,19 +1,18 @@
-name: Prototype dessin animé (illustrations et voix)
+name: Dessin animé (illustrations)
 
-# Génère les illustrations (Gemini image, Vertex AI) et la voix d'un cartoon.json, puis les commite.
-# Prototype demandé par aurelien le 22/12/2026 ; rien n'est envoyé sur YouTube.
+# Format dessin animé (décidé par aurelien le 22/12/2026) : génère les illustrations d'un videos/<v>/cartoon.json
+# (Gemini image sur Vertex AI, planche de personnages en référence) puis les commite dans videos/<v>/illus/.
+# Se lance tout seul quand un cartoon.json est poussé ; à la main : dispatch avec video (+ scenes à refaire).
+# Une image déjà présente n'est pas refaite. Quota Vertex : ~1 image par minute en pratique (attente sur 429).
 on:
   push:
-    branches: [claude/project-thread-58nct2]
     paths:
-      - videos/proto-cartoon/cartoon.json
-      - pipeline/cartoon_assets.py
-      - .github/workflows/cartoon-proto.yml
+      - videos/*/cartoon.json
   workflow_dispatch:
     inputs:
       video:
-        description: Dossier contenant cartoon.json
-        default: videos/proto-cartoon
+        description: Dossier contenant cartoon.json (ex. videos/16-cinema)
+        required: true
       scenes:
         description: Scènes à refaire (IDs séparés par des espaces, vide = seulement les manquantes)
         required: false
@@ -22,39 +21,57 @@ permissions:
   contents: read
 
 concurrency:
-  group: commit-${{ github.ref }}
+  group: cartoon-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   assets:
     runs-on: ubuntu-latest
     permissions:
-      contents: write  # commit des illustrations et de la voix
+      contents: write  # commit des illustrations
       id-token: write  # fédération d'identité vers Google Cloud
-    timeout-minutes: 30
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - id: which
+        name: Vidéos concernées
+        env:
+          INPUT_VIDEO: ${{ inputs.video }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          if [ -n "$INPUT_VIDEO" ]; then v="$INPUT_VIDEO"
+          else v=$(git diff --name-only "$BEFORE" "$AFTER" 2>/dev/null | grep -E '^videos/[^/]+/cartoon.json$' | xargs -r -n1 dirname | grep -v proto-cartoon | sort -u | tr '\n' ' '); fi
+          echo "videos=$v" >> "$GITHUB_OUTPUT"; echo "vidéos : $v"
       - id: auth
+        if: steps.which.outputs.videos != ''
         uses: google-github-actions/auth@v2
         with:
           workload_identity_provider: projects/22144321243/locations/global/workloadIdentityPools/github/providers/business-ytb
           service_account: pipeline@business-ytb.iam.gserviceaccount.com
           token_format: access_token
       - name: Générer
+        if: steps.which.outputs.videos != ''
         env:
           GOOGLE_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
-          VIDEO: ${{ inputs.video || 'videos/proto-cartoon' }}
+          VIDEOS: ${{ steps.which.outputs.videos }}
           SCENES: ${{ inputs.scenes }}
         run: |
-          if [ -n "$SCENES" ]; then for s in $SCENES; do rm -f "$VIDEO/illus/$s.png"; done; fi
-          python3 pipeline/cartoon_assets.py "$VIDEO" $SCENES
+          rc=0
+          for V in $VIDEOS; do
+            if [ -n "$SCENES" ]; then for s in $SCENES; do rm -f "$V/illus/$s.png"; done; fi
+            python3 pipeline/cartoon_assets.py "$V" $SCENES || rc=1
+          done
+          exit $rc
       - name: Commiter le résultat
-        if: always()
+        if: always() && steps.which.outputs.videos != ''
         env:
-          VIDEO: ${{ inputs.video || 'videos/proto-cartoon' }}
+          VIDEOS: ${{ steps.which.outputs.videos }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add "$VIDEO"
-          git commit -m "Prototype dessin animé : illustrations et voix" || exit 0
-          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+          git add config/cartoon $VIDEOS
+          git commit -m "Dessin animé : illustrations ($VIDEOS)" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 7; done

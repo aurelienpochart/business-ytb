@@ -1,0 +1,12 @@
+{
+ "_doc": "Format dessin animé de la chaîne (décidé par aurelien le 22/12/2026). style = style graphique commun ; cast = personnages récurrents (reviennent dans chaque vidéo : le couple américain moyen qui vit la situation) ; sheet = planche de référence générée une fois par pipeline/cartoon_assets.py, passée en référence à chaque image. Ne pas changer cast ni style sans raison : la récurrence fait partie du format.",
+ "style": "Flat 2D vector cartoon illustration for an economics explainer video: clean thick dark-brown outlines, simple rounded shapes, expressive simple faces with small dot eyes and clear emotions, warm bright palette (cream background tones, mustard yellow, teal, coral red, soft navy), flat colors with one soft shadow tone, uncluttered background, full-bleed illustration filling the whole 16:9 frame edge to edge (no border, no frame, no margin), cinematic framing with room at the top for a caption. Absolutely no text, no letters, no numbers, no signs with writing, no brand logos, no watermark.",
+ "cast": {
+  "maya": "MAYA: woman in her late 20s, warm brown skin, dark curly hair in a high puff, mustard-yellow bomber jacket, white t-shirt, blue jeans, white sneakers",
+  "sam": "SAM: man in his late 20s, pale skin with freckles, short ginger hair, round black glasses, teal hoodie, grey chinos"
+ },
+ "sheet": "config/cartoon/personnages.png",
+ "seed_refs": [
+  "config/cartoon/seed-proto.png"
+ ]
+}
