@@ -118,13 +118,25 @@ def replies():
     for r in cfg["replies"]:
         if r.get("posted") or not r.get("text", "").strip():
             continue
+        # Commentaire de la chaîne sous une vidéo (question aux spectateurs, 22/12/2026) : { "video_id", "text",
+        # "not_before" } ; publié seulement une fois la vidéo sortie (not_before = sa date de publication).
+        if r.get("video_id") and not r.get("thread_id"):
+            if r.get("not_before") and r["not_before"] > now:
+                continue
+            target = r["video_id"]
+            body = {"snippet": {"videoId": target, "topLevelComment": {"snippet": {"textOriginal": r["text"].strip()}}}}
+            endpoint = "commentThreads"
+        else:
+            target = r["thread_id"]
+            body = {"snippet": {"parentId": target, "textOriginal": r["text"].strip()}}
+            endpoint = "comments"
         try:
-            res = call("POST", "comments", {"part": "snippet"}, {"snippet": {"parentId": r["thread_id"], "textOriginal": r["text"].strip()}})
+            res = call("POST", endpoint, {"part": "snippet"}, body)
             r["posted"] = {"id": res["id"], "at": now}
-            print(f"Réponse publiée sur {r['thread_id']}")
+            print(f"Commentaire publié sur {target}")
         except urllib.error.HTTPError as e:
             r["error"] = f"{e.code} {e.read().decode()[:200]}"
-            print(f"Réponse refusée sur {r['thread_id']} : {r['error']}")
+            print(f"Commentaire refusé sur {target} : {r['error']}")
         changed = True
     if changed:
         path.write_text(json.dumps(cfg, indent=2, ensure_ascii=False) + "\n")

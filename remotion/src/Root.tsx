@@ -7,6 +7,7 @@ import {ThumbnailVariant} from './ThumbnailVariants';
 import {Timeline, Visual, VideoProps} from './types';
 import {END_SCREEN_SECONDS, Video} from './Video';
 import {END_CARD_SECONDS, SHORT_H, SHORT_W, Short, ShortProps} from './Short';
+import {Cartoon, CartoonProps} from './Cartoon';
 
 // Les fichiers de la vidéo en cours (timeline.json, visuals.json, narration.wav, thumbnail.json, metadata.json)
 // sont copiés dans public/ par le workflow de production.
@@ -33,6 +34,21 @@ export const RemotionRoot: React.FC = () => (
           durationInFrames: Math.ceil((timeline.duration + END_SCREEN_SECONDS) * FPS),
           props: {...props, timeline, visuals, media, tint: meta.tint, tintRegrade: meta.tint_regrade, next: next && 'title' in next ? (next as NonNullable<VideoProps['next']>) : null},
         };
+      }}
+    />
+    {/* Prototype dessin animé (22/12/2026) : fichiers dans public/cartoon/. */}
+    <Composition
+      id="Cartoon"
+      component={Cartoon}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+      durationInFrames={FPS * 60}
+      defaultProps={{lines: [], timeline: {duration: 1, lines: []}} as CartoonProps}
+      calculateMetadata={async () => {
+        const cfg = await load<{lines: CartoonProps['lines']}>('cartoon/cartoon.json');
+        const timeline = await load<CartoonProps['timeline']>('cartoon/timeline.json');
+        return {durationInFrames: Math.ceil(timeline.duration * FPS), props: {lines: cfg.lines, timeline}};
       }}
     />
     {/* Short vertical : public/ contient alors les fichiers du Short (pipeline/remotion_public_short.sh). */}
