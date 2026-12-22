@@ -4,6 +4,7 @@ name: Prototype dessin animé (illustrations et voix)
 # Prototype demandé par aurelien le 22/12/2026 ; rien n'est envoyé sur YouTube.
 on:
   push:
+    branches: [claude/project-thread-58nct2]
     paths:
       - videos/proto-cartoon/cartoon.json
       - pipeline/cartoon_assets.py
