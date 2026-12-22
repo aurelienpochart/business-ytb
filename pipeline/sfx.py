@@ -109,5 +109,54 @@ def main():
     save("ident.wav", normalize(reverb(ident, 2.0, 0.35), -3))
 
 
+
+def cartoon():
+    """Bruitages du format dessin animé (prototype du 22/12/2026), synthétisés ici aussi."""
+    def mono(x, p=0.0):
+        return pan(normalize(x), p, p)
+
+    def lowpass(x, a):
+        y = np.empty_like(x)
+        acc = 0.0
+        for i, v in enumerate(x):
+            acc += a * (v - acc)
+            y[i] = acc
+        return y
+
+    # pop : bulle qui apparaît (sinus qui monte vite, très court)
+    t = np.arange(int(0.12 * RATE)) / RATE
+    pop = np.sin(2 * np.pi * (300 + 2600 * t / 0.12) * t) * np.exp(-t * 38)
+    save("pop.wav", normalize(reverb(mono(pop), 0.3, 0.12), -8))
+    # tick : petit clic sec de compteur
+    t = np.arange(int(0.05 * RATE)) / RATE
+    tick = (np.sin(2 * np.pi * 2400 * t) + 0.5 * rng.standard_normal(len(t))) * np.exp(-t * 160)
+    save("tick.wav", normalize(mono(tick), -10))
+    # click : interrupteur / poinçon de billet
+    t = np.arange(int(0.08 * RATE)) / RATE
+    click = (np.sin(2 * np.pi * 900 * t) * 0.6 + rng.standard_normal(len(t))) * np.exp(-t * 90)
+    save("click.wav", normalize(reverb(mono(click), 0.25, 0.1), -9))
+    # cash : clochette de caisse (deux partiels inharmoniques) + pièces
+    t = np.arange(int(1.1 * RATE)) / RATE
+    bell = sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t * d) for f, a, d in ((2093, 1, 3.2), (2637, 0.6, 4), (5400, 0.3, 9)))
+    coins = np.zeros(len(t))
+    for k in range(7):
+        st = int((0.18 + 0.05 * k + 0.02 * rng.random()) * RATE)
+        n = int(0.06 * RATE)
+        tt = np.arange(n) / RATE
+        coins[st:st + n] += np.sin(2 * np.pi * (3500 + 1500 * rng.random()) * tt) * np.exp(-tt * 70) * 0.4
+    save("cash.wav", normalize(reverb(mono(bell + coins, 0.1), 0.6, 0.18), -7))
+    # rip : papier déchiré (bruit filtré, grain irrégulier)
+    n = int(0.45 * RATE)
+    grain = (rng.random(n) < 0.08) * rng.standard_normal(n) * 3 + rng.standard_normal(n) * 0.4
+    rip = bandpass_sweep(grain, 1800, 3200, 2200, 1.5) * envelope(n, 0.15, 1.2)
+    save("rip.wav", normalize(pan(normalize(rip), -0.4, 0.4), -8))
+    # crowd : brouhaha de hall de cinéma (bruit rose grave, très doux), 3 s
+    n = int(3.0 * RATE)
+    murmur = lowpass(rng.standard_normal(n), 0.03) * (1 + 0.3 * np.sin(np.arange(n) / RATE * 2 * np.pi * 0.7))
+    fade = np.minimum(1, np.minimum(np.arange(n) / (0.6 * RATE), (n - np.arange(n)) / (0.8 * RATE)))
+    save("crowd.wav", normalize(pan(normalize(murmur * fade), -0.6, 0.6), -14))
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    cartoon() if "cartoon" in sys.argv else main()
