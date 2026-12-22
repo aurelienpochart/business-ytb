@@ -96,9 +96,16 @@ Le titre et la miniature décident des vues ; on les écrit avant le script.
 - Bruitages : nous n'avons que des souffles (whoosh) ; des bruitages d'objets (caisse, papier, pop) sont à tester, la dissection les signale chez les autres mais Gemini en invente (non vérifié).
 - Ces règles sont la variable « montage » des prochaines vidéos : mesurer la part regardée à 0:30 et à 1:00 à J+7 contre Children's Place.
 
+## Habillage (depuis le 22/12/2026, d'après les vidéos qui cartonnent, détail dans `config/veille.md`)
+
+- **Description** (`metadata.json`) : `summary` commence par la thèse en 1 ou 2 phrases courtes, sans chiffre empilé (ex. « The ticket gets you in. The snack bar pays the rent. » — avec nos mots), puis 2 à 3 phrases de prose qui racontent la vidéo avec la marque et les mots qu'on tape dans la recherche. Sources : garder les principales (8 au plus), pas 30 liens. Viser 2 000 à 3 000 caractères.
+- **Hashtags** : champ `hashtags` de `metadata.json`, 3 ou 4 : la marque, le sujet, `#BusinessExplained`, `#TheCostCurve` (ajoutés en dernière ligne par pipeline/description.py).
+- **Question de la chaîne** : pour chaque vidéo longue envoyée, ajouter dans `config/replies.json` une entrée `{"video_id": "...", "text": "...", "not_before": "<publish_at>"}` : une question précise sur le vécu du spectateur (« When did you last pay for popcorn at the movies, and how much? »). `channel.yml` la publie au premier lancement après la sortie (épinglage impossible par l'API).
+- **Heure de sortie** : à tester comme variable (une vidéo à 20 h UTC au lieu de 15 h), mesurer les vues des premières 48 h.
+
 ## Miniatures (vidéos longues, depuis le 02/12/2026)
 
-Utiliser en priorité les variantes `choc`, `duel` et `fleche` (remotion/src/ThumbnailVariantsPunch.tsx) ; les anciennes compositions sombres or/verre ne sont plus la règle.
+Nouvelle référence (22/12/2026, Economics Decoded 1,9 M) : la scène elle-même, un titre de 3 mots qui nomme le secret (« THE … TRICK »), 2 ou 3 étiquettes fléchées sur les objets de la scène ; à essayer en variante. Utiliser en priorité les variantes `choc`, `duel` et `fleche` (remotion/src/ThumbnailVariantsPunch.tsx) ; les anciennes compositions sombres or/verre ne sont plus la règle.
 - Une couleur franche par vidéo (champ `color` : jaune, rouge, blanc, vert, bleu vif selon la marque), plus de fond bleu nuit uniforme.
 - Un objet central très gros (photo du produit ou du lieu, bien éclairée) et un chiffre géant.
 - 2 à 4 mots en sans-serif très gras, jamais une phrase ; les mots ne répètent pas le titre, ils le complètent.

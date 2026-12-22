@@ -72,6 +72,9 @@ def main():
         "This video is for educational purposes and is not financial advice.\n"
         "Made with the help of AI tools, including a synthetic narrator voice"
         + (" and AI-generated music (Google Lyria)." if (video / "build" / "music.json").exists() else "."),
+        # 3-4 hashtags en dernière ligne (22/12/2026, comme les vidéos qui cartonnent) : YouTube montre les 3 premiers
+        # au-dessus du titre. Champ facultatif « hashtags » de metadata.json, ex. ["#Costco", "#BusinessExplained"].
+        " ".join(meta.get("hashtags", [])[:4]) or None,
     ]
     text = "\n\n".join(p for p in parts if p) + "\n"
     if len(text.encode()) > 5000:  # le lien « Subscribe » est le premier sacrifié (bouton déjà sous la vidéo)
