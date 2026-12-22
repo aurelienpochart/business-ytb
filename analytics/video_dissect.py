@@ -127,25 +127,31 @@ def targets():
     return picks
 
 
-index = []
-for t in targets():
-    vid = t["id"]
-    url = f"https://www.youtube.com/watch?v={vid}"
-    print(vid, t.get("title"))
-    doc = [f"# {t.get('title') or vid}", "", f"{t.get('channel', '')} · {t.get('views', 0):,} vues · {url}",
-           f"Analyse Gemini du {dt.date.today():%d/%m/%Y} (vidéo lue par Gemini, image et son).", ""]
-    try:
-        a, ua, ma = run(url, OPENING, 5, 0, 90)
-        doc += [f"_Ouverture : 0:00-1:30 à 5 images/s, modèle {ma}, {ua.get('promptTokenCount', '?')} jetons._", "", a, ""]
-        b, ub, mb = run(url, FULL, 1)
-        doc += [f"_Vidéo entière : 1 image/s, modèle {mb}, {ub.get('promptTokenCount', '?')} jetons._", "", b]
-        status = "ok"
-    except Exception as e:  # noqa: BLE001
-        doc.append(f"Échec : {e}")
-        status = f"échec : {str(e)[:120]}"
-    (OUT / f"{vid}.md").write_text("\n".join(doc) + "\n")
-    index.append(f"- [{t.get('title') or vid}]({vid}.md) — {t.get('channel', '')} — {status}")
+def main():
+    index = []
+    for t in targets():
+        vid = t["id"]
+        url = f"https://www.youtube.com/watch?v={vid}"
+        print(vid, t.get("title"))
+        doc = [f"# {t.get('title') or vid}", "", f"{t.get('channel', '')} · {t.get('views', 0):,} vues · {url}",
+               f"Analyse Gemini du {dt.date.today():%d/%m/%Y} (vidéo lue par Gemini, image et son).", ""]
+        try:
+            a, ua, ma = run(url, OPENING, 5, 0, 90)
+            doc += [f"_Ouverture : 0:00-1:30 à 5 images/s, modèle {ma}, {ua.get('promptTokenCount', '?')} jetons._", "", a, ""]
+            b, ub, mb = run(url, FULL, 1)
+            doc += [f"_Vidéo entière : 1 image/s, modèle {mb}, {ub.get('promptTokenCount', '?')} jetons._", "", b]
+            status = "ok"
+        except Exception as e:  # noqa: BLE001
+            doc.append(f"Échec : {e}")
+            status = f"échec : {str(e)[:120]}"
+        (OUT / f"{vid}.md").write_text("\n".join(doc) + "\n")
+        index.append(f"- [{t.get('title') or vid}]({vid}.md) — {t.get('channel', '')} — {status}")
 
-idx = OUT / "index.md"
-old = idx.read_text().splitlines()[2:] if idx.exists() else []
-idx.write_text("# Dissections image + son (Gemini)\n\n" + "\n".join(index + [l for l in old if not any(f"({x['id']}.md)" in l for x in targets())]) + "\n")
+    idx = OUT / "index.md"
+    old = idx.read_text().splitlines()[2:] if idx.exists() else []
+    idx.write_text("# Dissections image + son (Gemini)\n\n" + "\n".join(index + [l for l in old if not any(f"({x['id']}.md)" in l for x in targets())]) + "\n")
+
+
+
+if __name__ == "__main__":
+    main()

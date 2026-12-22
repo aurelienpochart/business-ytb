@@ -1,0 +1,128 @@
+{
+ "_doc": "Format dessin animé (videos/<v>/cartoon.json) : personnages propres à la vidéo + scènes ; Maya et Sam viennent de config/cartoon.json. Les 10 premières scènes et la planche viennent du prototype du 22/12/2026.",
+ "characters": {
+  "manager": "THE MANAGER: cheerful round middle-aged man, bald head, thick grey mustache, coral-red vest over a white shirt, small gold name badge without text, black bow tie",
+  "exec": "THE STUDIO EXEC: tall slim man, slicked-back silver hair, black suit, black sunglasses, confident smirk"
+ },
+ "scenes": [
+  {
+   "id": "lobby",
+   "prompt": "Maya and Sam walk arm in arm into a glowing movie theater lobby at night, red carpet, warm marquee lights, excited faces. Wide shot."
+  },
+  {
+   "id": "counter",
+   "prompt": "Maya and Sam at the theater snack counter; the manager hands them an enormous popcorn bucket and two giant sodas, they look delighted. Medium shot."
+  },
+  {
+   "id": "ticket",
+   "prompt": "Close-up of Sam's hand holding two paper movie tickets, Maya smiling behind him slightly out of focus."
+  },
+  {
+   "id": "tray",
+   "prompt": "Medium close-up: Maya fills most of the frame, carrying a cardboard tray piled comically high with popcorn, sodas, nachos and candy, wobbling, worried-funny face, theater snack counter behind her."
+  },
+  {
+   "id": "dark",
+   "prompt": "Maya and Sam seated in a dark cinema, faces lit by the blue glow of the screen, popcorn between them. Atmospheric, darker palette."
+  },
+  {
+   "id": "exec",
+   "prompt": "The studio exec stands in a sleek office and pulls one half of a giant torn movie ticket toward himself, smirking. The other half floats away. Medium shot."
+  },
+  {
+   "id": "popcorn",
+   "prompt": "The manager proudly stands next to a glowing popcorn machine overflowing with popcorn, arms open wide, very happy. Medium shot."
+  },
+  {
+   "id": "gate",
+   "prompt": "Maya and Sam handing their tickets to a young usher at the entrance of a cinema hallway, polite and quick. Medium shot."
+  },
+  {
+   "id": "rent",
+   "prompt": "The manager hugs a giant popcorn bucket while banknotes and coins fly out of it like confetti in a small office, joyful. Medium shot."
+  },
+  {
+   "id": "walk",
+   "prompt": "Maya and Sam walk across a cinema lobby from the ticket desk toward a bright snack counter, Sam pointing at the counter, playful mood. Wide shot."
+  },
+  {
+   "id": "menuboard",
+   "prompt": "The manager proudly points up at a huge glowing menu board above the popcorn machine, the board shows only colorful pictures of popcorn buckets, soda cups and candy (no words, no prices). Low angle, dramatic warm light."
+  },
+  {
+   "id": "bite",
+   "prompt": "The studio exec, alone on the left, takes a huge comic bite out of a giant golden movie ticket held like a sandwich, crumbs flying; on the right the manager holds only a tiny torn corner of the ticket, dismayed. Exactly two characters. Medium shot in a cinema lobby."
+  },
+  {
+   "id": "openline",
+   "prompt": "Night, a long excited crowd lines up around the block outside a glowing movie theater for an opening weekend, Maya and Sam in the middle of the line, people in costumes. Wide shot."
+  },
+  {
+   "id": "kernels",
+   "prompt": "Close-up on a counter: a tiny scoop of raw popcorn kernels and a small cup of soda syrup next to a gigantic overflowing popcorn bucket and a huge soda cup, showing how small the ingredients are. The manager's hand rests proudly nearby."
+  },
+  {
+   "id": "mall",
+   "prompt": "Exterior of a huge modern multiplex cinema building at the edge of a shopping mall parking lot at dusk, giant and expensive-looking, a few tiny people walking in. Wide establishing shot."
+  },
+  {
+   "id": "emptyroom",
+   "prompt": "A huge empty cinema auditorium at noon, hundreds of empty red seats, the manager standing alone in the aisle looking worried at the empty rows. Wide shot."
+  },
+  {
+   "id": "landlord",
+   "prompt": "In a narrow corridor behind the cinema, the manager reluctantly hands a big heavy money bag to THE LANDLORD, a stern tall woman with a grey bun and a long brown coat holding a ring of keys, who taps a big wall clock. Comic. Medium shot."
+  },
+  {
+   "id": "crowd",
+   "prompt": "A packed, lively cinema lobby full of happy moviegoers of all ages, Maya and Sam in the foreground, the manager beaming behind the counter. Wide shot."
+  },
+  {
+   "id": "emptyseat",
+   "prompt": "Inside a dark cinema auditorium, rows of dark seats fill the whole picture; one red seat in the middle is lit by a spotlight, with a lonely untouched popcorn bucket on it. The scene fills the entire 16:9 frame to every edge, no bands, no border."
+  },
+  {
+   "id": "rain",
+   "prompt": "The manager sits at a small desk buried in paper bills, a tiny dark rain cloud raining over his head only, gloomy office, comic sadness. Medium shot."
+  },
+  {
+   "id": "rush",
+   "prompt": "A huge rush at the cinema snack counter: a long line of customers, staff scooping popcorn at top speed, popcorn flying, the manager juggling soda cups, chaotic and joyful. Wide shot."
+  },
+  {
+   "id": "ads",
+   "prompt": "Maya and Sam sit in cinema seats watching a bright blank screen before the movie, Sam yawning, Maya munching popcorn, other viewers checking phones. Medium shot from the side."
+  },
+  {
+   "id": "phone",
+   "prompt": "Close-up over Sam's shoulder: his hands hold a smartphone showing colorful cartoon ticket icons and one small extra coin icon, Sam raising an eyebrow, cinema lobby blurred behind. Only Sam in the picture."
+  },
+  {
+   "id": "upsize",
+   "prompt": "At the snack counter, the manager hands Maya a comically enormous soda cup, bigger than her head; Maya is wide-eyed and laughing. Only two characters: Maya and the manager. Medium shot."
+  },
+  {
+   "id": "refill",
+   "prompt": "Sam holds out an empty popcorn bucket and the manager refills it from the glowing popcorn machine with a big smile, popcorn overflowing. Medium shot."
+  },
+  {
+   "id": "reel",
+   "prompt": "The studio exec alone in a luxurious office, holding up a shiny film reel like a trophy, very proud, big window with city view behind. Only the exec in the picture."
+  },
+  {
+   "id": "invite",
+   "prompt": "The manager bows and holds the glass door of the cinema wide open with a welcoming gesture, red carpet, Maya and Sam walking in delighted, the snack counter glowing in the background. Medium wide shot."
+  },
+  {
+   "id": "halfticket",
+   "prompt": "One half of a torn movie ticket flies out of the cinema's front doors toward a black limousine waiting outside at night, the studio exec reaching out of the limo window to catch it. Comic, dynamic. Wide shot. Full-bleed: the illustration fills the entire frame edge to edge, no border, no rounded frame, no vignette card."
+  },
+  {
+   "id": "ask",
+   "prompt": "Maya and Sam turn around in their cinema seats toward the viewer, holding popcorn, curious friendly faces, as if asking the audience a question, warm screen light. Medium close-up."
+  }
+ ],
+ "thumbnail": {
+  "prompt": "Inside a cinema lobby, Maya hugs a gigantic overflowing popcorn bucket with a shocked happy face; next to her Sam holds up one tiny movie ticket between two fingers, unimpressed. Exactly two characters, each drawn once. Close framing, bright and punchy, plain warm cream wall at the top."
+ }
+}

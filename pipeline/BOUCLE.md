@@ -29,15 +29,16 @@ Une vidéo déjà envoyée reste programmée : pour l'empêcher de sortir, la re
 3. **Statistiques** : lancer le workflow `stats.yml` (lecture seule) sur la branche de production et lire `analytics/stats.json` (vues de chaque vidéo ; impressions, CTR, rétention et sources de trafic quand le jeton a le droit `yt-analytics.readonly`). S'en servir pour les étapes 4 à 6 : refaire ce qui marche, abandonner ce qui ne marche pas.
 3 ter. **Veille « ce qui cartonne »** (section « Veille », demande d'aurelien du 21/12/2026) : lancer `veille.yml`, lire `analytics/veille.md` et regarder les planches `analytics/veille-miniatures.jpg` et `analytics/veille-shorts.jpg`, faire 3 à 5 recherches web, puis mettre à jour `config/veille.md` et en tirer ce que la production du jour change.
 3 bis. **Apprendre** (section « Apprendre de chaque vidéo ») : lire `analytics/bilan.md`, mettre à jour `config/lecons.md`, et décider ce que la prochaine vidéo change.
+3 quater. **Le mercredi : point hebdomadaire dessin animé contre ancien format** (section du même nom), dans le compte rendu.
 4. **Réemballage : arrêté le 12/12/2026.** Preuve : les 5 longues réemballées le 02/12 et les 18 vidéos réemballées le 05/12 n'ont gagné aucune vue à J+7 (config/lecons.md). Ne plus réemballer ; `repackage.yml` reste disponible pour corriger un titre fautif.
 5. **Vidéo longue** : seulement si aucune entrée `kind: long` de `config/calendar.json` n'a de `publish_at` dans le futur (sinon passer à l'étape 6). Au plus 1 par semaine.
    - Choisir le sujet par l'emballage (section « Emballage d'abord »). `config/sujets.md` est une réserve d'idées, pas un ordre imposé.
-   - Produire de bout en bout avec le skill `produire-video-youtube`, en appliquant les sections « Emballage d'abord », « Script » et « Miniatures » ci-dessous. Envoi en privé avec `publish_at` = `auto` (vendredi suivant 15 h UTC).
+   - **Format dessin animé** (section « Format dessin animé », depuis le 22/12/2026) : produire de bout en bout avec le skill `produire-video-youtube` en remplaçant photos et médias par les illustrations, et en appliquant les sections « Emballage d'abord », « Script », « Montage et son », « Habillage » et « Améliorer à chaque vidéo ». Envoi en privé avec `publish_at` = `auto` (vendredi suivant 15 h UTC).
    - **Pas de Short extrait.** Exception : un passage qui tient seul avec une accroche « chiffre choc » ; il compte alors comme l'un des Shorts de l'étape 6.
 6. **Shorts originaux** : 3 le mercredi, 2 le samedi (5 par semaine), `videos/shorts-originaux/<n>`, `publish_at` = `auto` (un par jour, 17 h UTC). Ne pas en produire si 6 Shorts ou plus sont déjà programmés dans le futur. Formule : section « Shorts ».
 7. Commiter les IDs YouTube (les workflows le font) et cocher les sujets dans `config/sujets.md`.
 7 bis. **Entretien de la chaîne** (section plus bas) : ajouter chaque nouvelle vidéo dans la bonne playlist de `config/playlists.json` (le push lance `channel.yml`), lire `analytics/comments.json` et répondre aux commentaires sans réponse dans `config/replies.json`.
-8. Compte rendu final court : titres, dates de sortie (heure de Paris), liens YouTube, miniature retenue, réemballages faits, 3 chiffres de la semaine (vues totales, meilleure vidéo, part regardée médiane), la leçon apprise, l'expérience lancée et ce que la veille a fait changer (avec l'exemple dont on s'est inspiré).
+8. Compte rendu final court : le point hebdomadaire le mercredi, l'amélioration apportée au dessin animé, titres, dates de sortie (heure de Paris), liens YouTube, miniature retenue, réemballages faits, 3 chiffres de la semaine (vues totales, meilleure vidéo, part regardée médiane), la leçon apprise, l'expérience lancée et ce que la veille a fait changer (avec l'exemple dont on s'est inspiré).
 
 ## Veille : prendre exemple sur ce qui fait des millions de vues (depuis le 21/12/2026)
 
@@ -59,6 +60,29 @@ Demande d'aurelien : « adapte la chaîne au fur et à mesure avec ce qui foncti
 
 Limites : s'inspirer n'est pas copier. Jamais de titre repris mot pour mot, de script paraphrasé, d'extrait, de miniature ou d'image d'une autre chaîne (règle YouTube sur le contenu réutilisé et inauthentique, checklist de conformité). Les règles de conformité et de la charte passent avant ce qui fait des vues (pas de sensationnalisme faux, pas d'accusation non sourcée, pas de politique partisane).
 
+## Format dessin animé (vidéos longues, depuis le 22/12/2026, décision d'aurelien)
+
+aurelien a vu l'essai de 50 s et a dit : « fais la version améliorée et améliore encore à chaque vidéo ». Toutes les vidéos longues sont désormais en dessin animé à personnages (modèle : Economics Decoded, 100 % dessin animé, 1,9 M sur les resorts ; s'inspirer, ne jamais copier). Première vidéo : `videos/16-cinema`, à prendre comme exemple complet.
+
+**Fichiers d'une vidéo** (en plus de script.md, recherche.md, titres.md, metadata.json, experience.json) :
+- `metadata.json` : `"style": "cartoon"` (active `CartoonVideo` dans remotion/src/CartoonVideo.tsx : pas de photos Wikimedia, pas de media.json, pas de carte de chapitre ni de HUD) et une ligne de crédits « Illustrations generated with AI for this video ». `contains_synthetic_media` reste `true`.
+- `cartoon.json` : `characters` = personnages propres à la vidéo (ex. le gérant, le patron du studio : une phrase de description physique et de vêtements, sans nom de vraie personne), `scenes` = `[{"id", "prompt"}]` (une action claire, cadrage indiqué, pas de texte dans l'image), `thumbnail.prompt` = la scène de la miniature. **Maya et Sam** (config/cartoon.json, planche config/cartoon/personnages.png) sont les personnages récurrents de la chaîne : le couple américain moyen qui vit la situation ; ils apparaissent dans l'ouverture et la fin de chaque vidéo. Ne pas changer leur apparence.
+- Le push d'un `cartoon.json` lance `cartoon-proto.yml` (« Dessin animé (illustrations) ») qui génère les images manquantes dans `videos/<v>/illus/` (Gemini image sur Vertex, ≈ 1 image/min à cause du quota, ≈ 0,04 $ l'image) et les commite. Attendre le commit, regarder chaque image (outil Read) et refaire les ratées avec un dispatch `video` + `scenes`. Une image réutilisable d'une vidéo précédente (même décor) peut être copiée au lieu d'être générée.
+- **Les personnages bougent** (vérifié le 22/12/2026 sur 13 vidéos, `config/veille.md` : aucune vidéo à plus d'un million n'est faite d'images fixes zoomées ; le dessin animé qui marche anime ses personnages sur 86 % des plans) : `motion.json` = `{"seconds": 4, "clips": [{"id", "prompt"}]}`, une entrée par illustration utilisée en plan, avec un geste simple et lisible (prendre, tendre, marcher, rire, cligner, pointer). Le push lance la même action, qui fait les clips manquants dans `videos/<v>/anim/` (pipeline/cartoon_motion.py, Veo 3.1 Lite, 1080p, muet, ≈ 2 min par clip). Dans `visuals.json`, `"anim": 4` sur le premier plan de chaque illustration ; les réemplois restent fixes en plan serré. Regarder 4 images de chaque clip (ffmpeg) et refaire ceux qui déforment les personnages ou inventent des effets ou du texte (dispatch `clips`), sinon retirer `anim` (plan fixe). Veo refuse les images où figurent des enfants (réglage adultes seulement) : pas d'enfants dans les scènes à animer. Coût estimé : ≈ 0,20 à 0,30 $ par clip, ≈ 6 à 9 $ par vidéo.
+- `visuals.json` : blocs `scene` (`id`, `caption` 2 à 5 mots en capitales, `move` in/out/left/right/up/punch, `focus` [x, y], `sfx` pop/tick/click/cash/rip/crowd, `source`, `cut`) et cartes dessinées `calc` (lignes + 100 pièces), `bars`, `big`, `compare`, `steps` (avec `side` = illustration en médaillon). Un visuel toutes les 4 à 6 s environ (≈ 12 par minute) ; un plan plus long est recoupé automatiquement. `"cut": true` sur 2 ou 3 révélations : la musique se coupe 1,6 s (pipeline/music_mix.py lit visuals.json) et le whoosh devient grave.
+- `thumbnail.json` : `{"variant": "cartoon", "image": "thumb", "words": "2 à 4 MOTS avec un *MOT* en jaune", "labels": [{"text", "x", "y", "tx", "ty"}]}` : la scène de la miniature, un titre qui nomme le secret, 2 étiquettes fléchées vers les objets (coordonnées sur 1280 x 720). Contrôler réduite à 320 x 180.
+- Ensuite la chaîne habituelle : `produce-video.yml` (voix, rendu 1440p), contrôle de l'aperçu, `add-music.yml` (piste `horizon` ou `boardroom`, plus claires que `circuit`), `upload-video.yml`.
+- Script : 4 min 30 à 7 min (≈ 700 à 1 050 mots) tant que la rétention n'a pas montré mieux ; mêmes règles d'écriture (section Script) ; « you » et les personnages (« Maya and Sam… ») plutôt que « we ».
+
+**Améliorer à chaque vidéo** (demande d'aurelien) : avant chaque vidéo longue, écrire dans `config/lecons-dessin-anime.md` une entrée datée avec (1) les chiffres de la vidéo dessin animé précédente (part regardée, rétention à 30 s et 1 min, vues/jour, source principale), (2) ce que la dernière dissection (`dissect-video.yml`, section Veille) montre de mieux chez les autres (mouvement, rythme, son, personnages, miniature), (3) **au moins une amélioration concrète** apportée à cette vidéo-ci (dans le code de CartoonVideo.tsx, les prompts, l'écriture ou la miniature) et la mesure qui dira si elle a marché. Une amélioration qui fait baisser les chiffres sur 2 vidéos est retirée.
+
+## Point hebdomadaire : dessin animé contre ancien format (demande d'aurelien du 22/12/2026)
+
+Une fois par semaine (le lancement du mercredi), sans attendre 4 ou 5 vidéos :
+- Comparer dans `analytics/stats.json` / `analytics/bilan.md` les vidéos longues en dessin animé (`"style": "cartoon"`) aux 4 dernières longues à photos (Hershey, Kroger, Children's Place, retours) : vues à J+7, vues/jour, part regardée, rétention à 30 s et 1 min, part des vues venues de l'accueil et des suggestions.
+- Donner le résultat à aurelien dans le compte rendu (3 à 5 lignes, chiffres à l'appui) avec une recommandation : continuer sur cette chaîne, ou essayer une nouvelle chaîne 100 % dessin animé si les gens regardent bien (part regardée nettement meilleure) mais que YouTube ne montre toujours pas les vidéos (impressions et vues depuis l'accueil qui ne montent pas). Créer une chaîne reste la décision d'aurelien : ne jamais le faire seul.
+- Noter le point dans `config/lecons-dessin-anime.md`.
+
 ## Emballage d'abord (vidéo longue)
 
 Le titre et la miniature décident des vues ; on les écrit avant le script.
@@ -72,7 +96,7 @@ Le titre et la miniature décident des vues ; on les écrit avant le script.
 
 ## Script (vidéo longue)
 
-- 8 à 10 minutes (environ 1 300 à 1 600 mots), plus 12-14.
+- Format dessin animé : 4 min 30 à 7 min (≈ 700 à 1 050 mots), voir « Format dessin animé ». (Ancienne règle photos : 8 à 10 minutes.)
 - Les 30 premières secondes : le fait surprenant du titre, l'enjeu pour le spectateur et la promesse de la vidéo. Pas d'introduction de chaîne, pas de contexte historique avant 0:45.
 - **Écriture des vidéos qui cartonnent (depuis le 21/12/2026, détail et exemples dans `config/veille.md`, « Comment elles sont écrites »)** :
   - Première phrase : une scène concrète au présent, ou une phrase courte sur la marque suivie d'un « But… », ou une question nue de 4 mots. Jamais un bilan chiffré. Un seul chiffre dans les 15 premières secondes, au service d'un contraste ; question centrale avant 0:45, en une phrase simple.
@@ -105,13 +129,15 @@ Le titre et la miniature décident des vues ; on les écrit avant le script.
 
 ## Miniatures (vidéos longues, depuis le 02/12/2026)
 
-Nouvelle référence (22/12/2026, Economics Decoded 1,9 M) : la scène elle-même, un titre de 3 mots qui nomme le secret (« THE … TRICK »), 2 ou 3 étiquettes fléchées sur les objets de la scène ; à essayer en variante. Utiliser en priorité les variantes `choc`, `duel` et `fleche` (remotion/src/ThumbnailVariantsPunch.tsx) ; les anciennes compositions sombres or/verre ne sont plus la règle.
+**Depuis le 22/12/2026 : miniature `cartoon` (section « Format dessin animé ») pour toutes les vidéos longues** ; les règles ci-dessous (lisibilité, couleur franche, 2 à 4 mots qui complètent le titre) restent valables. Nouvelle référence (22/12/2026, Economics Decoded 1,9 M) : la scène elle-même, un titre de 3 mots qui nomme le secret (« THE … TRICK »), 2 ou 3 étiquettes fléchées sur les objets de la scène ; à essayer en variante. Utiliser en priorité les variantes `choc`, `duel` et `fleche` (remotion/src/ThumbnailVariantsPunch.tsx) ; les anciennes compositions sombres or/verre ne sont plus la règle.
 - Une couleur franche par vidéo (champ `color` : jaune, rouge, blanc, vert, bleu vif selon la marque), plus de fond bleu nuit uniforme.
 - Un objet central très gros (photo du produit ou du lieu, bien éclairée) et un chiffre géant.
 - 2 à 4 mots en sans-serif très gras, jamais une phrase ; les mots ne répètent pas le titre, ils le complètent.
 - Faire 3 variantes et contrôler chacune réduite à 320 x 180 (`npx remotion still … --scale=0.25`) : le chiffre et les mots doivent rester lisibles. Garder la plus lisible.
 
 ## Shorts
+
+Les Shorts gardent leur format actuel (photos, chiffre choc) pour l'instant : la version verticale du dessin animé est la prochaine étape (à tester sur 1 Short sur 3 dès qu'elle existe).
 
 La formule qui a marché (Ferrari 881 vues, Nvidia 402, Big Mac 342) : **marque connue + comparaison chiffrée choquante**.
 - Le titre affirme le fait avec son chiffre : « [Marque] [verbe fort] [N]x [plus/moins] que [référence connue] » ou « [Produit connu] [a fait quelque chose d'inattendu] by [$X] ». Pas de titre en question vague (« Why X Costs So Much »).

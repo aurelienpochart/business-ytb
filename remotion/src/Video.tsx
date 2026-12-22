@@ -16,6 +16,7 @@ import {Airframe, Gauge} from './components/aviation';
 import {Carton} from './components/carton';
 import {Cup} from './components/cup';
 import {C, applyTint} from './theme';
+import {CartoonVideo} from './CartoonVideo';
 
 // Écran de fin autonome (rien à régler dans YouTube Studio). Garder en phase avec produce-video.yml (+12 s).
 export const END_SCREEN_SECONDS = 12;
@@ -74,7 +75,8 @@ const timeOf = (v: Visual, seg: Segment) => {
   return seg.start + (seg.end - seg.start) * (i / seg.text.length);
 };
 
-export const Video: React.FC<VideoProps> = ({timeline, visuals, audio, media = [], tint, tintRegrade, next}) => {
+export const Video: React.FC<VideoProps> = ({timeline, visuals, audio, media = [], tint, tintRegrade, next, style}) => {
+  if (style === 'cartoon') return <CartoonVideo timeline={timeline} visuals={visuals} audio={audio} next={next} />;
   applyTint(tint, tintRegrade);
   const mediaById = Object.fromEntries(media.map((m) => [m.id, m]));
   const {fps, durationInFrames} = useVideoConfig();

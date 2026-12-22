@@ -1,0 +1,106 @@
+{
+ "_doc": "Plans animés (pipeline/cartoon_motion.py, Veo 3.1 Lite image -> vidéo, 4 s, 1080p, muet). Une entrée par illustration utilisée en plan. Retirés le 22/12 : gate, crowd, rush (Veo refuse les images avec des enfants : réglage « allow_adult ») et dark (éclairs et texte inventés).",
+ "seconds": 4,
+ "clips": [
+  {
+   "id": "lobby",
+   "prompt": "Maya and Sam keep walking arm in arm into the lobby, smiling and looking around, the marquee lights twinkle."
+  },
+  {
+   "id": "ticket",
+   "prompt": "Sam's hand waves the two tickets slightly, Maya smiles and nods behind him."
+  },
+  {
+   "id": "counter",
+   "prompt": "The manager smiles and slides the big popcorn bucket and two sodas across the counter toward Maya and Sam; Maya reaches out and takes the popcorn, Sam laughs."
+  },
+  {
+   "id": "tray",
+   "prompt": "Maya wobbles, struggling to balance the tall tray of snacks, the pile sways, she makes a worried-funny face."
+  },
+  {
+   "id": "walk",
+   "prompt": "Maya and Sam keep walking across the lobby toward the snack counter, Sam points at the counter, Maya nods and smiles."
+  },
+  {
+   "id": "popcorn",
+   "prompt": "The manager spreads his arms proudly, the popcorn machine keeps popping and popcorn spills over."
+  },
+  {
+   "id": "rent",
+   "prompt": "The manager laughs and squeezes the giant popcorn bucket while banknotes and coins keep bursting out of it and fluttering down like confetti."
+  },
+  {
+   "id": "menuboard",
+   "prompt": "The manager points up at the glowing menu board and turns to smile, the board's pictures light up one after another."
+  },
+  {
+   "id": "exec",
+   "prompt": "The studio exec pulls the half of the giant ticket toward himself with a smirk, the torn half floats away, banknotes flutter."
+  },
+  {
+   "id": "bite",
+   "prompt": "The studio exec chews a big bite of the giant ticket, crumbs fly; the manager looks at his tiny corner and sighs."
+  },
+  {
+   "id": "openline",
+   "prompt": "The crowd in line shuffles forward excitedly, people chat and point at the marquee, Maya and Sam bounce on their feet."
+  },
+  {
+   "id": "kernels",
+   "prompt": "The manager taps the tiny scoop of kernels and then pats the gigantic popcorn bucket proudly, eyebrows raised."
+  },
+  {
+   "id": "mall",
+   "prompt": "Slow evening: a few tiny people walk into the huge cinema building, lights in the windows flicker on."
+  },
+  {
+   "id": "emptyroom",
+   "prompt": "The manager looks left and right at the empty rows, sighs and scratches his head."
+  },
+  {
+   "id": "landlord",
+   "prompt": "The manager reluctantly hands over the money bag, the landlord taps the clock twice and takes the bag."
+  },
+  {
+   "id": "emptyseat",
+   "prompt": "The spotlight flickers slightly over the empty seat, a single popcorn kernel falls from the bucket."
+  },
+  {
+   "id": "rain",
+   "prompt": "The rain cloud drizzles on the manager, he slumps and sighs, papers on the desk flutter."
+  },
+  {
+   "id": "ads",
+   "prompt": "Sam yawns widely and stretches, Maya keeps munching popcorn, other viewers glance at their phones."
+  },
+  {
+   "id": "phone",
+   "prompt": "Sam taps the phone screen, an extra small coin icon pops up, Sam raises an eyebrow and frowns."
+  },
+  {
+   "id": "upsize",
+   "prompt": "The manager pushes the enormous soda cup into Maya's hands, she staggers back laughing."
+  },
+  {
+   "id": "refill",
+   "prompt": "The manager scoops fresh popcorn into Sam's bucket until it overflows, Sam grins."
+  },
+  {
+   "id": "reel",
+   "prompt": "The studio exec lifts the shiny film reel higher and spins it like a trophy, grinning."
+  },
+  {
+   "id": "invite",
+   "prompt": "The manager bows and sweeps his arm toward the lobby as Maya and Sam walk in past him, delighted."
+  },
+  {
+   "id": "halfticket",
+   "prompt": "The torn half ticket flies out of the doors and lands in the exec's hand, he pulls it into the limousine and waves."
+  },
+  {
+   "id": "ask",
+   "prompt": "Maya and Sam turn toward the viewer, Maya raises her popcorn and tilts her head questioningly, Sam shrugs with a smile."
+  }
+ ]
+}

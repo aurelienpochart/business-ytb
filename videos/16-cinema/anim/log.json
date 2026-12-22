@@ -1,0 +1,127 @@
+{
+ "counter": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The manager smiles and slides the big popcorn bucket and two sodas across the counter toward Maya and Sam; Maya reaches out and takes the popcorn, Sam laughs."
+ },
+ "walk": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya and Sam keep walking across the lobby toward the snack counter, Sam points at the counter, Maya nods and smiles."
+ },
+ "rent": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The manager laughs and squeezes the giant popcorn bucket while banknotes and coins keep bursting out of it and fluttering down like confetti."
+ },
+ "lobby": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya and Sam keep walking arm in arm into the lobby, smiling and looking around, the marquee lights twinkle."
+ },
+ "ticket": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Sam's hand waves the two tickets slightly, Maya smiles and nods behind him."
+ },
+ "tray": {
+  "model": "veo-3.1-fast-generate-001",
+  "seconds": 4,
+  "prompt": "Maya wobbles, struggling to balance the tall tray of snacks, the pile sways, she makes a worried-funny face."
+ },
+ "popcorn": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The manager spreads his arms proudly, the popcorn machine keeps popping and popcorn spills over."
+ },
+ "menuboard": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The manager points up at the glowing menu board and turns to smile, the board's pictures light up one after another."
+ },
+ "exec": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The studio exec pulls the half of the giant ticket toward himself with a smirk, the torn half floats away, banknotes flutter."
+ },
+ "bite": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The studio exec chews a big bite of the giant ticket, crumbs fly; the manager looks at his tiny corner and sighs."
+ },
+ "openline": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The crowd in line shuffles forward excitedly, people chat and point at the marquee, Maya and Sam bounce on their feet."
+ },
+ "kernels": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The manager taps the tiny scoop of kernels and then pats the gigantic popcorn bucket proudly, eyebrows raised."
+ },
+ "mall": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Slow evening: a few tiny people walk into the huge cinema building, lights in the windows flicker on."
+ },
+ "emptyroom": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The manager looks left and right at the empty rows, sighs and scratches his head."
+ },
+ "landlord": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The manager reluctantly hands over the money bag, the landlord taps the clock twice and takes the bag."
+ },
+ "emptyseat": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The spotlight flickers slightly over the empty seat, a single popcorn kernel falls from the bucket."
+ },
+ "rain": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The rain cloud drizzles on the manager, he slumps and sighs, papers on the desk flutter."
+ },
+ "ads": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Sam yawns widely and stretches, Maya keeps munching popcorn, other viewers glance at their phones."
+ },
+ "phone": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Sam taps the phone screen, an extra small coin icon pops up, Sam raises an eyebrow and frowns."
+ },
+ "upsize": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The manager pushes the enormous soda cup into Maya's hands, she staggers back laughing."
+ },
+ "refill": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The manager scoops fresh popcorn into Sam's bucket until it overflows, Sam grins."
+ },
+ "reel": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The studio exec lifts the shiny film reel higher and spins it like a trophy, grinning."
+ },
+ "invite": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The manager bows and sweeps his arm toward the lobby as Maya and Sam walk in past him, delighted."
+ },
+ "halfticket": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The torn half ticket flies out of the doors and lands in the exec's hand, he pulls it into the limousine and waves."
+ },
+ "ask": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya and Sam turn toward the viewer, Maya raises her popcorn and tilts her head questioningly, Sam shrugs with a smile."
+ }
+}

@@ -69,7 +69,7 @@ jobs:
           # Les autres fichiers de l'artefact (miniature, sous-titres) sont repris tels quels.
           (cd rendu && find . -type f ! -name "${{ steps.kind.outputs.file }}" -exec cp --parents {} ../out/ \;)
           python3 pipeline/music_mix.py "$SRC" "out/${SRC#rendu/}" "${{ inputs.track }}" \
-            --lufs "${{ inputs.lufs }}" --start "${{ inputs.start }}" | tee music.json
+            --lufs "${{ inputs.lufs }}" --start "${{ inputs.start }}" --folder "$FOLDER" | tee music.json
           find out -type f | sort
           ffmpeg -hide_banner -nostats -i "out/${SRC#rendu/}" -af ebur128=peak=true -f null - 2>&1 | tail -12
           echo "SRC_OUT=out/${SRC#rendu/}" >> "$GITHUB_ENV"

@@ -1,0 +1,713 @@
+[
+ {
+  "at": "c0p0",
+  "type": "scene",
+  "props": {
+   "id": "lobby",
+   "caption": "SATURDAY NIGHT",
+   "sfx": "crowd",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c0p0",
+  "type": "scene",
+  "props": {
+   "id": "ticket",
+   "caption": "2 TICKETS: $27.10",
+   "source": "AMC Q3 2026 results",
+   "sfx": "tick",
+   "anim": 4
+  },
+  "after": "Two tickets"
+ },
+ {
+  "at": "c0p1",
+  "type": "scene",
+  "props": {
+   "id": "counter",
+   "sfx": "pop",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c0p1",
+  "type": "scene",
+  "props": {
+   "id": "tray",
+   "caption": "+ $17.70 IN SNACKS",
+   "source": "AMC Q3 2026 results",
+   "move": "in",
+   "anim": 4
+  },
+  "after": "Almost eighteen"
+ },
+ {
+  "at": "c0p1",
+  "type": "scene",
+  "props": {
+   "id": "walk",
+   "caption": "THE AVERAGE AMC VISIT",
+   "anim": 4
+  },
+  "after": "That's what"
+ },
+ {
+  "at": "c0p2",
+  "type": "scene",
+  "props": {
+   "id": "popcorn",
+   "move": "in",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c0p2",
+  "type": "scene",
+  "props": {
+   "id": "rent",
+   "caption": "THE POPCORN WINS",
+   "move": "punch",
+   "cut": true,
+   "sfx": "cash",
+   "anim": 4
+  },
+  "after": "the theater keeps more"
+ },
+ {
+  "at": "c0p3",
+  "type": "scene",
+  "props": {
+   "id": "menuboard",
+   "move": "up",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c0p3",
+  "type": "scene",
+  "props": {
+   "id": "dark",
+   "caption": "WHICH SCREEN MATTERS?"
+  },
+  "after": "the most important screen"
+ },
+ {
+  "at": "c1p0",
+  "type": "scene",
+  "props": {
+   "id": "ticket",
+   "move": "out"
+  }
+ },
+ {
+  "at": "c1p0",
+  "type": "big",
+  "props": {
+   "number": "$13.55",
+   "label": "AVERAGE U.S. TICKET",
+   "kicker": "AMC, LAST QUARTER",
+   "color": "teal",
+   "source": "AMC Q3 2026 results"
+  },
+  "after": "the average AMC ticket"
+ },
+ {
+  "at": "c1p1",
+  "type": "scene",
+  "props": {
+   "id": "exec",
+   "sfx": "rip",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c1p1",
+  "type": "calc",
+  "props": {
+   "title": "ONE QUARTER OF TICKETS",
+   "rows": [
+    {
+     "label": "TICKET SALES",
+     "value": "$953M"
+    },
+    {
+     "label": "PAID TO STUDIOS",
+     "value": "$476M",
+     "color": "coral"
+    }
+   ],
+   "side": "exec",
+   "source": "AMC Q3 2026 results"
+  },
+  "after": "AMC took in"
+ },
+ {
+  "at": "c1p2",
+  "type": "calc",
+  "props": {
+   "rows": [
+    {
+     "label": "EVERY TICKET DOLLAR",
+     "value": "$1.00"
+    },
+    {
+     "label": "TO THE STUDIO",
+     "value": "50¢",
+     "color": "coral"
+    }
+   ],
+   "coins": {
+    "hit": 50,
+    "label": "HALF LEAVES THE BUILDING"
+   },
+   "source": "AMC Q3 2026 results"
+  }
+ },
+ {
+  "at": "c1p3",
+  "type": "scene",
+  "props": {
+   "id": "bite",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c1p3",
+  "type": "scene",
+  "props": {
+   "id": "bite",
+   "caption": "BIGGEST BITE EARLY",
+   "move": "punch",
+   "source": "RogerEbert.com; AMC 10-K"
+  },
+  "after": "The studio usually takes"
+ },
+ {
+  "at": "c1p4",
+  "type": "scene",
+  "props": {
+   "id": "openline",
+   "caption": "OPENING WEEKEND",
+   "sfx": "crowd",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c1p4",
+  "type": "scene",
+  "props": {
+   "id": "gate",
+   "caption": "SMALLEST SHARE FOR THE THEATER"
+  },
+  "after": "the theater keeps the smallest"
+ },
+ {
+  "at": "c2p0",
+  "type": "scene",
+  "props": {
+   "id": "walk",
+   "move": "right",
+   "sfx": "pop"
+  }
+ },
+ {
+  "at": "c2p1",
+  "type": "scene",
+  "props": {
+   "id": "counter",
+   "move": "in"
+  }
+ },
+ {
+  "at": "c2p1",
+  "type": "calc",
+  "props": {
+   "title": "ONE QUARTER OF SNACKS",
+   "rows": [
+    {
+     "label": "FOOD & DRINKS SOLD",
+     "value": "$589M"
+    },
+    {
+     "label": "WHAT THE FOOD COST",
+     "value": "$107M",
+     "color": "coral"
+    }
+   ],
+   "side": "popcorn",
+   "source": "AMC Q3 2026 results"
+  },
+  "after": "AMC sold"
+ },
+ {
+  "at": "c2p2",
+  "type": "scene",
+  "props": {
+   "id": "kernels",
+   "move": "in",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c2p2",
+  "type": "calc",
+  "props": {
+   "rows": [
+    {
+     "label": "EVERY SNACK DOLLAR",
+     "value": "$1.00"
+    },
+    {
+     "label": "THE FOOD ITSELF",
+     "value": "18¢",
+     "color": "coral"
+    }
+   ],
+   "coins": {
+    "hit": 18,
+    "label": "82¢ STAYS WITH THE THEATER"
+   },
+   "source": "AMC Q3 2026 results",
+   "cut": true
+  },
+  "after": "about eighteen cents"
+ },
+ {
+  "at": "c2p3",
+  "type": "bars",
+  "props": {
+   "title": "WHAT THE THEATER KEEPS",
+   "bars": [
+    {
+     "label": "OF A TICKET DOLLAR",
+     "value": 50,
+     "display": "≈ 50¢",
+     "color": "teal"
+    },
+    {
+     "label": "OF A SNACK DOLLAR",
+     "value": 82,
+     "display": "≈ 82¢",
+     "color": "coral"
+    }
+   ],
+   "source": "AMC Q3 2026 results"
+  }
+ },
+ {
+  "at": "c2p4",
+  "type": "scene",
+  "props": {
+   "id": "tray",
+   "move": "out"
+  }
+ },
+ {
+  "at": "c2p4",
+  "type": "compare",
+  "props": {
+   "title": "WHAT THE THEATER KEEPS FROM MAYA AND SAM",
+   "left": {
+    "value": "≈ $13.50",
+    "label": "FROM 2 TICKETS",
+    "id": "ticket",
+    "color": "teal"
+   },
+   "right": {
+    "value": "≈ $14.50",
+    "label": "FROM THE SNACKS",
+    "id": "tray",
+    "color": "coral"
+   },
+   "source": "AMC Q3 2026 U.S. averages"
+  },
+  "after": "From their two tickets"
+ },
+ {
+  "at": "c2p5",
+  "type": "bars",
+  "props": {
+   "title": "KEPT BY AMC, ONE QUARTER",
+   "bars": [
+    {
+     "label": "FROM TICKETS",
+     "value": 477,
+     "display": "$477M",
+     "color": "teal"
+    },
+    {
+     "label": "FROM SNACKS",
+     "value": 482,
+     "display": "$482M",
+     "color": "coral"
+    }
+   ],
+   "source": "AMC Q3 2026 results"
+  },
+  "after": "Four hundred and seventy-seven"
+ },
+ {
+  "at": "c3p0",
+  "type": "scene",
+  "props": {
+   "id": "mall",
+   "move": "left",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c3p0",
+  "type": "scene",
+  "props": {
+   "id": "emptyroom",
+   "caption": "MOSTLY RENTED",
+   "anim": 4
+  },
+  "after": "And most of them"
+ },
+ {
+  "at": "c3p1",
+  "type": "scene",
+  "props": {
+   "id": "landlord",
+   "sfx": "cash",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c3p1",
+  "type": "big",
+  "props": {
+   "number": "$221M",
+   "label": "RENT, IN ONE QUARTER",
+   "color": "coral",
+   "source": "AMC Q3 2026 results"
+  },
+  "after": "AMC's rent"
+ },
+ {
+  "at": "c3p1",
+  "type": "big",
+  "props": {
+   "number": "$2.4M",
+   "label": "EVERY SINGLE DAY",
+   "kicker": "FULL OR EMPTY",
+   "color": "coral",
+   "source": "AMC Q3 2026 results"
+  },
+  "after": "That's almost"
+ },
+ {
+  "at": "c3p2",
+  "type": "bars",
+  "props": {
+   "title": "ONE QUARTER",
+   "bars": [
+    {
+     "label": "KEPT FROM SNACKS",
+     "value": 482,
+     "display": "$482M",
+     "color": "teal"
+    },
+    {
+     "label": "RENT",
+     "value": 221,
+     "display": "$221M",
+     "color": "coral"
+    }
+   ],
+   "side": "rent",
+   "source": "AMC Q3 2026 results"
+  }
+ },
+ {
+  "at": "c3p3",
+  "type": "scene",
+  "props": {
+   "id": "gate",
+   "caption": "THE TICKET OPENS THE DOOR"
+  },
+  "after": "The ticket opens"
+ },
+ {
+  "at": "c3p3",
+  "type": "scene",
+  "props": {
+   "id": "rent",
+   "caption": "THE SNACKS KEEP THE LIGHTS ON",
+   "move": "punch",
+   "sfx": "cash"
+  },
+  "after": "The snack bar keeps"
+ },
+ {
+  "at": "c4p0",
+  "type": "scene",
+  "props": {
+   "id": "crowd",
+   "move": "right"
+  }
+ },
+ {
+  "at": "c4p1",
+  "type": "scene",
+  "props": {
+   "id": "emptyseat",
+   "caption": "MISSED TWICE",
+   "sfx": "tick",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c4p1",
+  "type": "scene",
+  "props": {
+   "id": "emptyseat",
+   "move": "in",
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  "after": "The ticket, and"
+ },
+ {
+  "at": "c4p2",
+  "type": "bars",
+  "props": {
+   "title": "NORTH AMERICAN BOX OFFICE",
+   "bars": [
+    {
+     "label": "2019",
+     "value": 11.4,
+     "display": "$11.4B",
+     "color": "teal"
+    },
+    {
+     "label": "2025",
+     "value": 8.6,
+     "display": "$8.6B",
+     "color": "coral"
+    }
+   ],
+   "source": "Axios, Jan. 2, 2026"
+  },
+  "after": "In twenty nineteen"
+ },
+ {
+  "at": "c4p2",
+  "type": "scene",
+  "props": {
+   "id": "emptyroom",
+   "caption": "A QUARTER LESS",
+   "move": "punch"
+  },
+  "after": "A quarter less"
+ },
+ {
+  "at": "c4p3",
+  "type": "scene",
+  "props": {
+   "id": "rain",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c4p3",
+  "type": "big",
+  "props": {
+   "number": "−$298M",
+   "label": "AMC, SUMMER QUARTER 2025",
+   "color": "coral",
+   "source": "AMC Q3 2026 results"
+  },
+  "after": "In the same quarter"
+ },
+ {
+  "at": "c4p4",
+  "type": "scene",
+  "props": {
+   "id": "crowd",
+   "caption": "THE BIG FILMS CAME BACK",
+   "move": "in"
+  }
+ },
+ {
+  "at": "c4p4",
+  "type": "compare",
+  "props": {
+   "title": "U.S. VISITORS, SUMMER QUARTER",
+   "left": {
+    "value": "42M",
+    "label": "2025",
+    "color": "teal"
+   },
+   "right": {
+    "value": "52M",
+    "label": "2026",
+    "color": "coral"
+   },
+   "source": "AMC Q3 2026 results"
+  },
+  "after": "AMC's U.S. attendance"
+ },
+ {
+  "at": "c4p4",
+  "type": "big",
+  "props": {
+   "number": "+$109M",
+   "label": "PROFIT, SUMMER QUARTER 2026",
+   "color": "teal",
+   "source": "AMC Q3 2026 results"
+  },
+  "after": "And it made a profit"
+ },
+ {
+  "at": "c4p5",
+  "type": "scene",
+  "props": {
+   "id": "rush",
+   "caption": "+10 MILLION SNACK RUNS",
+   "sfx": "pop"
+  }
+ },
+ {
+  "at": "c5p0",
+  "type": "scene",
+  "props": {
+   "id": "ads",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c5p0",
+  "type": "steps",
+  "props": {
+   "title": "THE THIRD LINE: $168M",
+   "items": [
+    "ADS BEFORE THE TRAILERS",
+    "ONLINE TICKET FEES",
+    "MEMBERSHIPS"
+   ],
+   "side": "phone",
+   "source": "AMC Q3 2026 results; AMC 10-K"
+  },
+  "after": "Ads before the trailers"
+ },
+ {
+  "at": "c5p1",
+  "type": "scene",
+  "props": {
+   "id": "popcorn",
+   "caption": "STILL THE STAR",
+   "move": "in"
+  }
+ },
+ {
+  "at": "c5p2",
+  "type": "scene",
+  "props": {
+   "id": "dark",
+   "move": "out"
+  }
+ },
+ {
+  "at": "c5p2",
+  "type": "scene",
+  "props": {
+   "id": "menuboard",
+   "caption": "THE REAL SCREEN",
+   "move": "punch",
+   "cut": true,
+   "sfx": "pop"
+  },
+  "after": "It's the menu board"
+ },
+ {
+  "at": "c5p3",
+  "type": "scene",
+  "props": {
+   "id": "upsize",
+   "caption": "BIGGER CUPS",
+   "sfx": "pop",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c5p3",
+  "type": "scene",
+  "props": {
+   "id": "refill",
+   "caption": "REFILLS",
+   "anim": 4
+  },
+  "after": "Refills"
+ },
+ {
+  "at": "c5p3",
+  "type": "scene",
+  "props": {
+   "id": "counter",
+   "caption": "THE PART THEY KEEP",
+   "move": "in"
+  },
+  "after": "Every one of those"
+ },
+ {
+  "at": "c6p0",
+  "type": "scene",
+  "props": {
+   "id": "dark",
+   "move": "in"
+  }
+ },
+ {
+  "at": "c6p1",
+  "type": "scene",
+  "props": {
+   "id": "reel",
+   "caption": "FOR THE STUDIO: THE PRODUCT",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c6p1",
+  "type": "scene",
+  "props": {
+   "id": "invite",
+   "caption": "FOR THE THEATER: THE INVITATION",
+   "anim": 4
+  },
+  "after": "For the theater"
+ },
+ {
+  "at": "c6p2",
+  "type": "scene",
+  "props": {
+   "id": "halfticket",
+   "caption": "HALF THE TICKET LEFT",
+   "sfx": "rip",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c6p2",
+  "type": "scene",
+  "props": {
+   "id": "rent",
+   "caption": "THE POPCORN MONEY STAYED"
+  },
+  "after": "Most of their popcorn"
+ },
+ {
+  "at": "c6p3",
+  "type": "scene",
+  "props": {
+   "id": "ask",
+   "caption": "WHAT'S YOUR RECORD?",
+   "move": "in",
+   "anim": 4
+  }
+ }
+]
