@@ -196,7 +196,7 @@ const CBars: React.FC<{title?: string; bars: {label: string; value: number; disp
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const max = Math.max(...bars.map((b) => b.value));
-  const room = side ? 820 : 1150;
+  const room = side ? 640 : 1150;
   const gap = bars.length > 3 ? 30 : 60;
   return (
     <Paper>
