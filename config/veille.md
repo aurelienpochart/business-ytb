@@ -2,6 +2,24 @@
 
 Tenu par la boucle à chaque lancement (pipeline/BOUCLE.md, section « Veille »). Une entrée datée par lancement, la plus récente en haut : constats chiffrés tirés de `analytics/veille.md` et des recherches web, puis ce que la production du jour en fait. Un constat qui se vérifie sur nos propres vidéos passe dans `config/lecons.md`.
 
+## Photos, vidéo filmée ou animation ? Les personnages bougent-ils ? (22/12/2026)
+
+Question d'aurelien. Vérification par Gemini sur 13 vidéos (analytics/motion_check.py, `analytics/dissection/mouvement.json`) : 0:00-0:40 et 2:00-2:40 à 4 images/s plan par plan, avec la consigne explicite qu'une image fixe zoomée n'est pas une animation, puis la vidéo entière à 1 image/s. Témoin : notre Children's Place, bien reconnue comme photos fixes et graphiques, 0 % de personnage qui bouge.
+
+| Vidéo | Vues | Images | Personnages qui bougent |
+|---|---|---|---|
+| Economics Decoded, resorts | 1,9 M | dessin animé 2D 75 %, graphiques 25 % | 86 % des plans : yeux (clignent), bouche (parle), bras, objets ; quelques marches |
+| AniMoney (Inde) | 1,6 M | illustrations 2D | incertain : 85 % des plans en gros plan, mais « mouvement de caméra seulement » sur la vidéo entière |
+| Zack D. Films (Short) | 34,5 M | 3D | 93 % des plans : bras, tête, objets |
+| How Money Works | 3,1 M | archives, illustrations fixes, graphiques ; présentateur dessiné en découpe | non (ou découpe qui glisse) |
+| CNBC data centers / pizza | 2,6 M / 2,1 M | vidéo filmée 48-68 %, interviews, graphiques | sans objet |
+| Economics Explained | 2,6 M | archives et images d'actualité 40 %, graphiques 56 % | sans objet |
+| Insider Food | 13,4 M | vidéo filmée 78 %, interviews | sans objet |
+| rooked., Mr. Company, Company Man, Modern MBA | 0,7-1,7 M | archives, vidéo filmée, photos, graphiques, présentateur | sans objet |
+
+Constats : (1) aucune des vidéos à plus d'un million n'est faite d'images fixes zoomées comme les nôtres ; c'est soit de la vidéo (filmée, archives), soit de l'animation où les personnages bougent vraiment. (2) Le seul dessin animé du créneau qui dépasse le million fait bouger ses personnages sur presque tous les plans, avec des gestes simples (cligner, parler, prendre, verser, marcher). (3) Les graphiques animés restent 20 à 55 % de l'image partout.
+Conséquence (BOUCLE.md, « Format dessin animé ») : chaque plan de personnage est animé (Veo 3.1 Lite, image -> vidéo de 4 s depuis notre illustration, test réussi le 22/12 sur la vidéo 16 : personnages et style conservés).
+
 ## Habillage : miniatures, titres, descriptions, commentaires, publication (22/12/2026)
 
 Source : analytics/habillage.md (12 outliers des chaînes de référence comparés à nos 6 dernières vidéos longues) et la planche analytics/veille-miniatures.jpg.
