@@ -4,7 +4,7 @@ Tenu par la boucle à chaque lancement (pipeline/BOUCLE.md, section « Veille »
 
 ## Comment elles sont montées et sonorisées (dissection image + son du 22/12/2026)
 
-Méthode : Gemini 3.5 Flash (Vertex AI) a regardé et écouté les vidéos directement sur YouTube : ouverture (0:00-1:30) à 5 images/s, plan par plan, puis vidéo entière à 1 image/s. Analyses complètes dans `analytics/dissection/` (workflow `dissect-video.yml`). Vidéos : Economics Decoded « All Inclusive Resorts » (1,9 M), « Luxury Hotels » (494 k), « Price Is Right car » (65 k en 5 jours), et notre Children's Place pour comparer. Limite : Gemini dit « voix humaine » pour toutes, y compris la nôtre (synthétique) : son avis sur la nature de la voix ne vaut rien.
+Méthode : Gemini 3.5 Flash (Vertex AI) a regardé et écouté les vidéos directement sur YouTube : ouverture (0:00-1:30) à 5 images/s, plan par plan, puis vidéo entière à 1 image/s. Analyses complètes dans `analytics/dissection/` (workflow `dissect-video.yml`). Vidéos : Economics Decoded « All Inclusive Resorts » (1,9 M), « Luxury Hotels » (494 k), « Price Is Right car » (65 k en 5 jours), et notre Children's Place pour comparer. Limites vérifiées : Gemini dit « voix humaine » pour toutes, y compris la nôtre (synthétique) ; et il **invente des bruitages** : il décrit dans notre Children's Place un tic-tac, un marteau de juge, une caisse enregistreuse et un carillon, alors que notre rendu ne contient que des souffles (whoosh) et le son de l'ident (vérifié dans remotion/src, 22/12). Ce qu'il dit de l'image (plans, textes, types d'images) se recoupe avec les miniatures et les transcriptions ; **ce qu'il dit du son (bruitages précis, coupures de musique) est à traiter comme une hypothèse**, pas comme un fait observé.
 
 **Image.**
 - **100 % dessin animé 2D** (80 à 100 % des plans), personnages simples et expressifs, **personnages récurrents** (le couple de touristes, le directeur en costume, l'employé « Tico ») qui portent l'histoire ; aucune photo, aucune vidéo d'archive. Nous : 30 % photos animées, 25 % vidéos d'illustration, 35 % graphiques, aucun personnage.
@@ -19,10 +19,10 @@ Méthode : Gemini 3.5 Flash (Vertex AI) a regardé et écouté les vidéos direc
 
 **Son.**
 - **Musique qui colle à la scène d'ouverture** (guitare acoustique à la plage, big band de jeu télévisé), puis un thème « enquête » discret ; **coupure nette de la musique sur la révélation** (« Except it isn't. » : silence 1 s, puis thème d'enquête) et silence dramatique sur le chiffre le plus dur (salaire de l'employé). Nous : une nappe synthé sombre du début à la fin.
-- **Bruitages réalistes calés sur chaque action** toutes les 3 à 5 s : shaker, tiroir-caisse sur le prix, feutre qui entoure un chiffre, page tournée, cadenas, klaxon, grésillement d'omelette. Nous en avons aussi (tic-tac, marteau, caisse), c'est un de nos points forts.
+- **Bruitages réalistes calés sur chaque action** toutes les 3 à 5 s selon Gemini (shaker, tiroir-caisse, feutre, page tournée, cadenas, klaxon) : **non vérifié**, Gemini en a aussi inventé dans notre vidéo. Nous n'avons que des souffles aux changements de plan.
 - Voix très en avant (musique ≈ -18 dB dessous), proche, sans réverbération ; pauses juste avant le chiffre surprenant ; ≈ 140-150 mots/min.
 
-**Ce que ça veut dire pour nous.** Les procédés de son, de texte à l'écran, de calcul montré et de fin s'appliquent tout de suite dans notre pipeline (règles « Montage et son » de BOUCLE.md). Le passage au **dessin animé à personnages récurrents** est un changement de format de fond : décision d'aurelien, à prototyper avant de l'appliquer.
+**Ce que ça veut dire pour nous.** Les procédés de texte à l'écran, de calcul montré et de fin s'appliquent tout de suite dans notre pipeline (règles « Montage et son » de BOUCLE.md). Le passage au **dessin animé à personnages récurrents** est un changement de format de fond : décision d'aurelien, à prototyper avant de l'appliquer.
 
 ## Comment elles sont écrites (dissection du 21/12/2026, demande d'aurelien : « absolument tout »)
 
