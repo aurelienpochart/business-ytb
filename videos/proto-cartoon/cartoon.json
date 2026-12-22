@@ -1,6 +1,6 @@
 {
  "_doc": "Prototype 60 s en dessin animé (demande d'aurelien du 22/12/2026, carte « Oui, prototype d'abord »). Ne pas envoyer sur YouTube.",
- "style": "Flat 2D vector cartoon illustration for an economics explainer video: clean thick dark-brown outlines, simple rounded shapes, expressive simple faces with small dot eyes and clear emotions, warm bright palette (cream background tones, mustard yellow, teal, coral red, soft navy), flat colors with one soft shadow tone, uncluttered background, cinematic 16:9 framing with room at the top for a caption. Absolutely no text, no letters, no numbers, no signs with writing, no brand logos, no watermark.",
+ "style": "Flat 2D vector cartoon illustration for an economics explainer video: clean thick dark-brown outlines, simple rounded shapes, expressive simple faces with small dot eyes and clear emotions, warm bright palette (cream background tones, mustard yellow, teal, coral red, soft navy), flat colors with one soft shadow tone, uncluttered background, full-bleed illustration filling the whole 16:9 frame edge to edge (no border, no frame, no margin), cinematic framing with room at the top for a caption. Absolutely no text, no letters, no numbers, no signs with writing, no brand logos, no watermark.",
  "characters": {
   "maya": "MAYA: woman in her late 20s, warm brown skin, dark curly hair in a high puff, mustard-yellow bomber jacket, white t-shirt, blue jeans, white sneakers",
   "sam": "SAM: man in his late 20s, pale skin with freckles, short ginger hair, round black glasses, teal hoodie, grey chinos",
@@ -109,19 +109,19 @@
    "source": "AMC 10-Q, quarter to Sept. 30, 2026"
   },
   {
-   "text": "In other words, the ticket gets you in.",
+   "text": "In other words, the ticket opens the door.",
    "scene": "gate",
-   "caption": "THE TICKET GETS YOU IN",
+   "caption": "THE TICKET OPENS THE DOOR",
    "sfx": "click"
   },
   {
-   "text": "The popcorn pays the rent.",
+   "text": "The snack bar keeps the lights on.",
    "scene": "rent",
-   "caption": "THE POPCORN PAYS THE RENT",
+   "caption": "THE SNACKS KEEP THE LIGHTS ON",
    "sfx": "cash"
   },
   {
-   "text": "Which leaves a question. If the snack bar pays the bills, what is the movie really for?",
+   "text": "So here's the question. If the snack bar pays the bills, what is the movie really for?",
    "scene": "question",
    "caption": "SO WHAT IS THE MOVIE FOR?",
    "sfx": "whoosh"
