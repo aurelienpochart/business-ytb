@@ -1,4 +1,4 @@
-name: Dessin animé (illustrations)
+name: Dessin animé (illustrations et animation)
 
 # Format dessin animé (décidé par aurelien le 22/12/2026) : génère les illustrations d'un videos/<v>/cartoon.json
 # (Gemini image sur Vertex AI, planche de personnages en référence) puis les commite dans videos/<v>/illus/.
@@ -8,6 +8,7 @@ on:
   push:
     paths:
       - videos/*/cartoon.json
+      - videos/*/motion.json
   workflow_dispatch:
     inputs:
       video:
@@ -15,6 +16,9 @@ on:
         required: true
       scenes:
         description: Scènes à refaire (IDs séparés par des espaces, vide = seulement les manquantes)
+        required: false
+      clips:
+        description: Plans animés à refaire (motion.json, IDs séparés par des espaces)
         required: false
 
 permissions:
@@ -43,7 +47,7 @@ jobs:
           AFTER: ${{ github.sha }}
         run: |
           if [ -n "$INPUT_VIDEO" ]; then v="$INPUT_VIDEO"
-          else v=$(git diff --name-only "$BEFORE" "$AFTER" 2>/dev/null | grep -E '^videos/[^/]+/cartoon.json$' | xargs -r -n1 dirname | grep -v proto-cartoon | sort -u | tr '\n' ' '); fi
+          else v=$(git diff --name-only "$BEFORE" "$AFTER" 2>/dev/null | grep -E '^videos/[^/]+/(cartoon|motion).json$' | xargs -r -n1 dirname | grep -v proto-cartoon | sort -u | tr '\n' ' '); fi
           echo "videos=$v" >> "$GITHUB_OUTPUT"; echo "vidéos : $v"
       - id: auth
         if: steps.which.outputs.videos != ''
@@ -65,6 +69,20 @@ jobs:
             python3 pipeline/cartoon_assets.py "$V" $SCENES || rc=1
           done
           exit $rc
+      - name: Animer les personnages (Veo, motion.json)
+        if: always() && steps.which.outputs.videos != ''
+        env:
+          GOOGLE_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          VIDEOS: ${{ steps.which.outputs.videos }}
+          CLIPS: ${{ inputs.clips }}
+        run: |
+          rc=0
+          for V in $VIDEOS; do
+            [ -f "$V/motion.json" ] || continue
+            if [ -n "$CLIPS" ]; then for c in $CLIPS; do rm -f "$V/anim/$c.mp4"; done; fi
+            python3 pipeline/cartoon_motion.py "$V" $CLIPS || rc=1
+          done
+          exit $rc
       - name: Commiter le résultat
         if: always() && steps.which.outputs.videos != ''
         env:
@@ -73,5 +91,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add config/cartoon $VIDEOS
+          for V in $VIDEOS; do [ -d "$V/anim" ] && git add -f "$V"/anim/*.mp4 || true; done
           git commit -m "Dessin animé : illustrations ($VIDEOS)" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 7; done
