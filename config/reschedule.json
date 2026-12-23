@@ -41,6 +41,11 @@
       "publish_at": "2027-01-05T17:00:00Z",
       "why": "deux Shorts le même jour (envois simultanés)",
       "done": true
+    },
+    {
+      "folder": "videos/16-cinema",
+      "publish_at": "none",
+      "why": "aurelien 23/12 : version ≈ 10 min ; l'ancienne version de 4 min 50 (kUKm9KjAyU4) repasse en privé sans date avant l'envoi de la nouvelle"
     }
   ]
 }
