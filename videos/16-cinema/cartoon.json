@@ -2,7 +2,8 @@
  "_doc": "Format dessin animé (videos/<v>/cartoon.json) : personnages propres à la vidéo + scènes ; Maya et Sam viennent de config/cartoon.json. Les 10 premières scènes et la planche viennent du prototype du 22/12/2026.",
  "characters": {
   "manager": "THE MANAGER: cheerful round middle-aged man, bald head, thick grey mustache, coral-red vest over a white shirt, small gold name badge without text, black bow tie",
-  "exec": "THE STUDIO EXEC: tall slim man, slicked-back silver hair, black suit, black sunglasses, confident smirk"
+  "exec": "THE STUDIO EXEC: tall slim man, slicked-back silver hair, black suit, black sunglasses, confident smirk",
+  "founder": "THE FOUNDER: 1950s cinema owner seen mostly from the side or behind, short dark hair, round glasses, brown suit with a narrow tie, generic friendly face (not a real person)"
  },
  "scenes": [
   {
@@ -120,6 +121,78 @@
   {
    "id": "ask",
    "prompt": "Maya and Sam turn around in their cinema seats toward the viewer, holding popcorn, curious friendly faces, as if asking the audience a question, warm screen light. Medium close-up."
+  },
+  {
+   "id": "kc1920",
+   "prompt": "A small 1920s brick movie theater on a quiet small-town main street at dusk, vintage cars, a few adults in 1920s clothes and hats walking in, warm glowing marquee bulbs with a completely blank marquee. Sepia-tinted version of the palette. Wide shot. Adults only, no children. One single picture, not a comic strip."
+  },
+  {
+   "id": "tvroom",
+   "prompt": "A 1950s living room: a couple of adults sits on a sofa glued to a small boxy black-and-white television, while through the window a movie theater across the street looks empty and dark. Comic. Medium wide shot. Adults only, no children. One single picture, not a comic strip."
+  },
+  {
+   "id": "balcony",
+   "prompt": "Inside a 1950s cinema auditorium: the founder, seen from behind, stands in the aisle looking up at a large balcony full of empty seats, a few adult viewers scattered downstairs. Moody, slightly dim. Wide shot. Adults only, no children. One single picture, not a comic strip."
+  },
+  {
+   "id": "idea",
+   "prompt": "The founder in his small 1950s office has a eureka moment, eyes wide behind round glasses, pointing at a pencil sketch on his desk showing one building with two little screens (simple drawing, no words). Medium shot. Full-bleed: the office fills the entire 16:9 frame to every edge, no white band, no border, no margin. Adults only, no children. One single picture, not a comic strip."
+  },
+  {
+   "id": "twin",
+   "prompt": "A shiny 1960s shopping center at night with a modern low cinema building showing two glowing blank marquees side by side, cheerful adults in 1960s clothes walking in from the parking lot full of 1960s cars. Wide shot. Adults only, no children. One single picture, not a comic strip."
+  },
+  {
+   "id": "multiplex",
+   "prompt": "Cutaway illustration of a modern multiplex cinema seen from above at an angle, like a dollhouse: many small auditoriums with glowing screens arranged around one big central lobby with a bright snack counter where all the paths meet. No text. Adults only, no children. One single picture, not a comic strip."
+  },
+  {
+   "id": "buckets",
+   "prompt": "A glowing display shelf behind the snack counter showing whimsical collectible popcorn buckets of original shapes: a rocket ship, a dragon head, a castle tower, a robot, a giant sea monster, each filled with popcorn; the manager presents them like treasures. Medium shot. Adults only, no children. One single picture, not a comic strip."
+  },
+  {
+   "id": "soldout",
+   "prompt": "A frantic line of excited adult fans rushes toward the snack counter while the manager holds up the very last collectible dragon-shaped popcorn bucket, empty shelves behind him. Comic, dynamic. Wide shot. Adults only, no children. One single picture, not a comic strip."
+  },
+  {
+   "id": "souvenir",
+   "prompt": "At home, Sam proudly places a dragon-shaped popcorn bucket on a bookshelf next to other collectible buckets, Maya watching with crossed arms and an amused smile. Medium shot. Adults only, no children. One single picture, not a comic strip."
+  },
+  {
+   "id": "premium",
+   "prompt": "Exactly two characters, Maya and Sam, side by side in two huge plush reclining seats, seen from behind at an angle, facing a gigantic curved cinema screen glowing with a colorful space scene; their hair is blown back by the sound, amazed profiles, popcorn in hand. Nobody else in the room. Wide shot. Full-bleed, the picture fills the whole frame edge to edge. One single picture, not a comic strip."
+  },
+  {
+   "id": "seats",
+   "prompt": "In a cinema aisle, a plain small cinema seat stands next to a giant plush glowing golden recliner behind a red velvet rope; the manager presents the golden one with a sly grin. Medium shot. Adults only, no children. One single picture, not a comic strip."
+  },
+  {
+   "id": "alist",
+   "prompt": "At the cinema entrance, Maya shows a smartphone with a simple glowing card icon (no text) and the manager waves her in with a big welcoming smile, a revolving door spinning. Medium shot. Adults only, no children. One single picture, not a comic strip."
+  },
+  {
+   "id": "regulars",
+   "prompt": "A cheerful montage-like single picture: Maya walks past the snack counter carrying popcorn, while the manager winks and already holds out the next popcorn bucket for her. Medium shot. Adults only, no children. One single picture, not a comic strip."
+  },
+  {
+   "id": "closed",
+   "prompt": "A dark, empty cinema lobby with chained glass doors and dusty popcorn machines, the manager alone sweeping the floor with a sad face, a single light bulb. Gloomy palette. Wide shot. Adults only, no children. One single picture, not a comic strip."
+  },
+  {
+   "id": "memefans",
+   "prompt": "Many cheerful adults at home and in cafes looking at phones and laptops, all cheering together, little cartoon rocket ship doodles and an upward green arrow floating above them (no numbers, no letters). Energetic. Wide shot. Adults only, no children. One single picture, not a comic strip."
+  },
+  {
+   "id": "shares",
+   "prompt": "The manager stands on a small stage handing out blank paper certificates to a crowd of cheering adult fans, who pass him big money bags in return. Comic. Medium wide shot. Adults only, no children. One single picture, not a comic strip."
+  },
+  {
+   "id": "debt",
+   "prompt": "The manager stands at the foot of a gigantic mountain of paper bills and blank envelopes that reaches the clouds, holding a tiny popcorn bucket like a shovel, determined face. Wide shot. Adults only, no children. One single picture, not a comic strip."
+  },
+  {
+   "id": "record",
+   "prompt": "A packed cinema lobby at night on a huge opening weekend: long lines of happy adults, many holding fancy collectible popcorn buckets, people heading to a giant premium screen door glowing in blue, the manager celebrating with arms in the air behind the counter. Wide shot. Adults only, no children. One single picture, not a comic strip."
   }
  ],
  "thumbnail": {

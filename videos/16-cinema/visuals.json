@@ -96,12 +96,87 @@
   "at": "c1p0",
   "type": "scene",
   "props": {
+   "id": "kc1920",
+   "anim": 4,
+   "caption": "KANSAS CITY, 1920s"
+  }
+ },
+ {
+  "at": "c1p1",
+  "type": "scene",
+  "props": {
+   "id": "tvroom",
+   "sfx": "tick",
+   "move": "in"
+  }
+ },
+ {
+  "at": "c1p1",
+  "type": "scene",
+  "props": {
+   "id": "balcony",
+   "anim": 4
+  },
+  "after": "Stanley Durwood"
+ },
+ {
+  "at": "c1p2",
+  "type": "scene",
+  "props": {
+   "id": "idea",
+   "anim": 4,
+   "sfx": "pop"
+  }
+ },
+ {
+  "at": "c1p3",
+  "type": "scene",
+  "props": {
+   "id": "twin",
+   "anim": 4,
+   "caption": "PARKWAY TWIN, 1963",
+   "source": "Kansas City Public Library"
+  }
+ },
+ {
+  "at": "c1p3",
+  "type": "big",
+  "props": {
+   "number": "1963",
+   "label": "ONE BUILDING, TWO SCREENS",
+   "color": "teal",
+   "source": "Kansas City Public Library",
+   "kicker": "THE PARKWAY TWIN"
+  },
+  "after": "One building"
+ },
+ {
+  "at": "c1p4",
+  "type": "scene",
+  "props": {
+   "id": "multiplex",
+   "move": "in",
+   "caption": "AMERICAN MULTI-CINEMA"
+  }
+ },
+ {
+  "at": "c1p5",
+  "type": "scene",
+  "props": {
+   "id": "walk",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c2p0",
+  "type": "scene",
+  "props": {
    "id": "ticket",
    "move": "out"
   }
  },
  {
-  "at": "c1p0",
+  "at": "c2p0",
   "type": "big",
   "props": {
    "number": "$13.55",
@@ -113,7 +188,7 @@
   "after": "the average AMC ticket"
  },
  {
-  "at": "c1p1",
+  "at": "c2p1",
   "type": "scene",
   "props": {
    "id": "exec",
@@ -122,7 +197,7 @@
   }
  },
  {
-  "at": "c1p1",
+  "at": "c2p1",
   "type": "calc",
   "props": {
    "title": "ONE QUARTER OF TICKETS",
@@ -143,7 +218,7 @@
   "after": "AMC took in"
  },
  {
-  "at": "c1p2",
+  "at": "c2p2",
   "type": "calc",
   "props": {
    "rows": [
@@ -165,7 +240,7 @@
   }
  },
  {
-  "at": "c1p3",
+  "at": "c2p3",
   "type": "scene",
   "props": {
    "id": "bite",
@@ -173,7 +248,7 @@
   }
  },
  {
-  "at": "c1p3",
+  "at": "c2p3",
   "type": "scene",
   "props": {
    "id": "bite",
@@ -184,7 +259,7 @@
   "after": "The studio usually takes"
  },
  {
-  "at": "c1p4",
+  "at": "c2p4",
   "type": "scene",
   "props": {
    "id": "openline",
@@ -194,7 +269,7 @@
   }
  },
  {
-  "at": "c1p4",
+  "at": "c2p4",
   "type": "scene",
   "props": {
    "id": "gate",
@@ -203,7 +278,7 @@
   "after": "the theater keeps the smallest"
  },
  {
-  "at": "c2p0",
+  "at": "c3p0",
   "type": "scene",
   "props": {
    "id": "walk",
@@ -212,7 +287,7 @@
   }
  },
  {
-  "at": "c2p1",
+  "at": "c3p1",
   "type": "scene",
   "props": {
    "id": "counter",
@@ -220,7 +295,7 @@
   }
  },
  {
-  "at": "c2p1",
+  "at": "c3p1",
   "type": "calc",
   "props": {
    "title": "ONE QUARTER OF SNACKS",
@@ -241,7 +316,7 @@
   "after": "AMC sold"
  },
  {
-  "at": "c2p2",
+  "at": "c3p2",
   "type": "scene",
   "props": {
    "id": "kernels",
@@ -250,7 +325,7 @@
   }
  },
  {
-  "at": "c2p2",
+  "at": "c3p2",
   "type": "calc",
   "props": {
    "rows": [
@@ -274,7 +349,7 @@
   "after": "about eighteen cents"
  },
  {
-  "at": "c2p3",
+  "at": "c3p3",
   "type": "bars",
   "props": {
    "title": "WHAT THE THEATER KEEPS",
@@ -296,7 +371,7 @@
   }
  },
  {
-  "at": "c2p4",
+  "at": "c3p4",
   "type": "scene",
   "props": {
    "id": "tray",
@@ -304,7 +379,7 @@
   }
  },
  {
-  "at": "c2p4",
+  "at": "c3p4",
   "type": "compare",
   "props": {
    "title": "WHAT THE THEATER KEEPS FROM MAYA AND SAM",
@@ -325,7 +400,7 @@
   "after": "From their two tickets"
  },
  {
-  "at": "c2p5",
+  "at": "c3p5",
   "type": "bars",
   "props": {
    "title": "KEPT BY AMC, ONE QUARTER",
@@ -348,7 +423,75 @@
   "after": "Four hundred and seventy-seven"
  },
  {
-  "at": "c3p0",
+  "at": "c3p6",
+  "type": "scene",
+  "props": {
+   "id": "buckets",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c3p7",
+  "type": "compare",
+  "props": {
+   "title": "COLLECTIBLE POPCORN BUCKETS",
+   "left": {
+    "value": "$50",
+    "label": "CAMERA BUCKET",
+    "id": "buckets",
+    "color": "teal"
+   },
+   "right": {
+    "value": "$70",
+    "label": "HORSE BUCKET",
+    "id": "souvenir",
+    "color": "coral"
+   },
+   "source": "Entrepreneur, July 2026"
+  },
+  "after": "Some cost fifty"
+ },
+ {
+  "at": "c3p8",
+  "type": "scene",
+  "props": {
+   "id": "soldout",
+   "move": "in"
+  }
+ },
+ {
+  "at": "c3p8",
+  "type": "big",
+  "props": {
+   "number": "7 MIN",
+   "label": "2,500 BUCKETS SOLD OUT",
+   "color": "coral",
+   "source": "Entrepreneur, July 2026",
+   "kicker": "SECOND BATCH"
+  },
+  "after": "The next twenty-five"
+ },
+ {
+  "at": "c3p9",
+  "type": "big",
+  "props": {
+   "number": "$100M",
+   "label": "EXPECTED FROM BUCKETS THIS YEAR",
+   "color": "coral",
+   "source": "Entrepreneur / NYT, July 2026",
+   "kicker": "≈ 2X 2023"
+  }
+ },
+ {
+  "at": "c3p10",
+  "type": "scene",
+  "props": {
+   "id": "souvenir",
+   "move": "in"
+  }
+ },
+ {
+  "at": "c4p0",
   "type": "scene",
   "props": {
    "id": "mall",
@@ -357,7 +500,7 @@
   }
  },
  {
-  "at": "c3p0",
+  "at": "c4p0",
   "type": "scene",
   "props": {
    "id": "emptyroom",
@@ -367,7 +510,7 @@
   "after": "And most of them"
  },
  {
-  "at": "c3p1",
+  "at": "c4p1",
   "type": "scene",
   "props": {
    "id": "landlord",
@@ -376,7 +519,7 @@
   }
  },
  {
-  "at": "c3p1",
+  "at": "c4p1",
   "type": "big",
   "props": {
    "number": "$221M",
@@ -387,7 +530,7 @@
   "after": "AMC's rent"
  },
  {
-  "at": "c3p1",
+  "at": "c4p1",
   "type": "big",
   "props": {
    "number": "$2.4M",
@@ -399,7 +542,7 @@
   "after": "That's almost"
  },
  {
-  "at": "c3p2",
+  "at": "c4p2",
   "type": "bars",
   "props": {
    "title": "ONE QUARTER",
@@ -422,7 +565,7 @@
   }
  },
  {
-  "at": "c3p3",
+  "at": "c4p3",
   "type": "scene",
   "props": {
    "id": "gate",
@@ -431,7 +574,7 @@
   "after": "The ticket opens"
  },
  {
-  "at": "c3p3",
+  "at": "c4p3",
   "type": "scene",
   "props": {
    "id": "rent",
@@ -442,7 +585,141 @@
   "after": "The snack bar keeps"
  },
  {
-  "at": "c4p0",
+  "at": "c4p4",
+  "type": "scene",
+  "props": {
+   "id": "seats",
+   "move": "in"
+  }
+ },
+ {
+  "at": "c4p5",
+  "type": "scene",
+  "props": {
+   "id": "premium",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c4p5",
+  "type": "compare",
+  "props": {
+   "title": "SAME MOVIE, TWO PRICES",
+   "left": {
+    "value": "≈ $13",
+    "label": "REGULAR TICKET",
+    "id": "ticket",
+    "color": "teal"
+   },
+   "right": {
+    "value": "≈ $19",
+    "label": "IMAX TICKET",
+    "id": "premium",
+    "color": "coral"
+   },
+   "source": "Tech Times, July 2026"
+  },
+  "after": "An IMAX ticket"
+ },
+ {
+  "at": "c4p6",
+  "type": "big",
+  "props": {
+   "number": "≈ 1/2",
+   "label": "OF ALL U.S. IMAX SCREENS ARE AMC'S",
+   "color": "teal",
+   "source": "AMC, July 2026"
+  }
+ },
+ {
+  "at": "c4p7",
+  "type": "big",
+  "props": {
+   "number": "45%",
+   "label": "OF OPENING TICKETS SOLD IN PREMIUM ROOMS",
+   "color": "coral",
+   "source": "Tech Times, July 2026",
+   "kicker": "ONE BIG SUMMER FILM"
+  }
+ },
+ {
+  "at": "c4p8",
+  "type": "scene",
+  "props": {
+   "id": "seats",
+   "move": "out"
+  }
+ },
+ {
+  "at": "c5p0",
+  "type": "scene",
+  "props": {
+   "id": "alist",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c5p1",
+  "type": "big",
+  "props": {
+   "number": "$24–30",
+   "label": "A MONTH FOR A-LIST",
+   "color": "teal",
+   "source": "Fortune, Nov. 2026",
+   "kicker": "DEPENDING ON THE STATE"
+  }
+ },
+ {
+  "at": "c5p2",
+  "type": "big",
+  "props": {
+   "number": "1.1M+",
+   "label": "A-LIST MEMBERS",
+   "color": "coral",
+   "source": "Fortune, Nov. 2026",
+   "kicker": "≈ 1 IN 5 U.S. VISITS"
+  }
+ },
+ {
+  "at": "c5p3",
+  "type": "compare",
+  "props": {
+   "title": "IS IT A BAD DEAL?",
+   "left": {
+    "value": "$24–30",
+    "label": "A MONTH, UNLIMITED-ISH",
+    "id": "alist",
+    "color": "teal"
+   },
+   "right": {
+    "value": "$13–15",
+    "label": "ONE STANDARD TICKET",
+    "id": "ticket",
+    "color": "coral"
+   },
+   "source": "Fortune, Nov. 2026"
+  }
+ },
+ {
+  "at": "c5p4",
+  "type": "scene",
+  "props": {
+   "id": "regulars",
+   "move": "in",
+   "caption": "2–3 MOVIES A MONTH",
+   "source": "Fortune, Nov. 2026"
+  }
+ },
+ {
+  "at": "c5p5",
+  "type": "scene",
+  "props": {
+   "id": "refill",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c6p0",
   "type": "scene",
   "props": {
    "id": "crowd",
@@ -450,7 +727,7 @@
   }
  },
  {
-  "at": "c4p1",
+  "at": "c6p1",
   "type": "scene",
   "props": {
    "id": "emptyseat",
@@ -460,7 +737,7 @@
   }
  },
  {
-  "at": "c4p1",
+  "at": "c6p1",
   "type": "scene",
   "props": {
    "id": "emptyseat",
@@ -473,7 +750,7 @@
   "after": "The ticket, and"
  },
  {
-  "at": "c4p2",
+  "at": "c6p2",
   "type": "bars",
   "props": {
    "title": "NORTH AMERICAN BOX OFFICE",
@@ -496,7 +773,7 @@
   "after": "In twenty nineteen"
  },
  {
-  "at": "c4p2",
+  "at": "c6p2",
   "type": "scene",
   "props": {
    "id": "emptyroom",
@@ -506,7 +783,7 @@
   "after": "A quarter less"
  },
  {
-  "at": "c4p3",
+  "at": "c6p3",
   "type": "scene",
   "props": {
    "id": "rain",
@@ -514,7 +791,7 @@
   }
  },
  {
-  "at": "c4p3",
+  "at": "c6p3",
   "type": "big",
   "props": {
    "number": "−$298M",
@@ -525,7 +802,7 @@
   "after": "In the same quarter"
  },
  {
-  "at": "c4p4",
+  "at": "c6p4",
   "type": "scene",
   "props": {
    "id": "crowd",
@@ -534,7 +811,7 @@
   }
  },
  {
-  "at": "c4p4",
+  "at": "c6p4",
   "type": "compare",
   "props": {
    "title": "U.S. VISITORS, SUMMER QUARTER",
@@ -553,7 +830,7 @@
   "after": "AMC's U.S. attendance"
  },
  {
-  "at": "c4p4",
+  "at": "c6p4",
   "type": "big",
   "props": {
    "number": "+$109M",
@@ -564,7 +841,7 @@
   "after": "And it made a profit"
  },
  {
-  "at": "c4p5",
+  "at": "c6p5",
   "type": "scene",
   "props": {
    "id": "rush",
@@ -573,7 +850,126 @@
   }
  },
  {
-  "at": "c5p0",
+  "at": "c7p0",
+  "type": "scene",
+  "props": {
+   "id": "closed",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c7p1",
+  "type": "scene",
+  "props": {
+   "id": "rain",
+   "anim": 4,
+   "sfx": "tick"
+  }
+ },
+ {
+  "at": "c7p2",
+  "type": "scene",
+  "props": {
+   "id": "memefans",
+   "move": "in"
+  }
+ },
+ {
+  "at": "c7p3",
+  "type": "scene",
+  "props": {
+   "id": "shares",
+   "move": "in"
+  }
+ },
+ {
+  "at": "c7p3",
+  "type": "big",
+  "props": {
+   "number": "$1.8B",
+   "label": "RAISED BY SELLING SHARES IN 2021",
+   "color": "teal",
+   "source": "Axios, May 2024"
+  },
+  "after": "In twenty twenty-one alone"
+ },
+ {
+  "at": "c7p4",
+  "type": "big",
+  "props": {
+   "number": "$7.5B",
+   "label": "LOST OVER FIVE YEARS",
+   "color": "coral",
+   "source": "Axios, May 2024",
+   "cut": true
+  }
+ },
+ {
+  "at": "c7p4",
+  "type": "scene",
+  "props": {
+   "id": "debt",
+   "anim": 4
+  },
+  "after": "And it still owes"
+ },
+ {
+  "at": "c7p5",
+  "type": "scene",
+  "props": {
+   "id": "popcorn",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c7p6",
+  "type": "scene",
+  "props": {
+   "id": "record",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c7p6",
+  "type": "big",
+  "props": {
+   "number": "9M+",
+   "label": "MOVIEGOERS IN 4 DAYS",
+   "color": "teal",
+   "source": "AMC via Boxoffice Pro, Dec. 2026",
+   "kicker": "DEC. 17–20"
+  },
+  "after": "More than nine million"
+ },
+ {
+  "at": "c7p7",
+  "type": "big",
+  "props": {
+   "number": "#1",
+   "label": "BEST WEEKEND IN 106 YEARS",
+   "color": "coral",
+   "source": "AMC via Boxoffice Pro, Dec. 2026",
+   "kicker": "TICKETS + SNACKS"
+  }
+ },
+ {
+  "at": "c7p8",
+  "type": "scene",
+  "props": {
+   "id": "buckets",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c7p9",
+  "type": "scene",
+  "props": {
+   "id": "premium",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c8p0",
   "type": "scene",
   "props": {
    "id": "ads",
@@ -581,7 +977,7 @@
   }
  },
  {
-  "at": "c5p0",
+  "at": "c8p0",
   "type": "steps",
   "props": {
    "title": "THE THIRD LINE: $168M",
@@ -596,7 +992,7 @@
   "after": "Ads before the trailers"
  },
  {
-  "at": "c5p1",
+  "at": "c8p1",
   "type": "scene",
   "props": {
    "id": "popcorn",
@@ -605,7 +1001,7 @@
   }
  },
  {
-  "at": "c5p2",
+  "at": "c8p2",
   "type": "scene",
   "props": {
    "id": "dark",
@@ -613,7 +1009,7 @@
   }
  },
  {
-  "at": "c5p2",
+  "at": "c8p2",
   "type": "scene",
   "props": {
    "id": "menuboard",
@@ -625,7 +1021,7 @@
   "after": "It's the menu board"
  },
  {
-  "at": "c5p3",
+  "at": "c8p3",
   "type": "scene",
   "props": {
    "id": "upsize",
@@ -635,7 +1031,7 @@
   }
  },
  {
-  "at": "c5p3",
+  "at": "c8p3",
   "type": "scene",
   "props": {
    "id": "refill",
@@ -645,7 +1041,7 @@
   "after": "Refills"
  },
  {
-  "at": "c5p3",
+  "at": "c8p3",
   "type": "scene",
   "props": {
    "id": "counter",
@@ -655,7 +1051,7 @@
   "after": "Every one of those"
  },
  {
-  "at": "c6p0",
+  "at": "c9p0",
   "type": "scene",
   "props": {
    "id": "dark",
@@ -663,7 +1059,7 @@
   }
  },
  {
-  "at": "c6p1",
+  "at": "c9p1",
   "type": "scene",
   "props": {
    "id": "reel",
@@ -672,7 +1068,7 @@
   }
  },
  {
-  "at": "c6p1",
+  "at": "c9p1",
   "type": "scene",
   "props": {
    "id": "invite",
@@ -682,7 +1078,7 @@
   "after": "For the theater"
  },
  {
-  "at": "c6p2",
+  "at": "c9p2",
   "type": "scene",
   "props": {
    "id": "halfticket",
@@ -692,7 +1088,7 @@
   }
  },
  {
-  "at": "c6p2",
+  "at": "c9p2",
   "type": "scene",
   "props": {
    "id": "rent",
@@ -701,7 +1097,7 @@
   "after": "Most of their popcorn"
  },
  {
-  "at": "c6p3",
+  "at": "c9p3",
   "type": "scene",
   "props": {
    "id": "ask",

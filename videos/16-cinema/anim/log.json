@@ -123,5 +123,60 @@
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,
   "prompt": "Maya and Sam turn toward the viewer, Maya raises her popcorn and tilts her head questioningly, Sam shrugs with a smile."
+ },
+ "kc1920": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The marquee bulbs twinkle warmly and the adults in 1920s clothes stroll slowly into the theater, a vintage car drives past."
+ },
+ "tvroom": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The couple on the sofa leans closer to the flickering television, the TV light flickers on their faces."
+ },
+ "balcony": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The founder slowly tilts his head up looking at the empty balcony, scratching his chin thoughtfully."
+ },
+ "idea": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The founder taps the sketch with his finger and his face lights up with a big smile."
+ },
+ "twin": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The two blank marquees glow brighter and the people walk happily toward the entrance, car headlights sweep across."
+ },
+ "buckets": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The manager sweeps his arm proudly along the shelf, the buckets gleam and a few popcorn pieces pop out of the top."
+ },
+ "premium": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya and Sam lean back in amazement, their hair waving in the gust of sound, the giant screen colors shimmer."
+ },
+ "alist": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The manager waves Maya through with a big sweeping gesture and she walks in smiling, the revolving door turns."
+ },
+ "closed": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The manager slowly sweeps the floor, dust drifts in the single beam of light."
+ },
+ "debt": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The manager scoops a tiny bit of paper from the bottom of the mountain with his popcorn bucket, determined, a few papers flutter down."
+ },
+ "record": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The crowd moves happily through the lobby and the manager jumps behind the counter cheering, popcorn flies."
  }
 }
