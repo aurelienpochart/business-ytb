@@ -1,0 +1,144 @@
+[
+ {
+  "at": "p0",
+  "type": "shot",
+  "props": {
+   "photo": "ruby_store",
+   "dim": 0.6,
+   "icon": "Utensils",
+   "kicker": "Ruby Tuesday, 2007",
+   "number": "893",
+   "numberDelay": 0.05,
+   "color": "gold",
+   "label": "restaurants",
+   "source": "Nation's Restaurant News (Dec. 21, 2026)"
+  }
+ },
+ {
+  "at": "p0",
+  "type": "shot",
+  "after": "Today?",
+  "props": {
+   "photo": "ruby_store2",
+   "dim": 0.64,
+   "icon": "TrendingDown",
+   "kicker": "Ruby Tuesday, today",
+   "number": "134",
+   "numberDelay": {
+    "$t": "One hundred thirty-four",
+    "offset": -0.1
+   },
+   "color": "brick",
+   "label": "still open",
+   "source": "Nation's Restaurant News (Dec. 21, 2026)"
+  }
+ },
+ {
+  "at": "p1",
+  "type": "shot",
+  "props": {
+   "photo": "booth2",
+   "dim": 0.62,
+   "icon": "DoorClosed",
+   "kicker": "Closed in 2026",
+   "number": "60",
+   "numberDelay": {
+    "$t": "sixty",
+    "offset": -0.1
+   },
+   "color": "brick",
+   "label": "almost a third of what was left",
+   "source": "Nation's Restaurant News (Dec. 21, 2026)"
+  }
+ },
+ {
+  "at": "p2",
+  "type": "shot",
+  "props": {
+   "photo": "ruby_mall",
+   "dim": 0.64,
+   "icon": "DollarSign",
+   "kicker": "Sales at the peak, 2007",
+   "number": "$1.6B",
+   "numberDelay": {
+    "$t": "one point six billion",
+    "offset": -0.1
+   },
+   "color": "gold",
+   "label": "a year",
+   "source": "Nation's Restaurant News (Dec. 21, 2026)"
+  }
+ },
+ {
+  "at": "p2",
+  "type": "shot",
+  "after": "Last year?",
+  "props": {
+   "photo": "booth",
+   "dim": 0.62,
+   "icon": "TrendingDown",
+   "kicker": "Sales, 2025",
+   "number": "$274M",
+   "numberDelay": {
+    "$t": "Two hundred seventy-four million",
+    "offset": -0.1
+   },
+   "color": "brick",
+   "label": "down 83%",
+   "source": "Nation's Restaurant News (Dec. 21, 2026)"
+  }
+ },
+ {
+  "at": "p3",
+  "type": "shot",
+  "props": {
+   "photo": "ruby_store",
+   "dim": 0.66,
+   "icon": "Gavel",
+   "kicker": "Chapter 11",
+   "text": "Bankrupt in *2020.*",
+   "source": "Nation's Restaurant News (Dec. 21, 2026)"
+  }
+ },
+ {
+  "at": "p3",
+  "type": "shot",
+  "after": "Red Lobster and TGI Fridays",
+  "props": {
+   "photo": "tgi",
+   "dim": 0.64,
+   "icon": "Gavel",
+   "kicker": "Bankrupt in 2024",
+   "text": "Red Lobster. *TGI Fridays.*"
+  }
+ },
+ {
+  "at": "p3",
+  "type": "shot",
+  "after": "The sit-down chain",
+  "props": {
+   "photo": "booth2",
+   "dim": 0.66,
+   "icon": "Car",
+   "kicker": "Sit-down chains",
+   "text": "One parking lot *at a time.*"
+  }
+ },
+ {
+  "at": "p4",
+  "type": "shot",
+  "props": {
+   "photo": "ruby_store2",
+   "dim": 0.64,
+   "icon": "Utensils",
+   "kicker": "Ruby Tuesday",
+   "text": "*893.* Now 134."
+  }
+ },
+ {
+  "at": "p4",
+  "after": "Now one thirty-four",
+  "type": "endcard",
+  "props": {}
+ }
+]

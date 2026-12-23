@@ -59,3 +59,8 @@ Formule obligatoire (BOUCLE.md, « Shorts ») : marque connue + comparaison chif
 - [x] 22 Toyota vend 7x plus de voitures que Tesla (11,3 M contre 1,64 M en 2025), Tesla vaut 5x plus (1,43 T$ contre 272 Md$, mi-déc. 2026)
 - [x] 23 Amazon gagne plus avec la pub (68,6 Md$) qu'avec Prime et tous ses abonnements (49,6 Md$) en 2025
 - [x] 25 Les Américains ont renvoyé 850 Md$ de marchandises en 2025, deux fois le chiffre d'affaires d'Apple (416 Md$)
+- [x] 27 Ruby Tuesday : 893 restaurants en 2007, 134 fin 2026 (60 fermés en 2026), ventes 1,58 Md$ → 274 M$ (NRN, 21/12/2026)
+- [x] 28 Frais de carte : 198,25 Md$ en 2025 (Nilson), 2,36 % sur Visa/Mastercard crédit ; les clients en espèces les paient aussi (piège côté client)
+- [x] 29 Disney World : 3,50 $ l'entrée en 1971, billet 1 jour à partir de 209 $ aux pics de 2026 (≈ 60x)
+- [ ] Pizza Hut / grandes chaînes de pizza en difficulté (veille 21/12 : CNBC 2,1 M) : chiffre de fermetures 2026 à vérifier
+- [ ] Denny's : fermetures 2026 (Fast Company) à vérifier
