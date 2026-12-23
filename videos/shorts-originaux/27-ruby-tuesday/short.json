@@ -1,0 +1,12 @@
+{
+  "format": "Then vs Now",
+  "angle": "Ruby Tuesday had 893 mostly company-run restaurants at its 2007 peak; after 60 closures in 2026 (just under 31% of what was left), 134 remain (Nation's Restaurant News, Dec. 21, 2026). Sales fell from $1.58B (2007) to $274M (2025). Chapter 11 in October 2020; Red Lobster and TGI Fridays filed in 2024.",
+  "hook": "From *893 restaurants* to 134",
+  "paragraphs": [
+    "In {two thousand seven|2007}, Ruby Tuesday had {eight hundred ninety-three|893} restaurants. Today? {One hundred thirty-four|134}.",
+    "It closed {sixty|60} more this year alone. Almost a third of what was left.",
+    "Its sales peaked at {one point six billion dollars|$1.6B}. Last year? {Two hundred seventy-four million|$274M}.",
+    "It went bankrupt in {twenty twenty|2020}. Red Lobster and TGI Fridays followed in {twenty twenty-four|2024}. The sit-down chain is shrinking, one parking lot at a time.",
+    "Eight hundred ninety-three. Now one thirty-four."
+  ]
+}

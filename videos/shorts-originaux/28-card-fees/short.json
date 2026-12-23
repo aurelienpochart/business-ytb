@@ -1,0 +1,12 @@
+{
+  "format": "One Number",
+  "angle": "Piège côté client (veille 21/12) : U.S. merchants paid $198.25B in card swipe fees in 2025 (Nilson Report, via Merchants Payments Coalition, March 18, 2026), up from $62.1B in 2009; the average Visa/Mastercard credit rate is 2.36%. Most stores charge one price, so cash payers cover the fee too, without the rewards; the merchants' coalition puts the cost at more than $1,200 a year per family.",
+  "hook": "Stores paid *$198 billion* in card fees",
+  "paragraphs": [
+    "Every time you tap your card, the store pays a fee. Last year, those fees hit {one hundred ninety-eight billion dollars|$198B}.",
+    "On a Visa or Mastercard credit card, it's about {two point four percent|2.36%} of what you spend. Back in {two thousand nine|2009}, the total was {sixty-two billion|$62B}.",
+    "Most stores don't eat that cost. They build it into every price.",
+    "So at most stores, cash pays the same price. You cover the fee anyway. Just without the rewards.",
+    "Merchants put it at over {twelve hundred dollars|$1,200} a year per family. One tap at a time."
+  ]
+}

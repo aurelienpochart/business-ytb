@@ -1,0 +1,12 @@
+{
+  "format": "Then vs Now",
+  "angle": "Magic Kingdom admission was $3.50 when Walt Disney World opened in October 1971 (Fox 35 Orlando), about $24 in 2021 dollars and under $30 today. For 2026, the peak holiday 1-day ticket starts at $209, the first time past $200 in the resort's history (ClickOrlando / WKMG, Oct. 8, 2025): about 60x. Parks, resorts and cruises made 61% of Disney's segment operating income in the nine months to June 2026 (Disney 8-K, Aug. 5, 2026).",
+  "hook": "Disney World: *$3.50* in 1971",
+  "paragraphs": [
+    "When Disney World opened in {nineteen seventy-one|1971}, getting into Magic Kingdom cost {three dollars fifty|$3.50}.",
+    "Adjusted for inflation, that's still under {thirty dollars|$30} today.",
+    "On the busiest days of {twenty twenty-six|2026}, a one-day ticket starts at {two hundred nine dollars|$209}. About sixty times more.",
+    "And people keep coming. Parks, hotels and cruises now bring Disney {sixty-one percent|61%} of its profit.",
+    "Three fifty then. Two hundred nine now."
+  ]
+}

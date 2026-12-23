@@ -1,0 +1,9 @@
+{
+ "terminal": "card terminal",
+ "cards": "credit cards",
+ "visa": "Visa card",
+ "checkout": "supermarket checkout",
+ "cash": "cash payment",
+ "price": "price tags",
+ "contactless": "contactless payment"
+}
