@@ -1,0 +1,122 @@
+{
+ "couch": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya clicks the remote and bounces happily on the couch, Sam smiles and shakes his head slowly; the Christmas tree lights twinkle."
+ },
+ "citygirl": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The heroine keeps walking fast, talking on the phone and sipping her coffee; people pass behind her."
+ },
+ "townsnow": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Snow falls gently on the small town street, the string lights twinkle."
+ },
+ "treefarm": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The flannel guy walks forward carrying the tree, turns his head and smiles; snow falls."
+ },
+ "kiss": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The heroine and the flannel guy slowly lean closer and kiss as snowflakes fall around them; lights twinkle."
+ },
+ "wall34": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya slowly turns her head along the wall of screens, mouth open; the screens flicker gently."
+ },
+ "lookalike": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Sam moves the two cases back and forth, squinting, then shrugs."
+ },
+ "pricetag": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The producer lifts the price tag a little higher and winks; the tag swings on its string."
+ },
+ "shoot": {
+  "model": "veo-3.1-fast-generate-001",
+  "seconds": 4,
+  "prompt": "The camera dolly glides slowly, the producer clicks her stopwatch, the two actors turn toward each other."
+ },
+ "vancouver": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Rain falls, clouds drift over the mountains, a truck's lights blink."
+ },
+ "fakesnow": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The snow machine blows white flakes onto the sidewalk; the producer nods and gives a thumbs-up."
+ },
+ "laundry": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya folds a towel, glances at her phone, then looks up at the TV and smiles."
+ },
+ "tvon": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The TV glow flickers softly in the empty room, the tree lights twinkle."
+ },
+ "adman": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The ad man spreads his arms with the shopping bags and laughs, bags swinging."
+ },
+ "rerun": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Sam yawns, then smiles and eats popcorn while watching."
+ },
+ "cruise": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The ship sails slowly forward on the water, the Christmas lights twinkle, palm trees sway."
+ },
+ "waitlist": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The line shuffles forward one tiny step; Sam sighs and sets down his suitcase."
+ },
+ "festival": {
+  "model": "veo-3.1-fast-generate-001",
+  "seconds": 4,
+  "prompt": "Maya stands on her toes to peek over the rope; the festival lights twinkle."
+ },
+ "snowglobe": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The crack spreads slowly across the glass and a drop of water slides down; snow swirls inside."
+ },
+ "cablecut": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Sam snips the cable with the scissors; Maya laughs and waves the tablet."
+ },
+ "emptycouch": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The few people shift in their seats; the TV light flickers on the empty chairs."
+ },
+ "morecameras": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The producer hurries from one camera to the next, pointing and waving."
+ },
+ "phone": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya pulls the blanket up and smiles at the tablet; the lamp light glows."
+ },
+ "ending": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya rests her head on Sam's shoulder, they both smile as the TV couple kisses; the tree lights twinkle."
+ }
+}
