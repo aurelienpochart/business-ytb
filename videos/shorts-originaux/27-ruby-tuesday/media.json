@@ -1,26 +1,56 @@
 [
  {
   "id": "ruby_mall",
-  "title": "File:Ruby Tuesday inside The Oaks Mall.JPG"
+  "title": "File:Ruby Tuesday inside The Oaks Mall.JPG",
+  "file": "media/ruby_mall.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Michael Rivera",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ruby_Tuesday_inside_The_Oaks_Mall.JPG"
  },
  {
   "id": "ruby_store",
-  "title": "File:Ruby Tuesday, Niceville, Florida.jpg"
+  "title": "File:Ruby Tuesday, Niceville, Florida.jpg",
+  "file": "media/ruby_store.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "The Bushranger",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ruby_Tuesday,_Niceville,_Florida.jpg"
  },
  {
   "id": "ruby_store2",
-  "title": "File:Ruby Tuesday on Capital Circle NE, Tallahassee, Florida.jpg"
+  "title": "File:Ruby Tuesday on Capital Circle NE, Tallahassee, Florida.jpg",
+  "file": "media/ruby_store2.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "The Bushranger",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ruby_Tuesday_on_Capital_Circle_NE,_Tallahassee,_Florida.jpg"
  },
  {
   "id": "tgi",
-  "title": "File:TGI Fridays in Easton, PA.jpg"
+  "title": "File:TGI Fridays in Easton, PA.jpg",
+  "file": "media/tgi.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "CHICHI7YT",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:TGI_Fridays_in_Easton,_PA.jpg"
  },
  {
   "id": "booth",
-  "title": "File:Restaurant booth.jpg"
+  "title": "File:Restaurant booth.jpg",
+  "file": "media/booth.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "Luigi Anzivino",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Restaurant_booth.jpg"
  },
  {
   "id": "booth2",
-  "title": "File:Empty dining booth in a mexican restaurant in utah.jpg"
+  "title": "File:Empty dining booth in a mexican restaurant in utah.jpg",
+  "file": "media/booth2.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Steven Damron",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Empty_dining_booth_in_a_mexican_restaurant_in_utah.jpg"
  }
 ]
