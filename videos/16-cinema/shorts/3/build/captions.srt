@@ -1,0 +1,36 @@
+1
+00:00:00,250 --> 00:00:03,262
+Now, a theater is an expensive box.
+
+2
+00:00:03,262 --> 00:00:07,480
+Giant rooms, giant screens, prime spots in malls.
+
+3
+00:00:07,480 --> 00:00:09,890
+And most of them are rented.
+
+4
+00:00:10,340 --> 00:00:14,573
+AMC's rent last quarter: two hundred and twenty-one million dollars.
+
+5
+00:00:14,573 --> 00:00:19,740
+That's almost two and a half million dollars a day, whether anyone shows up or not.
+
+6
+00:00:20,190 --> 00:00:23,710
+What the snack bar kept would cover that rent twice over.
+
+7
+00:00:24,160 --> 00:00:26,608
+So here's how the building really works.
+
+8
+00:00:26,608 --> 00:00:28,199
+The ticket opens the door.
+
+9
+00:00:28,199 --> 00:00:30,280
+The snack bar keeps the lights on.
+
