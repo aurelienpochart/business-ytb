@@ -45,7 +45,8 @@
     {
       "folder": "videos/16-cinema",
       "publish_at": "none",
-      "why": "aurelien 23/12 : version ≈ 10 min ; l'ancienne version de 4 min 50 (kUKm9KjAyU4) repasse en privé sans date avant l'envoi de la nouvelle"
+      "why": "aurelien 23/12 : version ≈ 10 min ; l'ancienne version de 4 min 50 (kUKm9KjAyU4) repasse en privé sans date avant l'envoi de la nouvelle",
+      "done": true
     }
   ]
 }
