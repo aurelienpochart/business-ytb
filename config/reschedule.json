@@ -51,17 +51,20 @@
     {
       "folder": "videos/16-cinema/shorts/1",
       "publish_at": "none",
-      "why": "ancien Short (4euxpBhX9T4) tiré de la version de 4 min 50 ; refait depuis la version de 10 min, même date"
+      "why": "ancien Short (4euxpBhX9T4) tiré de la version de 4 min 50 ; refait depuis la version de 10 min, même date",
+      "done": true
     },
     {
       "folder": "videos/16-cinema/shorts/2",
       "publish_at": "none",
-      "why": "ancien Short (yAsNjci3VfM) tiré de la version de 4 min 50 ; refait depuis la version de 10 min, même date"
+      "why": "ancien Short (yAsNjci3VfM) tiré de la version de 4 min 50 ; refait depuis la version de 10 min, même date",
+      "done": true
     },
     {
       "folder": "videos/16-cinema/shorts/3",
       "publish_at": "none",
-      "why": "ancien Short (BiIa8mnyfLQ) tiré de la version de 4 min 50 ; refait depuis la version de 10 min, même date"
+      "why": "ancien Short (BiIa8mnyfLQ) tiré de la version de 4 min 50 ; refait depuis la version de 10 min, même date",
+      "done": true
     }
   ]
 }
