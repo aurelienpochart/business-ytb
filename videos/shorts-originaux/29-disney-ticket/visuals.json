@@ -1,0 +1,119 @@
+[
+ {
+  "at": "p0",
+  "type": "shot",
+  "props": {
+   "photo": "wdw_1972",
+   "dim": 0.55,
+   "icon": "Ticket",
+   "kicker": "Magic Kingdom admission, 1971",
+   "number": "$3.50",
+   "numberDelay": 0.05,
+   "color": "gold",
+   "label": "when Disney World opened",
+   "source": "Fox 35 Orlando (2021)"
+  }
+ },
+ {
+  "at": "p1",
+  "type": "shot",
+  "props": {
+   "photo": "monorail",
+   "dim": 0.6,
+   "icon": "Calculator",
+   "kicker": "1971 price, adjusted for inflation",
+   "number": "<$30",
+   "numberDelay": {
+    "$t": "thirty dollars",
+    "offset": -0.1
+   },
+   "color": "teal",
+   "label": "in today's dollars",
+   "source": "Fox 35 Orlando; BLS CPI"
+  }
+ },
+ {
+  "at": "p2",
+  "type": "shot",
+  "props": {
+   "photo": "castle",
+   "dim": 0.6,
+   "icon": "Ticket",
+   "kicker": "1-day ticket, peak days of 2026",
+   "number": "$209",
+   "numberDelay": {
+    "$t": "two hundred nine",
+    "offset": -0.1
+   },
+   "color": "brick",
+   "label": "starting price",
+   "source": "WKMG ClickOrlando (Oct. 8, 2025)"
+  }
+ },
+ {
+  "at": "p2",
+  "type": "shot",
+  "after": "About sixty times",
+  "props": {
+   "photo": "main_street",
+   "dim": 0.62,
+   "icon": "TrendingUp",
+   "kicker": "$209 \u00f7 $3.50",
+   "number": "60x",
+   "numberDelay": {
+    "$t": "sixty times",
+    "offset": -0.1
+   },
+   "color": "brick",
+   "label": "the 1971 price",
+   "source": "Our calculation"
+  }
+ },
+ {
+  "at": "p3",
+  "type": "shot",
+  "props": {
+   "photo": "fireworks",
+   "dim": 0.62,
+   "icon": "Users",
+   "kicker": "And still",
+   "text": "People keep *coming.*"
+  }
+ },
+ {
+  "at": "p3",
+  "type": "shot",
+  "after": "Parks, hotels and cruises",
+  "props": {
+   "photo": "cruise",
+   "dim": 0.62,
+   "icon": "Ship",
+   "kicker": "Parks, hotels, cruises",
+   "number": "61%",
+   "numberDelay": {
+    "$t": "sixty-one percent",
+    "offset": -0.1
+   },
+   "color": "gold",
+   "label": "of Disney's segment profit",
+   "source": "Disney 8-K (Aug. 5, 2026), 9 months"
+  }
+ },
+ {
+  "at": "p4",
+  "type": "shot",
+  "props": {
+   "photo": "castle_night",
+   "dim": 0.62,
+   "icon": "Ticket",
+   "kicker": "Disney World",
+   "text": "*$3.50* then. $209 now."
+  }
+ },
+ {
+  "at": "p4",
+  "after": "Two hundred nine now",
+  "type": "endcard",
+  "props": {}
+ }
+]
