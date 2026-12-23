@@ -108,8 +108,8 @@
    "photo": "tgi",
    "dim": 0.64,
    "icon": "Gavel",
-   "kicker": "Bankrupt in 2024",
-   "text": "Red Lobster. *TGI Fridays.*"
+   "kicker": "Bankrupt in 2024: Red Lobster, TGI Fridays",
+   "text": "*Two more.*"
   }
  },
  {
@@ -121,7 +121,7 @@
    "dim": 0.66,
    "icon": "Car",
    "kicker": "Sit-down chains",
-   "text": "One parking lot *at a time.*"
+   "text": "*One lot* at a time."
   }
  },
  {
