@@ -1,0 +1,41 @@
+name: Changer la date de sortie (avancer, reculer, déprogrammer)
+
+# Se lance quand config/reschedule.json est poussé : applique les entrées sans « done »
+# (vidéo toujours privée ; « none » = sans date), vérifie, puis commite calendrier et youtube.json.
+on:
+  push:
+    branches: [claude/project-thread-t3c48c]
+    paths:
+      - config/reschedule.json
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: commit-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  reschedule:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Changer les dates et vérifier
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 pipeline/reschedule.py
+      - name: Enregistrer
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config/calendar.json config/reschedule.json
+          git add -- 'videos/*/build/youtube.json'
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Calendrier : dates de sortie changées (reschedule)"
+          for i in 1 2 3 4; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i*5)); done
+          exit 1
