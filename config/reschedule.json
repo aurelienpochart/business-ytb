@@ -29,6 +29,11 @@
       "publish_at": "none",
       "why": "aurelien 23/12 : Shorts en photos retirés, remplacés par des extraits des vidéos animées",
       "done": true
+    },
+    {
+      "folder": "videos/16-cinema",
+      "publish_at": "2027-01-01T20:00:00Z",
+      "why": "aurelien 23/12 : vidéos longues à 21 h, heure de Paris"
     }
   ]
 }
