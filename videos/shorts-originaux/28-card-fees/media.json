@@ -1,30 +1,65 @@
 [
  {
   "id": "cards",
-  "title": "File:Credit-cards.jpg"
+  "title": "File:Credit-cards.jpg",
+  "file": "media/cards.jpg",
+  "license": "CC BY-SA 2.5",
+  "artist": "Lotus Head from Johannesburg, Gauteng, South Africa",
+  "restrictions": "trademarked",
+  "page": "https://commons.wikimedia.org/wiki/File:Credit-cards.jpg"
  },
  {
   "id": "cards_pile",
-  "title": "File:Bunch of credit cards (49860171753).jpg"
+  "title": "File:Bunch of credit cards (49860171753).jpg",
+  "file": "media/cards_pile.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Yuri Samoilov",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Bunch_of_credit_cards_(49860171753).jpg"
  },
  {
   "id": "cards_cash",
-  "title": "File:Kuala Lumpur, Digital River ePassporte card, Malaysia.jpg"
+  "title": "File:Kuala Lumpur, Digital River ePassporte card, Malaysia.jpg",
+  "file": "media/cards_cash.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Vyacheslav Argenberg",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur,_Digital_River_ePassporte_card,_Malaysia.jpg"
  },
  {
   "id": "tap",
-  "title": "File:Betaalpas en logo contactloos betalen - 8966256167.jpg"
+  "title": "File:Betaalpas en logo contactloos betalen - 8966256167.jpg",
+  "file": "media/tap.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "ING Nederland",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Betaalpas_en_logo_contactloos_betalen_-_8966256167.jpg"
  },
  {
   "id": "terminal",
-  "title": "File:Tap pay point.jpg"
+  "title": "File:Tap pay point.jpg",
+  "file": "media/terminal.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Epolk",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Tap_pay_point.jpg"
  },
  {
   "id": "checkout",
-  "title": "File:Supermarket checkout Tegut Tauberbischofsheim.jpg"
+  "title": "File:Supermarket checkout Tegut Tauberbischofsheim.jpg",
+  "file": "media/checkout.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Triplec85",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Supermarket_checkout_Tegut_Tauberbischofsheim.jpg"
  },
  {
   "id": "shelves",
-  "title": "File:Billa supermarket, Blagoevgrad centre, self-checkout, 2026.jpg"
+  "title": "File:Billa supermarket, Blagoevgrad centre, self-checkout, 2026.jpg",
+  "file": "media/shelves.jpg",
+  "license": "CC0",
+  "artist": "Bdx",
+  "restrictions": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Billa_supermarket,_Blagoevgrad_centre,_self-checkout,_2026.jpg"
  }
 ]
