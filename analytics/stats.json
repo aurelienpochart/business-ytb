@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T09:31:11Z",
+ "generated_at": "2026-12-23T09:31:28Z",
  "videos": [
   {
    "id": "7u5rmYz2k-M",
@@ -10,7 +10,7 @@
    "duration": "PT12M18S",
    "privacy": "public",
    "stats": {
-    "viewCount": "1035",
+    "viewCount": "1036",
     "likeCount": "7",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -52,7 +52,7 @@
    "duration": "PT12M28S",
    "privacy": "public",
    "stats": {
-    "viewCount": "195",
+    "viewCount": "196",
     "likeCount": "4",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -703,7 +703,7 @@
    "duration": "PT9M48S",
    "privacy": "public",
    "stats": {
-    "viewCount": "8",
+    "viewCount": "10",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -1058,6 +1058,90 @@
    "publish_at": "2026-12-19T17:00:00Z",
    "title": "Starbucks Made $222M From Gift Card Money Nobody Spent",
    "duration": "PT38S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "39",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "l9VQkANQAoU",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/26-costco-chicken",
+   "publish_at": "2026-12-20T17:00:00Z",
+   "title": "Costco Sells 5 Rotisserie Chickens Every Second, Still $4.99",
+   "duration": "PT39S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "16",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "TSAHpT6gja0",
+   "kind": "long",
+   "folder": "videos/15-returns",
+   "publish_at": "2026-12-25T15:00:00Z",
+   "title": "Amazon Says Keep It: A $20 Return Can Cost $30 to Ship Back",
+   "duration": "PT6M49S",
+   "privacy": "private",
+   "stats": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "Kc_j1Pa6-6Q",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/25-returns-apple",
+   "publish_at": "2026-12-27T17:00:00Z",
+   "title": "Americans Sent Back $850B of Stuff. Twice Apple's Sales",
+   "duration": "PT32S",
+   "privacy": "private",
+   "stats": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "kUKm9KjAyU4",
+   "kind": "long",
+   "folder": "videos/16-cinema",
+   "publish_at": "2027-01-01T15:00:00Z",
+   "title": "AMC Keeps More From Your Popcorn Than Your Ticket",
+   "duration": "PT4M50S",
    "privacy": "private",
    "stats": {
     "viewCount": "0",
@@ -1076,7 +1160,7 @@
  "channel": [
   {
    "kind": "youtube#channel",
-   "etag": "9pywG72FCsvSYY915ECRW5VTwvI",
+   "etag": "drR5hCOOqnDc2kkZuyfIHtzbCMU",
    "id": "UC9jo-GByFScs7WJmBfq8nSg",
    "snippet": {
     "title": "The Cost Curve",
@@ -1108,10 +1192,10 @@
     "country": "FR"
    },
    "statistics": {
-    "viewCount": "4072",
+    "viewCount": "4143",
     "subscriberCount": "14",
     "hiddenSubscriberCount": false,
-    "videoCount": "49"
+    "videoCount": "51"
    }
   }
  ],
@@ -1158,10 +1242,10 @@
    "rows": [
     [
      "7u5rmYz2k-M",
-     1035,
-     544,
+     1036,
+     545,
      154,
-     20.96,
+     20.91,
      1,
      7
     ],
@@ -1203,10 +1287,10 @@
     ],
     [
      "SkjDDFQuy_k",
-     195,
+     196,
      59,
-     97,
-     12.990000000000002,
+     94,
+     12.67,
      0,
      4
     ],
@@ -1265,6 +1349,15 @@
      0
     ],
     [
+     "0-E1nDxh_Ys",
+     39,
+     5,
+     22,
+     58.29,
+     0,
+     0
+    ],
+    [
      "mfO0YeGr16g",
      39,
      2,
@@ -1272,6 +1365,15 @@
      43.52,
      0,
      1
+    ],
+    [
+     "4f0fBeQMuWU",
+     34,
+     1,
+     12,
+     30.320000000000004,
+     0,
+     0
     ],
     [
      "FGzGglp-YKg",
@@ -1299,6 +1401,15 @@
      17.82,
      1,
      1
+    ],
+    [
+     "l9VQkANQAoU",
+     14,
+     2,
+     25,
+     66.41,
+     0,
+     0
     ],
     [
      "TwWRLSiHTpc",
@@ -1346,6 +1457,15 @@
      0
     ],
     [
+     "edblD8uH3qE",
+     11,
+     10,
+     39,
+     7.82,
+     0,
+     1
+    ],
+    [
      "hOpx7IU0XvU",
      11,
      1,
@@ -1373,6 +1493,15 @@
      0
     ],
     [
+     "97Ia6PY1e5Q",
+     9,
+     43,
+     466,
+     79.31,
+     0,
+     0
+    ],
+    [
      "VmsXW9IVPpw",
      9,
      1,
@@ -1396,15 +1525,6 @@
      0,
      18,
      56.67,
-     0,
-     0
-    ],
-    [
-     "97Ia6PY1e5Q",
-     8,
-     43,
-     466,
-     79.31,
      0,
      0
     ],
@@ -1544,6 +1664,15 @@
      0
     ],
     [
+     "AWpWJMI-vhk",
+     2,
+     0,
+     5,
+     12.98,
+     0,
+     0
+    ],
+    [
      "NV0fuE8pdjs",
      2,
      0,
@@ -1603,32 +1732,32 @@
    "rows": [
     [
      "SHORTS",
-     2307,
-     426
+     2390,
+     434
     ],
     [
      "SUBSCRIBER",
-     1318,
+     1320,
      669
     ],
     [
      "YT_SEARCH",
-     178,
-     70
+     183,
+     72
     ],
     [
      "RELATED_VIDEO",
-     96,
-     447
+     104,
+     457
     ],
     [
      "YT_OTHER_PAGE",
-     55,
-     14
+     58,
+     15
     ],
     [
      "YT_CHANNEL",
-     48,
+     50,
      12
     ],
     [
@@ -2055,6 +2184,30 @@
      1,
      0,
      0
+    ],
+    [
+     "2026-12-17",
+     34,
+     1,
+     0
+    ],
+    [
+     "2026-12-18",
+     13,
+     10,
+     0
+    ],
+    [
+     "2026-12-19",
+     40,
+     7,
+     0
+    ],
+    [
+     "2026-12-20",
+     16,
+     2,
+     0
     ]
    ]
   },
@@ -2075,7 +2228,7 @@
    "rows": [
     [
      "US",
-     1183
+     1218
     ],
     [
      "IQ",
@@ -2158,8 +2311,8 @@
     ],
     [
      "YT_SEARCH",
-     22,
-     21
+     23,
+     22
     ],
     [
      "NO_LINK_OTHER",
@@ -2220,8 +2373,8 @@
     ],
     [
      "YT_CHANNEL",
-     9,
-     1
+     10,
+     2
     ],
     [
      "RELATED_VIDEO",
@@ -2623,7 +2776,7 @@
     ],
     [
      "YT_SEARCH",
-     3,
+     4,
      9
     ],
     [
@@ -2713,6 +2866,74 @@
    ]
   },
   "sources_edblD8uH3qE": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "estimatedMinutesWatched",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": [
+    [
+     "RELATED_VIDEO",
+     8,
+     10
+    ],
+    [
+     "SUBSCRIBER",
+     1,
+     0
+    ],
+    [
+     "YT_CHANNEL",
+     1,
+     0
+    ],
+    [
+     "YT_OTHER_PAGE",
+     1,
+     0
+    ],
+    [
+     "NO_LINK_OTHER",
+     0,
+     0
+    ]
+   ]
+  },
+  "sources_TSAHpT6gja0": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "estimatedMinutesWatched",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": []
+  },
+  "sources_kUKm9KjAyU4": {
    "kind": "youtubeAnalytics#resultTable",
    "columnHeaders": [
     {
