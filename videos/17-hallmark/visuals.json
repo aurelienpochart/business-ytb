@@ -272,8 +272,7 @@
    "number": "< 3",
    "label": "MONTHS, IDEA TO LIVING ROOM",
    "color": "coral",
-   "source": "Vancouver Magazine",
-   "cut": true
+   "source": "Vancouver Magazine"
   }
  },
  {
@@ -403,7 +402,6 @@
   "props": {
    "id": "kiss",
    "move": "punch",
-   "cut": true,
    "sfx": "pop"
   }
  },
@@ -495,8 +493,7 @@
   "props": {
    "id": "adman",
    "caption": "THAT'S THE PRODUCT",
-   "move": "punch",
-   "cut": true
+   "move": "punch"
   },
   "after": "exactly what the channel"
  },
@@ -826,7 +823,6 @@
    "id": "pricetag",
    "caption": "THE MOVIE IS THE AD",
    "move": "punch",
-   "cut": true,
    "sfx": "cash"
   }
  },
@@ -886,8 +882,7 @@
   "props": {
    "id": "couch",
    "caption": "TWO AUDIENCES, ONE AD BREAK",
-   "move": "punch",
-   "cut": true
+   "move": "punch"
   }
  },
  {
