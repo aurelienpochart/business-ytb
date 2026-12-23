@@ -1,40 +1,40 @@
 1
-00:00:00,250 --> 00:00:02,766
+00:00:00,250 --> 00:00:02,976
 But that money doesn't stay at the theater.
 
 2
-00:00:02,766 --> 00:00:06,862
+00:00:02,976 --> 00:00:07,415
 AMC took in nine hundred and fifty-three million dollars from tickets.
 
 3
-00:00:06,862 --> 00:00:11,250
+00:00:07,415 --> 00:00:12,170
 It paid four hundred and seventy-six million of it straight to the studios.
 
 4
-00:00:11,700 --> 00:00:13,341
+00:00:12,620 --> 00:00:14,409
 That's almost exactly half.
 
 5
-00:00:13,341 --> 00:00:17,900
+00:00:14,409 --> 00:00:19,380
 Every ticket dollar: fifty cents to the studio, fifty cents to the theater.
 
 6
-00:00:18,350 --> 00:00:19,630
+00:00:19,830 --> 00:00:21,039
 And that's an average.
 
 7
-00:00:19,630 --> 00:00:23,933
+00:00:21,039 --> 00:00:25,104
 The deals are negotiated film by film, and the split changes week by week.
 
 8
-00:00:23,933 --> 00:00:28,470
+00:00:25,104 --> 00:00:29,390
 The studio usually takes its biggest bite early, while the crowds are biggest.
 
 9
-00:00:28,920 --> 00:00:32,449
+00:00:29,840 --> 00:00:33,497
 So on opening weekend, when the line goes around the block,
 
 10
-00:00:32,449 --> 00:00:35,560
+00:00:33,497 --> 00:00:36,720
 the theater keeps the smallest share of each ticket.
 
