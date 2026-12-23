@@ -1,7 +1,7 @@
 """Choisit la date de sortie (publishAt) d'une vidéo ou d'un Short, selon la charte, et tient le calendrier.
 
 Règles (charte 5.1 et 6.5), heures UTC :
-- vidéo longue : prochain vendredi 15h libre, au moins 24 h après l'envoi (une seule par semaine depuis le 02/12/2026, plan de visibilité) ;
+- vidéo longue : prochain vendredi 20h libre (21 h à Paris ; 15 h jusqu'au 23/12/2026, passé à 20 h d'après la veille : 7 outliers sur 12 sortent entre 19 h et 21 h UTC), au moins 24 h après l'envoi (une seule par semaine depuis le 02/12/2026, plan de visibilité) ;
 - Short extrait : 2 jours après la sortie de sa vidéo longue, 17h (jour suivant libre si déjà pris) ;
 - Short original : prochain jour sans Short, 17h, au moins 24 h après l'envoi.
 Un seul Short par jour. La vidéo est envoyée en privé avec publishAt : YouTube la publie seul à cette date,
@@ -18,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CALENDAR = ROOT / "config" / "calendar.json"
 LONG_DAYS = (4,)  # vendredi seulement (1 vidéo longue par semaine depuis le 02/12/2026)
-LONG_HOUR, SHORT_HOUR = 15, 17
+LONG_HOUR, SHORT_HOUR = 20, 17
 MIN_DELAY = dt.timedelta(hours=24)
 UTC = dt.timezone.utc
 

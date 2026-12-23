@@ -31,6 +31,25 @@ Source : analytics/habillage.md (12 outliers des chaînes de référence compar�
 - **Rythme** : Economics Decoded, Company Man, How Money Works ≈ 1 vidéo par semaine ; nous sommes au même rythme pour les longues. Playlists : de 0 (Mr. Company) à 50 ; pas un facteur visible.
 - Pas de sponsor dans les 12 ; tags 7 à 21 (comme nous) : sans effet visible.
 
+## Constats de l'étude : appliqués ou non (tenu à chaque boucle, demande d'aurelien du 23/12/2026)
+
+aurelien (23/12) : « il faut que tu prennes en compte ce genre de chose, c'est la raison pour laquelle je t'ai demandé de faire l'étude ». Chaque constat est soit appliqué, soit marqué avec la raison et signalé à aurelien dans le compte rendu.
+
+| Constat | État | Depuis / pourquoi |
+|---|---|---|
+| Dessin animé à personnages récurrents qui bougent | Appliqué | 22/12 (vidéos 16 et 17) |
+| Durée des outliers longs : médiane 12 min 30 | Appliqué en partie | 23/12 : ≈ 10 min (aurelien) au lieu de 4 min 30-7 min |
+| Sortie entre 19 h et 21 h UTC (après-midi aux États-Unis) | Appliqué | 23/12 : vidéos longues à 20 h UTC (21 h à Paris), dès Noël ; on compare les vues à 48 h |
+| Jours de sortie variés (mercredi, dimanche) | Non appliqué | On garde le vendredi tant que le test de l'heure tourne (une variable à la fois) |
+| Description : thèse en 1re ligne, ≈ 2 000 caractères, 8 liens au plus | Appliqué | 22/12 ; vidéo 17 ramenée à 8 sources |
+| La chaîne pose une question précise en commentaire | Appliqué | 22/12 (replies.json, à la sortie) |
+| Miniature : la scène, 3 à 4 mots, 2-3 étiquettes fléchées | Appliqué | 22/12 (miniature cartoon) |
+| Pas de générique ni de logo au début, scène dès la 1re seconde | Appliqué | 22/12 |
+| Musique coupée sur les révélations, texte 2-5 mots, source en bas à gauche | Appliqué | 22/12 |
+| Titre sans chiffre (Economics Decoded) | À tester | Prochaine vidéo longue après Noël, comme variable (`experience.json`) |
+| Shorts : divertissement, astuce ou piège côté client | Appliqué en partie | Shorts tirés des vidéos animées depuis le 23/12 : choisir les passages les plus « astuce / coulisses » (ex. la fausse neige) |
+| Sujets : chaînes de restaurants en difficulté, coût caché d'un moment connu | Appliqué | Choix des sujets (BOUCLE.md « Emballage d'abord ») |
+
 ## Comment elles sont montées et sonorisées (dissection image + son du 22/12/2026)
 
 Méthode : Gemini 3.5 Flash (Vertex AI) a regardé et écouté les vidéos directement sur YouTube : ouverture (0:00-1:30) à 5 images/s, plan par plan, puis vidéo entière à 1 image/s. Analyses complètes dans `analytics/dissection/` (workflow `dissect-video.yml`). Vidéos : Economics Decoded « All Inclusive Resorts » (1,9 M), « Luxury Hotels » (494 k), « Price Is Right car » (65 k en 5 jours), et notre Children's Place pour comparer. Limites vérifiées : Gemini dit « voix humaine » pour toutes, y compris la nôtre (synthétique) ; et il **invente des bruitages** : il décrit dans notre Children's Place un tic-tac, un marteau de juge, une caisse enregistreuse et un carillon, alors que notre rendu ne contient que des souffles (whoosh) et le son de l'ident (vérifié dans remotion/src, 22/12). Ce qu'il dit de l'image (plans, textes, types d'images) se recoupe avec les miniatures et les transcriptions ; **ce qu'il dit du son (bruitages précis, coupures de musique) est à traiter comme une hypothèse**, pas comme un fait observé.
