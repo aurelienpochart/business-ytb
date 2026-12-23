@@ -58,7 +58,9 @@ jobs:
           for V in ${{ steps.list.outputs.thumbs }}; do
             rm -rf public/media && mkdir -p public/media
             cp "../$V/thumbnail.json" "../$V/metadata.json" public/
-            find "../$V/media" -maxdepth 1 -type f -exec cp {} public/media/ \;
+            find "../$V/media" -maxdepth 1 -type f -exec cp {} public/media/ \; 2>/dev/null || true
+            # Dessin animé : la miniature part de illus/thumb.png.
+            rm -rf public/illus && if [ -d "../$V/illus" ]; then mkdir -p public/illus && cp "../$V"/illus/*.png public/illus/; fi
             npx remotion still Thumbnail out/thumbnail.png --scale=1
             mkdir -p "../$V/build" && cp out/thumbnail.png "../$V/build/thumbnail.png"
           done
