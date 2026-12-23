@@ -106,8 +106,8 @@
   "type": "scene",
   "props": {
    "id": "tvroom",
-   "anim": 4,
-   "sfx": "tick"
+   "sfx": "tick",
+   "move": "in"
   }
  },
  {
