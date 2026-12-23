@@ -900,7 +900,8 @@
    "number": "$7.5B",
    "label": "LOST OVER FIVE YEARS",
    "color": "coral",
-   "source": "Axios, May 2024"
+   "source": "Axios, May 2024",
+   "cut": true
   }
  },
  {
