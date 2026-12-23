@@ -35,6 +35,11 @@
       "publish_at": "2027-01-01T20:00:00Z",
       "why": "aurelien 23/12 : vidéos longues à 21 h, heure de Paris",
       "done": true
+    },
+    {
+      "folder": "videos/16-cinema/shorts/2",
+      "publish_at": "2027-01-05T17:00:00Z",
+      "why": "deux Shorts le même jour (envois simultanés)"
     }
   ]
 }
