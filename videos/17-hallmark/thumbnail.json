@@ -1,0 +1,23 @@
+{
+ "variant": "cartoon",
+ "image": "thumb",
+ "words": "SAME MOVIE, *34 TIMES*",
+ "titleAt": "top",
+ "labels": [
+  {
+   "text": "$2M EACH",
+   "x": 70,
+   "y": 540,
+   "tx": 420,
+   "ty": 420
+  },
+  {
+   "text": "3 WEEKS",
+   "x": 900,
+   "y": 560,
+   "tx": 820,
+   "ty": 360,
+   "color": "#1FA39A"
+  }
+ ]
+}
