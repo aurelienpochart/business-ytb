@@ -1,0 +1,66 @@
+name: Short tiré d'une vidéo animée (sans régénération)
+
+# Demande d'aurelien du 23/12/2026 : les Shorts sont des extraits marquants des vidéos longues animées,
+# sans nouvelle image, plan animé ni voix. Reprend le rendu final avec musique de la vidéo longue
+# (artefact « video-finale » du run add-music, gardé 30 jours) et le remonte en vertical
+# (pipeline/cartoon_short.py). Ensuite : upload-short.yml avec le même dossier.
+on:
+  workflow_dispatch:
+    inputs:
+      short:
+        description: Dossier du Short (videos/<v>/shorts/<n>, avec short.json et metadata.json)
+        required: true
+      run_id:
+        description: Run « Ajouter la musique » (ou « Produire une vidéo ») de la vidéo longue, artefact video-finale
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: commit-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      SHORT: ${{ inputs.short }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: video-finale
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+          path: rendu
+      - name: Installer ffmpeg et la police Inter
+        run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg fonts-inter fonts-dejavu-core
+      - name: Monter le Short vertical
+        run: |
+          MP4=$(find rendu -name video.mp4 | head -1)
+          test -f "$MP4"
+          python3 pipeline/cartoon_short.py "$SHORT" "$MP4"
+          ffprobe -v error -show_entries format=duration:stream=codec_name,width,height -of compact "$SHORT/build/short.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: short-final
+          path: |
+            ${{ inputs.short }}/build/short.mp4
+            ${{ inputs.short }}/build/captions.srt
+          retention-days: 30
+      - name: Enregistrer
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          size=$(stat -c %s "$SHORT/build/short.mp4")
+          [ "$size" -lt 40000000 ] || rm -f "$SHORT/build/short.mp4"
+          git add "$SHORT/build"
+          git add -f "$SHORT/build/preview.mp4"
+          [ -f "$SHORT/build/short.mp4" ] && git add -f "$SHORT/build/short.mp4"
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Short animé : $SHORT (extrait, sans régénération)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i * 5)); done
+          exit 1

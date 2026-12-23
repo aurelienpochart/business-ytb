@@ -10,6 +10,7 @@ Ne touche jamais une vidéo déjà publique. Les entrées traitées reçoivent "
 """
 import json
 import sys
+import time
 import urllib.error
 from pathlib import Path
 
@@ -63,9 +64,13 @@ def main():
             except urllib.error.HTTPError as e:
                 print(f"{folder} ({vid}) : essai publishAt={b.get('publishAt')!r} HTTP {e.code} {e.read().decode()[:300]}")
                 continue
-            after = status(token, vid)
-            got = after.get("publishAt")
-            if want or not got:
+            for _ in range(5):  # la relecture peut renvoyer l'ancienne valeur quelques secondes
+                after = status(token, vid)
+                got = after.get("publishAt")
+                if (want and got and schedule._parse(got) == want) or (not want and not got):
+                    break
+                time.sleep(4)
+            if (want and got and schedule._parse(got) == want) or (not want and not got):
                 break
             print(f"{folder} ({vid}) : essai publishAt={b.get('publishAt')!r} sans effet")
         else:
