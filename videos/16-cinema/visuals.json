@@ -93,6 +93,81 @@
   "after": "the most important screen"
  },
  {
+  "at": "c1p0",
+  "type": "scene",
+  "props": {
+   "id": "kc1920",
+   "anim": 4,
+   "caption": "KANSAS CITY, 1920s"
+  }
+ },
+ {
+  "at": "c1p1",
+  "type": "scene",
+  "props": {
+   "id": "tvroom",
+   "anim": 4,
+   "sfx": "tick"
+  }
+ },
+ {
+  "at": "c1p1",
+  "type": "scene",
+  "props": {
+   "id": "balcony",
+   "anim": 4
+  },
+  "after": "Stanley Durwood"
+ },
+ {
+  "at": "c1p2",
+  "type": "scene",
+  "props": {
+   "id": "idea",
+   "anim": 4,
+   "sfx": "pop"
+  }
+ },
+ {
+  "at": "c1p3",
+  "type": "scene",
+  "props": {
+   "id": "twin",
+   "anim": 4,
+   "caption": "PARKWAY TWIN, 1963",
+   "source": "Kansas City Public Library"
+  }
+ },
+ {
+  "at": "c1p3",
+  "type": "big",
+  "props": {
+   "number": "1963",
+   "label": "ONE BUILDING, TWO SCREENS",
+   "color": "teal",
+   "source": "Kansas City Public Library",
+   "kicker": "THE PARKWAY TWIN"
+  },
+  "after": "One building"
+ },
+ {
+  "at": "c1p4",
+  "type": "scene",
+  "props": {
+   "id": "multiplex",
+   "move": "in",
+   "caption": "AMERICAN MULTI-CINEMA"
+  }
+ },
+ {
+  "at": "c1p5",
+  "type": "scene",
+  "props": {
+   "id": "walk",
+   "anim": 4
+  }
+ },
+ {
   "at": "c2p0",
   "type": "scene",
   "props": {
@@ -348,6 +423,74 @@
   "after": "Four hundred and seventy-seven"
  },
  {
+  "at": "c3p6",
+  "type": "scene",
+  "props": {
+   "id": "buckets",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c3p7",
+  "type": "compare",
+  "props": {
+   "title": "COLLECTIBLE POPCORN BUCKETS",
+   "left": {
+    "value": "$50",
+    "label": "CAMERA BUCKET",
+    "id": "buckets",
+    "color": "teal"
+   },
+   "right": {
+    "value": "$70",
+    "label": "HORSE BUCKET",
+    "id": "souvenir",
+    "color": "coral"
+   },
+   "source": "Entrepreneur, July 2026"
+  },
+  "after": "Some cost fifty"
+ },
+ {
+  "at": "c3p8",
+  "type": "scene",
+  "props": {
+   "id": "soldout",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c3p8",
+  "type": "big",
+  "props": {
+   "number": "7 MIN",
+   "label": "2,500 BUCKETS SOLD OUT",
+   "color": "coral",
+   "source": "Entrepreneur, July 2026",
+   "kicker": "SECOND BATCH"
+  },
+  "after": "The next twenty-five"
+ },
+ {
+  "at": "c3p9",
+  "type": "big",
+  "props": {
+   "number": "$100M",
+   "label": "EXPECTED FROM BUCKETS THIS YEAR",
+   "color": "coral",
+   "source": "Entrepreneur / NYT, July 2026",
+   "kicker": "≈ 2X 2023"
+  }
+ },
+ {
+  "at": "c3p10",
+  "type": "scene",
+  "props": {
+   "id": "souvenir",
+   "move": "in"
+  }
+ },
+ {
   "at": "c4p0",
   "type": "scene",
   "props": {
@@ -440,6 +583,140 @@
    "sfx": "cash"
   },
   "after": "The snack bar keeps"
+ },
+ {
+  "at": "c4p4",
+  "type": "scene",
+  "props": {
+   "id": "seats",
+   "move": "in"
+  }
+ },
+ {
+  "at": "c4p5",
+  "type": "scene",
+  "props": {
+   "id": "premium",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c4p5",
+  "type": "compare",
+  "props": {
+   "title": "SAME MOVIE, TWO PRICES",
+   "left": {
+    "value": "≈ $13",
+    "label": "REGULAR TICKET",
+    "id": "ticket",
+    "color": "teal"
+   },
+   "right": {
+    "value": "≈ $19",
+    "label": "IMAX TICKET",
+    "id": "premium",
+    "color": "coral"
+   },
+   "source": "Tech Times, July 2026"
+  },
+  "after": "An IMAX ticket"
+ },
+ {
+  "at": "c4p6",
+  "type": "big",
+  "props": {
+   "number": "≈ 1/2",
+   "label": "OF ALL U.S. IMAX SCREENS ARE AMC'S",
+   "color": "teal",
+   "source": "AMC, July 2026"
+  }
+ },
+ {
+  "at": "c4p7",
+  "type": "big",
+  "props": {
+   "number": "45%",
+   "label": "OF OPENING TICKETS SOLD IN PREMIUM ROOMS",
+   "color": "coral",
+   "source": "Tech Times, July 2026",
+   "kicker": "ONE BIG SUMMER FILM"
+  }
+ },
+ {
+  "at": "c4p8",
+  "type": "scene",
+  "props": {
+   "id": "seats",
+   "move": "out"
+  }
+ },
+ {
+  "at": "c5p0",
+  "type": "scene",
+  "props": {
+   "id": "alist",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c5p1",
+  "type": "big",
+  "props": {
+   "number": "$24–30",
+   "label": "A MONTH FOR A-LIST",
+   "color": "teal",
+   "source": "Fortune, Nov. 2026",
+   "kicker": "DEPENDING ON THE STATE"
+  }
+ },
+ {
+  "at": "c5p2",
+  "type": "big",
+  "props": {
+   "number": "1.1M+",
+   "label": "A-LIST MEMBERS",
+   "color": "coral",
+   "source": "Fortune, Nov. 2026",
+   "kicker": "≈ 1 IN 5 U.S. VISITS"
+  }
+ },
+ {
+  "at": "c5p3",
+  "type": "compare",
+  "props": {
+   "title": "IS IT A BAD DEAL?",
+   "left": {
+    "value": "$24–30",
+    "label": "A MONTH, UNLIMITED-ISH",
+    "id": "alist",
+    "color": "teal"
+   },
+   "right": {
+    "value": "$13–15",
+    "label": "ONE STANDARD TICKET",
+    "id": "ticket",
+    "color": "coral"
+   },
+   "source": "Fortune, Nov. 2026"
+  }
+ },
+ {
+  "at": "c5p4",
+  "type": "scene",
+  "props": {
+   "id": "regulars",
+   "move": "in",
+   "caption": "2–3 MOVIES A MONTH",
+   "source": "Fortune, Nov. 2026"
+  }
+ },
+ {
+  "at": "c5p5",
+  "type": "scene",
+  "props": {
+   "id": "refill",
+   "anim": 4
+  }
  },
  {
   "at": "c6p0",
@@ -570,6 +847,124 @@
    "id": "rush",
    "caption": "+10 MILLION SNACK RUNS",
    "sfx": "pop"
+  }
+ },
+ {
+  "at": "c7p0",
+  "type": "scene",
+  "props": {
+   "id": "closed",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c7p1",
+  "type": "scene",
+  "props": {
+   "id": "rain",
+   "anim": 4,
+   "sfx": "tick"
+  }
+ },
+ {
+  "at": "c7p2",
+  "type": "scene",
+  "props": {
+   "id": "memefans",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c7p3",
+  "type": "scene",
+  "props": {
+   "id": "shares",
+   "move": "in"
+  }
+ },
+ {
+  "at": "c7p3",
+  "type": "big",
+  "props": {
+   "number": "$1.8B",
+   "label": "RAISED BY SELLING SHARES IN 2021",
+   "color": "teal",
+   "source": "Axios, May 2024"
+  },
+  "after": "In twenty twenty-one alone"
+ },
+ {
+  "at": "c7p4",
+  "type": "big",
+  "props": {
+   "number": "$7.5B",
+   "label": "LOST OVER FIVE YEARS",
+   "color": "coral",
+   "source": "Axios, May 2024"
+  }
+ },
+ {
+  "at": "c7p4",
+  "type": "scene",
+  "props": {
+   "id": "debt",
+   "anim": 4
+  },
+  "after": "And it still owes"
+ },
+ {
+  "at": "c7p5",
+  "type": "scene",
+  "props": {
+   "id": "popcorn",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c7p6",
+  "type": "scene",
+  "props": {
+   "id": "record",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c7p6",
+  "type": "big",
+  "props": {
+   "number": "9M+",
+   "label": "MOVIEGOERS IN 4 DAYS",
+   "color": "teal",
+   "source": "AMC via Boxoffice Pro, Dec. 2026",
+   "kicker": "DEC. 17–20"
+  },
+  "after": "More than nine million"
+ },
+ {
+  "at": "c7p7",
+  "type": "big",
+  "props": {
+   "number": "#1",
+   "label": "BEST WEEKEND IN 106 YEARS",
+   "color": "coral",
+   "source": "AMC via Boxoffice Pro, Dec. 2026",
+   "kicker": "TICKETS + SNACKS"
+  }
+ },
+ {
+  "at": "c7p8",
+  "type": "scene",
+  "props": {
+   "id": "buckets",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c7p9",
+  "type": "scene",
+  "props": {
+   "id": "premium",
+   "anim": 4
   }
  },
  {
