@@ -314,40 +314,40 @@
       "publish_at": "2026-12-20T17:00:00Z"
     },
     {
-      "kind": "short",
-      "folder": "videos/shorts-originaux/28-card-fees",
-      "video_id": "T-MfVZPLQsQ",
-      "publish_at": "2026-12-24T17:00:00Z"
+      "kind": "long",
+      "folder": "videos/16-cinema",
+      "video_id": "kUKm9KjAyU4",
+      "publish_at": "2027-01-01T15:00:00Z"
     },
     {
       "kind": "long",
       "folder": "videos/15-returns",
       "video_id": "TSAHpT6gja0",
-      "publish_at": "2026-12-25T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "folder": "videos/shorts-originaux/27-ruby-tuesday",
-      "video_id": "01mgqmMWmDc",
-      "publish_at": "2026-12-25T17:00:00Z"
-    },
-    {
-      "kind": "short",
-      "folder": "videos/shorts-originaux/29-disney-ticket",
-      "video_id": "66t3QPdnzNg",
-      "publish_at": "2026-12-26T17:00:00Z"
+      "publish_at": null
     },
     {
       "kind": "short",
       "folder": "videos/shorts-originaux/25-returns-apple",
       "video_id": "Kc_j1Pa6-6Q",
-      "publish_at": "2026-12-27T17:00:00Z"
+      "publish_at": null
     },
     {
-      "kind": "long",
-      "folder": "videos/16-cinema",
-      "video_id": "kUKm9KjAyU4",
-      "publish_at": "2027-01-01T15:00:00Z"
+      "kind": "short",
+      "folder": "videos/shorts-originaux/28-card-fees",
+      "video_id": "T-MfVZPLQsQ",
+      "publish_at": null
+    },
+    {
+      "kind": "short",
+      "folder": "videos/shorts-originaux/27-ruby-tuesday",
+      "video_id": "01mgqmMWmDc",
+      "publish_at": null
+    },
+    {
+      "kind": "short",
+      "folder": "videos/shorts-originaux/29-disney-ticket",
+      "video_id": "66t3QPdnzNg",
+      "publish_at": null
     }
   ]
 }
