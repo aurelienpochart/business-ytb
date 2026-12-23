@@ -831,8 +831,7 @@
   "at": "c8p3",
   "type": "scene",
   "props": {
-   "id": "squeeze",
-   "anim": 4
+   "id": "squeeze"
   }
  },
  {
