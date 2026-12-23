@@ -356,6 +356,12 @@
       "publish_at": "2027-01-04T17:00:00Z"
     },
     {
+      "kind": "short",
+      "folder": "videos/16-cinema/shorts/2",
+      "video_id": "8ZprcE4R5Nc",
+      "publish_at": "2027-01-05T17:00:00Z"
+    },
+    {
       "kind": "long",
       "folder": "videos/15-returns",
       "video_id": "TSAHpT6gja0",
@@ -383,12 +389,6 @@
       "kind": "short",
       "folder": "videos/shorts-originaux/29-disney-ticket",
       "video_id": "66t3QPdnzNg",
-      "publish_at": null
-    },
-    {
-      "kind": "short",
-      "folder": "videos/16-cinema/shorts/2",
-      "video_id": "yAsNjci3VfM",
       "publish_at": null
     }
   ]
