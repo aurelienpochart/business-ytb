@@ -23,7 +23,7 @@ permissions:
   actions: read
 
 concurrency:
-  group: commit-${{ github.ref }}
+  group: cartoon-short-${{ inputs.short }}
   cancel-in-progress: false
 
 jobs:
@@ -42,7 +42,7 @@ jobs:
           github-token: ${{ github.token }}
           path: rendu
       - name: Installer ffmpeg et la police Inter
-        run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg fonts-inter fonts-dejavu-core
+        run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg fonts-inter fonts-dejavu-core python3-pil
       - name: Monter le Short vertical
         run: |
           MP4=$(find rendu -name video.mp4 | head -1)
