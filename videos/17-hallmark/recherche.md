@@ -11,3 +11,13 @@
 
 Calculs : 34 × ≈ 2 M$ ≈ 68 M$ pour toute la saison ; 1,2 / 0,8 = + 50 % de part d'écoute en décembre ; 36 M / 80 M = − 55 % de spectateurs en 3 ans, et pourtant 34 films contre 24.
 Choix : ne pas montrer de logo ni d'acteur réel ; le couple des téléfilms est inventé (« la citadine pressée » et « le gars en flanelle »). Pas d'enfant à l'image (Veo les refuse).
+
+## Ajouts pour la version d'environ 10 min (23/12/2026)
+
+- [H8] Vancouver Magazine, « How Hallmark movies get made » (calendrier type d'un téléfilm « style Hallmark ») : idée présentée le 15/08, feu vert le 30/08 (environ 20 % du budget pour les droits nord-américains), 3-4 semaines de préparation, tournage du 30/09 au 15/10 (« 15-day run »), montage fini le 30/10, diffusion le 1/12 : moins de trois mois de l'idée à la livraison. Microbudgets (« moins d'un million de dollars canadiens ») ; 200 000 à 300 000 $ de crédits d'impôt ; équipe de 15 à 20 personnes ; acteurs principaux autour de 900 $ par jour, certains tournent six téléfilms de ce genre par an ; « la neige coûte cher : on ne la voit tomber qu'une fois par film », sinon draps blancs sur l'herbe et objectif flou. https://vanmag.com/?p=11487
+- [H9] NPR, The Indicator (novembre 2024) : au début des années 2000, Hallmark faisait 5 ou 6 films de Noël par an ; vers 2011, 12 à 15 M$ pour une douzaine de films (Bill Abbott) ; pas plus de deux prises (Danica McKellar) ; une scénariste payée environ 30 000 $ pour un film (2019) ; crédit d'impôt de l'Ontario 35-40 %. https://www.npr.org/transcripts/1211596888
+- [H10] Saturday Evening Post (décembre 2025) : plus de 330 films de Noël Hallmark ; 4 nouveaux films la première année de « Countdown to Christmas » (2009) ; 24 nouveaux en 2025 ; Lacey Chabert : plus de 40 films Hallmark, dont une quinzaine de Noël. https://www.saturdayeveningpost.com/2025/12/hallmark-christmas-movies-by-the-numbers/
+- [H5] (Fortune, compléments) : cartes de vœux vendues par les frères Hall à Kansas City dans les années 1910 ; 1951, Hallmark finance le premier opéra écrit pour la télévision ; 2001, la chaîne devient Hallmark Channel.
+- [H6] (AOL / TheWrap, compléments) : pendant Countdown 2023, 24 % du public de la chaîne était masculin et plus de la moitié des spectateurs regardaient aussi du sport ; téléfilm « Holiday Touchdown » tourné avec les Kansas City Chiefs, plus de 500 figurants au stade Arrowhead.
+- [H11] The Peak : 169 films de fêtes sortis en Amérique du Nord dans l'année (environ 5,5 par jour de décembre) ; une estimation de 75 % des films Hallmark tournés en Colombie-Britannique.
+- [H3] (Marketplace, compléments) : 17,6 millions de spectateurs pour le week-end d'ouverture de Countdown 2017 ; 70 techniciens locaux, 10 acteurs et 200 à 300 figurants par film en moyenne.

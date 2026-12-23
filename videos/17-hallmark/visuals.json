@@ -102,12 +102,127 @@
   "at": "c1p0",
   "type": "scene",
   "props": {
+   "id": "cardshop",
+   "caption": "KANSAS CITY, 1910s",
+   "source": "Fortune, Dec. 22, 2025 (Nielsen)",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c1p1",
+  "type": "scene",
+  "props": {
+   "id": "cardshop",
+   "move": "in",
+   "caption": "SELLING A FEELING"
+  }
+ },
+ {
+  "at": "c1p2",
+  "type": "scene",
+  "props": {
+   "id": "tvopera",
+   "caption": "CHRISTMAS EVE, 1951",
+   "source": "Fortune, Dec. 22, 2025 (Nielsen)",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c1p2",
+  "type": "big",
+  "props": {
+   "number": "2001",
+   "label": "HALLMARK CHANNEL IS BORN",
+   "color": "teal",
+   "source": "Fortune, Dec. 22, 2025 (Nielsen)"
+  },
+  "after": "Fifty years later"
+ },
+ {
+  "at": "c1p3",
+  "type": "bars",
+  "props": {
+   "title": "NEW HALLMARK CHRISTMAS MOVIES",
+   "bars": [
+    {
+     "label": "2009",
+     "value": 4,
+     "display": "4",
+     "color": "teal"
+    },
+    {
+     "label": "2025",
+     "value": 24,
+     "display": "24",
+     "color": "teal"
+    },
+    {
+     "label": "2026",
+     "value": 34,
+     "display": "34",
+     "color": "coral"
+    }
+   ],
+   "source": "Saturday Evening Post, Dec. 2025; TVLine, 2026 lineup"
+  }
+ },
+ {
+  "at": "c1p3",
+  "type": "scene",
+  "props": {
+   "id": "library",
+   "caption": "300+ IN THE LIBRARY",
+   "source": "Saturday Evening Post, Dec. 2025"
+  },
+  "after": "the library now holds"
+ },
+ {
+  "at": "c1p4",
+  "type": "calc",
+  "props": {
+   "title": "AROUND 2011",
+   "rows": [
+    {
+     "label": "CHRISTMAS MOVIES",
+     "value": "12"
+    },
+    {
+     "label": "TOTAL COST",
+     "value": "$12–15M",
+     "color": "coral"
+    }
+   ],
+   "source": "NPR, The Indicator (2024)",
+   "side": "library"
+  }
+ },
+ {
+  "at": "c1p5",
+  "type": "scene",
+  "props": {
+   "id": "cardtotv",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c2p0",
+  "type": "scene",
+  "props": {
+   "id": "morecameras",
+   "caption": "CHEAP AND FAST",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c2p1",
+  "type": "scene",
+  "props": {
    "id": "pricetag",
    "anim": 4
   }
  },
  {
-  "at": "c1p0",
+  "at": "c2p1",
   "type": "big",
   "props": {
    "number": "≈ $2M",
@@ -118,16 +233,73 @@
   "after": "about two million"
  },
  {
-  "at": "c1p1",
+  "at": "c2p1",
   "type": "scene",
   "props": {
    "id": "crimeshow",
    "caption": "LESS THAN ONE EPISODE",
    "source": "The Ankler"
+  },
+  "after": "That's less than"
+ },
+ {
+  "at": "c2p2",
+  "type": "scene",
+  "props": {
+   "id": "clapper",
+   "anim": 4
   }
  },
  {
-  "at": "c1p2",
+  "at": "c2p2",
+  "type": "steps",
+  "props": {
+   "title": "ONE MOVIE, START TO FINISH",
+   "items": [
+    "MID-AUGUST: THE PITCH",
+    "END OF SEPT.: 15 DAYS OF FILMING",
+    "END OF OCT.: EDITED",
+    "DEC. 1: ON TV"
+   ],
+   "side": "clapper",
+   "source": "Vancouver Magazine"
+  },
+  "after": "the idea is pitched"
+ },
+ {
+  "at": "c2p3",
+  "type": "big",
+  "props": {
+   "number": "< 3",
+   "label": "MONTHS, IDEA TO LIVING ROOM",
+   "color": "coral",
+   "source": "Vancouver Magazine",
+   "cut": true
+  }
+ },
+ {
+  "at": "c2p4",
+  "type": "scene",
+  "props": {
+   "id": "vancouver",
+   "caption": "VANCOUVER, CANADA",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c2p4",
+  "type": "big",
+  "props": {
+   "number": "$200K–300K",
+   "label": "BACK IN TAX CREDITS",
+   "kicker": "ON A SMALL MOVIE",
+   "color": "teal",
+   "source": "Vancouver Magazine"
+  },
+  "after": "On a small movie"
+ },
+ {
+  "at": "c2p5",
   "type": "scene",
   "props": {
    "id": "shoot",
@@ -135,50 +307,38 @@
   }
  },
  {
-  "at": "c1p2",
-  "type": "steps",
-  "props": {
-   "title": "THE RECIPE",
-   "items": [
-    "≈ 3 WEEKS OF SHOOTING",
-    "MOSTLY IN CANADA",
-    "TAX CREDITS ON WAGES"
-   ],
-   "side": "shoot",
-   "source": "The Peak; Marketplace"
-  },
-  "after": "The shoot lasts"
- },
- {
-  "at": "c1p2",
+  "at": "c2p5",
   "type": "scene",
   "props": {
-   "id": "vancouver",
-   "caption": "VANCOUVER, CANADA",
-   "move": "right",
+   "id": "shoot",
+   "caption": "TWO TAKES, MAX",
+   "source": "NPR, The Indicator (2024)",
+   "move": "in"
+  },
+  "after": "The actors rarely"
+ },
+ {
+  "at": "c2p6",
+  "type": "scene",
+  "props": {
+   "id": "writer",
    "anim": 4
-  },
-  "after": "Most of them"
- },
- {
-  "at": "c1p3",
-  "type": "scene",
-  "props": {
-   "id": "cafe"
   }
  },
  {
-  "at": "c1p3",
-  "type": "scene",
+  "at": "c2p6",
+  "type": "big",
   "props": {
-   "id": "fakesnow",
-   "caption": "FAKE SNOW",
-   "anim": 4
+   "number": "≈ $30K",
+   "label": "FOR THE WHOLE SCRIPT",
+   "kicker": "TWO WRITERS, 2019",
+   "color": "coral",
+   "source": "NPR, The Indicator (2024)"
   },
-  "after": "Fake snow"
+  "after": "thirty thousand"
  },
  {
-  "at": "c1p4",
+  "at": "c2p7",
   "type": "calc",
   "props": {
    "title": "THE WHOLE SEASON",
@@ -201,7 +361,62 @@
   }
  },
  {
-  "at": "c2p0",
+  "at": "c3p0",
+  "type": "scene",
+  "props": {
+   "id": "fakesnow",
+   "caption": "THE PRICIEST ACTOR",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c3p1",
+  "type": "scene",
+  "props": {
+   "id": "blanket",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c3p1",
+  "type": "scene",
+  "props": {
+   "id": "blanket",
+   "caption": "WHITE BLANKETS + SOFT FOCUS",
+   "source": "Vancouver Magazine",
+   "move": "in"
+  },
+  "after": "white blankets"
+ },
+ {
+  "at": "c3p2",
+  "type": "scene",
+  "props": {
+   "id": "kiss",
+   "caption": "REAL SNOW: ONCE PER MOVIE",
+   "source": "Vancouver Magazine",
+   "move": "out"
+  }
+ },
+ {
+  "at": "c3p3",
+  "type": "scene",
+  "props": {
+   "id": "kiss",
+   "move": "punch",
+   "cut": true,
+   "sfx": "pop"
+  }
+ },
+ {
+  "at": "c3p4",
+  "type": "scene",
+  "props": {
+   "id": "cafe"
+  }
+ },
+ {
+  "at": "c4p0",
   "type": "scene",
   "props": {
    "id": "lookalike",
@@ -209,7 +424,7 @@
   }
  },
  {
-  "at": "c2p1",
+  "at": "c4p1",
   "type": "scene",
   "props": {
    "id": "laundry",
@@ -217,7 +432,7 @@
   }
  },
  {
-  "at": "c2p1",
+  "at": "c4p1",
   "type": "steps",
   "props": {
    "title": "WHAT YOU ALWAYS GET",
@@ -230,7 +445,7 @@
   "after": "You know there's a kiss"
  },
  {
-  "at": "c2p1",
+  "at": "c4p1",
   "type": "scene",
   "props": {
    "id": "laundry",
@@ -239,7 +454,35 @@
   "after": "You can fold laundry"
  },
  {
-  "at": "c2p2",
+  "at": "c4p2",
+  "type": "scene",
+  "props": {
+   "id": "oldfriends",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c4p2",
+  "type": "big",
+  "props": {
+   "number": "40+",
+   "label": "HALLMARK MOVIES, ONE ACTRESS",
+   "kicker": "≈ 15 AT CHRISTMAS",
+   "color": "coral",
+   "source": "Saturday Evening Post, Dec. 2025"
+  },
+  "after": "more than forty"
+ },
+ {
+  "at": "c4p3",
+  "type": "scene",
+  "props": {
+   "id": "channelflip",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c4p4",
   "type": "scene",
   "props": {
    "id": "tvon",
@@ -248,7 +491,7 @@
   }
  },
  {
-  "at": "c2p2",
+  "at": "c4p4",
   "type": "scene",
   "props": {
    "id": "adman",
@@ -260,7 +503,7 @@
   "after": "exactly what the channel"
  },
  {
-  "at": "c2p3",
+  "at": "c4p5",
   "type": "scene",
   "props": {
    "id": "couch",
@@ -268,7 +511,7 @@
   }
  },
  {
-  "at": "c3p0",
+  "at": "c5p0",
   "type": "scene",
   "props": {
    "id": "adman",
@@ -278,7 +521,7 @@
   }
  },
  {
-  "at": "c3p1",
+  "at": "c5p1",
   "type": "scene",
   "props": {
    "id": "giftlist",
@@ -286,7 +529,7 @@
   }
  },
  {
-  "at": "c3p1",
+  "at": "c5p1",
   "type": "scene",
   "props": {
    "id": "houses"
@@ -294,7 +537,7 @@
   "after": "a TV that's been on"
  },
  {
-  "at": "c3p2",
+  "at": "c5p2",
   "type": "bars",
   "props": {
    "title": "SHARE OF ALL U.S. TV WATCHING",
@@ -316,7 +559,7 @@
   }
  },
  {
-  "at": "c3p3",
+  "at": "c5p3",
   "type": "big",
   "props": {
    "number": "+50%",
@@ -328,7 +571,7 @@
   }
  },
  {
-  "at": "c3p3",
+  "at": "c5p3",
   "type": "scene",
   "props": {
    "id": "mall",
@@ -338,7 +581,28 @@
   "after": "right when stores"
  },
  {
-  "at": "c3p4",
+  "at": "c5p4",
+  "type": "big",
+  "props": {
+   "number": "17.6M",
+   "label": "VIEWERS, OPENING WEEKEND 2017",
+   "color": "teal",
+   "source": "Marketplace, 2018"
+  }
+ },
+ {
+  "at": "c5p4",
+  "type": "scene",
+  "props": {
+   "id": "houses",
+   "caption": "NO. 1 ENTERTAINMENT CABLE NETWORK, 2024",
+   "source": "Fortune, Dec. 22, 2025 (Nielsen)",
+   "move": "in"
+  },
+  "after": "In twenty twenty-four"
+ },
+ {
+  "at": "c5p5",
   "type": "scene",
   "props": {
    "id": "calendar",
@@ -347,7 +611,7 @@
   }
  },
  {
-  "at": "c3p4",
+  "at": "c5p5",
   "type": "big",
   "props": {
    "number": "≈ 1/3",
@@ -359,7 +623,7 @@
   "after": "An old estimate"
  },
  {
-  "at": "c4p0",
+  "at": "c6p0",
   "type": "scene",
   "props": {
    "id": "rerun",
@@ -367,35 +631,16 @@
   }
  },
  {
-  "at": "c4p1",
-  "type": "scene",
-  "props": {
-   "id": "library"
-  }
- },
- {
-  "at": "c4p1",
-  "type": "big",
-  "props": {
-   "number": "300+",
-   "label": "CHRISTMAS MOVIES IN THE LIBRARY",
-   "color": "teal",
-   "source": "Fortune, Dec. 22, 2025 (Nielsen)"
-  },
-  "after": "more than three hundred"
- },
- {
-  "at": "c4p1",
+  "at": "c6p1",
   "type": "scene",
   "props": {
    "id": "rerun",
    "caption": "AGAIN. AND AGAIN.",
    "move": "in"
-  },
-  "after": "A film made"
+  }
  },
  {
-  "at": "c4p2",
+  "at": "c6p2",
   "type": "compare",
   "props": {
    "title": "ONE MOVIE",
@@ -413,7 +658,7 @@
   }
  },
  {
-  "at": "c4p3",
+  "at": "c6p3",
   "type": "scene",
   "props": {
    "id": "cruise",
@@ -421,7 +666,7 @@
   }
  },
  {
-  "at": "c4p3",
+  "at": "c6p3",
   "type": "calc",
   "props": {
    "title": "THE HALLMARK CHRISTMAS CRUISE",
@@ -446,7 +691,7 @@
   "after": "cabins from"
  },
  {
-  "at": "c4p3",
+  "at": "c6p3",
   "type": "scene",
   "props": {
    "id": "waitlist",
@@ -456,7 +701,7 @@
   "after": "seventy thousand"
  },
  {
-  "at": "c4p3",
+  "at": "c6p3",
   "type": "scene",
   "props": {
    "id": "festival",
@@ -465,7 +710,7 @@
   "after": "A Christmas festival"
  },
  {
-  "at": "c4p3",
+  "at": "c6p3",
   "type": "big",
   "props": {
    "number": "$699",
@@ -477,7 +722,7 @@
   "after": "six hundred and ninety-nine"
  },
  {
-  "at": "c4p4",
+  "at": "c6p4",
   "type": "scene",
   "props": {
    "id": "pricetag",
@@ -488,7 +733,133 @@
   }
  },
  {
-  "at": "c5p0",
+  "at": "c7p0",
+  "type": "scene",
+  "props": {
+   "id": "sports",
+   "caption": "ONE MORE VIEWER: SAM",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c7p1",
+  "type": "big",
+  "props": {
+   "number": "24%",
+   "label": "OF THE AUDIENCE WAS MEN",
+   "kicker": "CHRISTMAS SEASON 2023",
+   "color": "teal",
+   "source": "AOL / TheWrap"
+  }
+ },
+ {
+  "at": "c7p1",
+  "type": "scene",
+  "props": {
+   "id": "sports",
+   "caption": "HALF ALSO WATCH SPORTS",
+   "source": "AOL / TheWrap",
+   "move": "in"
+  },
+  "after": "more than half"
+ },
+ {
+  "at": "c7p2",
+  "type": "scene",
+  "props": {
+   "id": "stadium",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c7p2",
+  "type": "scene",
+  "props": {
+   "id": "stadium",
+   "caption": "500+ EXTRAS IN THE STADIUM",
+   "source": "AOL / TheWrap",
+   "move": "in"
+  },
+  "after": "more than five hundred"
+ },
+ {
+  "at": "c7p3",
+  "type": "scene",
+  "props": {
+   "id": "couch",
+   "caption": "TWO AUDIENCES, ONE AD BREAK",
+   "move": "punch",
+   "cut": true
+  }
+ },
+ {
+  "at": "c8p0",
+  "type": "scene",
+  "props": {
+   "id": "rivals",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c8p1",
+  "type": "big",
+  "props": {
+   "number": "169",
+   "label": "NEW HOLIDAY MOVIES IN ONE YEAR",
+   "kicker": "NORTH AMERICA",
+   "color": "coral",
+   "source": "The Peak"
+  }
+ },
+ {
+  "at": "c8p1",
+  "type": "scene",
+  "props": {
+   "id": "rivals",
+   "caption": "≈ 5.5 PER DECEMBER DAY",
+   "source": "The Peak",
+   "move": "in"
+  },
+  "after": "about five and a half"
+ },
+ {
+  "at": "c8p2",
+  "type": "scene",
+  "props": {
+   "id": "morecameras",
+   "move": "out"
+  }
+ },
+ {
+  "at": "c8p3",
+  "type": "scene",
+  "props": {
+   "id": "squeeze",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c8p3",
+  "type": "scene",
+  "props": {
+   "id": "squeeze",
+   "caption": "SAME PRICE FOR 10 YEARS",
+   "source": "The Ankler",
+   "move": "in"
+  },
+  "after": "the price networks pay"
+ },
+ {
+  "at": "c8p4",
+  "type": "scene",
+  "props": {
+   "id": "plan",
+   "caption": "THE FORMULA = WHAT'S AFFORDABLE",
+   "move": "in"
+  }
+ },
+ {
+  "at": "c9p0",
   "type": "scene",
   "props": {
    "id": "snowglobe",
@@ -497,7 +868,7 @@
   }
  },
  {
-  "at": "c5p1",
+  "at": "c9p1",
   "type": "scene",
   "props": {
    "id": "cablecut",
@@ -505,7 +876,7 @@
   }
  },
  {
-  "at": "c5p1",
+  "at": "c9p1",
   "type": "bars",
   "props": {
    "title": "WATCHED A HALLMARK MOVIE OVER THE HOLIDAYS",
@@ -528,7 +899,7 @@
   "after": "During the holidays"
  },
  {
-  "at": "c5p2",
+  "at": "c9p2",
   "type": "big",
   "props": {
    "number": "−55%",
@@ -540,7 +911,7 @@
   }
  },
  {
-  "at": "c5p2",
+  "at": "c9p2",
   "type": "scene",
   "props": {
    "id": "emptycouch",
@@ -549,15 +920,15 @@
   "after": "gone in three years"
  },
  {
-  "at": "c5p3",
+  "at": "c9p3",
   "type": "scene",
   "props": {
    "id": "morecameras",
-   "anim": 4
+   "move": "in"
   }
  },
  {
-  "at": "c5p3",
+  "at": "c9p3",
   "type": "compare",
   "props": {
    "title": "NEW HALLMARK CHRISTMAS MOVIES",
@@ -576,7 +947,7 @@
   "after": "Thirty-four this season"
  },
  {
-  "at": "c5p4",
+  "at": "c9p4",
   "type": "scene",
   "props": {
    "id": "phone",
@@ -584,7 +955,7 @@
   }
  },
  {
-  "at": "c5p4",
+  "at": "c9p4",
   "type": "big",
   "props": {
    "number": "+31%",
@@ -595,16 +966,16 @@
   "after": "grew thirty-one"
  },
  {
-  "at": "c5p5",
+  "at": "c9p5",
   "type": "scene",
   "props": {
    "id": "morecameras",
    "caption": "CHEAP ENOUGH TO MAKE MORE",
-   "move": "in"
+   "move": "out"
   }
  },
  {
-  "at": "c6p0",
+  "at": "c10p0",
   "type": "scene",
   "props": {
    "id": "ending",
@@ -612,7 +983,7 @@
   }
  },
  {
-  "at": "c6p1",
+  "at": "c10p1",
   "type": "steps",
   "props": {
    "title": "WHO GETS WHAT",
@@ -626,7 +997,15 @@
   }
  },
  {
-  "at": "c6p2",
+  "at": "c10p2",
+  "type": "scene",
+  "props": {
+   "id": "cardtotv",
+   "move": "in"
+  }
+ },
+ {
+  "at": "c10p3",
   "type": "scene",
   "props": {
    "id": "kiss",
@@ -635,7 +1014,7 @@
   }
  },
  {
-  "at": "c6p3",
+  "at": "c10p4",
   "type": "scene",
   "props": {
    "id": "ending",
