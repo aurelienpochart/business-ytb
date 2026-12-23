@@ -54,14 +54,22 @@ def main():
         body["privacyStatus"] = "private"
         if want:
             body["publishAt"] = schedule.rfc3339(want)
-        try:
-            request("PUT", f"{API}?part=status", token, json.dumps({"id": vid, "status": body}).encode(),
-                    {"Content-Type": "application/json"})
-        except urllib.error.HTTPError as e:
-            print(f"{folder} ({vid}) : HTTP {e.code} {e.read().decode()[:500]}")
-            failed = True
-            continue
-        after = status(token, vid)
+        # Pour retirer la date, YouTube ignore un publishAt absent : on essaie null, puis "".
+        tries = [body] if want else [dict(body, publishAt=None), dict(body, publishAt="")]
+        for b in tries:
+            try:
+                request("PUT", f"{API}?part=status", token, json.dumps({"id": vid, "status": b}).encode(),
+                        {"Content-Type": "application/json"})
+            except urllib.error.HTTPError as e:
+                print(f"{folder} ({vid}) : essai publishAt={b.get('publishAt')!r} HTTP {e.code} {e.read().decode()[:300]}")
+                continue
+            after = status(token, vid)
+            got = after.get("publishAt")
+            if want or not got:
+                break
+            print(f"{folder} ({vid}) : essai publishAt={b.get('publishAt')!r} sans effet")
+        else:
+            after = status(token, vid)
         got = after.get("publishAt")
         ok = after.get("privacyStatus") == "private" and (
             (want is None and not got) or (want and got and schedule._parse(got) == want))
