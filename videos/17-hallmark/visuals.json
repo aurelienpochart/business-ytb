@@ -497,8 +497,7 @@
    "id": "adman",
    "caption": "THAT'S THE PRODUCT",
    "move": "punch",
-   "cut": true,
-   "anim": 4
+   "cut": true
   },
   "after": "exactly what the channel"
  },
