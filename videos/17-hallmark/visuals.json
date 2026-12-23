@@ -1,0 +1,645 @@
+[
+ {
+  "at": "c0p0",
+  "type": "scene",
+  "props": {
+   "id": "couch",
+   "caption": "DECEMBER",
+   "sfx": "pop",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c0p0",
+  "type": "scene",
+  "props": {
+   "id": "eyeroll"
+  },
+  "after": "Sam already knows"
+ },
+ {
+  "at": "c0p1",
+  "type": "scene",
+  "props": {
+   "id": "citygirl",
+   "caption": "THE BIG-CITY WOMAN",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c0p1",
+  "type": "scene",
+  "props": {
+   "id": "townsnow",
+   "caption": "THE SNOWY SMALL TOWN",
+   "move": "in",
+   "anim": 4
+  },
+  "after": "A small town"
+ },
+ {
+  "at": "c0p1",
+  "type": "scene",
+  "props": {
+   "id": "treefarm",
+   "caption": "THE GUY IN FLANNEL",
+   "anim": 4
+  },
+  "after": "A guy in flannel"
+ },
+ {
+  "at": "c0p1",
+  "type": "scene",
+  "props": {
+   "id": "kiss",
+   "caption": "ONE KISS. FIRST SNOWFLAKE.",
+   "move": "in",
+   "anim": 4
+  },
+  "after": "One kiss"
+ },
+ {
+  "at": "c0p2",
+  "type": "scene",
+  "props": {
+   "id": "wall34",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c0p2",
+  "type": "big",
+  "props": {
+   "number": "34",
+   "label": "NEW CHRISTMAS MOVIES",
+   "kicker": "HALLMARK, THIS SEASON",
+   "color": "coral",
+   "source": "TVLine, 2026 lineup"
+  },
+  "after": "thirty-four"
+ },
+ {
+  "at": "c0p3",
+  "type": "scene",
+  "props": {
+   "id": "lookalike",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c0p3",
+  "type": "scene",
+  "props": {
+   "id": "plan",
+   "caption": "IT'S THE BUSINESS PLAN",
+   "move": "punch",
+   "cut": true,
+   "sfx": "cash"
+  },
+  "after": "part of the business plan"
+ },
+ {
+  "at": "c1p0",
+  "type": "scene",
+  "props": {
+   "id": "pricetag",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c1p0",
+  "type": "big",
+  "props": {
+   "number": "≈ $2M",
+   "label": "TO MAKE ONE MOVIE",
+   "color": "teal",
+   "source": "Business Insider via Marketplace"
+  },
+  "after": "about two million"
+ },
+ {
+  "at": "c1p1",
+  "type": "scene",
+  "props": {
+   "id": "crimeshow",
+   "caption": "LESS THAN ONE EPISODE",
+   "source": "The Ankler"
+  }
+ },
+ {
+  "at": "c1p2",
+  "type": "scene",
+  "props": {
+   "id": "shoot",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c1p2",
+  "type": "steps",
+  "props": {
+   "title": "THE RECIPE",
+   "items": [
+    "≈ 3 WEEKS OF SHOOTING",
+    "MOSTLY IN CANADA",
+    "TAX CREDITS ON WAGES"
+   ],
+   "side": "shoot",
+   "source": "The Peak; Marketplace"
+  },
+  "after": "The shoot lasts"
+ },
+ {
+  "at": "c1p2",
+  "type": "scene",
+  "props": {
+   "id": "vancouver",
+   "caption": "VANCOUVER, CANADA",
+   "move": "right",
+   "anim": 4
+  },
+  "after": "Most of them"
+ },
+ {
+  "at": "c1p3",
+  "type": "scene",
+  "props": {
+   "id": "cafe"
+  }
+ },
+ {
+  "at": "c1p3",
+  "type": "scene",
+  "props": {
+   "id": "fakesnow",
+   "caption": "FAKE SNOW",
+   "anim": 4
+  },
+  "after": "Fake snow"
+ },
+ {
+  "at": "c1p4",
+  "type": "calc",
+  "props": {
+   "title": "THE WHOLE SEASON",
+   "rows": [
+    {
+     "label": "NEW MOVIES",
+     "value": "34"
+    },
+    {
+     "label": "× ABOUT",
+     "value": "$2M"
+    },
+    {
+     "label": "TOTAL",
+     "value": "≈ $68M",
+     "color": "coral"
+    }
+   ],
+   "source": "TVLine; Business Insider"
+  }
+ },
+ {
+  "at": "c2p0",
+  "type": "scene",
+  "props": {
+   "id": "lookalike",
+   "move": "out"
+  }
+ },
+ {
+  "at": "c2p1",
+  "type": "scene",
+  "props": {
+   "id": "laundry",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c2p1",
+  "type": "steps",
+  "props": {
+   "title": "WHAT YOU ALWAYS GET",
+   "items": [
+    "A KISS AT THE END",
+    "NOBODY GETS HURT",
+    "NOTHING TO MISS"
+   ]
+  },
+  "after": "You know there's a kiss"
+ },
+ {
+  "at": "c2p1",
+  "type": "scene",
+  "props": {
+   "id": "laundry",
+   "move": "in"
+  },
+  "after": "You can fold laundry"
+ },
+ {
+  "at": "c2p2",
+  "type": "scene",
+  "props": {
+   "id": "tvon",
+   "caption": "THE TV STAYS ON",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c2p2",
+  "type": "scene",
+  "props": {
+   "id": "adman",
+   "caption": "THAT'S THE PRODUCT",
+   "move": "punch",
+   "cut": true,
+   "anim": 4
+  },
+  "after": "exactly what the channel"
+ },
+ {
+  "at": "c2p3",
+  "type": "scene",
+  "props": {
+   "id": "couch",
+   "move": "out"
+  }
+ },
+ {
+  "at": "c3p0",
+  "type": "scene",
+  "props": {
+   "id": "adman",
+   "caption": "THE ADVERTISERS",
+   "move": "in",
+   "sfx": "cash"
+  }
+ },
+ {
+  "at": "c3p1",
+  "type": "scene",
+  "props": {
+   "id": "giftlist",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c3p1",
+  "type": "scene",
+  "props": {
+   "id": "houses"
+  },
+  "after": "a TV that's been on"
+ },
+ {
+  "at": "c3p2",
+  "type": "bars",
+  "props": {
+   "title": "SHARE OF ALL U.S. TV WATCHING",
+   "bars": [
+    {
+     "label": "MAY",
+     "value": 0.8,
+     "display": "0.8%",
+     "color": "teal"
+    },
+    {
+     "label": "DECEMBER",
+     "value": 1.2,
+     "display": "1.2%",
+     "color": "coral"
+    }
+   ],
+   "source": "TheWrap, Aug. 7, 2026 (Nielsen Gauge)"
+  }
+ },
+ {
+  "at": "c3p3",
+  "type": "big",
+  "props": {
+   "number": "+50%",
+   "label": "MORE OF AMERICA'S TV TIME",
+   "kicker": "MAY → DECEMBER",
+   "color": "coral",
+   "source": "TheWrap, Aug. 7, 2026 (Nielsen Gauge)",
+   "cut": true
+  }
+ },
+ {
+  "at": "c3p3",
+  "type": "scene",
+  "props": {
+   "id": "mall",
+   "caption": "PEAK SHOPPING SEASON",
+   "anim": 4
+  },
+  "after": "right when stores"
+ },
+ {
+  "at": "c3p4",
+  "type": "scene",
+  "props": {
+   "id": "calendar",
+   "caption": "CHRISTMAS STARTS OCT. 16",
+   "source": "TVLine, 2026 lineup"
+  }
+ },
+ {
+  "at": "c3p4",
+  "type": "big",
+  "props": {
+   "number": "≈ 1/3",
+   "label": "OF YEARLY AD MONEY",
+   "kicker": "FROM THE HOLIDAYS",
+   "color": "teal",
+   "source": "Adweek estimate, 2017 (via NPR)"
+  },
+  "after": "An old estimate"
+ },
+ {
+  "at": "c4p0",
+  "type": "scene",
+  "props": {
+   "id": "rerun",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c4p1",
+  "type": "scene",
+  "props": {
+   "id": "library"
+  }
+ },
+ {
+  "at": "c4p1",
+  "type": "big",
+  "props": {
+   "number": "300+",
+   "label": "CHRISTMAS MOVIES IN THE LIBRARY",
+   "color": "teal",
+   "source": "Fortune, Dec. 22, 2025 (Nielsen)"
+  },
+  "after": "more than three hundred"
+ },
+ {
+  "at": "c4p1",
+  "type": "scene",
+  "props": {
+   "id": "rerun",
+   "caption": "AGAIN. AND AGAIN.",
+   "move": "in"
+  },
+  "after": "A film made"
+ },
+ {
+  "at": "c4p2",
+  "type": "compare",
+  "props": {
+   "title": "ONE MOVIE",
+   "left": {
+    "value": "$2M",
+    "label": "PAID ONCE",
+    "color": "teal"
+   },
+   "right": {
+    "value": "EVERY YEAR",
+    "label": "NEW AD BREAKS",
+    "color": "coral"
+   },
+   "source": "Business Insider; Fortune"
+  }
+ },
+ {
+  "at": "c4p3",
+  "type": "scene",
+  "props": {
+   "id": "cruise",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c4p3",
+  "type": "calc",
+  "props": {
+   "title": "THE HALLMARK CHRISTMAS CRUISE",
+   "rows": [
+    {
+     "label": "CABIN, PER PERSON",
+     "value": "$1,265+"
+    },
+    {
+     "label": "TOP CABIN",
+     "value": "$9,216"
+    },
+    {
+     "label": "WAITLIST",
+     "value": "≈ 70,000",
+     "color": "coral"
+    }
+   ],
+   "side": "cruise",
+   "source": "AOL / TheWrap, 2024 season"
+  },
+  "after": "cabins from"
+ },
+ {
+  "at": "c4p3",
+  "type": "scene",
+  "props": {
+   "id": "waitlist",
+   "caption": "SOLD OUT IN HOURS",
+   "anim": 4
+  },
+  "after": "seventy thousand"
+ },
+ {
+  "at": "c4p3",
+  "type": "scene",
+  "props": {
+   "id": "festival",
+   "anim": 4
+  },
+  "after": "A Christmas festival"
+ },
+ {
+  "at": "c4p3",
+  "type": "big",
+  "props": {
+   "number": "$699",
+   "label": "VIP FESTIVAL PASS",
+   "kicker": "KANSAS CITY",
+   "color": "coral",
+   "source": "AOL / TheWrap, 2024 season"
+  },
+  "after": "six hundred and ninety-nine"
+ },
+ {
+  "at": "c4p4",
+  "type": "scene",
+  "props": {
+   "id": "pricetag",
+   "caption": "THE MOVIE IS THE AD",
+   "move": "punch",
+   "cut": true,
+   "sfx": "cash"
+  }
+ },
+ {
+  "at": "c5p0",
+  "type": "scene",
+  "props": {
+   "id": "snowglobe",
+   "sfx": "rip",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c5p1",
+  "type": "scene",
+  "props": {
+   "id": "cablecut",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c5p1",
+  "type": "bars",
+  "props": {
+   "title": "WATCHED A HALLMARK MOVIE OVER THE HOLIDAYS",
+   "bars": [
+    {
+     "label": "2021",
+     "value": 80,
+     "display": "80M+",
+     "color": "teal"
+    },
+    {
+     "label": "2024",
+     "value": 36,
+     "display": "36M",
+     "color": "coral"
+    }
+   ],
+   "source": "Fortune, Dec. 22, 2025 (Nielsen)"
+  },
+  "after": "During the holidays"
+ },
+ {
+  "at": "c5p2",
+  "type": "big",
+  "props": {
+   "number": "−55%",
+   "label": "OF THE AUDIENCE",
+   "kicker": "IN 3 YEARS",
+   "color": "coral",
+   "source": "Fortune, Dec. 22, 2025 (Nielsen)",
+   "cut": true
+  }
+ },
+ {
+  "at": "c5p2",
+  "type": "scene",
+  "props": {
+   "id": "emptycouch",
+   "anim": 4
+  },
+  "after": "gone in three years"
+ },
+ {
+  "at": "c5p3",
+  "type": "scene",
+  "props": {
+   "id": "morecameras",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c5p3",
+  "type": "compare",
+  "props": {
+   "title": "NEW HALLMARK CHRISTMAS MOVIES",
+   "left": {
+    "value": "24",
+    "label": "LAST YEAR",
+    "color": "teal"
+   },
+   "right": {
+    "value": "34",
+    "label": "THIS YEAR (+42%)",
+    "color": "coral"
+   },
+   "source": "TheWrap, Aug. 7, 2026 (Nielsen Gauge)"
+  },
+  "after": "Thirty-four this season"
+ },
+ {
+  "at": "c5p4",
+  "type": "scene",
+  "props": {
+   "id": "phone",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c5p4",
+  "type": "big",
+  "props": {
+   "number": "+31%",
+   "label": "HALLMARK+ IN ONE YEAR",
+   "color": "teal",
+   "source": "TheWrap, Aug. 7, 2026"
+  },
+  "after": "grew thirty-one"
+ },
+ {
+  "at": "c5p5",
+  "type": "scene",
+  "props": {
+   "id": "morecameras",
+   "caption": "CHEAP ENOUGH TO MAKE MORE",
+   "move": "in"
+  }
+ },
+ {
+  "at": "c6p0",
+  "type": "scene",
+  "props": {
+   "id": "ending",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c6p1",
+  "type": "steps",
+  "props": {
+   "title": "WHO GETS WHAT",
+   "items": [
+    "MAYA & SAM: A COZY NIGHT",
+    "ADVERTISERS: HOLIDAY SHOPPERS",
+    "HALLMARK: YEARS OF REVENUE"
+   ],
+   "side": "ending",
+   "source": "TVLine; Fortune; AOL"
+  }
+ },
+ {
+  "at": "c6p2",
+  "type": "scene",
+  "props": {
+   "id": "kiss",
+   "caption": "NO SURPRISE. THAT'S THE POINT.",
+   "move": "in"
+  }
+ },
+ {
+  "at": "c6p3",
+  "type": "scene",
+  "props": {
+   "id": "ending",
+   "move": "out"
+  }
+ }
+]

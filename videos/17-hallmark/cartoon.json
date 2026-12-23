@@ -1,0 +1,146 @@
+{
+ "_doc": "Vidéo 17 (Noël, Hallmark) : 2e vidéo en dessin animé. Personnages propres à la vidéo + scènes ; Maya et Sam viennent de config/cartoon.json. Aucun logo, aucun acteur réel, aucun enfant.",
+ "characters": {
+  "heroine": "THE HEROINE: TV-movie heroine, woman in her early 30s, long straight auburn hair, bright red wool coat, cream scarf, ankle boots",
+  "flannel": "THE FLANNEL GUY: TV-movie hero, man in his early 30s, short brown hair, neat beard, red-and-black buffalo-check flannel shirt, tan work vest, jeans",
+  "producer": "THE PRODUCER: woman in her 40s, short silver bob haircut, puffy navy parka, headset around her neck, clipboard",
+  "adman": "THE AD MAN: slick middle-aged man, slicked dark hair, navy suit, red tie, big white smile"
+ },
+ "thumbnail": {
+  "prompt": "In a cozy living room at night, Maya sits on the couch facing a wall of many identical small TV screens, every screen showing the same snowy couple kissing; Maya has a shocked, delighted face and holds a remote; next to her Sam holds a mug, unimpressed. Exactly two characters in the room, each drawn once. Close framing, bright and punchy, plain warm cream wall at the top."
+ },
+ "scenes": [
+  {
+   "id": "couch",
+   "prompt": "Cozy living room at night with a decorated Christmas tree; Maya on the couch points a remote at the TV with an excited grin, Sam sits next to her with a knowing smile. The TV screen shows a snowy small-town scene. Wide shot."
+  },
+  {
+   "id": "eyeroll",
+   "prompt": "Close-up of Sam on the couch rolling his eyes with an amused smile, holding a mug of hot cocoa, Christmas lights blurred behind him."
+  },
+  {
+   "id": "citygirl",
+   "prompt": "The heroine rushes down a busy big-city street in winter, phone pressed to her ear, coffee cup in hand, skyscrapers behind her. Medium shot."
+  },
+  {
+   "id": "townsnow",
+   "prompt": "A tiny picture-perfect small town main street covered in snow, string lights, a gazebo, a wreath on every door, gentle snowfall, nobody in the street. Wide shot."
+  },
+  {
+   "id": "treefarm",
+   "prompt": "The flannel guy carries a freshly cut Christmas tree on his shoulder across a snowy tree farm, smiling warmly. Medium shot."
+  },
+  {
+   "id": "kiss",
+   "prompt": "The heroine and the flannel guy lean in for a kiss in a snowy town square at night under string lights, the first snowflakes falling. Romantic wide shot."
+  },
+  {
+   "id": "wall34",
+   "prompt": "Maya stands in front of a huge wall of many small TV screens; every screen shows the exact same snowy couple about to kiss; Maya stares with her mouth open. Wide shot."
+  },
+  {
+   "id": "lookalike",
+   "prompt": "Sam holds up two movie cases side by side; both covers show the same couple in the snow with no text; he squints, comparing them, puzzled. Medium shot."
+  },
+  {
+   "id": "plan",
+   "prompt": "The producer in a small office points at a big whiteboard covered with simple drawings: a snowflake, a flannel shirt, a heart, linked by arrows; no words or letters anywhere. Medium shot."
+  },
+  {
+   "id": "pricetag",
+   "prompt": "The producer stands next to a film camera on a tripod and holds up a giant blank paper price tag tied with string, looking proud. Medium shot."
+  },
+  {
+   "id": "crimeshow",
+   "prompt": "A gritty TV crime-show set: police tape, flashing blue lights, two detectives in trench coats, big crew around; the producer peeks in from the side holding her small clipboard, amazed at the size of it. Wide shot."
+  },
+  {
+   "id": "shoot",
+   "prompt": "A small film crew shoots on a snowy small-town street: camera on a dolly, a boom microphone, the producer checks a stopwatch; the heroine and the flannel guy stand on their marks. Wide shot."
+  },
+  {
+   "id": "vancouver",
+   "prompt": "A rainy coastal city with green mountains behind and glass towers, film production trucks and trailers parked along a street. Wide establishing shot, no people in focus."
+  },
+  {
+   "id": "cafe",
+   "prompt": "A cozy small-town café decorated for Christmas; a crew member on a ladder hangs a wreath while another swaps a blank wooden sign; the producer directs them. Medium shot."
+  },
+  {
+   "id": "fakesnow",
+   "prompt": "Sunny day on a small-town sidewalk with green trees; a crew member blasts white fake snow from a big snow machine onto the sidewalk in front of a café, the producer gives a thumbs-up. Medium shot."
+  },
+  {
+   "id": "laundry",
+   "prompt": "Maya on the couch folding laundry and glancing at her phone while the TV in the background shows the snowy couple; relaxed. Medium shot."
+  },
+  {
+   "id": "tvon",
+   "prompt": "An empty cozy living room at night, Christmas tree glowing, the TV still on showing a snowy town, a half-folded pile of laundry on the couch. Wide shot."
+  },
+  {
+   "id": "adman",
+   "prompt": "The ad man stands in front of a giant glowing TV, arms full of shopping bags and wrapped gift boxes, grinning, like a game-show host. Medium shot."
+  },
+  {
+   "id": "giftlist",
+   "prompt": "Sam holds a very long paper gift list that unrolls all the way to the floor (no readable writing), Maya next to him looks at a credit card with wide eyes. Medium shot."
+  },
+  {
+   "id": "houses",
+   "prompt": "A suburban street at night in December: every house has Christmas lights and a blue TV glow in the living-room window. Wide shot."
+  },
+  {
+   "id": "mall",
+   "prompt": "A busy shopping mall at Christmas, adults carrying bags, big red sale banners with no text, a giant Christmas tree in the center. Wide shot."
+  },
+  {
+   "id": "calendar",
+   "prompt": "Maya stands in a kitchen holding a jack-o'-lantern pumpkin, staring confused at a TV showing a snowy Christmas couple; autumn leaves outside the window. Medium shot."
+  },
+  {
+   "id": "rerun",
+   "prompt": "Sam on the couch in an ugly Christmas sweater watches the same snowy couple on TV, yawning but smiling, a big bowl of popcorn. Medium shot."
+  },
+  {
+   "id": "library",
+   "prompt": "The producer walks down an enormous warehouse aisle with tall shelves packed with film reels and movie cases, stretching into the distance. Wide shot."
+  },
+  {
+   "id": "cruise",
+   "prompt": "A big white cruise ship decorated with Christmas lights and a giant wreath on the bow, sailing on turquoise tropical water with palm trees on the shore. Wide shot."
+  },
+  {
+   "id": "waitlist",
+   "prompt": "A very long line of adults with suitcases and Santa hats at a sunny cruise port, snaking into the distance; Sam stands at the very end of the line holding a suitcase, sighing. Wide shot."
+  },
+  {
+   "id": "festival",
+   "prompt": "A Christmas festival in a city plaza at night with booths and lights; a velvet rope separates a glowing VIP lounge; Maya peeks over the rope curiously. Medium shot."
+  },
+  {
+   "id": "snowglobe",
+   "prompt": "A snow globe holding a tiny snowy town with a gazebo sits on a wooden table; a crack runs across the glass and a drop of water leaks out. Close-up."
+  },
+  {
+   "id": "cablecut",
+   "prompt": "Sam cuts a thick black TV cable with big scissors behind an old cable box, while Maya on the couch holds up a tablet, smiling. Medium shot."
+  },
+  {
+   "id": "emptycouch",
+   "prompt": "A row of many armchairs and couches in front of one TV, most of them empty, only a few people sitting far apart; dim light. Wide shot."
+  },
+  {
+   "id": "morecameras",
+   "prompt": "The producer runs between three film sets at once on a snowy street, three cameras rolling, three different couples about to kiss; busy and funny. Wide shot."
+  },
+  {
+   "id": "phone",
+   "prompt": "Maya lies on the couch under a blanket watching the snowy couple on a tablet, no logo, cozy lamp light. Medium shot."
+  },
+  {
+   "id": "ending",
+   "prompt": "Maya and Sam cuddled on the couch under a blanket with a popcorn bowl, the TV shows the snowy couple kissing; Christmas tree glowing; both smile. Wide shot."
+  }
+ ]
+}

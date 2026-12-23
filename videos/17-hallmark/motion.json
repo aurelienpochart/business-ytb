@@ -1,0 +1,110 @@
+{
+ "_doc": "Plans animés (pipeline/cartoon_motion.py, Veo 3.1 Lite image -> vidéo, 4 s). Une entrée par illustration animée.",
+ "seconds": 4,
+ "clips": [
+  {
+   "id": "couch",
+   "prompt": "Maya clicks the remote and bounces happily on the couch, Sam smiles and shakes his head slowly; the Christmas tree lights twinkle."
+  },
+  {
+   "id": "citygirl",
+   "prompt": "The heroine keeps walking fast, talking on the phone and sipping her coffee; people pass behind her."
+  },
+  {
+   "id": "townsnow",
+   "prompt": "Snow falls gently on the small town street, the string lights twinkle."
+  },
+  {
+   "id": "treefarm",
+   "prompt": "The flannel guy walks forward carrying the tree, turns his head and smiles; snow falls."
+  },
+  {
+   "id": "kiss",
+   "prompt": "The heroine and the flannel guy slowly lean closer and kiss as snowflakes fall around them; lights twinkle."
+  },
+  {
+   "id": "wall34",
+   "prompt": "Maya slowly turns her head along the wall of screens, mouth open; the screens flicker gently."
+  },
+  {
+   "id": "lookalike",
+   "prompt": "Sam moves the two cases back and forth, squinting, then shrugs."
+  },
+  {
+   "id": "pricetag",
+   "prompt": "The producer lifts the price tag a little higher and winks; the tag swings on its string."
+  },
+  {
+   "id": "shoot",
+   "prompt": "The camera dolly glides slowly, the producer clicks her stopwatch, the two actors turn toward each other."
+  },
+  {
+   "id": "vancouver",
+   "prompt": "Rain falls, clouds drift over the mountains, a truck's lights blink."
+  },
+  {
+   "id": "fakesnow",
+   "prompt": "The snow machine blows white flakes onto the sidewalk; the producer nods and gives a thumbs-up."
+  },
+  {
+   "id": "laundry",
+   "prompt": "Maya folds a towel, glances at her phone, then looks up at the TV and smiles."
+  },
+  {
+   "id": "tvon",
+   "prompt": "The TV glow flickers softly in the empty room, the tree lights twinkle."
+  },
+  {
+   "id": "adman",
+   "prompt": "The ad man spreads his arms with the shopping bags and laughs, bags swinging."
+  },
+  {
+   "id": "giftlist",
+   "prompt": "Sam lets the list unroll further to the floor, Maya's eyes widen at the credit card."
+  },
+  {
+   "id": "mall",
+   "prompt": "Shoppers walk past with bags, the big tree lights twinkle."
+  },
+  {
+   "id": "rerun",
+   "prompt": "Sam yawns, then smiles and eats popcorn while watching."
+  },
+  {
+   "id": "cruise",
+   "prompt": "The ship sails slowly forward on the water, the Christmas lights twinkle, palm trees sway."
+  },
+  {
+   "id": "waitlist",
+   "prompt": "The line shuffles forward one tiny step; Sam sighs and sets down his suitcase."
+  },
+  {
+   "id": "festival",
+   "prompt": "Maya stands on her toes to peek over the rope; the festival lights twinkle."
+  },
+  {
+   "id": "snowglobe",
+   "prompt": "The crack spreads slowly across the glass and a drop of water slides down; snow swirls inside."
+  },
+  {
+   "id": "cablecut",
+   "prompt": "Sam snips the cable with the scissors; Maya laughs and waves the tablet."
+  },
+  {
+   "id": "emptycouch",
+   "prompt": "The few people shift in their seats; the TV light flickers on the empty chairs."
+  },
+  {
+   "id": "morecameras",
+   "prompt": "The producer hurries from one camera to the next, pointing and waving."
+  },
+  {
+   "id": "phone",
+   "prompt": "Maya pulls the blanket up and smiles at the tablet; the lamp light glows."
+  },
+  {
+   "id": "ending",
+   "prompt": "Maya rests her head on Sam's shoulder, they both smile as the TV couple kisses; the tree lights twinkle."
+  }
+ ]
+}
