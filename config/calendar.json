@@ -327,6 +327,12 @@
     },
     {
       "kind": "short",
+      "folder": "videos/shorts-originaux/27-ruby-tuesday",
+      "video_id": "01mgqmMWmDc",
+      "publish_at": "2026-12-25T17:00:00Z"
+    },
+    {
+      "kind": "short",
       "folder": "videos/shorts-originaux/25-returns-apple",
       "video_id": "Kc_j1Pa6-6Q",
       "publish_at": "2026-12-27T17:00:00Z"
