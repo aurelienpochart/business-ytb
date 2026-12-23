@@ -15,17 +15,20 @@
     {
       "folder": "videos/shorts-originaux/28-card-fees",
       "publish_at": "none",
-      "why": "aurelien 23/12 : Shorts en photos retirés, remplacés par des extraits des vidéos animées"
+      "why": "aurelien 23/12 : Shorts en photos retirés, remplacés par des extraits des vidéos animées",
+      "done": true
     },
     {
       "folder": "videos/shorts-originaux/27-ruby-tuesday",
       "publish_at": "none",
-      "why": "aurelien 23/12 : Shorts en photos retirés, remplacés par des extraits des vidéos animées"
+      "why": "aurelien 23/12 : Shorts en photos retirés, remplacés par des extraits des vidéos animées",
+      "done": true
     },
     {
       "folder": "videos/shorts-originaux/29-disney-ticket",
       "publish_at": "none",
-      "why": "aurelien 23/12 : Shorts en photos retirés, remplacés par des extraits des vidéos animées"
+      "why": "aurelien 23/12 : Shorts en photos retirés, remplacés par des extraits des vidéos animées",
+      "done": true
     }
   ]
 }
