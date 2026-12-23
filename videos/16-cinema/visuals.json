@@ -456,7 +456,7 @@
   "type": "scene",
   "props": {
    "id": "soldout",
-   "anim": 4
+   "move": "in"
   }
  },
  {
@@ -871,7 +871,7 @@
   "type": "scene",
   "props": {
    "id": "memefans",
-   "anim": 4
+   "move": "in"
   }
  },
  {

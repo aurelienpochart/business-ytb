@@ -1,5 +1,5 @@
 {
- "_doc": "Plans animés (pipeline/cartoon_motion.py, Veo 3.1 Lite image -> vidéo, 4 s, 1080p, muet). Une entrée par illustration utilisée en plan. Retirés le 22/12 : gate, crowd, rush (Veo refuse les images avec des enfants : réglage « allow_adult ») et dark (éclairs et texte inventés).",
+ "_doc": "Plans animés (pipeline/cartoon_motion.py, Veo 3.1 Lite image -> vidéo, 4 s, 1080p, muet). Une entrée par illustration utilisée en plan. Retirés le 22/12 : gate, crowd, rush (Veo refuse les images avec des enfants : réglage « allow_adult ») et dark (éclairs et texte inventés). Retirés le 23/12 : soldout, memefans (refus Veo, foules), gardés en image fixe.",
  "seconds": 4,
  "clips": [
   {
@@ -127,10 +127,6 @@
    "prompt": "The manager sweeps his arm proudly along the shelf, the buckets gleam and a few popcorn pieces pop out of the top."
   },
   {
-   "id": "soldout",
-   "prompt": "The fans surge forward with outstretched arms while the manager lifts the last bucket higher over his head, startled."
-  },
-  {
    "id": "premium",
    "prompt": "Maya and Sam lean back in amazement, their hair waving in the gust of sound, the giant screen colors shimmer."
   },
@@ -141,10 +137,6 @@
   {
    "id": "closed",
    "prompt": "The manager slowly sweeps the floor, dust drifts in the single beam of light."
-  },
-  {
-   "id": "memefans",
-   "prompt": "The people cheer and raise their fists, the little rocket doodles fly upward."
   },
   {
    "id": "debt",
