@@ -1,36 +1,40 @@
 1
-00:00:00,250 --> 00:00:03,262
+00:00:00,250 --> 00:00:03,250
 Now, a theater is an expensive box.
 
 2
-00:00:03,262 --> 00:00:07,480
+00:00:03,250 --> 00:00:07,450
 Giant rooms, giant screens, prime spots in malls.
 
 3
-00:00:07,480 --> 00:00:09,890
+00:00:07,450 --> 00:00:09,850
 And most of them are rented.
 
 4
-00:00:10,340 --> 00:00:14,573
+00:00:10,300 --> 00:00:15,001
 AMC's rent last quarter: two hundred and twenty-one million dollars.
 
 5
-00:00:14,573 --> 00:00:19,740
+00:00:15,001 --> 00:00:20,740
 That's almost two and a half million dollars a day, whether anyone shows up or not.
 
 6
-00:00:20,190 --> 00:00:23,710
+00:00:21,190 --> 00:00:25,230
 What the snack bar kept would cover that rent twice over.
 
 7
-00:00:24,160 --> 00:00:26,608
+00:00:25,680 --> 00:00:27,936
 So here's how the building really works.
 
 8
-00:00:26,608 --> 00:00:28,199
+00:00:27,936 --> 00:00:29,402
 The ticket opens the door.
 
 9
-00:00:28,199 --> 00:00:30,280
+00:00:29,402 --> 00:00:31,320
 The snack bar keeps the lights on.
+
+10
+00:00:31,770 --> 00:00:32,020
+So how do you get more out of the same box?
 
