@@ -169,6 +169,9 @@ def main():
     subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-i", str(build / "short.mp4"), "-vf", "scale=720:1280",
                     "-c:v", "libx264", "-crf", "26", "-preset", "slow", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart",
                     str(build / "preview.mp4")], check=True)
+    music = long_dir / "build" / "music.json"  # même musique (Lyria) que la vidéo longue : mention IA dans la description
+    if music.exists():
+        (build / "music.json").write_text(music.read_text())
     (build / "extract.json").write_text(json.dumps({"from": cfg["from"], "to": cfg["to"], "start": round(t0, 3),
                                                     "end": round(t1, 3), "seconds": round(dur, 2)}, indent=2) + "\n")
     print(f"{short} : {dur:.1f} s ({t0:.2f} -> {t1:.2f} de la vidéo longue), {len(cues)} sous-titres")
