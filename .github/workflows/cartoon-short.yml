@@ -5,6 +5,10 @@ name: Short tiré d'une vidéo animée (sans régénération)
 # (artefact « video-finale » du run add-music, gardé 30 jours) et le remonte en vertical
 # (pipeline/cartoon_short.py). Ensuite : upload-short.yml avec le même dossier.
 on:
+  # Le push de ce fichier sert seulement à enregistrer le workflow (le job ne tourne qu'à la main).
+  push:
+    paths:
+      - .github/workflows/cartoon-short.yml
   workflow_dispatch:
     inputs:
       short:
@@ -24,6 +28,7 @@ concurrency:
 
 jobs:
   short:
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
