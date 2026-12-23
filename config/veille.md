@@ -99,3 +99,21 @@ Sources : analytics/veille.md du 21/12 (14 chaînes de référence, 10 recherche
 - **Miniature** : tester une photo pleine image + 2 à 5 mots d'émotion, à côté de la variante duel ; garder la plus lisible à 320 x 180.
 - **Shorts** : sur une série de 3, en faire au moins 1 « astuce ou piège côté client expliqué par l'économie » (ce que la marque ne dit pas, comment payer moins), toujours sourcé et sans conseil financier.
 - Règle « Emballage d'abord » de BOUCLE.md : elle interdit « What Really Went Wrong at X » et « Rise and Fall ». La veille montre que ces formats marchent encore chez Company Man et Mr. Company, mais ce sont leurs séries : on prend la tension au présent (« is struggling », « gets worse »), pas leur formule.
+
+## 23/12/2026 (boucle du mercredi, pas de vidéo longue)
+
+Sources : analytics/veille.md du 23/12, recherches web (NRN, Nilson/MPC, Disney).
+
+### Constats
+
+1. **Les chaînes de restaurants en chute restent le sujet n° 1** : Mr. Company « The Shocking Collapse of Wingstop » 728 k en 5 jours (153 k/jour, 11,9x) ; Michael Girdley « The rise and fall of Wingstop » 697 k ; Hungerwise « Every Restaurant Chain That Completely Self-Destructed » 348 k ; In Plain Bite « 9 Big US Restaurant Chains Got Too Pricey — Then Trouble Came » 306 k ; Casey Simpson « Restaurants Got TOO EXPENSIVE… Now They're Paying The Price. » 399 k. Même tension partout : trop cher, donc les clients partent.
+2. **Economics Decoded confirme le paradoxe d'expérience** : « Winning a Car on The Price Is Right Comes With a Bill » 114 k en 7 jours (81x) ; « The True Price of Skipping Lines at Disney World » 21 k. Le « coût caché d'un moment connu » marche encore, avec un titre sans chiffre.
+3. **Courses et prix** : « Americans Are Suddenly Ditching SODA And Snacks… » 702 k ; « What the heck is happening to our groceries? » 594 k ; « The $7 Bag of Air That Backfired on Doritos » 295 k (MarketMajors, 9 min 40). La rétractation (shrinkflation) revient dans 3 vidéos du top.
+4. **Shorts** : toujours du divertissement et des astuces (Zack D. Films 34,8 M, Starbucks Bearista, Costco), aucun Short de chiffre d'entreprise dans le top 30.
+
+### Ce que la boucle en fait aujourd'hui
+
+- Short 27 : Ruby Tuesday (actualité NRN du 21/12), même famille que Wingstop/« restaurants too pricey », angle à nous (893 → 134 restaurants, ventes 1,58 Md$ → 274 M$).
+- Short 28 : « piège côté client » (frais de carte payés aussi en espèces), comme demandé le 21/12.
+- Short 29 : Disney World 3,50 $ → 209 $, de la famille « le vrai prix d'une expérience connue » (Economics Decoded, Disney).
+- Pour la prochaine vidéo longue (boucle du 02/01) : candidats « Why [chaîne de restaurants assis] is disappearing » ou la rétractation des paquets (Doritos est pris ; prendre une autre marque et un autre chiffre). Dissection image et son reportée à cette boucle-là (pas de vidéo longue aujourd'hui).
