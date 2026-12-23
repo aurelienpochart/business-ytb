@@ -3,12 +3,14 @@
     {
       "folder": "videos/15-returns",
       "publish_at": "none",
-      "why": "aurelien 23/12 : plus de vidéo non animée au planning"
+      "why": "aurelien 23/12 : plus de vidéo non animée au planning",
+      "done": true
     },
     {
       "folder": "videos/shorts-originaux/25-returns-apple",
       "publish_at": "none",
-      "why": "lié à la vidéo 15, qui n'a plus de date"
+      "why": "lié à la vidéo 15, qui n'a plus de date",
+      "done": true
     },
     {
       "folder": "videos/shorts-originaux/28-card-fees",
