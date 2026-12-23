@@ -39,7 +39,8 @@
     {
       "folder": "videos/16-cinema/shorts/2",
       "publish_at": "2027-01-05T17:00:00Z",
-      "why": "deux Shorts le même jour (envois simultanés)"
+      "why": "deux Shorts le même jour (envois simultanés)",
+      "done": true
     }
   ]
 }
