@@ -118,5 +118,50 @@
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,
   "prompt": "Maya rests her head on Sam's shoulder, they both smile as the TV couple kisses; the tree lights twinkle."
+ },
+ "cardshop": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The two brothers hand a card across the counter and smile, snow falls outside the window."
+ },
+ "tvopera": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The couple leans in toward the little TV, the singer on screen moves, the candles flicker."
+ },
+ "cardtotv": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The glowing screen rises a little higher out of the card, sparkles drift upward."
+ },
+ "writer": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The writer types fast, stops, rubs her eyes, sips her coffee."
+ },
+ "blanket": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The crew members shake out the white blanket and let it settle on the grass; the camera slowly pans."
+ },
+ "oldfriends": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya waves, the heroine on screen waves back and smiles."
+ },
+ "channelflip": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Sam clicks the remote twice, then stops and smiles at the screen."
+ },
+ "stadium": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The fans wave and cheer, snow falls, the couple smiles at each other."
+ },
+ "rivals": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The screens float slowly around Sam, he turns his head from one to another."
  }
 }
