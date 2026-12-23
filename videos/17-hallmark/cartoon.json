@@ -92,7 +92,7 @@
   },
   {
    "id": "mall",
-   "prompt": "A busy shopping mall at Christmas, adults carrying bags, big red sale banners with no text, a giant Christmas tree in the center. Wide shot."
+   "prompt": "A busy shopping mall at Christmas, only adults (no children at all) carrying shopping bags, big red sale banners with no text, a giant Christmas tree in the center. Wide shot."
   },
   {
    "id": "calendar",
@@ -141,6 +141,54 @@
   {
    "id": "ending",
    "prompt": "Maya and Sam cuddled on the couch under a blanket with a popcorn bowl, the TV shows the snowy couple kissing; Christmas tree glowing; both smile. Wide shot."
+  },
+  {
+   "id": "cardshop",
+   "prompt": "A small old-fashioned greeting card shop in the 1910s: two cheerful brothers in waistcoats and flat caps arrange colorful cards on a wooden counter, warm lamp light, snowy street through the window. Medium shot."
+  },
+  {
+   "id": "tvopera",
+   "prompt": "A 1950s living room on Christmas Eve: an adult couple in 1950s clothes sit on a sofa watching a small black-and-white TV that shows an opera singer in a robe, candles and a small tree. Medium shot."
+  },
+  {
+   "id": "cardtotv",
+   "prompt": "A Christmas greeting card standing open on a wooden table; out of the card rises a glowing TV screen showing the snowy couple about to kiss, magical sparkles. Close-up."
+  },
+  {
+   "id": "clapper",
+   "prompt": "The producer holds up a blank film clapperboard in one hand and a stopwatch in the other on a snowy small-town set, looking rushed but determined. Medium shot."
+  },
+  {
+   "id": "writer",
+   "prompt": "A tired screenwriter (woman in her 30s, messy bun, oversized cardigan) types on a laptop at a small kitchen table late at night, mug of coffee, a few crumpled papers. Medium shot."
+  },
+  {
+   "id": "blanket",
+   "prompt": "Sunny autumn day: crew members spread big white blankets over green grass in front of a small house while a camera with a big soft lens films; the producer gives directions. Wide shot."
+  },
+  {
+   "id": "oldfriends",
+   "prompt": "Maya on the couch waves happily at the TV, where the heroine on screen waves back at her like an old friend. Medium shot."
+  },
+  {
+   "id": "channelflip",
+   "prompt": "Sam on the couch flips channels with the remote, bored, then stops and smiles when the TV shows the cozy snowy town. Medium shot."
+  },
+  {
+   "id": "sports",
+   "prompt": "Sam on the couch in a plain red football jersey with no logo, holding a foam finger, cheering at the TV; Maya next to him laughs with a mug of cocoa. Medium shot."
+  },
+  {
+   "id": "stadium",
+   "prompt": "A snowy football stadium full of fans in red; in the middle of the field the heroine and the flannel guy hold hands while football players in plain red uniforms without logos cheer around them. Wide shot."
+  },
+  {
+   "id": "rivals",
+   "prompt": "Sam stands surrounded by many floating TV screens, tablets and phones, each showing a different Christmas couple in the snow; he looks overwhelmed. Wide shot."
+  },
+  {
+   "id": "squeeze",
+   "prompt": "The producer opens a tiny paper envelope of money and shakes it upside down; only one coin falls out; she sighs. Medium shot."
   }
  ]
 }

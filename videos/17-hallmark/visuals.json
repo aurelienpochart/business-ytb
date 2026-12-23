@@ -524,8 +524,7 @@
   "at": "c5p1",
   "type": "scene",
   "props": {
-   "id": "giftlist",
-   "anim": 4
+   "id": "giftlist"
   }
  },
  {
@@ -575,8 +574,7 @@
   "type": "scene",
   "props": {
    "id": "mall",
-   "caption": "PEAK SHOPPING SEASON",
-   "anim": 4
+   "caption": "PEAK SHOPPING SEASON"
   },
   "after": "right when stores"
  },

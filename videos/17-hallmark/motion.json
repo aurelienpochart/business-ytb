@@ -1,5 +1,5 @@
 {
- "_doc": "Plans animés (pipeline/cartoon_motion.py, Veo 3.1 Lite image -> vidéo, 4 s). Une entrée par illustration animée.",
+ "_doc": "Plans animés (pipeline/cartoon_motion.py, Veo 3.1 Lite image -> vidéo, 4 s). Une entrée par illustration animée. Retirés le 23/12 : mall (enfants dans l'image, refus Veo) et giftlist (refus Veo), gardés en plans fixes.",
  "seconds": 4,
  "clips": [
   {
@@ -59,14 +59,6 @@
    "prompt": "The ad man spreads his arms with the shopping bags and laughs, bags swinging."
   },
   {
-   "id": "giftlist",
-   "prompt": "Sam lets the list unroll further to the floor, Maya's eyes widen at the credit card."
-  },
-  {
-   "id": "mall",
-   "prompt": "Shoppers walk past with bags, the big tree lights twinkle."
-  },
-  {
    "id": "rerun",
    "prompt": "Sam yawns, then smiles and eats popcorn while watching."
   },
@@ -105,6 +97,54 @@
   {
    "id": "ending",
    "prompt": "Maya rests her head on Sam's shoulder, they both smile as the TV couple kisses; the tree lights twinkle."
+  },
+  {
+   "id": "cardshop",
+   "prompt": "The two brothers hand a card across the counter and smile, snow falls outside the window."
+  },
+  {
+   "id": "tvopera",
+   "prompt": "The couple leans in toward the little TV, the singer on screen moves, the candles flicker."
+  },
+  {
+   "id": "cardtotv",
+   "prompt": "The glowing screen rises a little higher out of the card, sparkles drift upward."
+  },
+  {
+   "id": "clapper",
+   "prompt": "The producer snaps the clapperboard shut and clicks the stopwatch."
+  },
+  {
+   "id": "writer",
+   "prompt": "The writer types fast, stops, rubs her eyes, sips her coffee."
+  },
+  {
+   "id": "blanket",
+   "prompt": "The crew members shake out the white blanket and let it settle on the grass; the camera slowly pans."
+  },
+  {
+   "id": "oldfriends",
+   "prompt": "Maya waves, the heroine on screen waves back and smiles."
+  },
+  {
+   "id": "channelflip",
+   "prompt": "Sam clicks the remote twice, then stops and smiles at the screen."
+  },
+  {
+   "id": "sports",
+   "prompt": "Sam pumps the foam finger in the air and cheers, Maya laughs."
+  },
+  {
+   "id": "stadium",
+   "prompt": "The fans wave and cheer, snow falls, the couple smiles at each other."
+  },
+  {
+   "id": "rivals",
+   "prompt": "The screens float slowly around Sam, he turns his head from one to another."
+  },
+  {
+   "id": "squeeze",
+   "prompt": "The producer shakes the envelope, one coin drops out, she sighs."
   }
  ]
 }
