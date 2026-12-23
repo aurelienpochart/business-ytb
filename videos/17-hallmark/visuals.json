@@ -246,8 +246,7 @@
   "at": "c2p2",
   "type": "scene",
   "props": {
-   "id": "clapper",
-   "anim": 4
+   "id": "clapper"
   }
  },
  {

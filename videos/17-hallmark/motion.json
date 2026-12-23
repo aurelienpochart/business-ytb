@@ -55,10 +55,6 @@
    "prompt": "The TV glow flickers softly in the empty room, the tree lights twinkle."
   },
   {
-   "id": "adman",
-   "prompt": "The ad man spreads his arms with the shopping bags and laughs, bags swinging."
-  },
-  {
    "id": "rerun",
    "prompt": "Sam yawns, then smiles and eats popcorn while watching."
   },
@@ -111,10 +107,6 @@
    "prompt": "The glowing screen rises a little higher out of the card, sparkles drift upward."
   },
   {
-   "id": "clapper",
-   "prompt": "The producer snaps the clapperboard shut and clicks the stopwatch."
-  },
-  {
    "id": "writer",
    "prompt": "The writer types fast, stops, rubs her eyes, sips her coffee."
   },
@@ -128,7 +120,7 @@
   },
   {
    "id": "channelflip",
-   "prompt": "Sam clicks the remote twice, then stops and smiles at the screen."
+   "prompt": "Sam clicks the remote once, then lowers it and smiles at the screen; static camera."
   },
   {
    "id": "sports",
@@ -141,10 +133,6 @@
   {
    "id": "rivals",
    "prompt": "The screens float slowly around Sam, he turns his head from one to another."
-  },
-  {
-   "id": "squeeze",
-   "prompt": "The producer shakes the envelope, one coin drops out, she sighs."
   }
  ]
 }
