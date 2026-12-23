@@ -289,8 +289,8 @@
   "at": "c2p4",
   "type": "big",
   "props": {
-   "number": "$200K–300K",
-   "label": "BACK IN TAX CREDITS",
+   "number": "$200K+",
+   "label": "BACK IN TAX CREDITS (UP TO $300K)",
    "kicker": "ON A SMALL MOVIE",
    "color": "teal",
    "source": "Vancouver Magazine"
@@ -622,12 +622,114 @@
   "at": "c6p0",
   "type": "scene",
   "props": {
+   "id": "adman",
+   "caption": "DOES THE MATH WORK?",
+   "move": "in"
+  }
+ },
+ {
+  "at": "c6p1",
+  "type": "calc",
+  "props": {
+   "title": "HALLMARK CHANNEL, 2017 (ESTIMATE)",
+   "rows": [
+    {
+     "label": "AD REVENUE, FULL YEAR",
+     "value": "≈ $390M"
+    }
+   ],
+   "side": "adman",
+   "source": "S&P Global estimate via Marketplace"
+  }
+ },
+ {
+  "at": "c6p2",
+  "type": "calc",
+  "props": {
+   "title": "ONE HOLIDAY SEASON (ROUGH MATH)",
+   "rows": [
+    {
+     "label": "AD REVENUE, FULL YEAR",
+     "value": "≈ $390M"
+    },
+    {
+     "label": "× ABOUT 1/3 FROM THE HOLIDAYS",
+     "value": "≈ $130M",
+     "color": "teal"
+    }
+   ],
+   "source": "S&P Global estimate via Marketplace; Adweek estimate"
+  }
+ },
+ {
+  "at": "c6p3",
+  "type": "calc",
+  "props": {
+   "title": "MAKING THE MOVIES, 2017",
+   "rows": [
+    {
+     "label": "NEW HOLIDAY MOVIES",
+     "value": "≈ 33"
+    },
+    {
+     "label": "× ABOUT $2M EACH",
+     "value": "≈ $66M",
+     "color": "coral"
+    }
+   ],
+   "source": "Business Insider via Marketplace and Cheatsheet"
+  }
+ },
+ {
+  "at": "c6p4",
+  "type": "compare",
+  "props": {
+   "title": "ONE SEASON, ROUGH MATH",
+   "left": {
+    "value": "≈ $130M",
+    "label": "HOLIDAY ADS",
+    "color": "teal"
+   },
+   "right": {
+    "value": "≈ $66M",
+    "label": "MAKING THE MOVIES",
+    "color": "coral"
+   },
+   "source": "Estimates, 2017"
+  }
+ },
+ {
+  "at": "c6p4",
+  "type": "big",
+  "after": "And that's before",
+  "props": {
+   "number": "≈ 2 : 1",
+   "label": "ADS PER DOLLAR SPENT",
+   "kicker": "BEFORE RERUNS AND STREAMING",
+   "color": "teal",
+   "source": "Estimates, 2017",
+   "cut": true
+  }
+ },
+ {
+  "at": "c6p5",
+  "type": "scene",
+  "props": {
+   "id": "morecameras",
+   "caption": "ROUGH MATH, NOT OFFICIAL",
+   "move": "in"
+  }
+ },
+ {
+  "at": "c7p0",
+  "type": "scene",
+  "props": {
    "id": "rerun",
    "anim": 4
   }
  },
  {
-  "at": "c6p1",
+  "at": "c7p1",
   "type": "scene",
   "props": {
    "id": "rerun",
@@ -636,7 +738,7 @@
   }
  },
  {
-  "at": "c6p2",
+  "at": "c7p2",
   "type": "compare",
   "props": {
    "title": "ONE MOVIE",
@@ -654,7 +756,7 @@
   }
  },
  {
-  "at": "c6p3",
+  "at": "c7p3",
   "type": "scene",
   "props": {
    "id": "cruise",
@@ -662,7 +764,7 @@
   }
  },
  {
-  "at": "c6p3",
+  "at": "c7p3",
   "type": "calc",
   "props": {
    "title": "THE HALLMARK CHRISTMAS CRUISE",
@@ -687,7 +789,7 @@
   "after": "cabins from"
  },
  {
-  "at": "c6p3",
+  "at": "c7p3",
   "type": "scene",
   "props": {
    "id": "waitlist",
@@ -697,7 +799,7 @@
   "after": "seventy thousand"
  },
  {
-  "at": "c6p3",
+  "at": "c7p3",
   "type": "scene",
   "props": {
    "id": "festival",
@@ -706,7 +808,7 @@
   "after": "A Christmas festival"
  },
  {
-  "at": "c6p3",
+  "at": "c7p3",
   "type": "big",
   "props": {
    "number": "$699",
@@ -718,7 +820,7 @@
   "after": "six hundred and ninety-nine"
  },
  {
-  "at": "c6p4",
+  "at": "c7p4",
   "type": "scene",
   "props": {
    "id": "pricetag",
@@ -729,7 +831,7 @@
   }
  },
  {
-  "at": "c7p0",
+  "at": "c8p0",
   "type": "scene",
   "props": {
    "id": "sports",
@@ -738,7 +840,7 @@
   }
  },
  {
-  "at": "c7p1",
+  "at": "c8p1",
   "type": "big",
   "props": {
    "number": "24%",
@@ -749,7 +851,7 @@
   }
  },
  {
-  "at": "c7p1",
+  "at": "c8p1",
   "type": "scene",
   "props": {
    "id": "sports",
@@ -760,7 +862,7 @@
   "after": "more than half"
  },
  {
-  "at": "c7p2",
+  "at": "c8p2",
   "type": "scene",
   "props": {
    "id": "stadium",
@@ -768,7 +870,7 @@
   }
  },
  {
-  "at": "c7p2",
+  "at": "c8p2",
   "type": "scene",
   "props": {
    "id": "stadium",
@@ -779,7 +881,7 @@
   "after": "more than five hundred"
  },
  {
-  "at": "c7p3",
+  "at": "c8p3",
   "type": "scene",
   "props": {
    "id": "couch",
@@ -789,7 +891,7 @@
   }
  },
  {
-  "at": "c8p0",
+  "at": "c9p0",
   "type": "scene",
   "props": {
    "id": "rivals",
@@ -797,7 +899,7 @@
   }
  },
  {
-  "at": "c8p1",
+  "at": "c9p1",
   "type": "big",
   "props": {
    "number": "169",
@@ -808,7 +910,7 @@
   }
  },
  {
-  "at": "c8p1",
+  "at": "c9p1",
   "type": "scene",
   "props": {
    "id": "rivals",
@@ -819,7 +921,7 @@
   "after": "about five and a half"
  },
  {
-  "at": "c8p2",
+  "at": "c9p2",
   "type": "scene",
   "props": {
    "id": "morecameras",
@@ -827,14 +929,14 @@
   }
  },
  {
-  "at": "c8p3",
+  "at": "c9p3",
   "type": "scene",
   "props": {
    "id": "squeeze"
   }
  },
  {
-  "at": "c8p3",
+  "at": "c9p3",
   "type": "scene",
   "props": {
    "id": "squeeze",
@@ -845,7 +947,7 @@
   "after": "the price networks pay"
  },
  {
-  "at": "c8p4",
+  "at": "c9p4",
   "type": "scene",
   "props": {
    "id": "plan",
@@ -854,7 +956,7 @@
   }
  },
  {
-  "at": "c9p0",
+  "at": "c10p0",
   "type": "scene",
   "props": {
    "id": "snowglobe",
@@ -863,7 +965,7 @@
   }
  },
  {
-  "at": "c9p1",
+  "at": "c10p1",
   "type": "scene",
   "props": {
    "id": "cablecut",
@@ -871,7 +973,7 @@
   }
  },
  {
-  "at": "c9p1",
+  "at": "c10p1",
   "type": "bars",
   "props": {
    "title": "WATCHED A HALLMARK MOVIE OVER THE HOLIDAYS",
@@ -894,7 +996,7 @@
   "after": "During the holidays"
  },
  {
-  "at": "c9p2",
+  "at": "c10p2",
   "type": "big",
   "props": {
    "number": "−55%",
@@ -906,7 +1008,7 @@
   }
  },
  {
-  "at": "c9p2",
+  "at": "c10p2",
   "type": "scene",
   "props": {
    "id": "emptycouch",
@@ -915,7 +1017,7 @@
   "after": "gone in three years"
  },
  {
-  "at": "c9p3",
+  "at": "c10p3",
   "type": "scene",
   "props": {
    "id": "morecameras",
@@ -923,7 +1025,7 @@
   }
  },
  {
-  "at": "c9p3",
+  "at": "c10p3",
   "type": "compare",
   "props": {
    "title": "NEW HALLMARK CHRISTMAS MOVIES",
@@ -942,7 +1044,7 @@
   "after": "Thirty-four this season"
  },
  {
-  "at": "c9p4",
+  "at": "c10p4",
   "type": "scene",
   "props": {
    "id": "phone",
@@ -950,7 +1052,7 @@
   }
  },
  {
-  "at": "c9p4",
+  "at": "c10p4",
   "type": "big",
   "props": {
    "number": "+31%",
@@ -961,7 +1063,7 @@
   "after": "grew thirty-one"
  },
  {
-  "at": "c9p5",
+  "at": "c10p5",
   "type": "scene",
   "props": {
    "id": "morecameras",
@@ -970,7 +1072,7 @@
   }
  },
  {
-  "at": "c10p0",
+  "at": "c11p0",
   "type": "scene",
   "props": {
    "id": "ending",
@@ -978,7 +1080,7 @@
   }
  },
  {
-  "at": "c10p1",
+  "at": "c11p1",
   "type": "steps",
   "props": {
    "title": "WHO GETS WHAT",
@@ -992,7 +1094,7 @@
   }
  },
  {
-  "at": "c10p2",
+  "at": "c11p2",
   "type": "scene",
   "props": {
    "id": "cardtotv",
@@ -1000,7 +1102,7 @@
   }
  },
  {
-  "at": "c10p3",
+  "at": "c11p3",
   "type": "scene",
   "props": {
    "id": "kiss",
@@ -1009,7 +1111,7 @@
   }
  },
  {
-  "at": "c10p4",
+  "at": "c11p4",
   "type": "scene",
   "props": {
    "id": "ending",

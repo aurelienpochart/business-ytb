@@ -87,7 +87,21 @@ And the crowd is real. Back in twenty seventeen, the opening weekend of Countdow
 
 That's why the season starts in mid-October now, ten weeks of Christmas before Christmas. [H1] An old estimate from Adweek said about a third of the channels' yearly ad money came from the holidays. [H4]
 
-## 6. The movie that never stops paying
+## 6. Does the math work?
+
+So does it pay off? Hallmark doesn't publish its numbers, so let's do rough math with older estimates.
+
+Back in twenty seventeen, S&P Global estimated the Hallmark Channel took in about three hundred and ninety million dollars in ad revenue for the year. [H3]
+
+If about a third of that came from the holidays, that's roughly a hundred and thirty million dollars from one season. [H4]
+
+That same season, Hallmark premiered about thirty-three new holiday movies. At about two million each, that's around sixty-six million dollars. [H3]
+
+Roughly two dollars of holiday ads for every dollar spent making the movies. And that's before the reruns, the streaming app and the cruises.
+
+It's rough math, not an official number. But it shows why Hallmark keeps making more.
+
+## 7. The movie that never stops paying
 
 And a Hallmark movie doesn't get used once.
 
@@ -99,7 +113,7 @@ Then the movies sell everything else. A Hallmark Christmas cruise, with cabins f
 
 The movie is the product. It's also the ad.
 
-## 7. Chasing the guys on the couch
+## 8. Chasing the guys on the couch
 
 There's one more viewer Hallmark wants. Sam.
 
@@ -109,7 +123,7 @@ So Hallmark went to where those viewers were. It shot a Christmas movie with the
 
 A football game and a Christmas romance in the same movie. Two audiences, one ad break.
 
-## 8. Everybody wants Christmas
+## 9. Everybody wants Christmas
 
 And Hallmark isn't alone anymore.
 
@@ -121,7 +135,7 @@ More movies chasing the same couch. And according to producers, the price networ
 
 So the budgets stay tight. And the formula stays the same, because the formula is what's affordable.
 
-## 9. The cable problem
+## 10. The cable problem
 
 But there's a crack in the snow globe.
 
@@ -135,7 +149,7 @@ Every new movie lands the next day on Hallmark plus, its own streaming app, whic
 
 When the movies are this cheap, you can afford to make more of them, even with fewer viewers.
 
-## 10. So who is the movie for?
+## 11. So who is the movie for?
 
 So picture Maya and Sam again, the kiss on screen, the snow falling right on cue.
 
