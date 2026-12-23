@@ -1,0 +1,124 @@
+[
+ {
+  "at": "p0",
+  "type": "shot",
+  "props": {
+   "photo": "tap",
+   "dim": 0.6,
+   "icon": "CreditCard",
+   "kicker": "Card fees paid by U.S. stores, 2025",
+   "number": "$198B",
+   "numberDelay": 0.05,
+   "color": "brick",
+   "label": "in one year",
+   "source": "Nilson Report, via Merchants Payments Coalition (Mar. 2026)"
+  }
+ },
+ {
+  "at": "p0",
+  "type": "shot",
+  "after": "Last year",
+  "props": {
+   "photo": "terminal",
+   "dim": 0.64,
+   "icon": "CreditCard",
+   "kicker": "Every tap",
+   "text": "The store pays *a fee.*"
+  }
+ },
+ {
+  "at": "p1",
+  "type": "shot",
+  "props": {
+   "photo": "cards",
+   "dim": 0.62,
+   "icon": "Percent",
+   "kicker": "Visa & Mastercard credit, average",
+   "number": "2.36%",
+   "numberDelay": {
+    "$t": "two point four percent",
+    "offset": -0.1
+   },
+   "color": "gold",
+   "label": "of what you spend",
+   "source": "Nilson Report, via Merchants Payments Coalition (Mar. 2026)"
+  }
+ },
+ {
+  "at": "p1",
+  "type": "shot",
+  "after": "Back in",
+  "props": {
+   "photo": "cards_pile",
+   "dim": 0.64,
+   "icon": "TrendingUp",
+   "kicker": "All card fees, 2009",
+   "number": "$62B",
+   "numberDelay": {
+    "$t": "sixty-two billion",
+    "offset": -0.1
+   },
+   "color": "teal",
+   "label": "now 3x that",
+   "source": "Nilson Report, via Merchants Payments Coalition (Mar. 2026)"
+  }
+ },
+ {
+  "at": "p2",
+  "type": "shot",
+  "props": {
+   "photo": "shelves",
+   "dim": 0.66,
+   "icon": "Tag",
+   "kicker": "Where the fee goes",
+   "text": "Into *every price.*"
+  }
+ },
+ {
+  "at": "p3",
+  "type": "shot",
+  "props": {
+   "photo": "checkout",
+   "dim": 0.64,
+   "icon": "Banknote",
+   "kicker": "Paying cash?",
+   "text": "Same price. *Same fee.*"
+  }
+ },
+ {
+  "at": "p3",
+  "type": "shot",
+  "after": "Just without",
+  "props": {
+   "photo": "cards_cash",
+   "dim": 0.64,
+   "icon": "Gift",
+   "kicker": "Card rewards",
+   "text": "Cash gets *none.*"
+  }
+ },
+ {
+  "at": "p4",
+  "type": "shot",
+  "props": {
+   "photo": "tap",
+   "dim": 0.62,
+   "icon": "Users",
+   "kicker": "Merchants' estimate, per family",
+   "number": "$1,200+",
+   "numberDelay": {
+    "$t": "twelve hundred",
+    "offset": -0.1
+   },
+   "color": "brick",
+   "label": "a year, hidden in prices",
+   "source": "Merchants Payments Coalition (Mar. 2026)"
+  }
+ },
+ {
+  "at": "p4",
+  "after": "One tap at a time",
+  "type": "endcard",
+  "props": {}
+ }
+]
