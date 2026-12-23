@@ -93,7 +93,7 @@
   "after": "the most important screen"
  },
  {
-  "at": "c1p0",
+  "at": "c2p0",
   "type": "scene",
   "props": {
    "id": "ticket",
@@ -101,7 +101,7 @@
   }
  },
  {
-  "at": "c1p0",
+  "at": "c2p0",
   "type": "big",
   "props": {
    "number": "$13.55",
@@ -113,7 +113,7 @@
   "after": "the average AMC ticket"
  },
  {
-  "at": "c1p1",
+  "at": "c2p1",
   "type": "scene",
   "props": {
    "id": "exec",
@@ -122,7 +122,7 @@
   }
  },
  {
-  "at": "c1p1",
+  "at": "c2p1",
   "type": "calc",
   "props": {
    "title": "ONE QUARTER OF TICKETS",
@@ -143,7 +143,7 @@
   "after": "AMC took in"
  },
  {
-  "at": "c1p2",
+  "at": "c2p2",
   "type": "calc",
   "props": {
    "rows": [
@@ -165,7 +165,7 @@
   }
  },
  {
-  "at": "c1p3",
+  "at": "c2p3",
   "type": "scene",
   "props": {
    "id": "bite",
@@ -173,7 +173,7 @@
   }
  },
  {
-  "at": "c1p3",
+  "at": "c2p3",
   "type": "scene",
   "props": {
    "id": "bite",
@@ -184,7 +184,7 @@
   "after": "The studio usually takes"
  },
  {
-  "at": "c1p4",
+  "at": "c2p4",
   "type": "scene",
   "props": {
    "id": "openline",
@@ -194,7 +194,7 @@
   }
  },
  {
-  "at": "c1p4",
+  "at": "c2p4",
   "type": "scene",
   "props": {
    "id": "gate",
@@ -203,7 +203,7 @@
   "after": "the theater keeps the smallest"
  },
  {
-  "at": "c2p0",
+  "at": "c3p0",
   "type": "scene",
   "props": {
    "id": "walk",
@@ -212,7 +212,7 @@
   }
  },
  {
-  "at": "c2p1",
+  "at": "c3p1",
   "type": "scene",
   "props": {
    "id": "counter",
@@ -220,7 +220,7 @@
   }
  },
  {
-  "at": "c2p1",
+  "at": "c3p1",
   "type": "calc",
   "props": {
    "title": "ONE QUARTER OF SNACKS",
@@ -241,7 +241,7 @@
   "after": "AMC sold"
  },
  {
-  "at": "c2p2",
+  "at": "c3p2",
   "type": "scene",
   "props": {
    "id": "kernels",
@@ -250,7 +250,7 @@
   }
  },
  {
-  "at": "c2p2",
+  "at": "c3p2",
   "type": "calc",
   "props": {
    "rows": [
@@ -274,7 +274,7 @@
   "after": "about eighteen cents"
  },
  {
-  "at": "c2p3",
+  "at": "c3p3",
   "type": "bars",
   "props": {
    "title": "WHAT THE THEATER KEEPS",
@@ -296,7 +296,7 @@
   }
  },
  {
-  "at": "c2p4",
+  "at": "c3p4",
   "type": "scene",
   "props": {
    "id": "tray",
@@ -304,7 +304,7 @@
   }
  },
  {
-  "at": "c2p4",
+  "at": "c3p4",
   "type": "compare",
   "props": {
    "title": "WHAT THE THEATER KEEPS FROM MAYA AND SAM",
@@ -325,7 +325,7 @@
   "after": "From their two tickets"
  },
  {
-  "at": "c2p5",
+  "at": "c3p5",
   "type": "bars",
   "props": {
    "title": "KEPT BY AMC, ONE QUARTER",
@@ -348,7 +348,7 @@
   "after": "Four hundred and seventy-seven"
  },
  {
-  "at": "c3p0",
+  "at": "c4p0",
   "type": "scene",
   "props": {
    "id": "mall",
@@ -357,7 +357,7 @@
   }
  },
  {
-  "at": "c3p0",
+  "at": "c4p0",
   "type": "scene",
   "props": {
    "id": "emptyroom",
@@ -367,7 +367,7 @@
   "after": "And most of them"
  },
  {
-  "at": "c3p1",
+  "at": "c4p1",
   "type": "scene",
   "props": {
    "id": "landlord",
@@ -376,7 +376,7 @@
   }
  },
  {
-  "at": "c3p1",
+  "at": "c4p1",
   "type": "big",
   "props": {
    "number": "$221M",
@@ -387,7 +387,7 @@
   "after": "AMC's rent"
  },
  {
-  "at": "c3p1",
+  "at": "c4p1",
   "type": "big",
   "props": {
    "number": "$2.4M",
@@ -399,7 +399,7 @@
   "after": "That's almost"
  },
  {
-  "at": "c3p2",
+  "at": "c4p2",
   "type": "bars",
   "props": {
    "title": "ONE QUARTER",
@@ -422,7 +422,7 @@
   }
  },
  {
-  "at": "c3p3",
+  "at": "c4p3",
   "type": "scene",
   "props": {
    "id": "gate",
@@ -431,7 +431,7 @@
   "after": "The ticket opens"
  },
  {
-  "at": "c3p3",
+  "at": "c4p3",
   "type": "scene",
   "props": {
    "id": "rent",
@@ -442,7 +442,7 @@
   "after": "The snack bar keeps"
  },
  {
-  "at": "c4p0",
+  "at": "c6p0",
   "type": "scene",
   "props": {
    "id": "crowd",
@@ -450,7 +450,7 @@
   }
  },
  {
-  "at": "c4p1",
+  "at": "c6p1",
   "type": "scene",
   "props": {
    "id": "emptyseat",
@@ -460,7 +460,7 @@
   }
  },
  {
-  "at": "c4p1",
+  "at": "c6p1",
   "type": "scene",
   "props": {
    "id": "emptyseat",
@@ -473,7 +473,7 @@
   "after": "The ticket, and"
  },
  {
-  "at": "c4p2",
+  "at": "c6p2",
   "type": "bars",
   "props": {
    "title": "NORTH AMERICAN BOX OFFICE",
@@ -496,7 +496,7 @@
   "after": "In twenty nineteen"
  },
  {
-  "at": "c4p2",
+  "at": "c6p2",
   "type": "scene",
   "props": {
    "id": "emptyroom",
@@ -506,7 +506,7 @@
   "after": "A quarter less"
  },
  {
-  "at": "c4p3",
+  "at": "c6p3",
   "type": "scene",
   "props": {
    "id": "rain",
@@ -514,7 +514,7 @@
   }
  },
  {
-  "at": "c4p3",
+  "at": "c6p3",
   "type": "big",
   "props": {
    "number": "−$298M",
@@ -525,7 +525,7 @@
   "after": "In the same quarter"
  },
  {
-  "at": "c4p4",
+  "at": "c6p4",
   "type": "scene",
   "props": {
    "id": "crowd",
@@ -534,7 +534,7 @@
   }
  },
  {
-  "at": "c4p4",
+  "at": "c6p4",
   "type": "compare",
   "props": {
    "title": "U.S. VISITORS, SUMMER QUARTER",
@@ -553,7 +553,7 @@
   "after": "AMC's U.S. attendance"
  },
  {
-  "at": "c4p4",
+  "at": "c6p4",
   "type": "big",
   "props": {
    "number": "+$109M",
@@ -564,7 +564,7 @@
   "after": "And it made a profit"
  },
  {
-  "at": "c4p5",
+  "at": "c6p5",
   "type": "scene",
   "props": {
    "id": "rush",
@@ -573,7 +573,7 @@
   }
  },
  {
-  "at": "c5p0",
+  "at": "c8p0",
   "type": "scene",
   "props": {
    "id": "ads",
@@ -581,7 +581,7 @@
   }
  },
  {
-  "at": "c5p0",
+  "at": "c8p0",
   "type": "steps",
   "props": {
    "title": "THE THIRD LINE: $168M",
@@ -596,7 +596,7 @@
   "after": "Ads before the trailers"
  },
  {
-  "at": "c5p1",
+  "at": "c8p1",
   "type": "scene",
   "props": {
    "id": "popcorn",
@@ -605,7 +605,7 @@
   }
  },
  {
-  "at": "c5p2",
+  "at": "c8p2",
   "type": "scene",
   "props": {
    "id": "dark",
@@ -613,7 +613,7 @@
   }
  },
  {
-  "at": "c5p2",
+  "at": "c8p2",
   "type": "scene",
   "props": {
    "id": "menuboard",
@@ -625,7 +625,7 @@
   "after": "It's the menu board"
  },
  {
-  "at": "c5p3",
+  "at": "c8p3",
   "type": "scene",
   "props": {
    "id": "upsize",
@@ -635,7 +635,7 @@
   }
  },
  {
-  "at": "c5p3",
+  "at": "c8p3",
   "type": "scene",
   "props": {
    "id": "refill",
@@ -645,7 +645,7 @@
   "after": "Refills"
  },
  {
-  "at": "c5p3",
+  "at": "c8p3",
   "type": "scene",
   "props": {
    "id": "counter",
@@ -655,7 +655,7 @@
   "after": "Every one of those"
  },
  {
-  "at": "c6p0",
+  "at": "c9p0",
   "type": "scene",
   "props": {
    "id": "dark",
@@ -663,7 +663,7 @@
   }
  },
  {
-  "at": "c6p1",
+  "at": "c9p1",
   "type": "scene",
   "props": {
    "id": "reel",
@@ -672,7 +672,7 @@
   }
  },
  {
-  "at": "c6p1",
+  "at": "c9p1",
   "type": "scene",
   "props": {
    "id": "invite",
@@ -682,7 +682,7 @@
   "after": "For the theater"
  },
  {
-  "at": "c6p2",
+  "at": "c9p2",
   "type": "scene",
   "props": {
    "id": "halfticket",
@@ -692,7 +692,7 @@
   }
  },
  {
-  "at": "c6p2",
+  "at": "c9p2",
   "type": "scene",
   "props": {
    "id": "rent",
@@ -701,7 +701,7 @@
   "after": "Most of their popcorn"
  },
  {
-  "at": "c6p3",
+  "at": "c9p3",
   "type": "scene",
   "props": {
    "id": "ask",
