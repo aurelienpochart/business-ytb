@@ -947,7 +947,7 @@
   "type": "scene",
   "props": {
    "id": "streamapp",
-   "anim": 4
+   "move": "in"
   }
  },
  {
