@@ -1,119 +1,61 @@
 {
-  "characters": 774,
+  "characters": 543,
   "samples": [
     {
-      "voice": "en-US-Chirp3-HD-Charon",
-      "gender": "MALE",
-      "file": "samples/voix/charon.mp3",
-      "bytes": 1047885
+      "name": "g25pro-puck",
+      "voice": "Puck",
+      "model_name": "gemini-2.5-pro-tts",
+      "prompt": "You are the narrator of a hit YouTube explainer channel. Read this like a gripping story: energetic, warm, curious and a little playful, with real excitement on the surprises, short dramatic pauses before big numbers, and a fast, punchy rhythm. Never monotone, never like a news reader.",
+      "file": "samples/voix/g25pro-puck.mp3"
     },
     {
-      "voice": "en-US-Chirp3-HD-Iapetus",
-      "gender": "MALE",
-      "file": "samples/voix/iapetus.mp3",
-      "bytes": 995085
+      "name": "g25pro-fenrir",
+      "voice": "Fenrir",
+      "model_name": "gemini-2.5-pro-tts",
+      "prompt": "You are the narrator of a hit YouTube explainer channel. Read this like a gripping story: energetic, warm, curious and a little playful, with real excitement on the surprises, short dramatic pauses before big numbers, and a fast, punchy rhythm. Never monotone, never like a news reader.",
+      "file": "samples/voix/g25pro-fenrir.mp3"
     },
     {
-      "voice": "en-US-Chirp3-HD-Schedar",
-      "gender": "MALE",
-      "file": "samples/voix/schedar.mp3",
-      "bytes": 889005
+      "name": "g25pro-charon",
+      "voice": "Charon",
+      "model_name": "gemini-2.5-pro-tts",
+      "prompt": "You are the narrator of a hit YouTube explainer channel. Read this like a gripping story: energetic, warm, curious and a little playful, with real excitement on the surprises, short dramatic pauses before big numbers, and a fast, punchy rhythm. Never monotone, never like a news reader.",
+      "file": "samples/voix/g25pro-charon.mp3"
     },
     {
-      "voice": "en-US-Chirp3-HD-Achird",
-      "gender": "MALE",
-      "file": "samples/voix/achird.mp3",
-      "bytes": 969645
+      "name": "g25pro-iapetus",
+      "voice": "Iapetus",
+      "model_name": "gemini-2.5-pro-tts",
+      "prompt": "You are the narrator of a hit YouTube explainer channel. Read this like a gripping story: energetic, warm, curious and a little playful, with real excitement on the surprises, short dramatic pauses before big numbers, and a fast, punchy rhythm. Never monotone, never like a news reader.",
+      "file": "samples/voix/g25pro-iapetus.mp3"
     },
     {
-      "voice": "en-US-Chirp3-HD-Algenib",
-      "gender": "MALE",
-      "file": "samples/voix/algenib.mp3",
-      "bytes": 922605
+      "name": "g25pro-orus",
+      "voice": "Orus",
+      "model_name": "gemini-2.5-pro-tts",
+      "prompt": "You are the narrator of a hit YouTube explainer channel. Read this like a gripping story: energetic, warm, curious and a little playful, with real excitement on the surprises, short dramatic pauses before big numbers, and a fast, punchy rhythm. Never monotone, never like a news reader.",
+      "file": "samples/voix/g25pro-orus.mp3"
     },
     {
-      "voice": "en-US-Chirp3-HD-Algieba",
-      "gender": "MALE",
-      "file": "samples/voix/algieba.mp3",
-      "bytes": 1015245
+      "name": "g31flash-puck",
+      "voice": "Puck",
+      "model_name": "gemini-3.1-flash-tts-preview",
+      "prompt": "You are the narrator of a hit YouTube explainer channel. Read this like a gripping story: energetic, warm, curious and a little playful, with real excitement on the surprises, short dramatic pauses before big numbers, and a fast, punchy rhythm. Never monotone, never like a news reader.",
+      "file": "samples/voix/g31flash-puck.mp3"
     },
     {
-      "voice": "en-US-Chirp3-HD-Alnilam",
-      "gender": "MALE",
-      "file": "samples/voix/alnilam.mp3",
-      "bytes": 1009485
+      "name": "g31flash-fenrir",
+      "voice": "Fenrir",
+      "model_name": "gemini-3.1-flash-tts-preview",
+      "prompt": "You are the narrator of a hit YouTube explainer channel. Read this like a gripping story: energetic, warm, curious and a little playful, with real excitement on the surprises, short dramatic pauses before big numbers, and a fast, punchy rhythm. Never monotone, never like a news reader.",
+      "file": "samples/voix/g31flash-fenrir.mp3"
     },
     {
-      "voice": "en-US-Chirp3-HD-Enceladus",
-      "gender": "MALE",
-      "file": "samples/voix/enceladus.mp3",
-      "bytes": 1061805
-    },
-    {
-      "voice": "en-US-Chirp3-HD-Fenrir",
-      "gender": "MALE",
-      "file": "samples/voix/fenrir.mp3",
-      "bytes": 944205
-    },
-    {
-      "voice": "en-US-Chirp3-HD-Orus",
-      "gender": "MALE",
-      "file": "samples/voix/orus.mp3",
-      "bytes": 920685
-    },
-    {
-      "voice": "en-US-Chirp3-HD-Puck",
-      "gender": "MALE",
-      "file": "samples/voix/puck.mp3",
-      "bytes": 981645
-    },
-    {
-      "voice": "en-US-Chirp3-HD-Rasalgethi",
-      "gender": "MALE",
-      "file": "samples/voix/rasalgethi.mp3",
-      "bytes": 909645
-    },
-    {
-      "voice": "en-US-Chirp3-HD-Sadachbia",
-      "gender": "MALE",
-      "file": "samples/voix/sadachbia.mp3",
-      "bytes": 920205
-    },
-    {
-      "voice": "en-US-Chirp3-HD-Sadaltager",
-      "gender": "MALE",
-      "file": "samples/voix/sadaltager.mp3",
-      "bytes": 979245
-    },
-    {
-      "voice": "en-US-Chirp3-HD-Umbriel",
-      "gender": "MALE",
-      "file": "samples/voix/umbriel.mp3",
-      "bytes": 922605
-    },
-    {
-      "voice": "en-US-Chirp3-HD-Zubenelgenubi",
-      "gender": "MALE",
-      "file": "samples/voix/zubenelgenubi.mp3",
-      "bytes": 1004205
-    },
-    {
-      "voice": "en-US-Chirp3-HD-Kore",
-      "gender": "FEMALE",
-      "file": "samples/voix/kore.mp3",
-      "bytes": 1024845
-    },
-    {
-      "voice": "en-US-Chirp3-HD-Sulafat",
-      "gender": "FEMALE",
-      "file": "samples/voix/sulafat.mp3",
-      "bytes": 1114605
-    },
-    {
-      "voice": "en-US-Chirp3-HD-Gacrux",
-      "gender": "FEMALE",
-      "file": "samples/voix/gacrux.mp3",
-      "bytes": 1051245
+      "name": "g25flash-puck",
+      "voice": "Puck",
+      "model_name": "gemini-2.5-flash-tts",
+      "prompt": "You are the narrator of a hit YouTube explainer channel. Read this like a gripping story: energetic, warm, curious and a little playful, with real excitement on the surprises, short dramatic pauses before big numbers, and a fast, punchy rhythm. Never monotone, never like a news reader.",
+      "file": "samples/voix/g25flash-puck.mp3"
     }
   ]
 }
