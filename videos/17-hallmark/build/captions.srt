@@ -1,691 +1,767 @@
 1
-00:00:00,300 --> 00:00:01,558
-It's December.
+00:00:00,300 --> 00:00:01,372
+It's September.
 
 2
-00:00:01,558 --> 00:00:06,860
-Maya grabs the remote, and Sam already knows how this ends.
+00:00:01,372 --> 00:00:03,372
+It's eighty degrees outside.
 
 3
-00:00:07,310 --> 00:00:09,749
-A busy woman from the big city.
+00:00:03,372 --> 00:00:06,659
+And a film crew near Vancouver is laying white
 
 4
-00:00:09,749 --> 00:00:12,031
-A small town covered in snow.
+00:00:06,659 --> 00:00:09,660
+blankets on a lawn, so it looks like snow.
 
 5
-00:00:12,031 --> 00:00:15,729
-A guy in flannel who runs the family tree farm.
+00:00:09,960 --> 00:00:14,467
+They have fifteen days to shoot an entire Christmas movie.
 
 6
-00:00:15,729 --> 00:00:19,270
-One kiss, right as the first snowflake falls.
+00:00:14,467 --> 00:00:16,720
+On about two million dollars.
 
 7
-00:00:19,720 --> 00:00:23,760
-This year, Hallmark made thirty-four brand new Christmas movies.
+00:00:17,020 --> 00:00:21,183
+And this year, Hallmark made thirty-four of them.
 
 8
-00:00:24,210 --> 00:00:25,648
-And here's the thing.
+00:00:21,183 --> 00:00:22,542
+Same small town.
 
 9
-00:00:25,648 --> 00:00:27,498
-They look alike on purpose.
+00:00:22,542 --> 00:00:24,071
+Same cozy sweater.
 
 10
-00:00:27,498 --> 00:00:29,963
-By the end, you'll see why the snow,
+00:00:24,071 --> 00:00:25,940
+Same kiss in the snow.
 
 11
-00:00:29,963 --> 00:00:34,210
-the flannel and even the ending are part of the business plan.
+00:00:26,240 --> 00:00:30,760
+Why would anyone make the same movie thirty-four times?
 
 12
-00:00:35,310 --> 00:00:37,648
-First, remember who Hallmark is.
+00:00:30,760 --> 00:00:34,787
+Because there's a number hidden behind that kiss.
 
 13
-00:00:37,648 --> 00:00:40,279
-Before the movies, there were cards.
+00:00:34,787 --> 00:00:39,800
+And by the end, you'll see why that number is now in trouble.
 
 14
-00:00:40,279 --> 00:00:46,270
-Two brothers selling greeting cards in Kansas City, more than a hundred years ago.
+00:00:40,600 --> 00:00:45,791
+So let's follow one of these movies, from the very first idea to your living room.
 
 15
-00:00:46,720 --> 00:00:51,919
-A card company sells one thing: a feeling, at the right moment.
+00:00:45,791 --> 00:00:47,880
+Call it movie number thirty-four.
 
 16
-00:00:51,919 --> 00:00:52,827
-A birthday.
+00:00:48,180 --> 00:00:53,540
+It starts in August, with a writer, a laptop, and a pitch.
 
 17
-00:00:52,827 --> 00:00:53,817
-A thank you.
+00:00:53,840 --> 00:00:58,283
+And the people buying it already know exactly what they want.
 
 18
-00:00:53,817 --> 00:00:55,880
-And above all, Christmas.
+00:00:58,283 --> 00:01:00,541
+A busy woman from the big city.
 
 19
-00:00:56,330 --> 00:00:59,405
-So in nineteen fifty-one, Hallmark paid for
+00:01:00,541 --> 00:01:01,488
+A small town.
 
 20
-00:00:59,405 --> 00:01:02,552
-the first opera ever written for television.
+00:01:01,488 --> 00:01:04,911
+A guy in flannel who runs the family tree farm.
 
 21
-00:01:02,552 --> 00:01:05,556
-A Christmas story, aired on Christmas Eve.
+00:01:04,911 --> 00:01:08,480
+And one kiss, right as the first snowflake falls.
 
 22
-00:01:05,556 --> 00:01:08,345
-Fifty years later, in two thousand one,
+00:01:08,780 --> 00:01:11,613
+The writer has one question.
 
 23
-00:01:08,345 --> 00:01:11,850
-it had a whole cable channel with its name on it.
+00:01:11,613 --> 00:01:17,076
+"Can there be a twist?" The answer is always the same.
 
 24
-00:01:12,300 --> 00:01:17,918
-In two thousand nine, it launched Countdown to Christmas, with four new movies.
+00:01:17,076 --> 00:01:17,380
+No.
 
 25
-00:01:17,918 --> 00:01:20,336
-This year, there were thirty-four.
+00:01:17,680 --> 00:01:18,700
+No villains.
 
 26
-00:01:20,336 --> 00:01:25,100
-And the library now holds more than three hundred Christmas movies.
+00:01:18,700 --> 00:01:20,060
+No cliffhangers.
 
 27
-00:01:25,550 --> 00:01:31,783
-In the early two thousands, Hallmark made maybe five or six Christmas movies a year.
+00:01:20,060 --> 00:01:21,165
+No surprises.
 
 28
-00:01:31,783 --> 00:01:35,123
-Around twenty eleven, a dozen of them cost it
+00:01:21,165 --> 00:01:23,205
+And that's not laziness.
 
 29
-00:01:35,123 --> 00:01:38,314
-twelve to fifteen million dollars in total.
+00:01:23,205 --> 00:01:27,880
+It's the most important decision in the whole business.
 
 30
-00:01:38,314 --> 00:01:41,950
-Then the number kept climbing, almost every year.
+00:01:28,180 --> 00:01:31,912
+Because nobody turns on a Hallmark movie to be surprised.
 
 31
-00:01:42,400 --> 00:01:46,101
-From a card to a movie, it's the same product.
+00:01:31,912 --> 00:01:34,466
+You can fold laundry, check your phone,
 
 32
-00:01:46,101 --> 00:01:49,480
-A warm feeling in December, sold at scale.
+00:01:34,466 --> 00:01:38,460
+look up twenty minutes later, and you haven't missed a thing.
 
 33
-00:01:50,580 --> 00:01:54,240
-So how do you make thirty-four movies in one year?
+00:01:38,760 --> 00:01:41,866
+A movie you can leave on all evening.
 
 34
-00:01:54,240 --> 00:01:57,460
-You make them cheap, and you make them fast.
+00:01:41,866 --> 00:01:43,629
+Hold on to that idea.
 
 35
-00:01:57,910 --> 00:02:02,107
-A Hallmark Christmas movie costs about two million dollars to make.
+00:01:43,629 --> 00:01:46,400
+That's where the money is hiding.
 
 36
-00:02:02,107 --> 00:02:05,990
-That's less than a single episode of a big network crime show.
+00:01:46,700 --> 00:01:49,587
+But first, someone has to make it.
 
 37
-00:02:06,440 --> 00:02:08,043
-And the clock is brutal.
+00:01:49,587 --> 00:01:50,096
+Cheap.
 
 38
-00:02:08,043 --> 00:02:11,515
-In one producer's calendar for a movie of this kind,
+00:01:50,096 --> 00:01:50,860
+And fast.
 
 39
-00:02:11,515 --> 00:02:13,786
-the idea is pitched in mid-August.
+00:01:51,660 --> 00:01:54,029
+The writer gets paid, but not much.
 
 40
-00:02:13,786 --> 00:02:17,659
-The cameras roll for fifteen days at the end of September.
+00:01:54,029 --> 00:01:57,075
+One screenwriter said she and her partner got
 
 41
-00:02:17,659 --> 00:02:22,400
-The movie is edited by the end of October, and on TV by December first.
+00:01:57,075 --> 00:02:00,460
+about thirty thousand dollars for an entire movie.
 
 42
-00:02:22,850 --> 00:02:26,970
-Less than three months, from idea to living room.
+00:02:00,760 --> 00:02:02,419
+Then the clock starts.
 
 43
-00:02:27,420 --> 00:02:31,115
-Most of them are filmed in Canada, around Vancouver,
+00:02:02,419 --> 00:02:07,926
+The cameras roll at the end of September, and the crew gets fifteen days.
 
 44
-00:02:31,115 --> 00:02:35,450
-where Canadian tax credits pay back a big chunk of the wages.
+00:02:07,926 --> 00:02:08,680
+That's it.
 
 45
-00:02:35,450 --> 00:02:40,780
-On a small movie, that can mean two to three hundred thousand dollars back.
+00:02:08,980 --> 00:02:11,883
+Picture the producer with a stopwatch.
 
 46
-00:02:41,230 --> 00:02:42,455
-The crews are small.
+00:02:11,883 --> 00:02:12,799
+A tiny crew.
 
 47
-00:02:42,455 --> 00:02:47,477
-Fifteen or twenty people on some sets, moving from one movie straight to the next.
+00:02:12,799 --> 00:02:14,251
+Two takes, maximum.
 
 48
-00:02:47,477 --> 00:02:50,110
-The actors rarely need more than two takes.
+00:02:14,251 --> 00:02:16,924
+When they wrap, they don't go home.
 
 49
-00:02:50,560 --> 00:02:52,013
-Even the writing is cheap.
+00:02:16,924 --> 00:02:19,980
+They move straight on to the next movie.
 
 50
-00:02:52,013 --> 00:02:55,310
-One screenwriter said she and her writing partner were paid
+00:02:20,280 --> 00:02:22,314
+Now picture day one on set.
 
 51
-00:02:55,310 --> 00:02:58,495
-about thirty thousand dollars for a whole Hallmark movie.
+00:02:22,314 --> 00:02:22,992
+It's hot.
 
 52
-00:02:58,495 --> 00:03:01,680
-That's for the story that ends up on millions of screens.
+00:02:22,992 --> 00:02:27,588
+The lead actress is wearing a wool coat, a scarf and mittens,
 
 53
-00:03:02,130 --> 00:03:04,636
-Thirty-four movies at about two million each.
+00:02:27,588 --> 00:02:30,903
+and trying very hard not to sweat on camera.
 
 54
-00:03:04,636 --> 00:03:07,810
-Roughly sixty-eight million dollars for the whole season.
+00:02:30,903 --> 00:02:35,800
+The guy in flannel is chopping wood for a fireplace nobody needs.
 
 55
-00:03:08,910 --> 00:03:09,930
-And the snow?
+00:02:36,100 --> 00:02:39,584
+Day five, the town square gets its wreaths.
 
 56
-00:03:09,930 --> 00:03:12,990
-That's the most expensive actor on set.
+00:02:39,584 --> 00:02:41,529
+Day nine, the tree farm.
 
 57
-00:03:13,440 --> 00:03:16,921
-Many of these movies are shot before the real winter.
+00:02:41,529 --> 00:02:44,284
+Day twelve, the big family dinner.
 
 58
-00:03:16,921 --> 00:03:20,664
-So the snow you see is often white blankets on the grass,
+00:02:44,284 --> 00:02:48,740
+Every day has to count, because there's no day sixteen.
 
 59
-00:03:20,664 --> 00:03:23,160
-a soft-focus lens, and a snow machine.
+00:02:49,040 --> 00:02:53,489
+Some actors shoot up to six of these in a single year.
 
 60
-00:03:23,610 --> 00:03:25,634
-One producer put it simply.
+00:02:53,489 --> 00:02:55,960
+Same sweaters, different town.
 
 61
-00:03:25,634 --> 00:03:30,730
-Snow is expensive, so you only really see it falling once per movie.
+00:02:56,260 --> 00:02:58,413
+And it all happens in Canada.
 
 62
-00:03:31,180 --> 00:03:35,667
-Now you know why it always starts to snow at the exact moment of the kiss.
+00:02:58,413 --> 00:02:58,709
+Why?
 
 63
-00:03:35,667 --> 00:03:38,820
-That's the one big snow shot the budget can pay for.
+00:02:58,709 --> 00:03:03,460
+Because the government there pays back a big chunk of the wages.
 
 64
-00:03:39,270 --> 00:03:41,422
-The same goes for the town.
+00:03:03,760 --> 00:03:09,158
+The final bill for movie number thirty-four: about two million dollars.
 
 65
-00:03:41,422 --> 00:03:44,928
-The same small streets, the same cozy cafés,
+00:03:09,158 --> 00:03:12,960
+Less than one episode of a big network crime show.
 
 66
-00:03:44,928 --> 00:03:49,630
-dressed up again and again with new wreaths and a new sign.
+00:03:13,260 --> 00:03:18,700
+But there's one actor on this set that's more expensive than all the stars.
 
 67
-00:03:50,730 --> 00:03:53,410
-Now, why does every movie feel the same?
+00:03:19,500 --> 00:03:21,060
+The snow.
 
 68
-00:03:53,860 --> 00:03:57,005
-Because nobody watches a Hallmark movie to be surprised.
+00:03:21,360 --> 00:03:23,627
+Remember, it's September.
 
 69
-00:03:57,005 --> 00:03:58,971
-You know there's a kiss at the end.
+00:03:23,627 --> 00:03:25,622
+There's no winter yet.
 
 70
-00:03:58,971 --> 00:04:00,431
-You know nobody gets hurt.
+00:03:25,622 --> 00:03:31,880
+So the snow is white blankets, a soft-focus lens, and a snow machine.
 
 71
-00:04:00,431 --> 00:04:04,980
-You can fold laundry, scroll your phone, look up, and you haven't missed a thing.
+00:03:32,180 --> 00:03:36,396
+And a snow machine burns money every minute it runs.
 
 72
-00:04:05,430 --> 00:04:06,921
-Even the faces come back.
+00:03:36,396 --> 00:03:40,207
+One producer put it bluntly: snow is expensive,
 
 73
-00:04:06,921 --> 00:04:10,083
-One actress has made more than forty Hallmark movies,
+00:03:40,207 --> 00:03:44,180
+so you only really see it falling once per movie.
 
 74
-00:04:10,083 --> 00:04:12,171
-about fifteen of them at Christmas.
+00:03:44,480 --> 00:03:44,878
+Once.
 
 75
-00:04:12,171 --> 00:04:15,870
-Some actors shoot up to six movies like this in a single year.
+00:03:44,878 --> 00:03:47,267
+So the producer has to choose.
 
 76
-00:04:16,320 --> 00:04:19,700
-For the viewer, it feels like visiting old friends.
+00:03:47,267 --> 00:03:49,656
+Snow when she arrives in town?
 
 77
-00:04:19,700 --> 00:04:25,200
-For the channel, it's a brand you recognize in two seconds while flipping channels.
+00:03:49,656 --> 00:03:51,408
+Snow at the tree farm?
 
 78
-00:04:25,650 --> 00:04:28,082
-That makes the movie easy to leave on.
+00:03:51,408 --> 00:03:53,240
+Snow at the big dinner?
 
 79
-00:04:28,082 --> 00:04:32,050
-And a TV that stays on is exactly what the channel is selling.
+00:03:53,540 --> 00:03:53,886
+No.
 
 80
-00:04:32,500 --> 00:04:35,660
-Which brings us to who actually pays for all this.
+00:03:53,886 --> 00:03:56,540
+When do you turn it on?
 
 81
-00:04:36,760 --> 00:04:37,764
-Not Maya.
+00:03:56,840 --> 00:03:58,920
+At the kiss, of course.
 
 82
-00:04:37,764 --> 00:04:38,656
-Not Sam.
+00:03:59,220 --> 00:04:01,994
+That's why, in movie after movie,
 
 83
-00:04:38,656 --> 00:04:40,440
-The advertisers.
+00:04:01,994 --> 00:04:06,534
+the snow starts falling at the exact moment they kiss.
 
 84
-00:04:40,890 --> 00:04:43,487
-Think about who's on that couch in December.
+00:04:06,534 --> 00:04:07,795
+It's not magic.
 
 85
-00:04:43,487 --> 00:04:48,090
-Someone with a gift list, a holiday budget, and a TV that's been on for hours.
+00:04:07,795 --> 00:04:09,140
+It's the budget.
 
 86
-00:04:48,540 --> 00:04:52,312
-Across all of American TV, Hallmark's channels get about
+00:04:09,440 --> 00:04:13,464
+By December first, movie number thirty-four is on TV.
 
 87
-00:04:52,312 --> 00:04:56,286
-zero point eight percent of everything people watch in May.
+00:04:13,464 --> 00:04:18,400
+Less than four months from a pitch in August to your living room.
 
 88
-00:04:56,286 --> 00:04:58,980
-In December, it's one point two percent.
+00:04:18,700 --> 00:04:21,155
+And now comes the real question.
 
 89
-00:04:59,430 --> 00:05:02,150
-That's fifty percent more of the country's attention,
+00:04:21,155 --> 00:04:23,380
+Who's paying for all of this?
 
 90
-00:05:02,150 --> 00:05:04,510
-right when stores spend the most to reach you.
+00:04:24,180 --> 00:04:25,011
+Not you.
 
 91
-00:05:04,960 --> 00:05:06,485
-And the crowd is real.
+00:04:25,011 --> 00:04:26,985
+You watch for free.
 
 92
-00:05:06,485 --> 00:05:10,507
-Back in twenty seventeen, the opening weekend of Countdown
+00:04:26,985 --> 00:04:30,622
+The real customer is somebody else.
 
 93
-00:05:10,507 --> 00:05:14,251
-to Christmas drew seventeen point six million viewers.
+00:04:30,622 --> 00:04:32,180
+The advertiser.
 
 94
-00:05:14,251 --> 00:05:17,509
-In twenty twenty-four, Hallmark Channel was the
+00:04:32,480 --> 00:04:34,630
+Picture a couch in December.
 
 95
-00:05:17,509 --> 00:05:20,560
-most-watched entertainment network on cable.
+00:04:34,630 --> 00:04:40,620
+Someone with a gift list, a holiday budget, and a TV that's been on for hours.
 
 96
-00:05:21,010 --> 00:05:23,597
-That's why the season starts in mid-October now,
+00:04:40,620 --> 00:04:44,920
+For a store, that's the most valuable person in America.
 
 97
-00:05:23,597 --> 00:05:25,753
-ten weeks of Christmas before Christmas.
+00:04:45,220 --> 00:04:49,071
+And in December, Hallmark gets a lot more of that person.
 
 98
-00:05:25,753 --> 00:05:28,609
-An old estimate from Adweek said about a third of the
+00:04:49,071 --> 00:04:54,340
+Its share of everything Americans watch on TV jumps by half compared with May.
 
 99
-00:05:28,609 --> 00:05:31,250
-channels' yearly ad money came from the holidays.
+00:04:54,640 --> 00:04:56,756
+Half again as much attention.
 
 100
-00:05:32,350 --> 00:05:33,554
-So does it pay off?
+00:04:56,756 --> 00:05:00,040
+Right when stores are desperate to reach you.
 
 101
-00:05:33,554 --> 00:05:38,750
-Hallmark doesn't publish its numbers, so let's do rough math with older estimates.
+00:05:00,340 --> 00:05:03,591
+Now think back to the writer's question.
 
 102
-00:05:39,200 --> 00:05:44,495
-Back in twenty seventeen, S&P Global estimated the Hallmark Channel took in
+00:05:03,591 --> 00:05:05,460
+"Can there be a twist?"
 
 103
-00:05:44,495 --> 00:05:49,720
-about three hundred and ninety million dollars in ad revenue for the year.
+00:05:05,760 --> 00:05:07,303
+A twist is a risk.
 
 104
-00:05:50,170 --> 00:05:53,315
-If about a third of that came from the holidays,
+00:05:07,303 --> 00:05:11,589
+A twist makes people argue, or change the channel.
 
 105
-00:05:53,315 --> 00:05:57,770
-that's roughly a hundred and thirty million dollars from one season.
+00:05:11,589 --> 00:05:14,589
+But a cozy movie with no surprises?
 
 106
-00:05:58,220 --> 00:06:03,459
-That same season, Hallmark premiered about thirty-three new holiday movies.
+00:05:14,589 --> 00:05:15,960
+You leave it on.
 
 107
-00:06:03,459 --> 00:06:08,140
-At about two million each, that's around sixty-six million dollars.
+00:05:15,960 --> 00:05:18,103
+Then the next one starts.
 
 108
-00:06:08,590 --> 00:06:12,607
-Roughly two dollars of holiday ads for every dollar spent making the movies.
+00:05:18,103 --> 00:05:19,560
+And the next one.
 
 109
-00:06:12,607 --> 00:06:15,990
-And that's before the reruns, the streaming app and the cruises.
+00:05:19,860 --> 00:05:22,275
+So now the formula makes sense.
 
 110
-00:06:16,440 --> 00:06:18,878
-It's rough math, not an official number.
+00:05:22,275 --> 00:05:25,548
+A movie you can leave on all evening keeps
 
 111
-00:06:18,878 --> 00:06:21,560
-But it shows why Hallmark keeps making more.
+00:05:25,548 --> 00:05:28,820
+you in front of the ad breaks all evening.
 
 112
-00:06:22,660 --> 00:06:25,340
-And a Hallmark movie doesn't get used once.
+00:05:29,120 --> 00:05:33,960
+But is that really enough to pay for thirty-four movies?
 
 113
-00:06:25,790 --> 00:06:28,374
-A film made years ago can air again tonight,
+00:05:34,760 --> 00:05:36,750
+Hallmark doesn't publish this.
 
 114
-00:06:28,374 --> 00:06:30,722
-and again next year, and the year after.
+00:05:36,750 --> 00:05:40,000
+So let's do some rough math with older estimates.
 
 115
-00:06:30,722 --> 00:06:34,304
-With more than three hundred Christmas movies in the library,
+00:05:40,300 --> 00:05:44,647
+A few years ago, analysts estimated Hallmark Channel made about
 
 116
-00:06:34,304 --> 00:06:37,710
-the channel can play Christmas around the clock for weeks.
+00:05:44,647 --> 00:05:48,579
+three hundred and ninety million dollars a year from ads.
 
 117
-00:06:38,160 --> 00:06:40,088
-The two million is paid once.
+00:05:48,579 --> 00:05:51,615
+About a third of it from the holiday season.
 
 118
-00:06:40,088 --> 00:06:42,680
-The ad breaks come back every December.
+00:05:51,615 --> 00:05:56,100
+So roughly a hundred and thirty million dollars, from one season.
 
 119
-00:06:43,130 --> 00:06:45,542
-Then the movies sell everything else.
+00:05:56,400 --> 00:05:57,626
+And the movies?
 
 120
-00:06:45,542 --> 00:06:49,322
-A Hallmark Christmas cruise, with cabins from about twelve
+00:05:57,626 --> 00:06:03,022
+About thirty-three of them that season, at about two million each.
 
 121
-00:06:49,322 --> 00:06:53,754
-hundred to over nine thousand dollars per person, sold out in hours,
+00:06:03,022 --> 00:06:05,720
+Around sixty-six million dollars.
 
 122
-00:06:53,754 --> 00:06:57,079
-with about seventy thousand people on the waitlist.
+00:06:06,020 --> 00:06:10,860
+Two dollars of holiday ads for every dollar spent on the movies.
 
 123
-00:06:57,079 --> 00:06:59,425
-A Christmas festival in Kansas City,
+00:06:11,160 --> 00:06:13,152
+That's the hidden number.
 
 124
-00:06:59,425 --> 00:07:03,010
-with VIP passes at six hundred and ninety-nine dollars.
+00:06:13,152 --> 00:06:14,029
+Two to one.
 
 125
-00:07:03,460 --> 00:07:05,293
-The movie is the product.
+00:06:14,029 --> 00:06:17,216
+It's rough math, not an official figure.
 
 126
-00:07:05,293 --> 00:07:06,540
-It's also the ad.
+00:06:17,216 --> 00:06:21,280
+But it explains why the snow machine keeps running.
 
 127
-00:07:07,640 --> 00:07:10,470
-There's one more viewer Hallmark wants.
+00:06:21,580 --> 00:06:23,329
+And it gets even better.
 
 128
-00:07:10,470 --> 00:07:10,760
-Sam.
+00:06:23,329 --> 00:06:27,700
+Because movie number thirty-four doesn't get used just once.
 
 129
-00:07:11,210 --> 00:07:15,790
-During the twenty twenty-three season, about a quarter of the channel's audience
+00:06:28,500 --> 00:06:30,836
+Next December, it airs again.
 
 130
-00:07:15,790 --> 00:07:19,970
-was men, and more than half of its Christmas viewers also watched sports.
+00:06:30,836 --> 00:06:32,367
+And the year after.
 
 131
-00:07:20,420 --> 00:07:22,884
-So Hallmark went to where those viewers were.
+00:06:32,367 --> 00:06:34,300
+And the year after that.
 
 132
-00:07:22,884 --> 00:07:25,842
-It shot a Christmas movie with the Kansas City Chiefs,
+00:06:34,600 --> 00:06:37,181
+The two million is paid once.
 
 133
-00:07:25,842 --> 00:07:28,580
-with more than five hundred extras in the stadium.
+00:06:37,181 --> 00:06:40,920
+The ad breaks come back every single year.
 
 134
-00:07:29,030 --> 00:07:32,456
-A football game and a Christmas romance in the same movie.
+00:06:41,220 --> 00:06:46,361
+Hallmark now has more than three hundred Christmas movies stored away.
 
 135
-00:07:32,456 --> 00:07:34,110
-Two audiences, one ad break.
+00:06:46,361 --> 00:06:50,180
+Enough to play Christmas around the clock for weeks.
 
 136
-00:07:35,210 --> 00:07:37,210
-And Hallmark isn't alone anymore.
+00:06:50,480 --> 00:06:53,389
+And the movies sell everything else, too.
 
 137
-00:07:37,660 --> 00:07:40,932
-One count found a hundred and sixty-nine new holiday
+00:06:53,389 --> 00:06:58,142
+When Hallmark put a Christmas cruise on sale, it sold out in hours,
 
 138
-00:07:40,932 --> 00:07:44,079
-movies released in North America in a single year.
+00:06:58,142 --> 00:07:01,760
+with about seventy thousand people on the waitlist.
 
 139
-00:07:44,079 --> 00:07:47,540
-That's about five and a half for every day of December.
+00:07:02,060 --> 00:07:04,799
+The movie is the product.
 
 140
-00:07:47,990 --> 00:07:49,698
-Streaming apps make them.
+00:07:04,799 --> 00:07:07,100
+And it's also the ad.
 
 141
-00:07:49,698 --> 00:07:51,815
-Other cable channels make them.
+00:07:07,400 --> 00:07:11,880
+This company has been selling one feeling for a very long time.
 
 142
-00:07:51,815 --> 00:07:56,870
-Some of Hallmark's own stars have left to make Christmas movies elsewhere.
+00:07:11,880 --> 00:07:16,289
+It started with greeting cards, more than a hundred years ago.
 
 143
-00:07:57,320 --> 00:07:59,815
-More movies chasing the same couch.
+00:07:16,289 --> 00:07:17,711
+A card at Christmas.
 
 144
-00:07:59,815 --> 00:08:03,379
-And according to producers, the price networks pay
+00:07:17,711 --> 00:07:19,489
+Now a movie at Christmas.
 
 145
-00:08:03,379 --> 00:08:06,800
-for each movie hasn't gone up in about a decade.
+00:07:19,489 --> 00:07:21,480
+Same feeling, bigger screen.
 
 146
-00:08:07,250 --> 00:08:08,731
-So the budgets stay tight.
+00:07:21,780 --> 00:07:25,220
+So everything's perfect, right?
 
 147
-00:08:08,731 --> 00:08:12,890
-And the formula stays the same, because the formula is what's affordable.
+00:07:25,520 --> 00:07:26,560
+Not quite.
 
 148
-00:08:13,990 --> 00:08:16,150
-But there's a crack in the snow globe.
+00:07:26,560 --> 00:07:29,680
+Because the couch is emptying.
 
 149
-00:08:16,600 --> 00:08:18,251
+00:07:30,480 --> 00:07:33,080
 People are leaving cable.
 
 150
-00:08:18,251 --> 00:08:20,959
+00:07:33,380 --> 00:07:36,381
 During the holidays of twenty twenty-one,
 
 151
-00:08:20,959 --> 00:08:24,724
+00:07:36,381 --> 00:07:40,553
 more than eighty million people watched a Hallmark movie.
 
 152
-00:08:24,724 --> 00:08:27,960
+00:07:40,553 --> 00:07:44,140
 In twenty twenty-four, it was thirty-six million.
 
 153
-00:08:28,410 --> 00:08:31,890
-That's more than half the audience, gone in three years.
+00:07:44,440 --> 00:07:48,960
+More than half the audience, gone in three years.
 
 154
-00:08:32,340 --> 00:08:33,730
-So what did Hallmark do?
+00:07:49,260 --> 00:07:52,769
+And at the same time, everybody else wants Christmas.
 
 155
-00:08:33,730 --> 00:08:34,888
-It made more movies.
+00:07:52,769 --> 00:07:55,219
+Streaming apps make these movies now.
 
 156
-00:08:34,888 --> 00:08:38,420
-Thirty-four this season, up forty-two percent from last year.
+00:07:55,219 --> 00:07:56,875
+Other channels make them.
 
 157
-00:08:38,870 --> 00:08:42,578
-Every new movie lands the next day on Hallmark plus,
+00:07:56,875 --> 00:08:00,980
+Some of Hallmark's own stars left to make them somewhere else.
 
 158
-00:08:42,578 --> 00:08:47,070
-its own streaming app, which grew thirty-one percent in a year.
+00:08:01,280 --> 00:08:03,857
+And the price paid for each movie?
 
 159
-00:08:47,520 --> 00:08:50,000
-When the movies are this cheap, you can afford
+00:08:03,857 --> 00:08:08,480
+According to producers, it hasn't gone up in about ten years.
 
 160
-00:08:50,000 --> 00:08:52,480
-to make more of them, even with fewer viewers.
+00:08:08,780 --> 00:08:10,080
+Fewer viewers.
 
 161
-00:08:53,580 --> 00:09:00,220
-So picture Maya and Sam again, the kiss on screen, the snow falling right on cue.
+00:08:10,080 --> 00:08:11,658
+More competition.
 
 162
-00:09:00,670 --> 00:09:02,249
-For them, it's a cozy night.
+00:08:11,658 --> 00:08:13,700
+The same tight budget.
 
 163
-00:09:02,249 --> 00:09:05,971
-For the advertisers, it's the busiest shopping season of the year.
+00:08:14,000 --> 00:08:18,600
+So what do you do when your audience is shrinking?
 
 164
-00:09:05,971 --> 00:09:09,072
-For Hallmark, it's a two million dollar movie that will
+00:08:19,400 --> 00:08:23,249
+You'd think Hallmark would make fewer movies.
 
 165
-00:09:09,072 --> 00:09:12,230
-be selling ads, cruises and app subscriptions for years.
+00:08:23,249 --> 00:08:24,960
+It did the opposite.
 
 166
-00:09:12,680 --> 00:09:16,800
-A hundred years ago, the company sold a feeling on a piece of paper.
+00:08:25,260 --> 00:08:27,105
+Thirty-four this year.
 
 167
-00:09:16,800 --> 00:09:20,920
-Today, it sells the same feeling for ninety minutes, with ad breaks.
+00:08:27,105 --> 00:08:29,620
+Up from twenty-four last year.
 
 168
-00:09:21,370 --> 00:09:23,346
-The ending isn't a surprise.
+00:08:29,920 --> 00:08:32,492
+Because remember the hidden number.
 
 169
-00:09:23,346 --> 00:09:24,970
-That's the whole point.
+00:08:32,492 --> 00:08:36,755
+When a movie costs two million and keeps paying for years,
 
 170
-00:09:25,420 --> 00:09:26,723
-So here's the question.
+00:08:36,755 --> 00:08:38,960
+one more movie is a cheap bet.
 
 171
-00:09:26,723 --> 00:09:29,727
-Which Christmas movie do you watch every single year?
+00:08:39,260 --> 00:08:42,767
+And every new movie now lands the next day on
 
 172
-00:09:29,727 --> 00:09:31,087
-Tell us in the comments.
+00:08:42,767 --> 00:08:46,820
+Hallmark's own streaming app, which is growing fast.
 
 173
-00:09:31,087 --> 00:09:32,220
+00:08:47,120 --> 00:08:52,068
+It's even going after people who never watched before.
+
+174
+00:08:52,068 --> 00:08:53,626
+Like sports fans.
+
+175
+00:08:53,626 --> 00:08:58,024
+So Hallmark shot a Christmas movie inside a real
+
+176
+00:08:58,024 --> 00:09:02,880
+football stadium, with more than five hundred extras.
+
+177
+00:09:03,180 --> 00:09:06,756
+A football game and a Christmas romance.
+
+178
+00:09:06,756 --> 00:09:09,260
+Two audiences, one ad break.
+
+179
+00:09:09,560 --> 00:09:13,440
+Which brings us back to one simple question.
+
+180
+00:09:14,240 --> 00:09:17,240
+So let's go back to movie number thirty-four.
+
+181
+00:09:17,540 --> 00:09:21,322
+White blankets on a lawn in September.
+
+182
+00:09:21,322 --> 00:09:22,616
+Fifteen days.
+
+183
+00:09:22,616 --> 00:09:25,900
+One snowfall, saved for the kiss.
+
+184
+00:09:26,200 --> 00:09:29,061
+For you, it's a cozy night on the couch.
+
+185
+00:09:29,061 --> 00:09:33,781
+For the advertisers, it's the busiest shopping season of the year.
+
+186
+00:09:33,781 --> 00:09:39,360
+For Hallmark, it's a two million dollar movie that will keep paying for years.
+
+187
+00:09:39,660 --> 00:09:43,373
+The ending was never supposed to be a surprise.
+
+188
+00:09:43,373 --> 00:09:45,980
+The surprise is how well it pays.
+
+189
+00:09:46,280 --> 00:09:48,128
+So here's the question.
+
+190
+00:09:48,128 --> 00:09:52,385
+Which Christmas movie do you watch every single year?
+
+191
+00:09:52,385 --> 00:09:54,313
+Tell us in the comments.
+
+192
+00:09:54,313 --> 00:09:55,920
 And merry Christmas.
