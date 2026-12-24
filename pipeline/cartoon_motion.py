@@ -28,7 +28,9 @@ MODELS = [m for m in os.environ.get("VEO_MODELS", "").split(",") if m] or cfg.ge
     "veo-3.1-lite-generate-001", "veo-3.1-lite-generate-preview", "veo-3.1-fast-generate-001",
     "veo-3.1-fast-generate-preview", "veo-3.0-fast-generate-001", "veo-2.0-generate-001"]
 MISSING = set()
-_TOK = {"v": os.environ["GOOGLE_ACCESS_TOKEN"], "t": time.time()}
+# t = 0 : premier appel = jeton neuf demandé à gcloud. Le jeton du workflow a l'âge du job, pas du script : après
+# 1 h 30 d'illustrations (vidéo 17 v3, 24/12/2026), il était périmé et tous les clips ont échoué en 401.
+_TOK = {"v": os.environ["GOOGLE_ACCESS_TOKEN"], "t": 0.0}
 STYLE = ("Keep the exact same flat 2D cartoon style, colors, outlines and character designs as the input image. "
          "Simple, clear, readable cartoon animation: the characters move naturally (gestures, small steps, facial "
          "expression, blinking). Static camera, no zoom, no cut. No text, no letters, no logos, no new characters. ")

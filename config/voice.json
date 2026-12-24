@@ -1,9 +1,18 @@
 {
-  "provider": "google-chirp3-hd",
+  "provider": "google-gemini-tts",
   "language_code": "en-US",
-  "voice": "en-US-Chirp3-HD-Iapetus",
-  "speaking_rate": 1.0,
+  "voice": "Puck",
   "audio_encoding": "LINEAR16",
   "sample_rate_hertz": 24000,
-  "chosen": "2026-10-19, par aurelien, après écoute de 19 voix"
+  "chosen": "2026-12-24 : retour d'aurelien (« on s'endort un peu en écoutant ») ; Gemini TTS réglé par consigne, test d'écoute samples/voix/g31flash-puck.mp3",
+  "_previous_2026_10_19": {
+    "provider": "google-chirp3-hd",
+    "voice": "en-US-Chirp3-HD-Iapetus",
+    "speaking_rate": 1.0,
+    "chosen": "2026-10-19, par aurelien, après écoute de 19 voix"
+  },
+  "model_name": "gemini-3.1-flash-tts-preview",
+  "prompt": "You are the narrator of a hit YouTube storytelling channel. Read this like a gripping story told to a friend: energetic, warm, curious and a little playful, with real excitement on surprises, short dramatic pauses before big reveals and numbers, a fast punchy rhythm, and clear emphasis on the key words. Never monotone, never like a news reader. Keep the same voice, energy and pace from line to line.",
+  "pause_segment": 0.3,
+  "pause_chapter": 0.8
 }

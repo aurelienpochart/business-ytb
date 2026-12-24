@@ -22,5 +22,55 @@
     "en-US-Chirp3-HD-Kore",
     "en-US-Chirp3-HD-Sulafat",
     "en-US-Chirp3-HD-Gacrux"
+  ],
+  "gemini": [
+    {
+      "name": "g25pro-puck",
+      "voice": "Puck",
+      "model_name": "gemini-2.5-pro-tts",
+      "prompt": "You are the narrator of a hit YouTube explainer channel. Read this like a gripping story: energetic, warm, curious and a little playful, with real excitement on the surprises, short dramatic pauses before big numbers, and a fast, punchy rhythm. Never monotone, never like a news reader."
+    },
+    {
+      "name": "g25pro-fenrir",
+      "voice": "Fenrir",
+      "model_name": "gemini-2.5-pro-tts",
+      "prompt": "You are the narrator of a hit YouTube explainer channel. Read this like a gripping story: energetic, warm, curious and a little playful, with real excitement on the surprises, short dramatic pauses before big numbers, and a fast, punchy rhythm. Never monotone, never like a news reader."
+    },
+    {
+      "name": "g25pro-charon",
+      "voice": "Charon",
+      "model_name": "gemini-2.5-pro-tts",
+      "prompt": "You are the narrator of a hit YouTube explainer channel. Read this like a gripping story: energetic, warm, curious and a little playful, with real excitement on the surprises, short dramatic pauses before big numbers, and a fast, punchy rhythm. Never monotone, never like a news reader."
+    },
+    {
+      "name": "g25pro-iapetus",
+      "voice": "Iapetus",
+      "model_name": "gemini-2.5-pro-tts",
+      "prompt": "You are the narrator of a hit YouTube explainer channel. Read this like a gripping story: energetic, warm, curious and a little playful, with real excitement on the surprises, short dramatic pauses before big numbers, and a fast, punchy rhythm. Never monotone, never like a news reader."
+    },
+    {
+      "name": "g25pro-orus",
+      "voice": "Orus",
+      "model_name": "gemini-2.5-pro-tts",
+      "prompt": "You are the narrator of a hit YouTube explainer channel. Read this like a gripping story: energetic, warm, curious and a little playful, with real excitement on the surprises, short dramatic pauses before big numbers, and a fast, punchy rhythm. Never monotone, never like a news reader."
+    },
+    {
+      "name": "g31flash-puck",
+      "voice": "Puck",
+      "model_name": "gemini-3.1-flash-tts-preview",
+      "prompt": "You are the narrator of a hit YouTube explainer channel. Read this like a gripping story: energetic, warm, curious and a little playful, with real excitement on the surprises, short dramatic pauses before big numbers, and a fast, punchy rhythm. Never monotone, never like a news reader."
+    },
+    {
+      "name": "g31flash-fenrir",
+      "voice": "Fenrir",
+      "model_name": "gemini-3.1-flash-tts-preview",
+      "prompt": "You are the narrator of a hit YouTube explainer channel. Read this like a gripping story: energetic, warm, curious and a little playful, with real excitement on the surprises, short dramatic pauses before big numbers, and a fast, punchy rhythm. Never monotone, never like a news reader."
+    },
+    {
+      "name": "g25flash-puck",
+      "voice": "Puck",
+      "model_name": "gemini-2.5-flash-tts",
+      "prompt": "You are the narrator of a hit YouTube explainer channel. Read this like a gripping story: energetic, warm, curious and a little playful, with real excitement on the surprises, short dramatic pauses before big numbers, and a fast, punchy rhythm. Never monotone, never like a news reader."
+    }
   ]
 }

@@ -1,15 +1,13 @@
 {
-  "track": "horizon",
-  "start": 3,
+  "track": "circuit",
+  "start": 0,
   "music_lufs": -28.0,
-  "gain_db": -5.23,
-  "duration": 585.23,
+  "gain_db": -4.99,
+  "duration": 608.93,
   "cuts": [
-    32.47,
-    299.43,
-    372.63,
-    508.41
+    371.16,
+    464.44
   ],
-  "source_run": "51411050746",
-  "music_run": "51418447768"
+  "source_run": "51564437079",
+  "music_run": "51570674535"
 }

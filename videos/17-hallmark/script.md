@@ -1,162 +1,172 @@
-# Vidéo 17 : script v2 (format dessin animé, vidéo de Noël, ≈ 10 min)
+# Vidéo 17 : script v3 (récit, bonshommes, voix énergique, vidéo de Noël, ≈ 10 min)
 
 **Titre** : Hallmark Made 34 Christmas Movies This Year. Here's the Math
-**Format** : dessin animé à personnages (Maya et Sam). **Voix** : Iapetus. Faits arrêtés au 23/12/2026, repères [H1]… dans recherche.md.
+**Format** : dessin animé en bonshommes (stickman), un récit qui suit UN film de l'idée à la rediffusion, avec une question ouverte à chaque fin de chapitre. **Voix** : Gemini TTS (consigne « conteur énergique »). Faits arrêtés au 23/12/2026, repères [H1]… dans recherche.md. Réécrit le 24/12 après le retour d'aurelien (« on s'endort », « juste des infos les unes après les autres »).
 
 ---
 
 ## 0. Same movie, 34 times
 
-It's December. Maya grabs the remote, and Sam already knows how this ends.
+It's September. It's eighty degrees outside. And a film crew near Vancouver is laying white blankets on a lawn, so it looks like snow. [H8]
 
-A busy woman from the big city. A small town covered in snow. A guy in flannel who runs the family tree farm. One kiss, right as the first snowflake falls.
+They have fifteen days to shoot an entire Christmas movie. On about two million dollars. [H3] [H8]
 
-This year, Hallmark made thirty-four brand new Christmas movies. [H1]
+And this year, Hallmark made thirty-four of them. [H1] Same small town. Same cozy sweater. Same kiss in the snow.
 
-And here's the thing. They look alike on purpose. By the end, you'll see why the snow, the flannel and even the ending are part of the business plan.
+Why would anyone make the same movie thirty-four times? Because there's a number hidden behind that kiss. And by the end, you'll see why that number is now in trouble.
 
-## 1. From greeting cards to TV
+## 1. The pitch
 
-First, remember who Hallmark is. Before the movies, there were cards. Two brothers selling greeting cards in Kansas City, more than a hundred years ago. [H5]
+So let's follow one of these movies, from the very first idea to your living room. Call it movie number thirty-four.
 
-A card company sells one thing: a feeling, at the right moment. A birthday. A thank you. And above all, Christmas.
+It starts in August, with a writer, a laptop, and a pitch. [H8]
 
-So in nineteen fifty-one, Hallmark paid for the first opera ever written for television. A Christmas story, aired on Christmas Eve. [H5] [H10] Fifty years later, in two thousand one, it had a whole cable channel with its name on it. [H5]
+And the people buying it already know exactly what they want. A busy woman from the big city. A small town. A guy in flannel who runs the family tree farm. And one kiss, right as the first snowflake falls.
 
-In two thousand nine, it launched Countdown to Christmas, with four new movies. [H10] This year, there were thirty-four. [H1] And the library now holds more than three hundred Christmas movies. [H10]
+The writer has one question. "Can there be a twist?" The answer is always the same. No.
 
-In the early two thousands, Hallmark made maybe five or six Christmas movies a year. Around twenty eleven, a dozen of them cost it twelve to fifteen million dollars in total. [H9] Then the number kept climbing, almost every year.
+No villains. No cliffhangers. No surprises. And that's not laziness. It's the most important decision in the whole business.
 
-From a card to a movie, it's the same product. A warm feeling in December, sold at scale.
+Because nobody turns on a Hallmark movie to be surprised. You can fold laundry, check your phone, look up twenty minutes later, and you haven't missed a thing.
 
-## 2. The two million dollar movie
+A movie you can leave on all evening. Hold on to that idea. That's where the money is hiding.
 
-So how do you make thirty-four movies in one year? You make them cheap, and you make them fast.
+But first, someone has to make it. Cheap. And fast.
 
-A Hallmark Christmas movie costs about two million dollars to make. [H3] That's less than a single episode of a big network crime show. [H7]
+## 2. Fifteen days
 
-And the clock is brutal. In one producer's calendar for a movie of this kind, the idea is pitched in mid-August. The cameras roll for fifteen days at the end of September. The movie is edited by the end of October, and on TV by December first. [H8]
+The writer gets paid, but not much. One screenwriter said she and her partner got about thirty thousand dollars for an entire movie. [H9]
 
-Less than three months, from idea to living room.
+Then the clock starts. The cameras roll at the end of September, and the crew gets fifteen days. That's it. [H8]
 
-Most of them are filmed in Canada, around Vancouver, where Canadian tax credits pay back a big chunk of the wages. [H3] On a small movie, that can mean two to three hundred thousand dollars back. [H8]
+Picture the producer with a stopwatch. A tiny crew. Two takes, maximum. [H9] When they wrap, they don't go home. They move straight on to the next movie. [H8]
 
-The crews are small. Fifteen or twenty people on some sets, moving from one movie straight to the next. [H8] The actors rarely need more than two takes. [H9]
+Now picture day one on set. It's hot. The lead actress is wearing a wool coat, a scarf and mittens, and trying very hard not to sweat on camera. The guy in flannel is chopping wood for a fireplace nobody needs.
 
-Even the writing is cheap. One screenwriter said she and her writing partner were paid about thirty thousand dollars for a whole Hallmark movie. [H9] That's for the story that ends up on millions of screens.
+Day five, the town square gets its wreaths. Day nine, the tree farm. Day twelve, the big family dinner. Every day has to count, because there's no day sixteen.
 
-Thirty-four movies at about two million each. Roughly sixty-eight million dollars for the whole season.
+Some actors shoot up to six of these in a single year. [H8] Same sweaters, different town.
 
-## 3. Fake snow in September
+And it all happens in Canada. Why? Because the government there pays back a big chunk of the wages. [H3] [H8]
 
-And the snow? That's the most expensive actor on set.
+The final bill for movie number thirty-four: about two million dollars. [H3] Less than one episode of a big network crime show. [H7]
 
-Many of these movies are shot before the real winter. So the snow you see is often white blankets on the grass, a soft-focus lens, and a snow machine. [H8]
+But there's one actor on this set that's more expensive than all the stars.
 
-One producer put it simply. Snow is expensive, so you only really see it falling once per movie. [H8]
+## 3. The most expensive actor
 
-Now you know why it always starts to snow at the exact moment of the kiss. That's the one big snow shot the budget can pay for.
+The snow.
 
-The same goes for the town. The same small streets, the same cozy cafés, dressed up again and again with new wreaths and a new sign.
+Remember, it's September. There's no winter yet. So the snow is white blankets, a soft-focus lens, and a snow machine. [H8]
 
-## 4. The formula is the feature
+And a snow machine burns money every minute it runs. One producer put it bluntly: snow is expensive, so you only really see it falling once per movie. [H8]
 
-Now, why does every movie feel the same?
+Once. So the producer has to choose. Snow when she arrives in town? Snow at the tree farm? Snow at the big dinner?
 
-Because nobody watches a Hallmark movie to be surprised. You know there's a kiss at the end. You know nobody gets hurt. You can fold laundry, scroll your phone, look up, and you haven't missed a thing.
+No. When do you turn it on?
 
-Even the faces come back. One actress has made more than forty Hallmark movies, about fifteen of them at Christmas. [H10] Some actors shoot up to six movies like this in a single year. [H8]
+At the kiss, of course.
 
-For the viewer, it feels like visiting old friends. For the channel, it's a brand you recognize in two seconds while flipping channels.
+That's why, in movie after movie, the snow starts falling at the exact moment they kiss. It's not magic. It's the budget.
 
-That makes the movie easy to leave on. And a TV that stays on is exactly what the channel is selling.
+By December first, movie number thirty-four is on TV. [H8] Less than four months from a pitch in August to your living room.
 
-Which brings us to who actually pays for all this.
+And now comes the real question. Who's paying for all of this?
 
-## 5. Who really pays
+## 4. The real customer
 
-Not Maya. Not Sam. The advertisers.
+Not you. You watch for free. The real customer is somebody else. The advertiser.
 
-Think about who's on that couch in December. Someone with a gift list, a holiday budget, and a TV that's been on for hours.
+Picture a couch in December. Someone with a gift list, a holiday budget, and a TV that's been on for hours. For a store, that's the most valuable person in America.
 
-Across all of American TV, Hallmark's channels get about zero point eight percent of everything people watch in May. In December, it's one point two percent. [H2]
+And in December, Hallmark gets a lot more of that person. Its share of everything Americans watch on TV jumps by half compared with May. [H2]
 
-That's fifty percent more of the country's attention, right when stores spend the most to reach you.
+Half again as much attention. Right when stores are desperate to reach you.
 
-And the crowd is real. Back in twenty seventeen, the opening weekend of Countdown to Christmas drew seventeen point six million viewers. [H3] In twenty twenty-four, Hallmark Channel was the most-watched entertainment network on cable. [H5]
+Now think back to the writer's question. "Can there be a twist?"
 
-That's why the season starts in mid-October now, ten weeks of Christmas before Christmas. [H1] An old estimate from Adweek said about a third of the channels' yearly ad money came from the holidays. [H4]
+A twist is a risk. A twist makes people argue, or change the channel. But a cozy movie with no surprises? You leave it on. Then the next one starts. And the next one.
 
-## 6. Does the math work?
+So now the formula makes sense. A movie you can leave on all evening keeps you in front of the ad breaks all evening.
 
-So does it pay off? Hallmark doesn't publish its numbers, so let's do rough math with older estimates.
+But is that really enough to pay for thirty-four movies?
 
-Back in twenty seventeen, S&P Global estimated the Hallmark Channel took in about three hundred and ninety million dollars in ad revenue for the year. [H3]
+## 5. The hidden number
 
-If about a third of that came from the holidays, that's roughly a hundred and thirty million dollars from one season. [H4]
+Hallmark doesn't publish this. So let's do some rough math with older estimates.
 
-That same season, Hallmark premiered about thirty-three new holiday movies. At about two million each, that's around sixty-six million dollars. [H3]
+A few years ago, analysts estimated Hallmark Channel made about three hundred and ninety million dollars a year from ads. [H3] About a third of it from the holiday season. [H4] So roughly a hundred and thirty million dollars, from one season.
 
-Roughly two dollars of holiday ads for every dollar spent making the movies. And that's before the reruns, the streaming app and the cruises.
+And the movies? About thirty-three of them that season, at about two million each. Around sixty-six million dollars. [H3]
 
-It's rough math, not an official number. But it shows why Hallmark keeps making more.
+Two dollars of holiday ads for every dollar spent on the movies.
 
-## 7. The movie that never stops paying
+That's the hidden number. Two to one. It's rough math, not an official figure. But it explains why the snow machine keeps running.
 
-And a Hallmark movie doesn't get used once.
+And it gets even better. Because movie number thirty-four doesn't get used just once.
 
-A film made years ago can air again tonight, and again next year, and the year after. With more than three hundred Christmas movies in the library, the channel can play Christmas around the clock for weeks. [H10]
+## 6. The movie that never dies
 
-The two million is paid once. The ad breaks come back every December.
+Next December, it airs again. And the year after. And the year after that.
 
-Then the movies sell everything else. A Hallmark Christmas cruise, with cabins from about twelve hundred to over nine thousand dollars per person, sold out in hours, with about seventy thousand people on the waitlist. [H6] A Christmas festival in Kansas City, with VIP passes at six hundred and ninety-nine dollars. [H6]
+The two million is paid once. The ad breaks come back every single year.
 
-The movie is the product. It's also the ad.
+Hallmark now has more than three hundred Christmas movies stored away. [H10] Enough to play Christmas around the clock for weeks.
 
-## 8. Chasing the guys on the couch
+And the movies sell everything else, too. When Hallmark put a Christmas cruise on sale, it sold out in hours, with about seventy thousand people on the waitlist. [H6]
 
-There's one more viewer Hallmark wants. Sam.
+The movie is the product. And it's also the ad.
 
-During the twenty twenty-three season, about a quarter of the channel's audience was men, and more than half of its Christmas viewers also watched sports. [H6]
+This company has been selling one feeling for a very long time. It started with greeting cards, more than a hundred years ago. [H5] A card at Christmas. Now a movie at Christmas. Same feeling, bigger screen.
 
-So Hallmark went to where those viewers were. It shot a Christmas movie with the Kansas City Chiefs, with more than five hundred extras in the stadium. [H6]
+So everything's perfect, right?
 
-A football game and a Christmas romance in the same movie. Two audiences, one ad break.
+Not quite. Because the couch is emptying.
 
-## 9. Everybody wants Christmas
+## 7. The crack in the snow globe
 
-And Hallmark isn't alone anymore.
+People are leaving cable.
 
-One count found a hundred and sixty-nine new holiday movies released in North America in a single year. That's about five and a half for every day of December. [H11]
+During the holidays of twenty twenty-one, more than eighty million people watched a Hallmark movie. In twenty twenty-four, it was thirty-six million. [H5]
 
-Streaming apps make them. Other cable channels make them. Some of Hallmark's own stars have left to make Christmas movies elsewhere. [H5]
+More than half the audience, gone in three years.
 
-More movies chasing the same couch. And according to producers, the price networks pay for each movie hasn't gone up in about a decade. [H7]
+And at the same time, everybody else wants Christmas. Streaming apps make these movies now. Other channels make them. Some of Hallmark's own stars left to make them somewhere else. [H5] [H11]
 
-So the budgets stay tight. And the formula stays the same, because the formula is what's affordable.
+And the price paid for each movie? According to producers, it hasn't gone up in about ten years. [H7]
 
-## 10. The cable problem
+Fewer viewers. More competition. The same tight budget.
 
-But there's a crack in the snow globe.
+So what do you do when your audience is shrinking?
 
-People are leaving cable. During the holidays of twenty twenty-one, more than eighty million people watched a Hallmark movie. In twenty twenty-four, it was thirty-six million. [H5]
+## 8. The answer: more
 
-That's more than half the audience, gone in three years.
+You'd think Hallmark would make fewer movies. It did the opposite.
 
-So what did Hallmark do? It made more movies. Thirty-four this season, up forty-two percent from last year. [H2]
+Thirty-four this year. Up from twenty-four last year. [H1] [H2]
 
-Every new movie lands the next day on Hallmark plus, its own streaming app, which grew thirty-one percent in a year. [H1] [H2]
+Because remember the hidden number. When a movie costs two million and keeps paying for years, one more movie is a cheap bet.
 
-When the movies are this cheap, you can afford to make more of them, even with fewer viewers.
+And every new movie now lands the next day on Hallmark's own streaming app, which is growing fast. [H1] [H2]
 
-## 11. So who is the movie for?
+It's even going after people who never watched before. Like sports fans. So Hallmark shot a Christmas movie inside a real football stadium, with more than five hundred extras. [H6]
 
-So picture Maya and Sam again, the kiss on screen, the snow falling right on cue.
+A football game and a Christmas romance. Two audiences, one ad break.
 
-For them, it's a cozy night. For the advertisers, it's the busiest shopping season of the year. For Hallmark, it's a two million dollar movie that will be selling ads, cruises and app subscriptions for years.
+Which brings us back to one simple question.
 
-A hundred years ago, the company sold a feeling on a piece of paper. Today, it sells the same feeling for ninety minutes, with ad breaks.
+## 9. So who is the movie for?
 
-The ending isn't a surprise. That's the whole point.
+So let's go back to movie number thirty-four.
+
+White blankets on a lawn in September. Fifteen days. One snowfall, saved for the kiss.
+
+For you, it's a cozy night on the couch. For the advertisers, it's the busiest shopping season of the year. For Hallmark, it's a two million dollar movie that will keep paying for years.
+
+The ending was never supposed to be a surprise. The surprise is how well it pays.
 
 So here's the question. Which Christmas movie do you watch every single year? Tell us in the comments. And merry Christmas.
+
+## Notes
+
+- v2 (≈ 1 450 mots, 12 chapitres, beaucoup de chiffres) dans l'historique git. v3 : moins d'infos, un récit qui suit un film, une question ouverte à chaque fin de chapitre (demande d'aurelien du 24/12).

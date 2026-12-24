@@ -1,172 +1,227 @@
 {
- "couch": {
+ "blankets": {
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,
-  "prompt": "Maya clicks the remote and bounces happily on the couch, Sam smiles and shakes his head slowly; the Christmas tree lights twinkle."
+  "prompt": "The crew members keep unrolling the white blankets across the green lawn, one trips comically, the sun shimmers."
  },
- "citygirl": {
+ "stopwatch": {
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,
-  "prompt": "The heroine keeps walking fast, talking on the phone and sipping her coffee; people pass behind her."
- },
- "townsnow": {
-  "model": "veo-3.1-lite-generate-001",
-  "seconds": 4,
-  "prompt": "Snow falls gently on the small town street, the string lights twinkle."
- },
- "treefarm": {
-  "model": "veo-3.1-lite-generate-001",
-  "seconds": 4,
-  "prompt": "The flannel guy walks forward carrying the tree, turns his head and smiles; snow falls."
- },
- "kiss": {
-  "model": "veo-3.1-lite-generate-001",
-  "seconds": 4,
-  "prompt": "The heroine and the flannel guy slowly lean closer and kiss as snowflakes fall around them; lights twinkle."
+  "prompt": "The producer shakes the giant stopwatch in panic while the crew runs past behind him carrying cameras and lights."
  },
  "wall34": {
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,
-  "prompt": "Maya slowly turns her head along the wall of screens, mouth open; the screens flicker gently."
+  "prompt": "All the identical TVs flicker together, Maya's jaw drops slowly, Sam leans forward squinting."
  },
- "lookalike": {
+ "clones": {
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,
-  "prompt": "Sam moves the two cases back and forth, squinting, then shrugs."
+  "prompt": "The conveyor belt moves the identical couples along and the producer stamps them one by one."
  },
- "pricetag": {
+ "kiss": {
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,
-  "prompt": "The producer lifts the price tag a little higher and winks; the tag swings on its string."
+  "prompt": "The couple leans in and kisses as big snowflakes start to fall around them and little hearts pop up."
  },
- "shoot": {
-  "model": "veo-3.1-fast-generate-001",
-  "seconds": 4,
-  "prompt": "The camera dolly glides slowly, the producer clicks her stopwatch, the two actors turn toward each other."
- },
- "vancouver": {
+ "vault": {
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,
-  "prompt": "Rain falls, clouds drift over the mountains, a truck's lights blink."
+  "prompt": "The golden vault door creaks open a little more, light beams out, the boss peeks out and grins."
  },
- "fakesnow": {
+ "crackglobe": {
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,
-  "prompt": "The snow machine blows white flakes onto the sidewalk; the producer nods and gives a thumbs-up."
- },
- "laundry": {
-  "model": "veo-3.1-lite-generate-001",
-  "seconds": 4,
-  "prompt": "Maya folds a towel, glances at her phone, then looks up at the TV and smiles."
- },
- "tvon": {
-  "model": "veo-3.1-lite-generate-001",
-  "seconds": 4,
-  "prompt": "The TV glow flickers softly in the empty room, the tree lights twinkle."
- },
- "adman": {
-  "model": "veo-3.1-lite-generate-001",
-  "seconds": 4,
-  "prompt": "The ad man spreads his arms with the shopping bags and laughs, bags swinging."
- },
- "rerun": {
-  "model": "veo-3.1-lite-generate-001",
-  "seconds": 4,
-  "prompt": "Sam yawns, then smiles and eats popcorn while watching."
- },
- "cruise": {
-  "model": "veo-3.1-lite-generate-001",
-  "seconds": 4,
-  "prompt": "The ship sails slowly forward on the water, the Christmas lights twinkle, palm trees sway."
- },
- "waitlist": {
-  "model": "veo-3.1-lite-generate-001",
-  "seconds": 4,
-  "prompt": "The line shuffles forward one tiny step; Sam sighs and sets down his suitcase."
- },
- "festival": {
-  "model": "veo-3.1-fast-generate-001",
-  "seconds": 4,
-  "prompt": "Maya stands on her toes to peek over the rope; the festival lights twinkle."
- },
- "snowglobe": {
-  "model": "veo-3.1-lite-generate-001",
-  "seconds": 4,
-  "prompt": "The crack spreads slowly across the glass and a drop of water slides down; snow swirls inside."
- },
- "cablecut": {
-  "model": "veo-3.1-lite-generate-001",
-  "seconds": 4,
-  "prompt": "Sam snips the cable with the scissors; Maya laughs and waves the tablet."
- },
- "emptycouch": {
-  "model": "veo-3.1-lite-generate-001",
-  "seconds": 4,
-  "prompt": "The few people shift in their seats; the TV light flickers on the empty chairs."
- },
- "morecameras": {
-  "model": "veo-3.1-lite-generate-001",
-  "seconds": 4,
-  "prompt": "The producer hurries from one camera to the next, pointing and waving."
- },
- "phone": {
-  "model": "veo-3.1-lite-generate-001",
-  "seconds": 4,
-  "prompt": "Maya pulls the blanket up and smiles at the tablet; the lamp light glows."
- },
- "ending": {
-  "model": "veo-3.1-lite-generate-001",
-  "seconds": 4,
-  "prompt": "Maya rests her head on Sam's shoulder, they both smile as the TV couple kisses; the tree lights twinkle."
- },
- "cardshop": {
-  "model": "veo-3.1-lite-generate-001",
-  "seconds": 4,
-  "prompt": "The two brothers hand a card across the counter and smile, snow falls outside the window."
- },
- "tvopera": {
-  "model": "veo-3.1-lite-generate-001",
-  "seconds": 4,
-  "prompt": "The couple leans in toward the little TV, the singer on screen moves, the candles flicker."
- },
- "cardtotv": {
-  "model": "veo-3.1-lite-generate-001",
-  "seconds": 4,
-  "prompt": "The glowing screen rises a little higher out of the card, sparkles drift upward."
+  "prompt": "The crack spreads slowly across the snow globe glass, the boss gasps and grabs her head."
  },
  "writer": {
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,
-  "prompt": "The writer types fast, stops, rubs her eyes, sips her coffee."
+  "prompt": "The writer types very fast, the fan blows her hair, steam rises from the coffee."
  },
- "blanket": {
+ "checklist": {
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,
-  "prompt": "The crew members shake out the white blanket and let it settle on the grass; the camera slowly pans."
+  "prompt": "The giant scroll unrolls further down to the floor and the writer's eyes grow wider."
  },
- "oldfriends": {
+ "treefarm": {
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,
-  "prompt": "Maya waves, the heroine on screen waves back and smiles."
+  "prompt": "The flannel guy swings the axe onto his shoulder and grins, snow drifting down."
  },
- "channelflip": {
+ "stampno": {
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,
-  "prompt": "Sam clicks the remote once, then lowers it and smiles at the screen; static camera."
+  "prompt": "The boss slams the big red stamp down, papers fly up."
+ },
+ "novillain": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The producer pushes the villain out through the door and closes it with a smile."
+ },
+ "laundry": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya folds a shirt and tosses it on the pile, glancing lazily at the TV."
+ },
+ "race": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The producer sprints forward with the camera, dust clouds puffing behind him."
+ },
+ "clapper": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The producer snaps the clapperboard shut and the crew springs into action."
+ },
+ "calendar15": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Calendar pages fly off one by one and the producer jumps to catch them."
+ },
+ "nextset": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The crew marches out of one set and straight into the identical set next door."
+ },
+ "sweatcoat": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The heroine fans herself with a mitten between takes, sweat dripping, then snaps back into a smile."
+ },
+ "woodchop": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The flannel guy splits a log, wipes his forehead and squints at the burning sun."
+ },
+ "sixmovies": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The flannel guy walks past the six identical sets, waving at each one."
+ },
+ "canada": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The maple leaf hands over the money bag and the producer hugs it happily."
+ },
+ "snowstar": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The snow machine puffs a little snow proudly, the actors look at it in awe."
+ },
+ "snowmachine": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Snow bursts out of the machine in a big dramatic puff under the spotlight."
+ },
+ "burnmoney": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Dollar bills fly out of the back of the machine and the producer chases them."
+ },
+ "snowkiss": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The producer presses the button and snow begins falling over the kissing couple."
+ },
+ "ontv": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The TV switches on with a flash and Maya and Sam cheer, popcorn flying."
+ },
+ "adman": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The advertiser bursts in through the door with a huge grin and spreads his arms."
+ },
+ "bignet": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The boss pulls the big net in and the tiny viewers wave."
+ },
+ "stores": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The little store characters push and wave their cash toward the TV."
+ },
+ "argue": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya and Sam tug the remote back and forth, arguing."
+ },
+ "adbreak": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The advertiser climbs halfway out of the TV holding products and waves them."
+ },
+ "scale": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The scale wobbles back and forth, the boss bites her nails."
+ },
+ "reveal": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The vault door swings fully open and golden light blasts out."
+ },
+ "boomerang": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The reel spins back like a boomerang and the boss catches it."
+ },
+ "coinsrain": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Gold coins rain from the TV and the boss catches them in her upside-down umbrella."
+ },
+ "nonstop": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The clock hands spin fast and calendar pages flip past behind the glowing TV."
+ },
+ "cruise": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The Christmas cruise ship sails forward, passengers waving and cheering."
+ },
+ "cardtotv": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The greeting card unfolds and turns into a glowing TV, sparkles flying."
+ },
+ "cutcable": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Sam snips the cable with the giant scissors and sparks fly."
+ },
+ "crowdleave": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The crowd walks away from the TV, carrying their couches."
+ },
+ "squeeze": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The walls inch closer and the boss pushes back with both arms."
+ },
+ "opposite": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The boss slams the desk and points forward, the bulb lights up."
  },
  "stadium": {
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,
-  "prompt": "The fans wave and cheer, snow falls, the couple smiles at each other."
+  "prompt": "The crowd in the stadium cheers and snow falls over the couple kissing on the field."
  },
- "rivals": {
+ "lastflake": {
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,
-  "prompt": "The screens float slowly around Sam, he turns his head from one to another."
+  "prompt": "The single snowflake drifts down and lands on their noses, they laugh."
  },
- "sports": {
+ "ask": {
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,
-  "prompt": "Sam pumps the foam finger in the air and cheers, Maya laughs."
+  "prompt": "Maya and Sam turn toward the viewer and raise their cocoa mugs."
  }
 }

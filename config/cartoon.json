@@ -1,12 +1,21 @@
 {
- "_doc": "Format dessin animé de la chaîne (décidé par aurelien le 22/12/2026). style = style graphique commun ; cast = personnages récurrents (reviennent dans chaque vidéo : le couple américain moyen qui vit la situation) ; sheet = planche de référence générée une fois par pipeline/cartoon_assets.py, passée en référence à chaque image. Ne pas changer cast ni style sans raison : la récurrence fait partie du format.",
- "style": "Flat 2D vector cartoon illustration for an economics explainer video: clean thick dark-brown outlines, simple rounded shapes, expressive simple faces with small dot eyes and clear emotions, warm bright palette (cream background tones, mustard yellow, teal, coral red, soft navy), flat colors with one soft shadow tone, uncluttered background, full-bleed illustration filling the whole 16:9 frame edge to edge (no border, no frame, no margin), cinematic framing with room at the top for a caption. Absolutely no text, no letters, no numbers, no signs with writing, no brand logos, no watermark.",
- "cast": {
-  "maya": "MAYA: woman in her late 20s, warm brown skin, dark curly hair in a high puff, mustard-yellow bomber jacket, white t-shirt, blue jeans, white sneakers",
-  "sam": "SAM: man in his late 20s, pale skin with freckles, short ginger hair, round black glasses, teal hoodie, grey chinos"
- },
- "sheet": "config/cartoon/personnages.png",
- "seed_refs": [
-  "config/cartoon/seed-proto.png"
- ]
+  "_doc": "Format dessin animé de la chaîne (décidé par aurelien le 22/12/2026). style = style graphique commun ; cast = personnages récurrents (reviennent dans chaque vidéo : le couple américain moyen qui vit la situation) ; sheet = planche de référence générée une fois par pipeline/cartoon_assets.py, passée en référence à chaque image. Ne pas changer cast ni style sans raison : la récurrence fait partie du format. 24/12/2026 : passage aux bonshommes (stickman) en couleurs vives, demande d'aurelien (« des stickman », « des couleurs moins ternes »), inspiré des codes des chaînes stickman les plus vues (dessin simple, visages très expressifs, décors plats et vifs, gags visuels) sans copier leurs personnages. Ancien style dans _previous_2026_12_22.",
+  "style": "Bold, bright, flat 2D stick-figure cartoon for a fun YouTube explainer: every person is a simple stick figure with a big round white head and a very expressive cartoon face (big round eyes, thick eyebrows, wide open mouth, exaggerated emotions), thick black limbs drawn as single round-capped lines, and only one or two simple colored items to recognize them (hair shape, scarf, cap, glasses, tie). Simple clean backgrounds in flat vivid saturated colors (bright sky blue, sunny yellow, candy red, grass green, hot pink and orange accents), no gradients, few details, strong contrast, crisp shapes, comedic exaggerated poses and one clear visual gag per picture. Full-bleed illustration filling the whole 16:9 frame edge to edge (no border, no frame, no margin), one single picture, not a comic strip, room at the top for a caption. Absolutely no text, no letters, no numbers, no speech bubbles, no signs with writing, no brand logos, no watermark.",
+  "cast": {
+    "maya": "MAYA: stick figure woman, big curly dark hair puff, bright yellow jacket",
+    "sam": "SAM: stick figure man, spiky ginger hair, round black glasses, teal hoodie"
+  },
+  "sheet": "config/cartoon/stickman-cast.png",
+  "seed_refs": [],
+  "_previous_2026_12_22": {
+    "style": "Flat 2D vector cartoon illustration for an economics explainer video: clean thick dark-brown outlines, simple rounded shapes, expressive simple faces with small dot eyes and clear emotions, warm bright palette (cream background tones, mustard yellow, teal, coral red, soft navy), flat colors with one soft shadow tone, uncluttered background, full-bleed illustration filling the whole 16:9 frame edge to edge (no border, no frame, no margin), cinematic framing with room at the top for a caption. Absolutely no text, no letters, no numbers, no signs with writing, no brand logos, no watermark.",
+    "cast": {
+      "maya": "MAYA: woman in her late 20s, warm brown skin, dark curly hair in a high puff, mustard-yellow bomber jacket, white t-shirt, blue jeans, white sneakers",
+      "sam": "SAM: man in his late 20s, pale skin with freckles, short ginger hair, round black glasses, teal hoodie, grey chinos"
+    },
+    "sheet": "config/cartoon/personnages.png",
+    "seed_refs": [
+      "config/cartoon/seed-proto.png"
+    ]
+  }
 }

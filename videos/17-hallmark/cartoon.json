@@ -1,194 +1,404 @@
 {
- "_doc": "Vidéo 17 (Noël, Hallmark) : 2e vidéo en dessin animé. Personnages propres à la vidéo + scènes ; Maya et Sam viennent de config/cartoon.json. Aucun logo, aucun acteur réel, aucun enfant.",
+ "_doc": "Vidéo 17 (Noël, Hallmark), v3 du 24/12/2026 : bonshommes (stickman) en couleurs vives, chaque scène utilisée UNE seule fois (demande d'aurelien), récit qui suit « le film numéro 34 ». Maya et Sam viennent de config/cartoon.json. Aucun logo, aucun acteur réel, aucun enfant.",
  "characters": {
-  "heroine": "THE HEROINE: TV-movie heroine, woman in her early 30s, long straight auburn hair, bright red wool coat, cream scarf, ankle boots",
-  "flannel": "THE FLANNEL GUY: TV-movie hero, man in his early 30s, short brown hair, neat beard, red-and-black buffalo-check flannel shirt, tan work vest, jeans",
-  "producer": "THE PRODUCER: woman in her 40s, short silver bob haircut, puffy navy parka, headset around her neck, clipboard",
-  "adman": "THE AD MAN: slick middle-aged man, slicked dark hair, navy suit, red tie, big white smile"
+  "writer": "THE WRITER: stick figure woman, messy purple hair bun with a pencil stuck in it, big round red glasses",
+  "producer": "THE PRODUCER: stick figure man, backwards orange cap, headset, big stopwatch hanging on a string around his neck",
+  "heroine": "THE TV HEROINE: stick figure woman, long straight bright red hair, red wool coat, white scarf",
+  "flannel": "THE FLANNEL GUY: stick figure man, short brown beard, red-and-black checkered flannel shirt",
+  "adman": "THE ADVERTISER: stick figure man, slicked black hair, shiny green suit, gold tie, huge toothy grin",
+  "boss": "THE NETWORK BOSS: stick figure woman, sharp white bob haircut, purple power suit"
  },
  "thumbnail": {
-  "prompt": "In a cozy living room at night, Maya sits on the couch facing a wall of many identical small TV screens, every screen showing the same snowy couple kissing; Maya has a shocked, delighted face and holds a remote; next to her Sam holds a mug, unimpressed. Exactly two characters in the room, each drawn once. Close framing, bright and punchy, plain warm cream wall at the top."
+  "prompt": "Stick figures Maya and Sam (simple stick figures with big round white heads, as in the reference sheet) on a couch face a huge wall of many identical TV screens, every screen shows the same tiny stick-figure couple kissing in the snow; Maya shocked with jaw dropped holding a remote, Sam rubbing his eyes in disbelief. Bright saturated colors, close framing, plain bright sky-blue wall at the top."
  },
  "scenes": [
   {
-   "id": "couch",
-   "prompt": "Cozy living room at night with a decorated Christmas tree; Maya on the couch points a remote at the TV with an excited grin, Sam sits next to her with a knowing smile. The TV screen shows a snowy small-town scene. Wide shot."
+   "id": "heat",
+   "prompt": "A blazing yellow sun with sunglasses over a green lawn in late summer; the producer fans himself with a clipboard, dripping with sweat, tongue out. Wide shot. Adults only, no children."
   },
   {
-   "id": "eyeroll",
-   "prompt": "Close-up of Sam on the couch rolling his eyes with an amused smile, holding a mug of hot cocoa, Christmas lights blurred behind him."
+   "id": "blankets",
+   "prompt": "On a bright green suburban lawn under a blazing sun, a small crew of stick figures unrolls huge white blankets to fake snow, while a real green tree and flowers stand next to them. Comic. Wide shot. Adults only, no children."
   },
   {
-   "id": "citygirl",
-   "prompt": "The heroine rushes down a busy big-city street in winter, phone pressed to her ear, coffee cup in hand, skyscrapers behind her. Medium shot."
-  },
-  {
-   "id": "townsnow",
-   "prompt": "A tiny picture-perfect small town main street covered in snow, string lights, a gazebo, a wreath on every door, gentle snowfall, nobody in the street. Wide shot."
-  },
-  {
-   "id": "treefarm",
-   "prompt": "The flannel guy carries a freshly cut Christmas tree on his shoulder across a snowy tree farm, smiling warmly. Medium shot."
-  },
-  {
-   "id": "kiss",
-   "prompt": "The heroine and the flannel guy lean in for a kiss in a snowy town square at night under string lights, the first snowflakes falling. Romantic wide shot."
+   "id": "stopwatch",
+   "prompt": "The producer holds up a giant ticking stopwatch in panic, eyes huge, while the crew behind him sprints with cameras and lights. Dynamic. Medium shot. Adults only, no children."
   },
   {
    "id": "wall34",
-   "prompt": "Maya stands in front of a huge wall of many small TV screens; every screen shows the exact same snowy couple about to kiss; Maya stares with her mouth open. Wide shot."
+   "prompt": "Maya and Sam sit on a couch facing a wall of many identical small TVs, every screen showing the same tiny couple kissing in the snow; Maya's jaw drops, Sam squints. Wide shot. Adults only, no children."
   },
   {
-   "id": "lookalike",
-   "prompt": "Sam holds up two movie cases side by side; both covers show the same couple in the snow with no text; he squints, comparing them, puzzled. Medium shot."
+   "id": "clones",
+   "prompt": "A factory conveyor belt carries a long line of identical cozy couples in matching sweaters, like clones, while the producer stamps each one with a big rubber stamp. Comic. Wide shot. Adults only, no children."
   },
   {
-   "id": "plan",
-   "prompt": "The producer in a small office points at a big whiteboard covered with simple drawings: a snowflake, a flannel shirt, a heart, linked by arrows; no words or letters anywhere. Medium shot."
+   "id": "kiss",
+   "prompt": "The TV heroine and the flannel guy kiss in a small snowy town square, big fluffy snowflakes falling around them, warm string lights. Romantic and funny, hearts popping. Medium shot. Adults only, no children."
   },
   {
-   "id": "pricetag",
-   "prompt": "The producer stands next to a film camera on a tripod and holds up a giant blank paper price tag tied with string, looking proud. Medium shot."
+   "id": "puzzled",
+   "prompt": "Sam stands scratching his head with a gigantic floating question mark above him, the tiny kissing couple on a TV behind him. Medium shot. Adults only, no children."
   },
   {
-   "id": "crimeshow",
-   "prompt": "A gritty TV crime-show set: police tape, flashing blue lights, two detectives in trench coats, big crew around; the producer peeks in from the side holding her small clipboard, amazed at the size of it. Wide shot."
+   "id": "vault",
+   "prompt": "Behind the kissing couple, a huge glowing golden vault door opens a crack, light beaming out; the network boss peeks out of it with a sly smile. Comic, mysterious. Wide shot. Adults only, no children."
   },
   {
-   "id": "shoot",
-   "prompt": "A small film crew shoots on a snowy small-town street: camera on a dolly, a boom microphone, the producer checks a stopwatch; the heroine and the flannel guy stand on their marks. Wide shot."
+   "id": "crackglobe",
+   "prompt": "A giant snow globe with a tiny snowy town inside sits on a table; a jagged crack spreads across the glass and the network boss looks at it in horror. Medium shot. Adults only, no children."
   },
   {
-   "id": "vancouver",
-   "prompt": "A rainy coastal city with green mountains behind and glass towers, film production trucks and trailers parked along a street. Wide establishing shot, no people in focus."
-  },
-  {
-   "id": "cafe",
-   "prompt": "A cozy small-town café decorated for Christmas; a crew member on a ladder hangs a wreath while another swaps a blank wooden sign; the producer directs them. Medium shot."
-  },
-  {
-   "id": "fakesnow",
-   "prompt": "Sunny day on a small-town sidewalk with green trees; a crew member blasts white fake snow from a big snow machine onto the sidewalk in front of a café, the producer gives a thumbs-up. Medium shot."
-  },
-  {
-   "id": "laundry",
-   "prompt": "Maya on the couch folding laundry and glancing at her phone while the TV in the background shows the snowy couple; relaxed. Medium shot."
-  },
-  {
-   "id": "tvon",
-   "prompt": "An empty cozy living room at night, Christmas tree glowing, the TV still on showing a snowy town, a half-folded pile of laundry on the couch. Wide shot."
-  },
-  {
-   "id": "adman",
-   "prompt": "The ad man stands in front of a giant glowing TV, arms full of shopping bags and wrapped gift boxes, grinning, like a game-show host. Medium shot."
-  },
-  {
-   "id": "giftlist",
-   "prompt": "Sam holds a very long paper gift list that unrolls all the way to the floor (no readable writing), Maya next to him looks at a credit card with wide eyes. Medium shot."
-  },
-  {
-   "id": "houses",
-   "prompt": "A suburban street at night in December: every house has Christmas lights and a blue TV glow in the living-room window. Wide shot."
-  },
-  {
-   "id": "mall",
-   "prompt": "A busy shopping mall at Christmas, only adults (no children at all) carrying shopping bags, big red sale banners with no text, a giant Christmas tree in the center. Wide shot."
-  },
-  {
-   "id": "calendar",
-   "prompt": "Maya stands in a kitchen holding a jack-o'-lantern pumpkin, staring confused at a TV showing a snowy Christmas couple; autumn leaves outside the window. Medium shot."
-  },
-  {
-   "id": "rerun",
-   "prompt": "Sam on the couch in an ugly Christmas sweater watches the same snowy couple on TV, yawning but smiling, a big bowl of popcorn. Medium shot."
-  },
-  {
-   "id": "library",
-   "prompt": "The producer walks down an enormous warehouse aisle with tall shelves packed with film reels and movie cases, stretching into the distance. Wide shot."
-  },
-  {
-   "id": "cruise",
-   "prompt": "A big white cruise ship decorated with Christmas lights and a giant wreath on the bow, sailing on turquoise tropical water with palm trees on the shore. Wide shot."
-  },
-  {
-   "id": "waitlist",
-   "prompt": "A very long line of adults with suitcases and Santa hats at a sunny cruise port, snaking into the distance; Sam stands at the very end of the line holding a suitcase, sighing. Wide shot."
-  },
-  {
-   "id": "festival",
-   "prompt": "A Christmas festival in a city plaza at night with booths and lights; a velvet rope separates a glowing VIP lounge; Maya peeks over the rope curiously. Medium shot."
-  },
-  {
-   "id": "snowglobe",
-   "prompt": "A snow globe holding a tiny snowy town with a gazebo sits on a wooden table; a crack runs across the glass and a drop of water leaks out. Close-up."
-  },
-  {
-   "id": "cablecut",
-   "prompt": "Sam cuts a thick black TV cable with big scissors behind an old cable box, while Maya on the couch holds up a tablet, smiling. Medium shot."
-  },
-  {
-   "id": "emptycouch",
-   "prompt": "A row of many armchairs and couches in front of one TV, most of them empty, only a few people sitting far apart; dim light. Wide shot."
-  },
-  {
-   "id": "morecameras",
-   "prompt": "The producer runs between three film sets at once on a snowy street, three cameras rolling, three different couples about to kiss; busy and funny. Wide shot."
-  },
-  {
-   "id": "phone",
-   "prompt": "Maya lies on the couch under a blanket watching the snowy couple on a tablet, no logo, cozy lamp light. Medium shot."
-  },
-  {
-   "id": "ending",
-   "prompt": "Maya and Sam cuddled on the couch under a blanket with a popcorn bowl, the TV shows the snowy couple kissing; Christmas tree glowing; both smile. Wide shot."
-  },
-  {
-   "id": "cardshop",
-   "prompt": "A small old-fashioned greeting card shop in the 1910s: two cheerful brothers in waistcoats and flat caps arrange colorful cards on a wooden counter, warm lamp light, snowy street through the window. Medium shot."
-  },
-  {
-   "id": "tvopera",
-   "prompt": "A 1950s living room on Christmas Eve: an adult couple in 1950s clothes sit on a sofa watching a small black-and-white TV that shows an opera singer in a robe, candles and a small tree. Medium shot."
-  },
-  {
-   "id": "cardtotv",
-   "prompt": "A Christmas greeting card standing open on a wooden table; out of the card rises a glowing TV screen showing the snowy couple about to kiss, magical sparkles. Close-up."
-  },
-  {
-   "id": "clapper",
-   "prompt": "The producer holds up a blank film clapperboard in one hand and a stopwatch in the other on a snowy small-town set, looking rushed but determined. Medium shot."
+   "id": "map",
+   "prompt": "A bright cartoon map path winding from a tiny laptop on a desk, through a film set with a camera, to a cozy living room with a TV, with dotted footsteps along the path. No text. Wide shot. Adults only, no children."
   },
   {
    "id": "writer",
-   "prompt": "A tired screenwriter (woman in her 30s, messy bun, oversized cardigan) types on a laptop at a small kitchen table late at night, mug of coffee, a few crumpled papers. Medium shot."
+   "prompt": "The writer sits at a tiny desk with a laptop under a summer window with a big sun outside, typing furiously, coffee cup steaming, a fan blowing her hair. Medium shot. Adults only, no children."
   },
   {
-   "id": "blanket",
-   "prompt": "Sunny autumn day: crew members spread big white blankets over green grass in front of a small house while a camera with a big soft lens films; the producer gives directions. Wide shot."
+   "id": "checklist",
+   "prompt": "The network boss holds up a giant scroll checklist unrolling to the floor in front of the writer, who stares wide-eyed; the scroll has only simple icons (a city skyline, a small house, a flannel shirt, a snowflake, a heart) and no words. Comic. Medium shot. Adults only, no children."
   },
   {
-   "id": "oldfriends",
-   "prompt": "Maya on the couch waves happily at the TV, where the heroine on screen waves back at her like an old friend. Medium shot."
+   "id": "citygirl",
+   "prompt": "The TV heroine in her red coat steps off a bus into a tiny snowy town, dragging a rolling suitcase, looking at her phone, surprised by the cute houses. Medium shot. Adults only, no children."
   },
   {
-   "id": "channelflip",
-   "prompt": "One single picture, not a comic strip, no panels: Sam sits on the couch pointing the remote at the TV, with a curious little smile; the TV shows the cozy snowy small town. Medium shot."
+   "id": "treefarm",
+   "prompt": "The flannel guy proudly stands in a Christmas tree farm holding an axe over his shoulder, a big smile, rows of pine trees. Medium shot. Adults only, no children."
   },
   {
-   "id": "sports",
-   "prompt": "Sam on the couch in a plain red football jersey with no logo, holding a foam finger, cheering at the TV; Maya next to him laughs with a mug of cocoa. Medium shot."
+   "id": "twist",
+   "prompt": "The writer raises her hand hopefully in front of the network boss, who crosses her arms and shakes her head firmly. Medium shot. Adults only, no children."
   },
   {
-   "id": "stadium",
-   "prompt": "A snowy football stadium full of fans in red; in the middle of the field the heroine and the flannel guy hold hands while football players in plain red uniforms without logos cheer around them. Wide shot."
+   "id": "stampno",
+   "prompt": "Close-up: the network boss slams a giant red rubber stamp onto a script page with a big red X mark, papers flying. Comic. Medium close-up. Adults only, no children."
   },
   {
-   "id": "rivals",
-   "prompt": "Sam stands surrounded by many floating TV screens, tablets and phones, each showing a different Christmas couple in the snow; he looks overwhelmed. Wide shot."
+   "id": "novillain",
+   "prompt": "A cartoon villain stick figure with a black cape and twirly mustache gets gently pushed out of a cozy movie set door by the producer. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "boardroom",
+   "prompt": "The network boss stands in a bright meeting room pointing proudly at a simple drawing of a heart and a snowflake on a whiteboard, executives clapping. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "laundry",
+   "prompt": "Maya folds laundry on the couch while a cozy movie plays on the TV, not even looking at it, totally relaxed. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "phonelook",
+   "prompt": "Sam on the couch looks up from his phone at the TV, where the same couple is still smiling exactly as before; he shrugs, relaxed. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "lefton",
+   "prompt": "A cozy living room at night, the TV glowing with a snowy movie, nobody on the couch, a cat asleep; a small clock on the wall shows late night. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "moneyhide",
+   "prompt": "A pile of golden coins peeks out from under the couch cushions in front of the TV, glowing mysteriously. Comic close-up. Adults only, no children."
+  },
+  {
+   "id": "race",
+   "prompt": "The producer dashes forward holding a movie camera like a relay baton, with motion lines and dust clouds, determined face. Dynamic wide shot. Adults only, no children."
+  },
+  {
+   "id": "paycheck",
+   "prompt": "The writer opens an envelope and pulls out a tiny cheque, holding it up with a disappointed face, a single fly buzzing by. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "clapper",
+   "prompt": "The producer snaps a clapperboard (blank, no writing) in front of a cozy fake-snow set, the crew ready with camera and lights. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "calendar15",
+   "prompt": "A big wall calendar with fifteen pages flying off one after another in the wind, the producer trying to catch them. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "tinycrew",
+   "prompt": "A tiny crew of a few stick figures squeezed around one camera on a small set, the producer holding up two fingers. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "nextset",
+   "prompt": "The crew walks straight from one cozy small-town set into an identical one next door, carrying equipment, the producer pointing ahead. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "sweatcoat",
+   "prompt": "The TV heroine in a thick red wool coat, scarf and mittens stands under a blazing sun, sweating buckets, forcing a big smile for the camera. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "woodchop",
+   "prompt": "The flannel guy chops wood in the heat, sweating, next to a fireplace on a lawn that is obviously not needed, the sun laughing. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "wreaths",
+   "prompt": "Crew members hang giant wreaths and string lights on a tiny fake town square in a hurry, ladders wobbling. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "farmday",
+   "prompt": "The heroine and the flannel guy laugh together among pine trees while the producer behind the camera taps his stopwatch impatiently. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "dinner",
+   "prompt": "A big cozy family dinner table on a set, everyone smiling and passing food, the producer behind the camera holding up a giant stopwatch. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "noday16",
+   "prompt": "A calendar page torn in half falling into a trash can, the producer shaking his head with a firm no gesture. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "sixmovies",
+   "prompt": "The flannel guy in front of six identical cozy house sets lined up, wearing the same flannel shirt, shrugging with a grin. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "canada",
+   "prompt": "A big friendly cartoon maple leaf with arms hands a bag of money to the producer on a snowy film set, both smiling. No text. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "bill",
+   "prompt": "The producer unrolls a long receipt on a set, nodding happily at the bottom total, a small pile of money next to him. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "crimeshow",
+   "prompt": "A huge, expensive crime-show set with helicopters, explosions and police cars towering over a tiny cozy cottage set next to it. Comic contrast. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "snowstar",
+   "prompt": "On the film set a snow machine wears sunglasses and a gold star on its door like a celebrity, while the actors stand politely in its shadow. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "snowmachine",
+   "prompt": "Dramatic low-angle close-up of a big snow machine on a film set, glowing like a diva in a spotlight. Medium close-up. Adults only, no children."
+  },
+  {
+   "id": "fakesnow",
+   "prompt": "A movie camera with a blurry soft-focus lens filming white blankets on a lawn; behind the camera everything is green summer. Comic contrast. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "burnmoney",
+   "prompt": "The snow machine blows snow while dollar bills fly out of its back and burn away; the producer chases the bills in panic. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "onesnow",
+   "prompt": "The producer holds up a single snowflake between two fingers very seriously like a precious diamond. Comic close-up. Adults only, no children."
+  },
+  {
+   "id": "choose",
+   "prompt": "The producer stands at a crossroads of three signposts with simple icons (a bus, a pine tree, a dinner plate), holding the remote of the snow machine, thinking hard. No text. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "remote",
+   "prompt": "Extreme close-up of the producer's finger hovering over a big red button on a remote control, sweat drop, suspense. Close-up. Adults only, no children."
+  },
+  {
+   "id": "snowkiss",
+   "prompt": "The TV heroine and the flannel guy kiss in a snowy street while the producer, hidden behind a tree, presses the big red button and the snow starts falling. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "kissmontage",
+   "prompt": "A grid-like single picture of a long cinema film strip where every frame shows a couple kissing under falling snow, stretching across the frame. No text. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "budgetsnow",
+   "prompt": "A snowflake made of money falls gently onto the kissing couple, the producer winking at the viewer. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "ontv",
+   "prompt": "A TV in a cozy living room switches on to show the snowy kiss, Maya and Sam cheering with popcorn on the couch. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "whopays",
+   "prompt": "A giant hand holding a big blank bill appears in a cozy living room, Maya and Sam pointing at each other shrugging. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "adman",
+   "prompt": "The advertiser bursts through the living room door with arms wide and a huge grin, shopping bags in each hand. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "couchdecember",
+   "prompt": "Maya on the couch in December with a long gift list, a credit card and the TV on, the advertiser peeking from behind the couch with binoculars. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "vip",
+   "prompt": "Maya on the couch is lit by a golden spotlight with a red VIP rope around the couch while the advertiser bows to her. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "bignet",
+   "prompt": "The network boss pulls in a huge fishing net full of tiny happy stick-figure viewers sitting on tiny couches. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "stores",
+   "prompt": "A crowd of shop-shaped characters (little stores with faces and arms) waving cash and pushing to reach a TV screen. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "flashback",
+   "prompt": "The writer from earlier, in a dreamy wobbly flashback bubble frame, raising her hand hopefully. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "argue",
+   "prompt": "Maya and Sam argue on the couch over a shocking twist on TV, one of them grabbing the remote to change the channel. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "oneafter",
+   "prompt": "A cozy TV screen showing one movie ending and the next starting, Maya and Sam melted happily into the couch under a blanket. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "adbreak",
+   "prompt": "The advertiser climbs out of the TV screen during an ad break holding up products, Maya and Sam still glued to the couch. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "scale",
+   "prompt": "A giant balance scale with a big stack of 34 movie reels on one side and a pile of money on the other, the boss nervously watching it wobble. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "detective",
+   "prompt": "Sam as a detective with a deerstalker hat and magnifying glass examining a closed vault door, Maya holding a calculator. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "reels",
+   "prompt": "A stack of 33 movie reels piled up next to small money bags, the producer counting them with a pencil. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "reveal",
+   "prompt": "The golden vault door swings fully open, light blasting out, Maya and Sam shielding their eyes in amazement. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "snowrun",
+   "prompt": "The snow machine keeps running happily, puffing snow, with a money conveyor belt feeding it. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "boomerang",
+   "prompt": "A movie reel flies like a boomerang back to the network boss, who catches it with a grin. Dynamic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "reruns",
+   "prompt": "Three cozy living rooms side by side in a single picture, each with a TV showing the same snowy kiss, with a wall calendar in each room flipped to a different winter. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "coinsrain",
+   "prompt": "The network boss stands under a cozy TV that rains gold coins every time it plays, holding an umbrella upside down to catch them. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "library",
+   "prompt": "A huge warehouse with endless shelves of movie reels reaching the ceiling, the boss on a rolling ladder. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "nonstop",
+   "prompt": "A TV playing snowy movies with a calendar whose pages fly past, a clock spinning fast. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "cruise",
+   "prompt": "A big cruise ship decorated with Christmas lights and a giant wreath sails on a bright blue sea, passengers in Santa hats cheering. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "waitlist",
+   "prompt": "A super long line of stick-figure people in Santa hats waiting at a dock, the line disappearing over the horizon. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "tvbillboard",
+   "prompt": "The cozy TV movie screen turns into a giant billboard with products floating out of it, the boss presenting it proudly. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "cardshop",
+   "prompt": "An old-fashioned greeting card shop with two cheerful stick-figure brothers in old clothes behind the counter, cards everywhere, vintage sepia-tinted bright colors. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "cardtotv",
+   "prompt": "A Christmas greeting card magically unfolds into a glowing TV screen showing a snowy kiss, sparkles everywhere. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "perfect",
+   "prompt": "The network boss lounges in a hammock made of money, sipping cocoa, totally relaxed. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "emptycouch",
+   "prompt": "A big cozy couch in front of a glowing TV, empty, a single sock left on it, dust bunnies rolling by. Gloomy colors. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "cutcable",
+   "prompt": "Sam cuts a thick TV cable with giant scissors, sparks flying, Maya cheering with a tablet in hand. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "crowdleave",
+   "prompt": "A crowd of stick-figure viewers walking away from a giant TV carrying their couches on their backs. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "everyone",
+   "prompt": "Many different TV screens and phones, each with a little snowy movie and a different cartoon studio character holding a candy cane, all crowding around Maya. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "starsleave",
+   "prompt": "A stick-figure movie star in sunglasses waves goodbye while walking away from a cozy set with a suitcase, the boss shocked. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "flatprice",
+   "prompt": "The producer holds up the same small money bag with a calendar behind him showing years flipping, the bag never growing. Comic. Medium shot. Adults only, no children."
   },
   {
    "id": "squeeze",
-   "prompt": "The producer opens a tiny paper envelope of money and shakes it upside down; only one coin falls out; she sighs. Medium shot."
+   "prompt": "The network boss squeezed between three walls closing in (labeled only with simple icons: a shrinking couch, a crowd, a small coin), arms pushing. No text. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "thinking",
+   "prompt": "The boss sits at her desk at night, head in hands, a light bulb above her flickering. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "opposite",
+   "prompt": "The boss jumps up and slams her desk, pointing forward with a determined grin while the light bulb above her lights up brightly. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "cheapbet",
+   "prompt": "The boss places a small poker chip shaped like a movie reel on a casino table and wins a huge pile of chips. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "streamapp",
+   "prompt": "A giant phone with a cozy snowy movie zooms out of a TV screen into Maya's hands, Sam watching over her shoulder. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "sportsfan",
+   "prompt": "A stick-figure sports fan in a foam finger and jersey (no team logo) on a couch looks surprised as a Christmas romance plays on TV. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "stadium",
+   "prompt": "A big football stadium (no logos) covered in Christmas lights and fake snow, a tiny couple kissing on the field while a crowd of stick figures cheers. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "twoaudiences",
+   "prompt": "Maya hugging a teddy bear and the sports fan with his foam finger sit on the same couch, both cheering at the TV, the advertiser peeking from the side. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "rewind",
+   "prompt": "A big cartoon rewind symbol made of film strip swirling around the producer and the writer, back on the summer lawn. No text. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "lawnagain",
+   "prompt": "The white blankets on the sunny lawn again, now with a small proud sign-less flag planted on top, the crew resting. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "lastflake",
+   "prompt": "Close-up of a single big snowflake landing on the kissing couple's noses. Cute close-up. Adults only, no children."
+  },
+  {
+   "id": "cozyend",
+   "prompt": "Maya and Sam cuddled on the couch under a blanket with cocoa, the snowy movie glowing on the TV. Warm. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "shopping",
+   "prompt": "The advertiser juggles shopping bags and gift boxes happily in a busy store. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "boss_win",
+   "prompt": "The network boss on a pile of movie reels and coins raising a cocoa mug in a toast. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "wink",
+   "prompt": "The heroine and flannel guy kiss in the snow and both wink at the viewer, the producer giving a thumbs up behind the camera. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "ask",
+   "prompt": "Maya and Sam turn around on the couch toward the viewer with Santa hats on, holding remote and cocoa, curious friendly faces. Medium close-up. Adults only, no children."
   }
  ]
 }
