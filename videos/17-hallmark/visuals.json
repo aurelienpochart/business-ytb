@@ -109,7 +109,12 @@
   "props": {
    "id": "writer",
    "caption": "AUGUST",
-   "anim": 4
+   "anim": 4,
+   "say": {
+    "text": "Christmas movie number 34. Go!",
+    "x": 0.3,
+    "y": 0.4
+   }
   }
  },
  {
@@ -117,7 +122,12 @@
   "type": "scene",
   "props": {
    "id": "checklist",
-   "anim": 4
+   "anim": 4,
+   "say": {
+    "text": "Here's the recipe.",
+    "x": 0.2,
+    "y": 0.3
+   }
   }
  },
  {
@@ -133,7 +143,12 @@
   "type": "scene",
   "props": {
    "id": "treefarm",
-   "anim": 4
+   "anim": 4,
+   "say": {
+    "text": "Need a tree?",
+    "x": 0.5,
+    "y": 0.35
+   }
   },
   "after": "A guy in flannel"
  },
@@ -179,7 +194,12 @@
   "type": "scene",
   "props": {
    "id": "laundry",
-   "anim": 4
+   "anim": 4,
+   "say": {
+    "text": "I'm not even watching.",
+    "x": 0.42,
+    "y": 0.38
+   }
   }
  },
  {
@@ -218,7 +238,12 @@
   "at": "c2p0",
   "type": "scene",
   "props": {
-   "id": "paycheck"
+   "id": "paycheck",
+   "say": {
+    "text": "That's it?",
+    "x": 0.55,
+    "y": 0.42
+   }
   }
  },
  {
@@ -276,7 +301,12 @@
   "type": "scene",
   "props": {
    "id": "sweatcoat",
-   "anim": 4
+   "anim": 4,
+   "say": {
+    "text": "So... cozy!",
+    "x": 0.5,
+    "y": 0.38
+   }
   }
  },
  {
@@ -284,7 +314,12 @@
   "type": "scene",
   "props": {
    "id": "woodchop",
-   "anim": 4
+   "anim": 4,
+   "say": {
+    "text": "Why do we need a fire?!",
+    "x": 0.45,
+    "y": 0.45
+   }
   },
   "after": "The guy in flannel"
  },
@@ -318,7 +353,12 @@
   "at": "c2p4",
   "type": "scene",
   "props": {
-   "id": "noday16"
+   "id": "noday16",
+   "say": {
+    "text": "No day sixteen!",
+    "x": 0.35,
+    "y": 0.4
+   }
   },
   "after": "Every day"
  },
@@ -335,7 +375,12 @@
   "type": "scene",
   "props": {
    "id": "canada",
-   "anim": 4
+   "anim": 4,
+   "say": {
+    "text": "Welcome to Canada!",
+    "x": 0.35,
+    "y": 0.45
+   }
   }
  },
  {
@@ -421,7 +466,12 @@
   "type": "scene",
   "props": {
    "id": "snowkiss",
-   "anim": 4
+   "anim": 4,
+   "say": {
+    "text": "NOW!",
+    "x": 0.22,
+    "y": 0.38
+   }
   }
  },
  {
@@ -452,7 +502,12 @@
   "at": "c3p8",
   "type": "scene",
   "props": {
-   "id": "whopays"
+   "id": "whopays",
+   "say": {
+    "text": "Not me!",
+    "x": 0.45,
+    "y": 0.4
+   }
   }
  },
  {
@@ -472,7 +527,12 @@
   "at": "c4p1",
   "type": "scene",
   "props": {
-   "id": "couchdecember"
+   "id": "couchdecember",
+   "say": {
+    "text": "Target spotted.",
+    "x": 0.62,
+    "y": 0.32
+   }
   }
  },
  {
@@ -570,7 +630,12 @@
   "at": "c5p0",
   "type": "scene",
   "props": {
-   "id": "detective"
+   "id": "detective",
+   "say": {
+    "text": "Follow the money.",
+    "x": 0.3,
+    "y": 0.4
+   }
   }
  },
  {
@@ -655,7 +720,12 @@
   "type": "scene",
   "props": {
    "id": "boomerang",
-   "anim": 4
+   "anim": 4,
+   "say": {
+    "text": "See you next year!",
+    "x": 0.4,
+    "y": 0.35
+   }
   }
  },
  {
@@ -757,7 +827,12 @@
   "type": "scene",
   "props": {
    "id": "cutcable",
-   "anim": 4
+   "anim": 4,
+   "say": {
+    "text": "Bye, cable!",
+    "x": 0.45,
+    "y": 0.32
+   }
   }
  },
  {
@@ -798,7 +873,12 @@
   "at": "c7p3",
   "type": "scene",
   "props": {
-   "id": "starsleave"
+   "id": "starsleave",
+   "say": {
+    "text": "Come back!",
+    "x": 0.7,
+    "y": 0.4
+   }
   },
   "after": "Some of Hallmark's"
  },
@@ -829,7 +909,12 @@
   "type": "scene",
   "props": {
    "id": "opposite",
-   "anim": 4
+   "anim": 4,
+   "say": {
+    "text": "MORE movies!",
+    "x": 0.65,
+    "y": 0.3
+   }
   }
  },
  {
@@ -869,7 +954,12 @@
   "at": "c8p4",
   "type": "scene",
   "props": {
-   "id": "sportsfan"
+   "id": "sportsfan",
+   "say": {
+    "text": "Wait... is this a romance?",
+    "x": 0.45,
+    "y": 0.4
+   }
   }
  },
  {
