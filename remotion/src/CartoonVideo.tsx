@@ -84,8 +84,9 @@ export const SpeechBubble: React.FC<Say> = ({text, x = 0.5, y = 0.45, delay = 0.
 };
 
 // Fond des cartes : papier crème, trame de points discrète, halo chaud au centre.
+// 24/12/2026 : fond bleu ciel vif (aurelien : « des couleurs moins ternes », style bonshommes).
 const Paper: React.FC<{children: React.ReactNode}> = ({children}) => (
-  <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 45%, ${PAPER} 0%, ${CREAM} 70%)`, fontFamily: FONT.title, color: INK}}>
+  <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 45%, #D9F3FF 0%, #8FD6FF 75%)`, fontFamily: FONT.title, color: INK}}>
     <AbsoluteFill style={{backgroundImage: `radial-gradient(rgba(43,33,24,0.07) 2px, transparent 2.5px)`, backgroundSize: '34px 34px'}} />
     {children}
   </AbsoluteFill>
