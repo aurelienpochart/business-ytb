@@ -21,7 +21,7 @@ import wave
 from pathlib import Path
 
 API = "https://texttospeech.googleapis.com/v1/text:synthesize"
-PAUSE_SEGMENT = 0.45  # entre deux paragraphes
+PAUSE_SEGMENT = 0.45  # entre deux paragraphes (voice.json "pause_segment" peut la changer)
 PAUSE_CHAPTER = 1.1   # entre deux chapitres
 LEAD_IN = 0.3
 IDENT = 3.6          # trou après l'accroche (chapitre 0) pour l'ident de 3 s
@@ -43,13 +43,29 @@ def normalize(path):
     print(f"Sonie : {m['input_i']} LUFS -> -14 LUFS")
 
 
+def request_body(text, voice):
+    """Corps de la requête text:synthesize. Deux familles de voix :
+    - Chirp 3 HD (voice = "en-US-Chirp3-HD-Iapetus") : lecture neutre, vitesse réglable ;
+    - Gemini TTS (voice.model_name présent, voice = "Puck") : le ton se règle par une consigne en
+      anglais (voice.prompt), d'où une lecture bien plus vivante (choix du 24/12/2026 : aurelien
+      trouvait qu'« on s'endort un peu en écoutant »)."""
+    audio = {"audioEncoding": "LINEAR16", "sampleRateHertz": voice["sample_rate_hertz"]}
+    if voice.get("model_name"):
+        inp = {"text": text}
+        if voice.get("prompt"):
+            inp["prompt"] = voice["prompt"]
+        return {"input": inp,
+                "voice": {"languageCode": voice["language_code"], "name": voice["voice"],
+                          "modelName": voice["model_name"]},
+                "audioConfig": audio}
+    audio["speakingRate"] = voice.get("speaking_rate", 1.0)
+    return {"input": {"text": text},
+            "voice": {"languageCode": voice["language_code"], "name": voice["voice"]},
+            "audioConfig": audio}
+
+
 def synthesize(text, voice, token):
-    body = {
-        "input": {"text": text},
-        "voice": {"languageCode": voice["language_code"], "name": voice["voice"]},
-        "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": voice["sample_rate_hertz"],
-                        "speakingRate": voice.get("speaking_rate", 1.0)},
-    }
+    body = request_body(text, voice)
     req = urllib.request.Request(API, data=json.dumps(body).encode(), method="POST",
                                  headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=180) as resp:
@@ -97,6 +113,9 @@ def main():
     token = os.environ["GOOGLE_ACCESS_TOKEN"]
     rate = voice["sample_rate_hertz"]
     frame_bytes = 2
+    global PAUSE_SEGMENT, PAUSE_CHAPTER
+    PAUSE_SEGMENT = voice.get("pause_segment", PAUSE_SEGMENT)
+    PAUSE_CHAPTER = voice.get("pause_chapter", PAUSE_CHAPTER)
 
     # Ident de 3 s après l'accroche : coupé depuis le 22/12/2026 (config/montage.json, dissection des vidéos
     # qui cartonnent : aucune ne coupe sa première minute par un logo). Fichier absent = ancien comportement.
