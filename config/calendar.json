@@ -315,6 +315,12 @@
     },
     {
       "kind": "long",
+      "folder": "videos/17-hallmark",
+      "video_id": "KvE9FMYG1I8",
+      "publish_at": "2026-12-25T20:00:00Z"
+    },
+    {
+      "kind": "long",
       "folder": "videos/16-cinema",
       "video_id": "uZ3JZM6vTYM",
       "publish_at": "2027-01-01T20:00:00Z"
@@ -365,12 +371,6 @@
       "kind": "short",
       "folder": "videos/shorts-originaux/29-disney-ticket",
       "video_id": "66t3QPdnzNg",
-      "publish_at": null
-    },
-    {
-      "kind": "long",
-      "folder": "videos/17-hallmark",
-      "video_id": "bor2Bw5aCXs",
       "publish_at": null
     },
     {
