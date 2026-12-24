@@ -1,0 +1,98 @@
+[
+ {
+  "at": "c0p0",
+  "type": "scene",
+  "props": {
+   "id": "heat",
+   "caption": "SEPTEMBER. 80°F."
+  }
+ },
+ {
+  "at": "c0p0",
+  "type": "scene",
+  "props": {
+   "id": "blankets",
+   "anim": 4
+  },
+  "after": "And a film crew"
+ },
+ {
+  "at": "c0p1",
+  "type": "scene",
+  "props": {
+   "id": "stopwatch",
+   "caption": "15 DAYS",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c0p1",
+  "type": "big",
+  "props": {
+   "number": "$2M",
+   "label": "FOR A WHOLE MOVIE",
+   "kicker": "ABOUT",
+   "color": "coral",
+   "source": "Variety"
+  },
+  "after": "On about two"
+ },
+ {
+  "at": "c0p2",
+  "type": "scene",
+  "props": {
+   "id": "wall34",
+   "caption": "34 MOVIES THIS YEAR",
+   "source": "TheWrap / Hallmark",
+   "anim": 4
+  }
+ },
+ {
+  "at": "c0p2",
+  "type": "scene",
+  "props": {
+   "id": "clones",
+   "anim": 4
+  },
+  "after": "Same small town"
+ },
+ {
+  "at": "c0p2",
+  "type": "scene",
+  "props": {
+   "id": "kiss",
+   "anim": 4
+  },
+  "after": "Same kiss"
+ },
+ {
+  "at": "c0p3",
+  "type": "scene",
+  "props": {
+   "id": "puzzled",
+   "say": {
+    "text": "Why make the same movie 34 times?",
+    "x": 0.42,
+    "y": 0.42
+   }
+  }
+ },
+ {
+  "at": "c0p3",
+  "type": "scene",
+  "props": {
+   "id": "vault",
+   "anim": 4
+  },
+  "after": "Because there's a number"
+ },
+ {
+  "at": "c0p3",
+  "type": "scene",
+  "props": {
+   "id": "crackglobe",
+   "anim": 4
+  },
+  "after": "And by the end"
+ }
+]
