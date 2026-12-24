@@ -69,22 +69,26 @@
     {
       "folder": "videos/17-hallmark",
       "publish_at": "none",
-      "why": "aurelien 24/12 : vidéo de Noël refaite en bonshommes, l'ancienne version passe en privé sans date avant l'envoi de la nouvelle"
+      "why": "aurelien 24/12 : vidéo de Noël refaite en bonshommes, l'ancienne version passe en privé sans date avant l'envoi de la nouvelle",
+      "done": true
     },
     {
       "folder": "videos/17-hallmark/shorts/1",
       "publish_at": "none",
-      "why": "aurelien 24/12 : vidéo de Noël refaite en bonshommes, l'ancienne version passe en privé sans date avant l'envoi de la nouvelle"
+      "why": "aurelien 24/12 : vidéo de Noël refaite en bonshommes, l'ancienne version passe en privé sans date avant l'envoi de la nouvelle",
+      "done": true
     },
     {
       "folder": "videos/17-hallmark/shorts/2",
       "publish_at": "none",
-      "why": "aurelien 24/12 : vidéo de Noël refaite en bonshommes, l'ancienne version passe en privé sans date avant l'envoi de la nouvelle"
+      "why": "aurelien 24/12 : vidéo de Noël refaite en bonshommes, l'ancienne version passe en privé sans date avant l'envoi de la nouvelle",
+      "done": true
     },
     {
       "folder": "videos/17-hallmark/shorts/3",
       "publish_at": "none",
-      "why": "aurelien 24/12 : vidéo de Noël refaite en bonshommes, l'ancienne version passe en privé sans date avant l'envoi de la nouvelle"
+      "why": "aurelien 24/12 : vidéo de Noël refaite en bonshommes, l'ancienne version passe en privé sans date avant l'envoi de la nouvelle",
+      "done": true
     }
   ]
 }
