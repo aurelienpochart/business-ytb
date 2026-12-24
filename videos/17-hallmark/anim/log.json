@@ -223,5 +223,10 @@
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,
   "prompt": "Maya and Sam turn toward the viewer and raise their cocoa mugs."
+ },
+ "streamapp": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The phone with the movie flies out of the TV into Maya's hands."
  }
 }
