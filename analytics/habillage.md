@@ -16,9 +16,9 @@ Généré par analytics/habillage.py (workflow veille.yml). Miniatures : liens c
 | tags (médiane) | 14.5 | 13.0 |
 | % où la chaîne commente | 17 | 0 |
 | commentaires pour 1 000 vues | 0.56 | 0.0 |
-| likes pour 1 000 vues | 3.8 | 23.8 |
+| likes pour 1 000 vues | 3.8 | 22.7 |
 | heures de publication (UTC) | [14, 14, 15, 15, 15, 19, 20, 20, 20, 20, 21, 21] | [15, 15, 15, 15, 15, 15] |
-| jours | ['sam.', 'mer.', 'mer.', 'jeu.', 'lun.', 'dim.', 'dim.', 'ven.', 'mer.', 'sam.', 'jeu.', 'mer.'] | ['ven.', 'ven.', 'ven.', 'mar.', 'ven.', 'mar.'] |
+| jours | ['sam.', 'mer.', 'mer.', 'jeu.', 'lun.', 'dim.', 'dim.', 'ven.', 'mer.', 'sam.', 'mer.', 'jeu.'] | ['ven.', 'ven.', 'ven.', 'mar.', 'ven.', 'mar.'] |
 
 Playlists par chaîne de référence : Company Man 50, Modern MBA 8, MagnatesMedia 5, Business Casual 3, Economics Explained 6, How Money Works 8, Logically Answered 6, ColdFusion 33, Wendover Productions 3, CNBC Make It 50, CNBC 50, Mr. Company 0, rooked. 0, Economics Decoded 10, Casually Explained 4, Sam O'Nella Academy 1, brewstewfilms 8, The Infographics Show 50
 
@@ -26,20 +26,20 @@ Vidéos par semaine (30 dernières, Shorts compris) : Company Man 1.0, Modern MB
 
 ## Vidéos qui cartonnent
 
-### How All Inclusive Resorts Make Money When It's All Free — Economics Decoded (1,889,026 vues)
+### How All Inclusive Resorts Make Money When It's All Free — Economics Decoded (1,889,082 vues)
 
 - Publiée sam. 21/11/2026 20:00 UTC, durée PT12M51S, catégorie 27, sous-titres true, 17 tags : all inclusive resort, how all inclusive resorts make money, can you profit from an all inclusive resort, all inclusive resort business model, is all inclusive worth it, resort business model, resort economics, all inclusive resort business, resort profit margins, resort profitability, how resorts make money, all inclusive business model
 - Miniature : https://i.ytimg.com/vi/DDDOSfNNxRQ/maxresdefault.jpg
 - Description : 2262 caractères, 7 chapitres, 8 liens, sources True, sponsor False, hashtags #allinclusive #economics #businessexplained #economicsdecoded
 - Première ligne : « All inclusive resorts generate profit by strictly managing labor and time rather than relying on guest food consumption. »
-- 341 commentaires, 4499 likes ; la chaîne commente : False
+- 341 commentaires, 4500 likes ; la chaîne commente : False
 - Commentaires les plus pertinents :
-  - (145 likes) There is another thing to consider. In a normal bar, when it gets busier you hire more bartenders to suck up the customers cash faster. In an all inclusive however, you hire the least number of barten
   - (405 likes) All inclusive is the best holiday for a family with young kids.
 Kids have a blast. No worrying about prices. Truly relaxing.
+  - (145 likes) There is another thing to consider. In a normal bar, when it gets busier you hire more bartenders to suck up the customers cash faster. In an all inclusive however, you hire the least number of barten
   - (81 likes) Sandals, hands down the world’s best all-inclusive
-  - (50 likes) What about all the money in holding for months by people paying in advance? Aren't they investing all that money and making profit on it?
   - (124 likes) All-inclusive in Mexico is the best. Make friends with a bartender that will be there the entire time you will be there and slip them a $50. Last time we did this, anytime they saw my wife walk up the
+  - (50 likes) What about all the money in holding for months by people paying in advance? Aren't they investing all that money and making profit on it?
 
 <details><summary>Description (début)</summary>
 
@@ -59,13 +59,13 @@ Sources
 ```
 </details>
 
-### How Luxury Hotels Make Money When the Rooms Are Empty — Economics Decoded (498,609 vues)
+### How Luxury Hotels Make Money When the Rooms Are Empty — Economics Decoded (498,935 vues)
 
 - Publiée mer. 25/11/2026 20:00 UTC, durée PT13M, catégorie 27, sous-titres true, 17 tags : how luxury hotels make money, how luxury hotels make money from empty rooms, how luxury hotels actually make money, luxury hotels, five star hotels, why luxury hotels are so expensive, how hotels make money, hotel business model, hotel economics, luxury hotel economics, luxury hotel business model, 5 star hotel business
 - Miniature : https://i.ytimg.com/vi/qfa0SS2OXcA/maxresdefault.jpg
 - Description : 2144 caractères, 8 chapitres, 7 liens, sources True, sponsor False, hashtags #luxuryhotels #businessexplained #economicsdecoded
 - Première ligne : « Luxury hotels often stay empty while generating profit for owners. We analyze how real estate disputes keep doors closed. »
-- 82 commentaires, 1335 likes ; la chaîne commente : False
+- 82 commentaires, 1337 likes ; la chaîne commente : False
 - Commentaires les plus pertinents :
   - (51 likes) They're not in the lodging business.  They're in the real estate business.  This seems to be a popular business model.
   - (5 likes) 1500$ for a bed, someone cleaning up and opening the door? What a joke
@@ -90,19 +90,19 @@ Sources
 ```
 </details>
 
-### Winning a Car on The Price Is Right Comes With a Bill — Economics Decoded (130,635 vues)
+### Winning a Car on The Price Is Right Comes With a Bill — Economics Decoded (133,124 vues)
 
 - Publiée mer. 16/12/2026 19:00 UTC, durée PT8M11S, catégorie 27, sous-titres true, 7 tags : the price is right, price is right a new car, game show prizes, oprah car giveaway, game shows, the price is right show, the price is right prizes
 - Miniature : https://i.ytimg.com/vi/5ACgYAUgbcM/maxresdefault.jpg
 - Description : 2240 caractères, 5 chapitres, 13 liens, sources True, sponsor False, hashtags #thepriceisright #gameshowprizes #oprahcargiveaway
 - Première ligne : « Sales tax of $2,067, due before the keys, was line one of the bill when Aurora De Lucia won a Chevy Cruze on The Price Is Right. The car's $19,652 sticker then counted as taxable income, even though t »
-- 59 commentaires, 262 likes ; la chaîne commente : False
+- 60 commentaires, 268 likes ; la chaîne commente : False
 - Commentaires les plus pertinents :
   - (25 likes) if you have to PAY for something - you DIDN'T win it !!
-  - (22 likes) Congrats! Pay California state income taxes as a tourist on a game show.
+  - (23 likes) Congrats! Pay California state income taxes as a tourist on a game show.
+  - (4 likes) Knowing this, I would turn down the prize.  I didn't "win" anything if I have to pay anything to take it.  When someone wins a prize on a Game Show, the IRS is also "jumping up and down" with exciteme
   - (0 likes) If this is how it works, it’s surprising the show is still on the air and that people get so excited over it 🤷🏻‍♂️🤷🏻‍♂️🤷🏻‍♂️
-  - (0 likes) Taxes have always had to be paid on winnings on TV gameshows.
-  - (22 likes) Because we have a crooked assed thieving government.
+  - (24 likes) Because we have a crooked assed thieving government.
 
 <details><summary>Description (début)</summary>
 
@@ -122,7 +122,7 @@ References
 ```
 </details>
 
-### Cruise Lines Lose Money on the Fare and Win It Back on Board — Economics Decoded (29,661 vues)
+### Cruise Lines Lose Money on the Fare and Win It Back on Board — Economics Decoded (29,662 vues)
 
 - Publiée jeu. 22/10/2026 21:30 UTC, durée PT12M52S, catégorie 27, sous-titres false, 18 tags : how cruise ships make money, how cruise lines make money, how do cruise ships make money, how do cruise ships actually make money, how cruise ships really make money, how much money does a cruise ship make, how cruise lines make money after the ticket, cruise ship economics, carnival cruise, royal caribbean, cruise drink package, cruise private island
 - Miniature : https://i.ytimg.com/vi/DrSj_dmdBho/maxresdefault.jpg
@@ -165,7 +165,7 @@ Chapters
 ```
 </details>
 
-### Your Costco Card Has a Break-Even Number — Economics Decoded (26,460 vues)
+### Your Costco Card Has a Break-Even Number — Economics Decoded (26,474 vues)
 
 - Publiée lun. 14/12/2026 20:00 UTC, durée PT8M18S, catégorie 27, sous-titres true, 12 tags : costco membership, is costco worth it, is a costco membership worth it, costco membership fee, how costco makes money membership, costco membership benefits, costco savings, costco, costco shopping, costco secrets, costco store, costco business model
 - Miniature : https://i.ytimg.com/vi/N5YlMxfysyQ/maxresdefault.jpg
@@ -194,7 +194,7 @@ Where the numbers come from
 ```
 </details>
 
-### The True Price of Skipping Lines at Disney World — Economics Decoded (21,147 vues)
+### The True Price of Skipping Lines at Disney World — Economics Decoded (21,148 vues)
 
 - Publiée dim. 29/11/2026 21:14 UTC, durée PT12M18S, catégorie 27, sous-titres true, 21 tags : disney lightning lane, lightning lane multi pass, disney fastpass, fastpass disney history, why disney fastpass, paper fastpass disney, lightning lane premier pass, disney genie plus, disney world, disney parks, disney world prices, magic kingdom lines
 - Miniature : https://i.ytimg.com/vi/SSSrnKa3Y-g/maxresdefault.jpg
@@ -225,19 +225,19 @@ Sources
 ```
 </details>
 
-### Five Guys Is (Finally) Getting What They Deserve… — Mr. Company (865,985 vues)
+### Five Guys Is (Finally) Getting What They Deserve… — Mr. Company (866,543 vues)
 
 - Publiée dim. 22/11/2026 14:45 UTC, durée PT17M32S, catégorie 27, sous-titres false, 0 tags : 
 - Miniature : https://i.ytimg.com/vi/2kHyyIuY7MY/maxresdefault.jpg
 - Description : 1006 caractères, 0 chapitres, 0 liens, sources False, sponsor False, hashtags #FiveGuys #FastFood #Business
 - Première ligne : « Five Guys built its reputation on massive burgers, overflowing fries, and a loyal fanbase—but lately, the conversation around the brand has started to change. »
-- 725 commentaires, 3795 likes ; la chaîne commente : False
+- 725 commentaires, 3797 likes ; la chaîne commente : False
 - Commentaires les plus pertinents :
-  - (653 likes) Ya, the topings are "free" after its baked into the price of the burger. Lol
-  - (809 likes) the price had me walk out
-  - (868 likes) I used to go there twice a month for years. I haven’t been back in around 1.5 years. Can’t justify the price at all.
-  - (573 likes) I LOVE Five Guys. But I haven't eaten there in 2 years. I took me, wife, and kid, and that cost us like $90 (3 burgers, 3 shake, 1 fry). I could eat at Olive Garden across the street for cheaper, arou
-  - (242 likes) Its a shame they are SO damn expensive. I make good money and also really enjoy their food. But I MIGHT stop in once a year, just hard to justify steak prices for a burger meal.
+  - (654 likes) Ya, the topings are "free" after its baked into the price of the burger. Lol
+  - (811 likes) the price had me walk out
+  - (869 likes) I used to go there twice a month for years. I haven’t been back in around 1.5 years. Can’t justify the price at all.
+  - (574 likes) I LOVE Five Guys. But I haven't eaten there in 2 years. I took me, wife, and kid, and that cost us like $90 (3 burgers, 3 shake, 1 fry). I could eat at Olive Garden across the street for cheaper, arou
+  - (243 likes) Its a shame they are SO damn expensive. I make good money and also really enjoy their food. But I MIGHT stop in once a year, just hard to justify steak prices for a burger meal.
 
 <details><summary>Description (début)</summary>
 
@@ -258,17 +258,17 @@ Would you still pay premium prices for Five Guys? Comment below.
 ```
 </details>
 
-### The Shocking Collapse of Wingstop — Mr. Company (732,667 vues)
+### The Shocking Collapse of Wingstop — Mr. Company (733,068 vues)
 
 - Publiée ven. 18/12/2026 15:10 UTC, durée PT18M20S, catégorie 27, sous-titres false, 0 tags : 
 - Miniature : https://i.ytimg.com/vi/OVT1hauxgAg/maxresdefault.jpg
 - Description : 823 caractères, 0 chapitres, 0 liens, sources False, sponsor False, hashtags #Wingstop #BusinessDocumentary #FastFood
 - Première ligne : « Discover the shocking collapse of Wingstop’s growth empire, from America's fastest-growing chicken wing chain to a business facing declining sales, struggling franchisees, and a devastating stock mark »
-- 469 commentaires, 3142 likes ; la chaîne commente : False
+- 469 commentaires, 3146 likes ; la chaîne commente : False
 - Commentaires les plus pertinents :
   - (993 likes) “Sold the chain to private equity”
 I’ve heard enough, that’s what did it lol
-  - (1463 likes) Wingstop is that type of food that looks and tastes great but immediately makes you feel like sh*t as soon as you are done eating.
+  - (1465 likes) Wingstop is that type of food that looks and tastes great but immediately makes you feel like sh*t as soon as you are done eating.
   - (465 likes) “Sold to private equity”
 
 Thank you I’ll be leaving now
@@ -290,7 +290,7 @@ Watch until the end and subscribe for more fascinating business documentaries an
 ```
 </details>
 
-### Wendy’s Is (Finally) Getting What They Deserve… — Mr. Company (639,614 vues)
+### Wendy’s Is (Finally) Getting What They Deserve… — Mr. Company (639,786 vues)
 
 - Publiée mer. 18/11/2026 14:50 UTC, durée PT17M54S, catégorie 27, sous-titres false, 0 tags : 
 - Miniature : https://i.ytimg.com/vi/jEP82oycGLs/maxresdefault.jpg
@@ -323,21 +323,21 @@ Watch the full documentary to uncover the rise, greed, disastrous decisions, and
 ```
 </details>
 
-### McDonald's Is (Finally) Getting What They Deserve... — Mr. Company (620,929 vues)
+### McDonald's Is (Finally) Getting What They Deserve... — Mr. Company (621,041 vues)
 
 - Publiée sam. 14/11/2026 15:11 UTC, durée PT15M55S, catégorie 27, sous-titres false, 0 tags : 
 - Miniature : https://i.ytimg.com/vi/mBoOBEGEA6A/maxresdefault.jpg
 - Description : 1071 caractères, 0 chapitres, 0 liens, sources False, sponsor False, hashtags #McDonalds #FastFood #Business
 - Première ligne : « McDonald’s built one of the most powerful fast-food empires on Earth, but something is changing—and customers are starting to notice. »
-- 553 commentaires, 2844 likes ; la chaîne commente : False
+- 553 commentaires, 2845 likes ; la chaîne commente : False
 - Commentaires les plus pertinents :
   - (409 likes) I love the way the CEO referred to his sandwich as a “product.”
   - (403 likes) McDonald’s used to mean fast and cheap, and while it still might be fast, it’s no longer cheap,I can get a burger meal at a hometown variety store for less & honestly it’s fresher and more filling. So
   - (164 likes) I used to be able to rely on McDonald's for a minimally edible quick-fix sandwich.  But my last Big Mac there 6 months ago was tasteless, inedible cardboard.  I will not be back.  The new crop of shar
-  - (200 likes) the big-mac is a big joke !! ... its one of the SMALLEST burgers they have !!
   - (56 likes) A McDonald’s Big Mac meal here in the United Kingdom is now just under £9 ($12)
 
 Just to put it in context, pre Covid it was £4.59 for a Big Mac meal so the price has nearly doubled in 4 years..now th
+  - (200 likes) the big-mac is a big joke !! ... its one of the SMALLEST burgers they have !!
 
 <details><summary>Description (début)</summary>
 
@@ -358,42 +358,7 @@ Subscribe for more deep dives into famous companies, struggling brands, business
 ```
 </details>
 
-### The Truth About How Data Centers Use Water And Power To Keep Cool — CNBC (2,653,748 vues)
-
-- Publiée jeu. 05/11/2026 15:00 UTC, durée PT12M1S, catégorie 25, sous-titres true, 24 tags : data center, water, power, AI, Meta, Amazon, Elon Musk, SpaceX, midterms, vote, Google, chips
-- Miniature : https://i.ytimg.com/vi/qxB2eeHud6Q/maxresdefault.jpg
-- Description : 2104 caractères, 0 chapitres, 10 liens, sources True, sponsor False, hashtags #cnbc
-- Première ligne : « U.S. voters passed 40 ballot measures putting limits on AI data centers this week, as huge 1GW AI data centers from OpenAI, Meta, SpaceXAI, Amazon, Google and more push up water and power bills and pu »
-- 1487 commentaires, 9083 likes ; la chaîne commente : False
-- Commentaires les plus pertinents :
-  - (408 likes) Thats where all our GPUs and RAMs ended up!
-  - (563 likes) Great job sitting on this video until after the midterm. Lol
-  - (170 likes) Data centers should be built near refineries and or power stations where the cooling stage for the water can serve as preheat for boiler feed water systems. Therefore saving on fuel in boilers.
-  - (476 likes) Thank God they don't need food to run.
-  - (75 likes) No data centers should be allowed to be built without the companies publicly revealing exactly how much electricity they will use, how much water and how much pollution they will release into the air 
-
-<details><summary>Description (début)</summary>
-
-```
-U.S. voters passed 40 ballot measures putting limits on AI data centers this week, as huge 1GW AI data centers from OpenAI, Meta, SpaceXAI, Amazon, Google and more push up water and power bills and put a strain on local resources. One of the issues that continues to come up is water usage, which is needed to cool the GPUs inside data centers running AI workloads. Closed-loop liquid cooling keeps water use low inside many modern AI data centers, but external cooling is still needed to move heat outside of the buildings and that requires large amounts of power or water in hot climates. CNBC visited data centers and spoke to researchers to find out the truth about how data centers use water.
-
-Producer and Reporter: Katie Tarasov
-Edited by: Erin Black, Matthew Soto
-Camera: Andrew Evers
-Senior Director of Video: Jeniece Pettitt
-Animation: Jason Reginato, Emily Park
-Additional Footage: AMD, CoolIT, DeepX, Equinix, Getty Images, Meta, Micron, Nvidia, SK Hynix, TSMC
-
-» Subscribe to CNBC: https://cnb.cx/SubscribeCNBC 
-» Subscribe to CNBC TV: https://cnb.cx/SubscribeCNBCtelevision  
-
-About CNBC: From 'Wall Street' to 'Main Street' to award winning original documentaries and Reality TV series, CNBC has you covered. Experience special sneak peeks of your favorite shows, exclusive video and more. 
-
-Want to get ahead at work? Then you need to learn how to make effective small talk. In CNBC’s new online course, How To Talk To People At Work, expert instructors teach you how to use everyday 
-```
-</details>
-
-### Marriott Owns Less Than 1% of Its Hotels — Economics Decoded (11,043 vues)
+### Marriott Owns Less Than 1% of Its Hotels — Economics Decoded (11,046 vues)
 
 - Publiée mer. 14/10/2026 20:00 UTC, durée PT11M49S, catégorie 27, sous-titres false, 21 tags : how hotels make money, how hotel chains make money without owning hotels, how hotels actually make money, how marriott makes money, marriott business model, hotel business model, hotel franchise, hotel economics, hotel loyalty program, hotels don't make money the way you think, business explained, how companies make money
 - Miniature : https://i.ytimg.com/vi/Js1JWrhg_R0/maxresdefault.jpg
@@ -414,6 +379,41 @@ So who owns it? An investor who borrowed millions to build the hotel and then pa
 The math is thin per room and enormous in total. A 100 room hotel selling about 70 rooms a night at $190 makes roughly $4.9 million a year in room sales, a 5% royalty hands Marriott about $9.50 out of Dana's bill, or $240,000 across the year. Marriott did not pay the mortgage, does not fix the roof, and holds a contract that usually runs 10 to 25 years. Across the whole system, owner fees came to $5.4 billion in 2025.
 
 That still does not explain $26 billion of reported revenue roughly three of every four dollars there is what Marriott calls cost reimbursement, money it collects from owners to run reservations, marketing and the loyalty program, then spends on them. And the fastest growing line does not involve a bed at all co-branded credit cards brought in $716 million in 2025. When travel stopped in April 2020 and revenue per available room fell about 90%, Chase prepaid $570 million and American Express paid $350 million largely to buy Bonvoy points in advance. The ro
+```
+</details>
+
+### The Truth About How Data Centers Use Water And Power To Keep Cool — CNBC (2,654,065 vues)
+
+- Publiée jeu. 05/11/2026 15:00 UTC, durée PT12M1S, catégorie 25, sous-titres true, 24 tags : data center, water, power, AI, Meta, Amazon, Elon Musk, SpaceX, midterms, vote, Google, chips
+- Miniature : https://i.ytimg.com/vi/qxB2eeHud6Q/maxresdefault.jpg
+- Description : 2104 caractères, 0 chapitres, 10 liens, sources True, sponsor False, hashtags #cnbc
+- Première ligne : « U.S. voters passed 40 ballot measures putting limits on AI data centers this week, as huge 1GW AI data centers from OpenAI, Meta, SpaceXAI, Amazon, Google and more push up water and power bills and pu »
+- 1489 commentaires, 9085 likes ; la chaîne commente : False
+- Commentaires les plus pertinents :
+  - (408 likes) Thats where all our GPUs and RAMs ended up!
+  - (563 likes) Great job sitting on this video until after the midterm. Lol
+  - (170 likes) Data centers should be built near refineries and or power stations where the cooling stage for the water can serve as preheat for boiler feed water systems. Therefore saving on fuel in boilers.
+  - (476 likes) Thank God they don't need food to run.
+  - (52 likes) This is actually a really good breakdown of the water issue.  Evaporative cooling isn't more effective than mechanical phase change cooling, its just cheaper.
+
+<details><summary>Description (début)</summary>
+
+```
+U.S. voters passed 40 ballot measures putting limits on AI data centers this week, as huge 1GW AI data centers from OpenAI, Meta, SpaceXAI, Amazon, Google and more push up water and power bills and put a strain on local resources. One of the issues that continues to come up is water usage, which is needed to cool the GPUs inside data centers running AI workloads. Closed-loop liquid cooling keeps water use low inside many modern AI data centers, but external cooling is still needed to move heat outside of the buildings and that requires large amounts of power or water in hot climates. CNBC visited data centers and spoke to researchers to find out the truth about how data centers use water.
+
+Producer and Reporter: Katie Tarasov
+Edited by: Erin Black, Matthew Soto
+Camera: Andrew Evers
+Senior Director of Video: Jeniece Pettitt
+Animation: Jason Reginato, Emily Park
+Additional Footage: AMD, CoolIT, DeepX, Equinix, Getty Images, Meta, Micron, Nvidia, SK Hynix, TSMC
+
+» Subscribe to CNBC: https://cnb.cx/SubscribeCNBC 
+» Subscribe to CNBC TV: https://cnb.cx/SubscribeCNBCtelevision  
+
+About CNBC: From 'Wall Street' to 'Main Street' to award winning original documentaries and Reality TV series, CNBC has you covered. Experience special sneak peeks of your favorite shows, exclusive video and more. 
+
+Want to get ahead at work? Then you need to learn how to make effective small talk. In CNBC’s new online course, How To Talk To People At Work, expert instructors teach you how to use everyday 
 ```
 </details>
 
@@ -498,7 +498,7 @@ Sources
 ```
 </details>
 
-### Hershey's Chocolate Profit Jumped 66% After Cocoa Crashed — The Cost Curve (9 vues)
+### Hershey's Chocolate Profit Jumped 66% After Cocoa Crashed — The Cost Curve (11 vues)
 
 - Publiée ven. 04/12/2026 15:00 UTC, durée PT9M3S, catégorie 27, sous-titres true, 13 tags : Hershey, Hershey earnings, Hershey's, Reese's, The Cost Curve, business explained, candy prices, chocolate prices, cocoa crash, cocoa prices, inflation, shrinkflation
 - Miniature : https://i.ytimg.com/vi/VmsXW9IVPpw/maxresdefault.jpg
