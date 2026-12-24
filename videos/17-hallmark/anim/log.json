@@ -1,0 +1,37 @@
+{
+ "blankets": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The crew members keep unrolling the white blankets across the green lawn, one trips comically, the sun shimmers."
+ },
+ "stopwatch": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The producer shakes the giant stopwatch in panic while the crew runs past behind him carrying cameras and lights."
+ },
+ "wall34": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "All the identical TVs flicker together, Maya's jaw drops slowly, Sam leans forward squinting."
+ },
+ "clones": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The conveyor belt moves the identical couples along and the producer stamps them one by one."
+ },
+ "kiss": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The couple leans in and kisses as big snowflakes start to fall around them and little hearts pop up."
+ },
+ "vault": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The golden vault door creaks open a little more, light beams out, the boss peeks out and grins."
+ },
+ "crackglobe": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The crack spreads slowly across the snow globe glass, the boss gasps and grabs her head."
+ }
+}
