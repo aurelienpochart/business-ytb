@@ -153,6 +153,8 @@ It's even going after people who never watched before. Like sports fans. So Hall
 
 A football game and a Christmas romance. Two audiences, one ad break.
 
+Which brings us back to one simple question.
+
 ## 9. So who is the movie for?
 
 So let's go back to movie number thirty-four.
