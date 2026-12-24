@@ -1,138 +1,34 @@
 {
- "_doc": "Plans animés (pipeline/cartoon_motion.py, Veo 3.1 Lite image -> vidéo, 4 s). Une entrée par illustration animée. Retirés le 23/12 : mall (enfants dans l'image, refus Veo) et giftlist (refus Veo), gardés en plans fixes.",
+ "_doc": "Plans animés v3 (24/12/2026), Veo 3.1 Lite, 4 s. Chaque plan n'est utilisé qu'une fois dans la vidéo.",
  "seconds": 4,
  "clips": [
   {
-   "id": "couch",
-   "prompt": "Maya clicks the remote and bounces happily on the couch, Sam smiles and shakes his head slowly; the Christmas tree lights twinkle."
+   "id": "blankets",
+   "prompt": "The crew members keep unrolling the white blankets across the green lawn, one trips comically, the sun shimmers."
   },
   {
-   "id": "citygirl",
-   "prompt": "The heroine keeps walking fast, talking on the phone and sipping her coffee; people pass behind her."
-  },
-  {
-   "id": "townsnow",
-   "prompt": "Snow falls gently on the small town street, the string lights twinkle."
-  },
-  {
-   "id": "treefarm",
-   "prompt": "The flannel guy walks forward carrying the tree, turns his head and smiles; snow falls."
-  },
-  {
-   "id": "kiss",
-   "prompt": "The heroine and the flannel guy slowly lean closer and kiss as snowflakes fall around them; lights twinkle."
+   "id": "stopwatch",
+   "prompt": "The producer shakes the giant stopwatch in panic while the crew runs past behind him carrying cameras and lights."
   },
   {
    "id": "wall34",
-   "prompt": "Maya slowly turns her head along the wall of screens, mouth open; the screens flicker gently."
+   "prompt": "All the identical TVs flicker together, Maya's jaw drops slowly, Sam leans forward squinting."
   },
   {
-   "id": "lookalike",
-   "prompt": "Sam moves the two cases back and forth, squinting, then shrugs."
+   "id": "clones",
+   "prompt": "The conveyor belt moves the identical couples along and the producer stamps them one by one."
   },
   {
-   "id": "pricetag",
-   "prompt": "The producer lifts the price tag a little higher and winks; the tag swings on its string."
+   "id": "kiss",
+   "prompt": "The couple leans in and kisses as big snowflakes start to fall around them and little hearts pop up."
   },
   {
-   "id": "shoot",
-   "prompt": "The camera dolly glides slowly, the producer clicks her stopwatch, the two actors turn toward each other."
+   "id": "vault",
+   "prompt": "The golden vault door creaks open a little more, light beams out, the boss peeks out and grins."
   },
   {
-   "id": "vancouver",
-   "prompt": "Rain falls, clouds drift over the mountains, a truck's lights blink."
-  },
-  {
-   "id": "fakesnow",
-   "prompt": "The snow machine blows white flakes onto the sidewalk; the producer nods and gives a thumbs-up."
-  },
-  {
-   "id": "laundry",
-   "prompt": "Maya folds a towel, glances at her phone, then looks up at the TV and smiles."
-  },
-  {
-   "id": "tvon",
-   "prompt": "The TV glow flickers softly in the empty room, the tree lights twinkle."
-  },
-  {
-   "id": "rerun",
-   "prompt": "Sam yawns, then smiles and eats popcorn while watching."
-  },
-  {
-   "id": "cruise",
-   "prompt": "The ship sails slowly forward on the water, the Christmas lights twinkle, palm trees sway."
-  },
-  {
-   "id": "waitlist",
-   "prompt": "The line shuffles forward one tiny step; Sam sighs and sets down his suitcase."
-  },
-  {
-   "id": "festival",
-   "prompt": "Maya stands on her toes to peek over the rope; the festival lights twinkle."
-  },
-  {
-   "id": "snowglobe",
-   "prompt": "The crack spreads slowly across the glass and a drop of water slides down; snow swirls inside."
-  },
-  {
-   "id": "cablecut",
-   "prompt": "Sam snips the cable with the scissors; Maya laughs and waves the tablet."
-  },
-  {
-   "id": "emptycouch",
-   "prompt": "The few people shift in their seats; the TV light flickers on the empty chairs."
-  },
-  {
-   "id": "morecameras",
-   "prompt": "The producer hurries from one camera to the next, pointing and waving."
-  },
-  {
-   "id": "phone",
-   "prompt": "Maya pulls the blanket up and smiles at the tablet; the lamp light glows."
-  },
-  {
-   "id": "ending",
-   "prompt": "Maya rests her head on Sam's shoulder, they both smile as the TV couple kisses; the tree lights twinkle."
-  },
-  {
-   "id": "cardshop",
-   "prompt": "The two brothers hand a card across the counter and smile, snow falls outside the window."
-  },
-  {
-   "id": "tvopera",
-   "prompt": "The couple leans in toward the little TV, the singer on screen moves, the candles flicker."
-  },
-  {
-   "id": "cardtotv",
-   "prompt": "The glowing screen rises a little higher out of the card, sparkles drift upward."
-  },
-  {
-   "id": "writer",
-   "prompt": "The writer types fast, stops, rubs her eyes, sips her coffee."
-  },
-  {
-   "id": "blanket",
-   "prompt": "The crew members shake out the white blanket and let it settle on the grass; the camera slowly pans."
-  },
-  {
-   "id": "oldfriends",
-   "prompt": "Maya waves, the heroine on screen waves back and smiles."
-  },
-  {
-   "id": "channelflip",
-   "prompt": "Sam clicks the remote once, then lowers it and smiles at the screen; static camera."
-  },
-  {
-   "id": "sports",
-   "prompt": "Sam pumps the foam finger in the air and cheers, Maya laughs."
-  },
-  {
-   "id": "stadium",
-   "prompt": "The fans wave and cheer, snow falls, the couple smiles at each other."
-  },
-  {
-   "id": "rivals",
-   "prompt": "The screens float slowly around Sam, he turns his head from one to another."
+   "id": "crackglobe",
+   "prompt": "The crack spreads slowly across the snow globe glass, the boss gasps and grabs her head."
   }
  ]
 }

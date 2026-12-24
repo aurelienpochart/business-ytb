@@ -56,6 +56,33 @@ export const Source: React.FC<{text?: string}> = ({text}) =>
     <div style={{position: 'absolute', left: 36, bottom: 28, fontFamily: FONT.title, fontWeight: 600, fontSize: 20, color: INK, background: 'rgba(255,244,222,0.88)', padding: '4px 12px', borderRadius: 8}}>Source: {text}</div>
   ) : null;
 
+// Bulle de dialogue (24/12/2026, dissection The Infographics Show : les personnages PARLENT, l'histoire passe par
+// eux). say = {text, x, y} : x, y = position de la bouche du personnage en fraction de l'image ; la bulle se place
+// au-dessus, côté opposé au bord le plus proche, avec une pointe vers la bouche. delay en s.
+export type Say = {text: string; x?: number; y?: number; delay?: number};
+export const SpeechBubble: React.FC<Say> = ({text, x = 0.5, y = 0.45, delay = 0.35}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const p = pop(frame, fps, delay, 12);
+  const W = 1920, H = 1080;
+  const mx = x * W, my = y * H;
+  const right = x < 0.5; // bulle à droite de la bouche si le personnage est à gauche
+  const bw = Math.min(760, 120 + text.length * 22);
+  const bx = Math.max(40, Math.min(W - bw - 40, right ? mx + 40 : mx - bw - 40));
+  const by = Math.max(150, my - 330);
+  const tailX = Math.max(bx + 50, Math.min(bx + bw - 50, mx + (right ? 60 : -60)));
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none', opacity: Math.min(1, p * 1.8)}}>
+      <svg width={W} height={H} style={{position: 'absolute', left: 0, top: 0}}>
+        <path d={`M ${tailX - 34} ${by + 150} L ${mx + (right ? 18 : -18)} ${my - 26} L ${tailX + 34} ${by + 150} Z`} fill="#FFFFFF" stroke={INK} strokeWidth={6} strokeLinejoin="round" transform={`translate(0 ${(1 - p) * 20})`} />
+      </svg>
+      <div style={{position: 'absolute', left: bx, top: by, width: bw, transformOrigin: `${tailX - bx}px 100%`, transform: `scale(${0.6 + 0.4 * p}) rotate(${(1 - p) * (right ? 4 : -4)}deg)`, background: '#FFFFFF', border: `6px solid ${INK}`, borderRadius: 40, padding: '22px 30px', boxSizing: 'border-box', fontFamily: FONT.title, fontWeight: 800, fontSize: 50, lineHeight: 1.15, color: INK, textAlign: 'center', boxShadow: `0 8px 0 ${INK}`}}>
+        {text}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 // Fond des cartes : papier crème, trame de points discrète, halo chaud au centre.
 const Paper: React.FC<{children: React.ReactNode}> = ({children}) => (
   <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 45%, ${PAPER} 0%, ${CREAM} 70%)`, fontFamily: FONT.title, color: INK}}>
@@ -79,7 +106,7 @@ const Side: React.FC<{id: string; delay?: number; focus?: [number, number]}> = (
 // ---------- blocs ----------
 
 type Move = 'in' | 'out' | 'left' | 'right' | 'up' | 'punch';
-type SceneProps = {id: string; caption?: string; move?: Move; focus?: [number, number]; source?: string; anim?: number; dur: number; k: number};
+type SceneProps = {id: string; caption?: string; say?: Say; move?: Move; focus?: [number, number]; source?: string; anim?: number; dur: number; k: number};
 
 const Shot: React.FC<{id: string; move: Move; focus: [number, number]; dur: number; base?: number}> = ({id, move, focus, dur, base = 1}) => {
   const frame = useCurrentFrame();
@@ -116,7 +143,7 @@ const AnimShot: React.FC<{id: string; seconds: number; dur: number}> = ({id, sec
 
 const MOVES: Move[] = ['in', 'right', 'out', 'left', 'in', 'up'];
 
-const Scene: React.FC<SceneProps> = ({id, caption, move, focus = [0.5, 0.45], source, anim, dur, k}) => {
+const Scene: React.FC<SceneProps> = ({id, caption, say, move, focus = [0.5, 0.45], source, anim, dur, k}) => {
   const {fps} = useVideoConfig();
   const m = move ?? MOVES[k % MOVES.length];
   if (anim) {
@@ -133,6 +160,7 @@ const Scene: React.FC<SceneProps> = ({id, caption, move, focus = [0.5, 0.45], so
           </Sequence>
         ) : null}
         {caption ? <Bubble text={caption} /> : null}
+        {say ? <SpeechBubble {...say} /> : null}
         <Source text={source} />
       </AbsoluteFill>
     );
@@ -148,6 +176,7 @@ const Scene: React.FC<SceneProps> = ({id, caption, move, focus = [0.5, 0.45], so
         </Sequence>
       ))}
       {caption ? <Bubble text={caption} /> : null}
+      {say ? <SpeechBubble {...say} /> : null}
       <Source text={source} />
     </AbsoluteFill>
   );
@@ -342,12 +371,31 @@ const timeOf = (v: Visual, seg: Segment) => {
   return seg.start + (seg.end - seg.start) * (i / seg.text.length);
 };
 
-// Glissement d'entrée : direction alternée, léger dépassement.
-const Slide: React.FC<{k: number; children: React.ReactNode}> = ({k, children}) => {
+// Transitions variées (24/12/2026, dissection : « ne jamais utiliser deux fois de suite la même transition ») :
+// glissement, déchirure de papier (diagonale + bruit de papier), ouverture en cercle, zoom. Chacune a son bruit.
+type TKind = 'slide' | 'rip' | 'iris' | 'zoom';
+const TKINDS: TKind[] = ['slide', 'rip', 'slide', 'iris', 'slide', 'zoom', 'rip', 'iris'];
+const TSFX: Record<TKind, string> = {slide: 'whoosh', rip: 'rip', iris: 'pop', zoom: 'whoosh-deep'};
+export const transitionOf = (k: number, forced?: string): TKind => (forced as TKind) ?? TKINDS[k % TKINDS.length];
+const Slide: React.FC<{k: number; kind?: TKind; children: React.ReactNode}> = ({k, kind = 'slide', children}) => {
   const frame = useCurrentFrame();
+  const u = interpolate(frame, [0, TRANS], [1, 0], {...clamp, easing: Easing.out(Easing.cubic)});
+  if (kind === 'rip') {
+    // bord déchiré en dents de scie qui balaie l'écran en diagonale
+    const edge = -300 + (1 - u) * 2700;
+    const pts: string[] = [];
+    for (let yy = 0; yy <= 1080; yy += 60) pts.push(`${edge - yy * 0.35 + ((yy / 60) % 2 ? 26 : -26)}px ${yy}px`);
+    return <AbsoluteFill style={{clipPath: u <= 0 ? undefined : `polygon(0 0, ${pts.join(', ')}, 0 1080px)`}}>{children}</AbsoluteFill>;
+  }
+  if (kind === 'iris') {
+    const r = (1 - u) * 1250;
+    return <AbsoluteFill style={{clipPath: u <= 0 ? undefined : `circle(${r}px at 50% 50%)`}}>{children}</AbsoluteFill>;
+  }
+  if (kind === 'zoom') {
+    return <AbsoluteFill style={{transform: `scale(${1 + 0.35 * u})`, opacity: 1 - u}}>{children}</AbsoluteFill>;
+  }
   const dirs = [[1, 0], [0, 1], [-1, 0], [0, -1]];
   const [dx, dy] = dirs[k % 4];
-  const u = interpolate(frame, [0, TRANS], [1, 0], {...clamp, easing: Easing.out(Easing.cubic)});
   return <AbsoluteFill style={{transform: `translate(${dx * u * 1920}px, ${dy * u * 1080}px)`}}>{children}</AbsoluteFill>;
 };
 
@@ -373,13 +421,13 @@ export const CartoonVideo: React.FC<VideoProps> = ({timeline, visuals, audio, ne
         if (v.type !== 'scene' && !Block) throw new Error(`Type de visuel inconnu (dessin animé) : ${v.type}`);
         return (
           <Sequence key={i} from={start} durationInFrames={len} name={`${v.at} ${v.type} ${p.id ?? ''}`}>
-            <Slide k={i}>
+            <Slide k={i} kind={transitionOf(i, p.transition)}>
               <Sequence from={i === 0 ? 0 : TRANS} layout="none">
                 {v.type === 'scene' ? <Scene {...(p as SceneProps)} dur={dur / fps} k={i} /> : <Block {...p} />}
                 {v.type !== 'scene' && p.caption ? <Bubble text={p.caption} /> : null}
               </Sequence>
             </Slide>
-            {i > 0 ? <Audio src={staticFile(p.cut ? 'sfx/whoosh-deep.wav' : 'sfx/whoosh.wav')} volume={p.cut ? 0.45 : 0.22} /> : null}
+            {i > 0 ? <Audio src={staticFile(p.cut ? 'sfx/whoosh-deep.wav' : `sfx/${TSFX[transitionOf(i, p.transition)]}.wav`)} volume={p.cut ? 0.45 : 0.22} /> : null}
             {p.sfx ? (
               <Sequence from={i === 0 ? 0 : TRANS + Math.round((p.sfxAt ?? 0.2) * fps)} layout="none">
                 <Audio src={staticFile(`sfx/${p.sfx}.wav`)} volume={p.sfx === 'crowd' ? 0.45 : 0.35} />
