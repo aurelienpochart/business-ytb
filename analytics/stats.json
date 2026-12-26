@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:31:28Z",
+ "generated_at": "2026-12-26T09:31:36Z",
  "videos": [
   {
    "id": "7u5rmYz2k-M",
@@ -10,7 +10,7 @@
    "duration": "PT12M18S",
    "privacy": "public",
    "stats": {
-    "viewCount": "1036",
+    "viewCount": "1039",
     "likeCount": "7",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -745,7 +745,7 @@
    "duration": "PT9M3S",
    "privacy": "public",
    "stats": {
-    "viewCount": "9",
+    "viewCount": "11",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -808,7 +808,7 @@
    "duration": "PT40S",
    "privacy": "public",
    "stats": {
-    "viewCount": "23",
+    "viewCount": "26",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -829,8 +829,8 @@
    "duration": "PT42S",
    "privacy": "public",
    "stats": {
-    "viewCount": "440",
-    "likeCount": "0",
+    "viewCount": "441",
+    "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
@@ -1094,10 +1094,178 @@
    "region_restriction": null
   },
   {
+   "id": "KvE9FMYG1I8",
+   "kind": "long",
+   "folder": "videos/17-hallmark",
+   "publish_at": "2026-12-25T20:00:00Z",
+   "title": "Hallmark Made 34 Christmas Movies This Year. Here's the Math",
+   "duration": "PT10M9S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "2",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "6Fvp1ajn5Qg",
+   "kind": "short",
+   "folder": "videos/17-hallmark/shorts/2",
+   "publish_at": "2026-12-27T17:00:00Z",
+   "title": "Why It Always Snows Right at the Hallmark Kiss",
+   "duration": "PT51S",
+   "privacy": "private",
+   "stats": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "YoxThFrcd6A",
+   "kind": "short",
+   "folder": "videos/17-hallmark/shorts/3",
+   "publish_at": "2026-12-28T17:00:00Z",
+   "title": "Hallmark Lost Half Its Viewers, Then Made More Movies",
+   "duration": "PT21S",
+   "privacy": "private",
+   "stats": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "ZvEe57XFLWw",
+   "kind": "short",
+   "folder": "videos/17-hallmark/shorts/1",
+   "publish_at": "2026-12-29T17:00:00Z",
+   "title": "Hallmark-Style Christmas Movies Are Shot in 15 Days",
+   "duration": "PT49S",
+   "privacy": "private",
+   "stats": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "uZ3JZM6vTYM",
+   "kind": "long",
+   "folder": "videos/16-cinema",
+   "publish_at": "2027-01-01T20:00:00Z",
+   "title": "AMC Keeps More From Your Popcorn Than Your Ticket",
+   "duration": "PT9M42S",
+   "privacy": "private",
+   "stats": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "0tZJ2oqe3bg",
+   "kind": "short",
+   "folder": "videos/16-cinema/shorts/1",
+   "publish_at": "2027-01-03T17:00:00Z",
+   "title": "Half of Your Movie Ticket Goes Straight to the Studio",
+   "duration": "PT38S",
+   "privacy": "private",
+   "stats": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "v8YYwvyyvK0",
+   "kind": "short",
+   "folder": "videos/16-cinema/shorts/3",
+   "publish_at": "2027-01-04T17:00:00Z",
+   "title": "AMC Pays $2.4 Million in Rent Every Single Day",
+   "duration": "PT33S",
+   "privacy": "private",
+   "stats": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "8ZprcE4R5Nc",
+   "kind": "short",
+   "folder": "videos/16-cinema/shorts/2",
+   "publish_at": "2027-01-05T17:00:00Z",
+   "title": "Movie Theaters Keep 82 Cents of Every Snack Dollar",
+   "duration": "PT31S",
+   "privacy": "private",
+   "stats": {
+    "viewCount": "1",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
    "id": "TSAHpT6gja0",
    "kind": "long",
    "folder": "videos/15-returns",
-   "publish_at": "2026-12-25T15:00:00Z",
+   "publish_at": null,
    "title": "Amazon Says Keep It: A $20 Return Can Cost $30 to Ship Back",
    "duration": "PT6M49S",
    "privacy": "private",
@@ -1118,7 +1286,7 @@
    "id": "Kc_j1Pa6-6Q",
    "kind": "short",
    "folder": "videos/shorts-originaux/25-returns-apple",
-   "publish_at": "2026-12-27T17:00:00Z",
+   "publish_at": null,
    "title": "Americans Sent Back $850B of Stuff. Twice Apple's Sales",
    "duration": "PT32S",
    "privacy": "private",
@@ -1136,12 +1304,54 @@
    "region_restriction": null
   },
   {
-   "id": "kUKm9KjAyU4",
-   "kind": "long",
-   "folder": "videos/16-cinema",
-   "publish_at": "2027-01-01T15:00:00Z",
-   "title": "AMC Keeps More From Your Popcorn Than Your Ticket",
-   "duration": "PT4M50S",
+   "id": "T-MfVZPLQsQ",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/28-card-fees",
+   "publish_at": null,
+   "title": "Card Swipe Fees Hit $198 Billion. Cash Pays Them Too",
+   "duration": "PT38S",
+   "privacy": "private",
+   "stats": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "01mgqmMWmDc",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/27-ruby-tuesday",
+   "publish_at": null,
+   "title": "Ruby Tuesday Had 893 Restaurants. Only 134 Are Left",
+   "duration": "PT37S",
+   "privacy": "private",
+   "stats": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "66t3QPdnzNg",
+   "kind": "short",
+   "folder": "videos/shorts-originaux/29-disney-ticket",
+   "publish_at": null,
+   "title": "Disney World Cost $3.50 in 1971. Now Up to $209 a Day",
+   "duration": "PT33S",
    "privacy": "private",
    "stats": {
     "viewCount": "0",
@@ -1160,7 +1370,7 @@
  "channel": [
   {
    "kind": "youtube#channel",
-   "etag": "drR5hCOOqnDc2kkZuyfIHtzbCMU",
+   "etag": "qpj9MxbxZcy3wlMjzNSYv01U43A",
    "id": "UC9jo-GByFScs7WJmBfq8nSg",
    "snippet": {
     "title": "The Cost Curve",
@@ -1192,10 +1402,10 @@
     "country": "FR"
    },
    "statistics": {
-    "viewCount": "4143",
+    "viewCount": "4153",
     "subscriberCount": "14",
     "hiddenSubscriberCount": false,
-    "videoCount": "51"
+    "videoCount": "52"
    }
   }
  ],
@@ -1242,10 +1452,10 @@
    "rows": [
     [
      "7u5rmYz2k-M",
-     1036,
-     545,
-     154,
-     20.91,
+     1038,
+     548,
+     153,
+     20.83,
      1,
      7
     ],
@@ -1394,6 +1604,15 @@
      0
     ],
     [
+     "l9VQkANQAoU",
+     16,
+     2,
+     27,
+     71.42,
+     0,
+     0
+    ],
+    [
      "VXVrAVBo0Uw",
      15,
      21,
@@ -1401,15 +1620,6 @@
      17.82,
      1,
      1
-    ],
-    [
-     "l9VQkANQAoU",
-     14,
-     2,
-     25,
-     66.41,
-     0,
-     0
     ],
     [
      "TwWRLSiHTpc",
@@ -1439,6 +1649,15 @@
      0
     ],
     [
+     "VmsXW9IVPpw",
+     11,
+     1,
+     17,
+     3.16,
+     0,
+     0
+    ],
+    [
      "cKCUly3HTNY",
      11,
      1,
@@ -1460,8 +1679,8 @@
      "edblD8uH3qE",
      11,
      10,
-     39,
-     7.82,
+     44,
+     8.77,
      0,
      1
     ],
@@ -1484,17 +1703,8 @@
      0
     ],
     [
-     "nW19cBQ_-i0",
-     10,
-     0,
-     35,
-     94.95,
-     0,
-     0
-    ],
-    [
      "97Ia6PY1e5Q",
-     9,
+     10,
      43,
      466,
      79.31,
@@ -1502,11 +1712,11 @@
      0
     ],
     [
-     "VmsXW9IVPpw",
-     9,
-     1,
-     17,
-     3.25,
+     "nW19cBQ_-i0",
+     10,
+     0,
+     35,
+     94.95,
      0,
      0
     ],
@@ -1691,6 +1901,24 @@
      0
     ],
     [
+     "8ZprcE4R5Nc",
+     1,
+     0,
+     18,
+     59.870000000000005,
+     0,
+     0
+    ],
+    [
+     "bor2Bw5aCXs",
+     1,
+     9,
+     580,
+     99.11,
+     0,
+     0
+    ],
+    [
      "s2F0DyBIWjs",
      1,
      0,
@@ -1742,8 +1970,8 @@
     ],
     [
      "YT_SEARCH",
-     183,
-     72
+     190,
+     76
     ],
     [
      "RELATED_VIDEO",
@@ -1757,8 +1985,8 @@
     ],
     [
      "YT_CHANNEL",
-     50,
-     12
+     52,
+     22
     ],
     [
      "NO_LINK_OTHER",
@@ -2205,8 +2433,26 @@
     ],
     [
      "2026-12-20",
-     16,
+     15,
      2,
+     0
+    ],
+    [
+     "2026-12-21",
+     2,
+     0,
+     0
+    ],
+    [
+     "2026-12-22",
+     2,
+     0,
+     0
+    ],
+    [
+     "2026-12-23",
+     6,
+     13,
      0
     ]
    ]
@@ -2311,8 +2557,8 @@
     ],
     [
      "YT_SEARCH",
-     23,
-     22
+     25,
+     25
     ],
     [
      "NO_LINK_OTHER",
@@ -2770,14 +3016,14 @@
    ],
    "rows": [
     [
+     "YT_SEARCH",
+     5,
+     9
+    ],
+    [
      "RELATED_VIDEO",
      5,
      33
-    ],
-    [
-     "YT_SEARCH",
-     4,
-     9
     ],
     [
      "NO_LINK_OTHER",
@@ -2807,13 +3053,13 @@
    ],
    "rows": [
     [
-     "RELATED_VIDEO",
-     4,
+     "YT_SEARCH",
+     5,
      0
     ],
     [
-     "YT_SEARCH",
-     3,
+     "RELATED_VIDEO",
+     4,
      0
     ],
     [
@@ -2912,7 +3158,7 @@
     ]
    ]
   },
-  "sources_TSAHpT6gja0": {
+  "sources_KvE9FMYG1I8": {
    "kind": "youtubeAnalytics#resultTable",
    "columnHeaders": [
     {
@@ -2933,7 +3179,28 @@
    ],
    "rows": []
   },
-  "sources_kUKm9KjAyU4": {
+  "sources_uZ3JZM6vTYM": {
+   "kind": "youtubeAnalytics#resultTable",
+   "columnHeaders": [
+    {
+     "name": "insightTrafficSourceType",
+     "columnType": "DIMENSION",
+     "dataType": "STRING"
+    },
+    {
+     "name": "views",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    },
+    {
+     "name": "estimatedMinutesWatched",
+     "columnType": "METRIC",
+     "dataType": "INTEGER"
+    }
+   ],
+   "rows": []
+  },
+  "sources_TSAHpT6gja0": {
    "kind": "youtubeAnalytics#resultTable",
    "columnHeaders": [
     {
