@@ -1,4 +1,4 @@
-# Habillage des vidéos qui cartonnent (2026-12-24)
+# Habillage des vidéos qui cartonnent (2026-12-26)
 
 Généré par analytics/habillage.py (workflow veille.yml). Miniatures : liens ci-dessous et planche analytics/veille-miniatures.jpg.
 
@@ -7,39 +7,39 @@ Généré par analytics/habillage.py (workflow veille.yml). Miniatures : liens c
 | | Vidéos qui cartonnent | Nous |
 |---|---|---|
 | vidéos | 12 | 6 |
-| description (caractères, médiane) | 2035 | 4752 |
-| % avec chapitres | 58 | 100 |
+| description (caractères, médiane) | 1902 | 4752 |
+| % avec chapitres | 67 | 100 |
 | % avec sources | 58 | 100 |
 | % avec sponsor | 0 | 0 |
-| % avec hashtags | 100 | 0 |
+| % avec hashtags | 92 | 0 |
 | liens (médiane) | 7.0 | 31.0 |
-| tags (médiane) | 14.5 | 13.0 |
+| tags (médiane) | 9.5 | 13.0 |
 | % où la chaîne commente | 17 | 0 |
-| commentaires pour 1 000 vues | 0.56 | 0.0 |
-| likes pour 1 000 vues | 3.8 | 22.7 |
-| heures de publication (UTC) | [14, 14, 15, 15, 15, 19, 20, 20, 20, 20, 21, 21] | [15, 15, 15, 15, 15, 15] |
-| jours | ['sam.', 'mer.', 'mer.', 'jeu.', 'lun.', 'dim.', 'dim.', 'ven.', 'mer.', 'sam.', 'mer.', 'jeu.'] | ['ven.', 'ven.', 'ven.', 'mar.', 'ven.', 'mar.'] |
+| commentaires pour 1 000 vues | 0.7 | 0.0 |
+| likes pour 1 000 vues | 4.6 | 22.7 |
+| heures de publication (UTC) | [14, 14, 15, 15, 19, 20, 20, 20, 20, 21, 21, 21] | [15, 15, 15, 15, 15, 15] |
+| jours | ['sam.', 'mer.', 'mer.', 'jeu.', 'lun.', 'dim.', 'dim.', 'ven.', 'mer.', 'sam.', 'mer.', 'ven.'] | ['ven.', 'ven.', 'ven.', 'mar.', 'ven.', 'mar.'] |
 
 Playlists par chaîne de référence : Company Man 50, Modern MBA 8, MagnatesMedia 5, Business Casual 3, Economics Explained 6, How Money Works 8, Logically Answered 6, ColdFusion 33, Wendover Productions 3, CNBC Make It 50, CNBC 50, Mr. Company 0, rooked. 0, Economics Decoded 10, Casually Explained 4, Sam O'Nella Academy 1, brewstewfilms 8, The Infographics Show 50
 
-Vidéos par semaine (30 dernières, Shorts compris) : Company Man 1.0, Modern MBA 0.3, MagnatesMedia 5.8, Business Casual 0.5, Economics Explained 1.4, How Money Works 1.0, Logically Answered 3.5, ColdFusion 1.1, Wendover Productions 0.5, CNBC Make It 3.5, CNBC 7.0, Mr. Company 1.8, rooked. 1.7, Economics Decoded 3.5, Casually Explained 7.0, Sam O'Nella Academy 0.2, brewstewfilms 1.7, The Infographics Show 9.3
+Vidéos par semaine (30 dernières, Shorts compris) : Company Man 1.0, Modern MBA 0.3, MagnatesMedia 5.8, Business Casual 0.5, Economics Explained 1.4, How Money Works 1.0, Logically Answered 3.5, ColdFusion 1.1, Wendover Productions 0.5, CNBC Make It 3.5, CNBC 7.0, Mr. Company 1.8, rooked. 1.7, Economics Decoded 3.5, Casually Explained 7.0, Sam O'Nella Academy 0.2, brewstewfilms 1.7, The Infographics Show 8.8
 
 ## Vidéos qui cartonnent
 
-### How All Inclusive Resorts Make Money When It's All Free — Economics Decoded (1,889,082 vues)
+### How All Inclusive Resorts Make Money When It's All Free — Economics Decoded (1,890,032 vues)
 
 - Publiée sam. 21/11/2026 20:00 UTC, durée PT12M51S, catégorie 27, sous-titres true, 17 tags : all inclusive resort, how all inclusive resorts make money, can you profit from an all inclusive resort, all inclusive resort business model, is all inclusive worth it, resort business model, resort economics, all inclusive resort business, resort profit margins, resort profitability, how resorts make money, all inclusive business model
 - Miniature : https://i.ytimg.com/vi/DDDOSfNNxRQ/maxresdefault.jpg
 - Description : 2262 caractères, 7 chapitres, 8 liens, sources True, sponsor False, hashtags #allinclusive #economics #businessexplained #economicsdecoded
 - Première ligne : « All inclusive resorts generate profit by strictly managing labor and time rather than relying on guest food consumption. »
-- 341 commentaires, 4500 likes ; la chaîne commente : False
+- 341 commentaires, 4509 likes ; la chaîne commente : False
 - Commentaires les plus pertinents :
-  - (405 likes) All inclusive is the best holiday for a family with young kids.
+  - (408 likes) All inclusive is the best holiday for a family with young kids.
 Kids have a blast. No worrying about prices. Truly relaxing.
   - (145 likes) There is another thing to consider. In a normal bar, when it gets busier you hire more bartenders to suck up the customers cash faster. In an all inclusive however, you hire the least number of barten
+  - (19 likes) I went to Coconut Bay in St Lucia. I don’t know what was in their rum punch but it was the best I’ve ever tasted. Wonderful week - great food, great drinks, and at the time it was very affordable. Loo
+  - (4 likes) Went twice to a couples only all inclusive resorted called Beloved located in Cancun. Truly a quick get away which was a 3 hour flight for us. Had a blast.
   - (81 likes) Sandals, hands down the world’s best all-inclusive
-  - (124 likes) All-inclusive in Mexico is the best. Make friends with a bartender that will be there the entire time you will be there and slip them a $50. Last time we did this, anytime they saw my wife walk up the
-  - (50 likes) What about all the money in holding for months by people paying in advance? Aren't they investing all that money and making profit on it?
 
 <details><summary>Description (début)</summary>
 
@@ -59,19 +59,19 @@ Sources
 ```
 </details>
 
-### How Luxury Hotels Make Money When the Rooms Are Empty — Economics Decoded (498,935 vues)
+### How Luxury Hotels Make Money When the Rooms Are Empty — Economics Decoded (503,332 vues)
 
 - Publiée mer. 25/11/2026 20:00 UTC, durée PT13M, catégorie 27, sous-titres true, 17 tags : how luxury hotels make money, how luxury hotels make money from empty rooms, how luxury hotels actually make money, luxury hotels, five star hotels, why luxury hotels are so expensive, how hotels make money, hotel business model, hotel economics, luxury hotel economics, luxury hotel business model, 5 star hotel business
 - Miniature : https://i.ytimg.com/vi/qfa0SS2OXcA/maxresdefault.jpg
 - Description : 2144 caractères, 8 chapitres, 7 liens, sources True, sponsor False, hashtags #luxuryhotels #businessexplained #economicsdecoded
 - Première ligne : « Luxury hotels often stay empty while generating profit for owners. We analyze how real estate disputes keep doors closed. »
-- 82 commentaires, 1337 likes ; la chaîne commente : False
+- 83 commentaires, 1359 likes ; la chaîne commente : False
 - Commentaires les plus pertinents :
   - (51 likes) They're not in the lodging business.  They're in the real estate business.  This seems to be a popular business model.
-  - (5 likes) 1500$ for a bed, someone cleaning up and opening the door? What a joke
   - (3 likes) The content of this video makes the Ai slop worth it. Good video
   - (0 likes) Senseless explanation😮
-  - (22 likes) Hotel has to pay for staff, property, name, etc. if no money is coming in how can they get money? 0 so lay off etc. Property value doesn’t go up is nobody uses or goes to venue. I had a business in ce
+  - (0 likes) ¡Gran vídeo!
+  - (0 likes) This is a fascinating look behind the luxury hotel industry! It's surprising how hotels generate revenue through restaurants, events, spas, memberships, and other services even when rooms are empty. G
 
 <details><summary>Description (début)</summary>
 
@@ -90,19 +90,19 @@ Sources
 ```
 </details>
 
-### Winning a Car on The Price Is Right Comes With a Bill — Economics Decoded (133,124 vues)
+### Winning a Car on The Price Is Right Comes With a Bill — Economics Decoded (149,502 vues)
 
 - Publiée mer. 16/12/2026 19:00 UTC, durée PT8M11S, catégorie 27, sous-titres true, 7 tags : the price is right, price is right a new car, game show prizes, oprah car giveaway, game shows, the price is right show, the price is right prizes
 - Miniature : https://i.ytimg.com/vi/5ACgYAUgbcM/maxresdefault.jpg
 - Description : 2240 caractères, 5 chapitres, 13 liens, sources True, sponsor False, hashtags #thepriceisright #gameshowprizes #oprahcargiveaway
 - Première ligne : « Sales tax of $2,067, due before the keys, was line one of the bill when Aurora De Lucia won a Chevy Cruze on The Price Is Right. The car's $19,652 sticker then counted as taxable income, even though t »
-- 60 commentaires, 268 likes ; la chaîne commente : False
+- 77 commentaires, 307 likes ; la chaîne commente : False
 - Commentaires les plus pertinents :
-  - (25 likes) if you have to PAY for something - you DIDN'T win it !!
-  - (23 likes) Congrats! Pay California state income taxes as a tourist on a game show.
+  - (28 likes) if you have to PAY for something - you DIDN'T win it !!
+  - (0 likes) I think on the old Lets make a deal they paid the taxes on the cars that were won.
+  - (2 likes) Taxes have always had to be paid on winnings on TV gameshows.
   - (4 likes) Knowing this, I would turn down the prize.  I didn't "win" anything if I have to pay anything to take it.  When someone wins a prize on a Game Show, the IRS is also "jumping up and down" with exciteme
-  - (0 likes) If this is how it works, it’s surprising the show is still on the air and that people get so excited over it 🤷🏻‍♂️🤷🏻‍♂️🤷🏻‍♂️
-  - (24 likes) Because we have a crooked assed thieving government.
+  - (0 likes) Yes, nothing is free. Won a truck at a rally. Had to pay taxes on its price. Then income taxes and state taxes. A 32,000 truck cost 9700 total. I had to pay taxes in KY. And Indiana. My son in law won
 
 <details><summary>Description (début)</summary>
 
@@ -131,10 +131,10 @@ References
 - 6 commentaires, 77 likes ; la chaîne commente : True
 - Commentaires les plus pertinents :
   - (2 likes, CHAÎNE) What's the most you've ever spent on board a cruise beyond the fare, and what was it on?
+  - (1 likes) 15 drinks a day? That sounds like a challenge!
   - (2 likes) Reminds me of Ryanair.
 
 You pay for the seat but not any excess
-  - (1 likes) 15 drinks a day? That sounds like a challenge!
   - (1 likes) (^o^)
 
 <details><summary>Description (début)</summary>
@@ -165,7 +165,7 @@ Chapters
 ```
 </details>
 
-### Your Costco Card Has a Break-Even Number — Economics Decoded (26,474 vues)
+### Your Costco Card Has a Break-Even Number — Economics Decoded (26,529 vues)
 
 - Publiée lun. 14/12/2026 20:00 UTC, durée PT8M18S, catégorie 27, sous-titres true, 12 tags : costco membership, is costco worth it, is a costco membership worth it, costco membership fee, how costco makes money membership, costco membership benefits, costco savings, costco, costco shopping, costco secrets, costco store, costco business model
 - Miniature : https://i.ytimg.com/vi/N5YlMxfysyQ/maxresdefault.jpg
@@ -174,9 +174,9 @@ Chapters
 - 24 commentaires, 62 likes ; la chaîne commente : False
 - Commentaires les plus pertinents :
   - (1 likes) In Chicago, the added membership fee helps weed out the undesirable folks, which is worth it.
-  - (7 likes) Bought an Executive membership in 2009.  Have only had to "pay" to renew ONCE in that time, and even then, the renewal fee was only about a quarter of the cost.  If Costco counted gas purchases as par
   - (1 likes) If you only ever gas at Costco this should easily cover the card fee
-  - (3 likes) The video completely left out Costco clothing. That is where I have saved a lot.
+  - (2 likes) I mean, I'm buying more because I don't need to hold back as much, I know I'm getting a good deal.
+  - (7 likes) Bought an Executive membership in 2009.  Have only had to "pay" to renew ONCE in that time, and even then, the renewal fee was only about a quarter of the cost.  If Costco counted gas purchases as par
   - (1 likes) I favor Costco's worst enemy - a low cost warehouse class family grocery with no fees.
 
 It's *win - Win*
@@ -194,7 +194,7 @@ Where the numbers come from
 ```
 </details>
 
-### The True Price of Skipping Lines at Disney World — Economics Decoded (21,148 vues)
+### The True Price of Skipping Lines at Disney World — Economics Decoded (21,150 vues)
 
 - Publiée dim. 29/11/2026 21:14 UTC, durée PT12M18S, catégorie 27, sous-titres true, 21 tags : disney lightning lane, lightning lane multi pass, disney fastpass, fastpass disney history, why disney fastpass, paper fastpass disney, lightning lane premier pass, disney genie plus, disney world, disney parks, disney world prices, magic kingdom lines
 - Miniature : https://i.ytimg.com/vi/SSSrnKa3Y-g/maxresdefault.jpg
@@ -204,9 +204,9 @@ Where the numbers come from
 - Commentaires les plus pertinents :
   - (3 likes) Charging for Parking at these parks needs to be talked about...its getting insane to pay all that money for a park and then paying another $50 for parking and of course the up charge for closer/premiu
   - (1 likes) I have to say, that I always liked the Fastpass as a good crowd management tool. You could "reserve" your space in the cue, take a stroll trough the park in the meantime or get something to eat or dri
-  - (1 likes) Hay bro what AI app you use to do these animations?? Because I want to do watch videos idk how to do it like you do? Can you hook me up please
   - (1 likes) Universal had it before them
   - (1 likes) What all those fees we pay when booking concerts or other things!
+  - (1 likes) Disney is SCAM !!!
 
 <details><summary>Description (début)</summary>
 
@@ -225,19 +225,19 @@ Sources
 ```
 </details>
 
-### Five Guys Is (Finally) Getting What They Deserve… — Mr. Company (866,543 vues)
+### Five Guys Is (Finally) Getting What They Deserve… — Mr. Company (877,889 vues)
 
 - Publiée dim. 22/11/2026 14:45 UTC, durée PT17M32S, catégorie 27, sous-titres false, 0 tags : 
 - Miniature : https://i.ytimg.com/vi/2kHyyIuY7MY/maxresdefault.jpg
 - Description : 1006 caractères, 0 chapitres, 0 liens, sources False, sponsor False, hashtags #FiveGuys #FastFood #Business
 - Première ligne : « Five Guys built its reputation on massive burgers, overflowing fries, and a loyal fanbase—but lately, the conversation around the brand has started to change. »
-- 725 commentaires, 3797 likes ; la chaîne commente : False
+- 733 commentaires, 3852 likes ; la chaîne commente : False
 - Commentaires les plus pertinents :
-  - (654 likes) Ya, the topings are "free" after its baked into the price of the burger. Lol
-  - (811 likes) the price had me walk out
-  - (869 likes) I used to go there twice a month for years. I haven’t been back in around 1.5 years. Can’t justify the price at all.
-  - (574 likes) I LOVE Five Guys. But I haven't eaten there in 2 years. I took me, wife, and kid, and that cost us like $90 (3 burgers, 3 shake, 1 fry). I could eat at Olive Garden across the street for cheaper, arou
-  - (243 likes) Its a shame they are SO damn expensive. I make good money and also really enjoy their food. But I MIGHT stop in once a year, just hard to justify steak prices for a burger meal.
+  - (662 likes) Ya, the topings are "free" after its baked into the price of the burger. Lol
+  - (871 likes) I used to go there twice a month for years. I haven’t been back in around 1.5 years. Can’t justify the price at all.
+  - (815 likes) the price had me walk out
+  - (247 likes) Its a shame they are SO damn expensive. I make good money and also really enjoy their food. But I MIGHT stop in once a year, just hard to justify steak prices for a burger meal.
+  - (582 likes) I LOVE Five Guys. But I haven't eaten there in 2 years. I took me, wife, and kid, and that cost us like $90 (3 burgers, 3 shake, 1 fry). I could eat at Olive Garden across the street for cheaper, arou
 
 <details><summary>Description (début)</summary>
 
@@ -258,22 +258,22 @@ Would you still pay premium prices for Five Guys? Comment below.
 ```
 </details>
 
-### The Shocking Collapse of Wingstop — Mr. Company (733,068 vues)
+### The Shocking Collapse of Wingstop — Mr. Company (737,794 vues)
 
 - Publiée ven. 18/12/2026 15:10 UTC, durée PT18M20S, catégorie 27, sous-titres false, 0 tags : 
 - Miniature : https://i.ytimg.com/vi/OVT1hauxgAg/maxresdefault.jpg
 - Description : 823 caractères, 0 chapitres, 0 liens, sources False, sponsor False, hashtags #Wingstop #BusinessDocumentary #FastFood
 - Première ligne : « Discover the shocking collapse of Wingstop’s growth empire, from America's fastest-growing chicken wing chain to a business facing declining sales, struggling franchisees, and a devastating stock mark »
-- 469 commentaires, 3146 likes ; la chaîne commente : False
+- 473 commentaires, 3177 likes ; la chaîne commente : False
 - Commentaires les plus pertinents :
-  - (993 likes) “Sold the chain to private equity”
+  - (1005 likes) “Sold the chain to private equity”
 I’ve heard enough, that’s what did it lol
-  - (1465 likes) Wingstop is that type of food that looks and tastes great but immediately makes you feel like sh*t as soon as you are done eating.
-  - (465 likes) “Sold to private equity”
+  - (1472 likes) Wingstop is that type of food that looks and tastes great but immediately makes you feel like sh*t as soon as you are done eating.
+  - (473 likes) “Sold to private equity”
 
 Thank you I’ll be leaving now
-  - (310 likes) I ain't spending money on wings the size of Squirrel Ankles
-  - (511 likes) Their prices now are insane. $20 per person and it’s barely enough food to call a meal.
+  - (518 likes) Their prices now are insane. $20 per person and it’s barely enough food to call a meal.
+  - (316 likes) I ain't spending money on wings the size of Squirrel Ankles
 
 <details><summary>Description (début)</summary>
 
@@ -290,19 +290,19 @@ Watch until the end and subscribe for more fascinating business documentaries an
 ```
 </details>
 
-### Wendy’s Is (Finally) Getting What They Deserve… — Mr. Company (639,786 vues)
+### Wendy’s Is (Finally) Getting What They Deserve… — Mr. Company (641,684 vues)
 
 - Publiée mer. 18/11/2026 14:50 UTC, durée PT17M54S, catégorie 27, sous-titres false, 0 tags : 
 - Miniature : https://i.ytimg.com/vi/jEP82oycGLs/maxresdefault.jpg
 - Description : 1362 caractères, 0 chapitres, 0 liens, sources False, sponsor False, hashtags #Wendys #FastFood #BusinessDocumentary
 - Première ligne : « Wendy’s is finally getting what it deserves, and the collapse of this once-beloved fast-food empire is more shocking than anyone expected. From skyrocketing menu prices to furious customers, massive r »
-- 789 commentaires, 5125 likes ; la chaîne commente : False
+- 791 commentaires, 5141 likes ; la chaîne commente : False
 - Commentaires les plus pertinents :
   - (1197 likes) Wendy's fall started when Dave died.    I had worked for Wendy's from 1981 to 1997 and started from the bottom and became a Training Store General Manager.    When Dave left us, the company was infest
-  - (943 likes) I used to love Wendy's, but it got so expensive that I just cannot afford it anymore - so I stopped eating there.
-  - (137 likes) It's so hilarious how a CEO can completely shatter a company's reputation, leave with a golden parachute and then become a DIFFERENT CEO for another big brand company. If that isn't failing upwards, I
-  - (720 likes) Wendys didn’t only jack up prices but they changed the good spicy chicken sandwich for garbage chicken pasted together
-  - (280 likes) Not only did the prices get insanely expensive the quality dropped to dumpster level.
+  - (141 likes) It's so hilarious how a CEO can completely shatter a company's reputation, leave with a golden parachute and then become a DIFFERENT CEO for another big brand company. If that isn't failing upwards, I
+  - (947 likes) I used to love Wendy's, but it got so expensive that I just cannot afford it anymore - so I stopped eating there.
+  - (721 likes) Wendys didn’t only jack up prices but they changed the good spicy chicken sandwich for garbage chicken pasted together
+  - (282 likes) Not only did the prices get insanely expensive the quality dropped to dumpster level.
 
 <details><summary>Description (début)</summary>
 
@@ -323,21 +323,21 @@ Watch the full documentary to uncover the rise, greed, disastrous decisions, and
 ```
 </details>
 
-### McDonald's Is (Finally) Getting What They Deserve... — Mr. Company (621,041 vues)
+### McDonald's Is (Finally) Getting What They Deserve... — Mr. Company (622,432 vues)
 
 - Publiée sam. 14/11/2026 15:11 UTC, durée PT15M55S, catégorie 27, sous-titres false, 0 tags : 
 - Miniature : https://i.ytimg.com/vi/mBoOBEGEA6A/maxresdefault.jpg
 - Description : 1071 caractères, 0 chapitres, 0 liens, sources False, sponsor False, hashtags #McDonalds #FastFood #Business
 - Première ligne : « McDonald’s built one of the most powerful fast-food empires on Earth, but something is changing—and customers are starting to notice. »
-- 553 commentaires, 2845 likes ; la chaîne commente : False
+- 555 commentaires, 2850 likes ; la chaîne commente : False
 - Commentaires les plus pertinents :
-  - (409 likes) I love the way the CEO referred to his sandwich as a “product.”
-  - (403 likes) McDonald’s used to mean fast and cheap, and while it still might be fast, it’s no longer cheap,I can get a burger meal at a hometown variety store for less & honestly it’s fresher and more filling. So
+  - (408 likes) I love the way the CEO referred to his sandwich as a “product.”
   - (164 likes) I used to be able to rely on McDonald's for a minimally edible quick-fix sandwich.  But my last Big Mac there 6 months ago was tasteless, inedible cardboard.  I will not be back.  The new crop of shar
+  - (406 likes) McDonald’s used to mean fast and cheap, and while it still might be fast, it’s no longer cheap,I can get a burger meal at a hometown variety store for less & honestly it’s fresher and more filling. So
   - (56 likes) A McDonald’s Big Mac meal here in the United Kingdom is now just under £9 ($12)
 
 Just to put it in context, pre Covid it was £4.59 for a Big Mac meal so the price has nearly doubled in 4 years..now th
-  - (200 likes) the big-mac is a big joke !! ... its one of the SMALLEST burgers they have !!
+  - (199 likes) the big-mac is a big joke !! ... its one of the SMALLEST burgers they have !!
 
 <details><summary>Description (début)</summary>
 
@@ -358,7 +358,7 @@ Subscribe for more deep dives into famous companies, struggling brands, business
 ```
 </details>
 
-### Marriott Owns Less Than 1% of Its Hotels — Economics Decoded (11,046 vues)
+### Marriott Owns Less Than 1% of Its Hotels — Economics Decoded (11,055 vues)
 
 - Publiée mer. 14/10/2026 20:00 UTC, durée PT11M49S, catégorie 27, sous-titres false, 21 tags : how hotels make money, how hotel chains make money without owning hotels, how hotels actually make money, how marriott makes money, marriott business model, hotel business model, hotel franchise, hotel economics, hotel loyalty program, hotels don't make money the way you think, business explained, how companies make money
 - Miniature : https://i.ytimg.com/vi/Js1JWrhg_R0/maxresdefault.jpg
@@ -382,38 +382,45 @@ That still does not explain $26 billion of reported revenue roughly three of eve
 ```
 </details>
 
-### The Truth About How Data Centers Use Water And Power To Keep Cool — CNBC (2,654,065 vues)
+### Adobe Is (Finally) Paying for Its Subscription Traps... — The Infographics Show (2,637,486 vues)
 
-- Publiée jeu. 05/11/2026 15:00 UTC, durée PT12M1S, catégorie 25, sous-titres true, 24 tags : data center, water, power, AI, Meta, Amazon, Elon Musk, SpaceX, midterms, vote, Google, chips
-- Miniature : https://i.ytimg.com/vi/qxB2eeHud6Q/maxresdefault.jpg
-- Description : 2104 caractères, 0 chapitres, 10 liens, sources True, sponsor False, hashtags #cnbc
-- Première ligne : « U.S. voters passed 40 ballot measures putting limits on AI data centers this week, as huge 1GW AI data centers from OpenAI, Meta, SpaceXAI, Amazon, Google and more push up water and power bills and pu »
-- 1489 commentaires, 9085 likes ; la chaîne commente : False
+- Publiée ven. 04/12/2026 21:11 UTC, durée PT14M19S, catégorie 27, sous-titres true, 0 tags : 
+- Miniature : https://i.ytimg.com/vi/kC9QN-9591w/maxresdefault.jpg
+- Description : 1838 caractères, 8 chapitres, 5 liens, sources True, sponsor False, hashtags 
+- Première ligne : « Adobe built a multibillion-dollar empire by replacing software ownership with subscriptions. But one developer decided to fight back. »
+- 2623 commentaires, 15937 likes ; la chaîne commente : False
 - Commentaires les plus pertinents :
-  - (408 likes) Thats where all our GPUs and RAMs ended up!
-  - (563 likes) Great job sitting on this video until after the midterm. Lol
-  - (170 likes) Data centers should be built near refineries and or power stations where the cooling stage for the water can serve as preheat for boiler feed water systems. Therefore saving on fuel in boilers.
-  - (476 likes) Thank God they don't need food to run.
-  - (52 likes) This is actually a really good breakdown of the water issue.  Evaporative cooling isn't more effective than mechanical phase change cooling, its just cheaper.
+  - (2202 likes) I had to cancel my card to get out of an Adobe subscription, today I have a dedicated card for internet subscriptions just in case this happens again.
+  - (3039 likes) There is a great man who said "piracy is a service problem" 😂
+  - (2664 likes) All tech companies can save themselves by following two rules:
+Rule #1) Abandon the subscription model and never consider it again.
+Rule #2) Never forget Rule #1.
+  - (272 likes) Adobe did people so bad with the paid features that Apple released a free iOS app called preview just so users can have a free simple PDF editor.
+  - (97 likes) I finally managed to cancel the subscription, but only after two years. At the end of the first year, I missed their renewal email, and the plan renewed automatically for another full year with no way
 
 <details><summary>Description (début)</summary>
 
 ```
-U.S. voters passed 40 ballot measures putting limits on AI data centers this week, as huge 1GW AI data centers from OpenAI, Meta, SpaceXAI, Amazon, Google and more push up water and power bills and put a strain on local resources. One of the issues that continues to come up is water usage, which is needed to cool the GPUs inside data centers running AI workloads. Closed-loop liquid cooling keeps water use low inside many modern AI data centers, but external cooling is still needed to move heat outside of the buildings and that requires large amounts of power or water in hot climates. CNBC visited data centers and spoke to researchers to find out the truth about how data centers use water.
+Adobe built a multibillion-dollar empire by replacing software ownership with subscriptions. But one developer decided to fight back.
 
-Producer and Reporter: Katie Tarasov
-Edited by: Erin Black, Matthew Soto
-Camera: Andrew Evers
-Senior Director of Video: Jeniece Pettitt
-Animation: Jason Reginato, Emily Park
-Additional Footage: AMD, CoolIT, DeepX, Equinix, Getty Images, Meta, Micron, Nvidia, SK Hynix, TSMC
+Using Anthropic’s Claude AI, software engineer Brandon Thomas developed seven free, open-source alternatives to Adobe’s creative applications in just one week. His ArtCraft project quickly attracted hundreds of developers and challenged the business model behind Photoshop, Premiere Pro, and other professional creative tools. Meanwhile, Adobe faces growing competition, criticism over cancellation fees, and increasing pressure on its subscription business.
 
-» Subscribe to CNBC: https://cnb.cx/SubscribeCNBC 
-» Subscribe to CNBC TV: https://cnb.cx/SubscribeCNBCtelevision  
+ArtCraft isn't ready to replace Adobe's professional software just yet, but it raises a much bigger question. What happens to the software industry when AI makes building free alternatives easier than ever?
 
-About CNBC: From 'Wall Street' to 'Main Street' to award winning original documentaries and Reality TV series, CNBC has you covered. Experience special sneak peeks of your favorite shows, exclusive video and more. 
+00:24 - How Adobe Replaced Software Ownership With Subscriptions
+01:40 - Adobe’s Cancellation Fees and the Legal Battle Over Its Subscription Practices
+04:05 - How Brandon Thomas Used AI to Build Free Adobe Alternatives in Seven Days
+06:12 - Adobe’s History of Controversies, Licensing Disputes and Rising Prices
+08:31 - Growing Competition and Why Investors Are Losing Confidence in Adobe
+10:20 - Why AI-Built Alternatives Aren’t Ready to Replace Professional Software
+11:19 - The Potential Copyright and Patent Battle Between Adobe and ArtCraft
+13:07 - How AI Could Disrupt the Entire Paid Software Industry
 
-Want to get ahead at work? Then you need to learn how to make effective small talk. In CNBC’s new online course, How To Talk To People At Work, expert instructors teach you how to use everyday 
+Narrated by: Josh Risser 
+
+🔔 Don't forget to SUBSCRIBE! 🔔
+
+SUGGEST A TOPIC: https://bi
 ```
 </details>
 
