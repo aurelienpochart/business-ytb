@@ -136,3 +136,16 @@ Sources : analytics/veille.md du 23/12, recherches web (NRN, Nilson/MPC, Disney)
 - Short 28 : « piège côté client » (frais de carte payés aussi en espèces), comme demandé le 21/12.
 - Short 29 : Disney World 3,50 $ → 209 $, de la famille « le vrai prix d'une expérience connue » (Economics Decoded, Disney).
 - Pour la prochaine vidéo longue (boucle du 02/01) : candidats « Why [chaîne de restaurants assis] is disappearing » ou la rétractation des paquets (Doritos est pris ; prendre une autre marque et un autre chiffre). Dissection image et son reportée à cette boucle-là (pas de vidéo longue aujourd'hui).
+
+## 26/12/2026 (boucle du samedi, pas de vidéo longue : AMC programmée le 01/01)
+
+### Constats
+- **Le dessin animé « question du quotidien » reste en tête** : Economics Decoded, « Winning a Car on The Price Is Right Comes With a Bill » (150 k en 10 j, 106x sa médiane, 8 min 11) après les resorts (1,9 M, 1 343x) et les hôtels (503 k, 358x). Structure : une situation que tout le monde connaît + le coût caché qu'on ne voit pas. C'est notre format exact ; leurs durées gagnantes vont de 8 à 13 min (nous ≈ 10 min : OK).
+- **Chaîne de restaurants en chute = sujet n° 1 du mois** : « The Shocking Collapse of Wingstop » (Mr. Company, 738 k en 8 j, 95 k/jour), « The rise and fall of Wingstop » (Michael Girdley, 711 k), « Crumbl Cookies Fooled the World… » (1,9 M en 7 j), série « (Finally) Getting What They Deserve » sur Five Guys, Wendy's, McDonald's (600-900 k chacune). Le public punit les marques trop chères.
+- **Prix trop élevés = colère** : « 9 Big US Restaurant Chains Got Too Pricey — Then Trouble Came » (394 k), « Restaurants Got TOO EXPENSIVE… » (402 k), « What the heck is happening to our groceries? » (606 k).
+- Titres : 16 % des outliers ont un chiffre, 20 % commencent par Why/How ; « (Finally) », « Collapse », « Got What They Deserved » reviennent. Nos titres sont plus chiffrés que la moyenne ; à tester sur une vidéo, pas en règle.
+- Shorts du mois : tout est sketch, astuce ou réaction filmée (Chipotle hack 35 M, Walmart, Starbucks) ; rien d'économique dans le top 30. Notre formule extrait + chiffre choc reste la seule faisable sans tournage.
+
+### Ce que la boucle en fait
+- Prochaine vidéo longue (production le 02/01 pour le 08/01) : sujet de la famille « chaîne de restaurants trop chère qui chute » (Wingstop, Crumbl, ou un angle « coût caché » à la Price Is Right), avec un fait à nous ; jamais le même angle que Mr. Company ou Girdley. Ajouté en tête de la réserve.
+- Au moins 3 des 10 titres candidats suivront la structure « situation connue + coût caché » ou « [Marque] Got Too Expensive. Then… », avec nos mots.
