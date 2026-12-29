@@ -89,6 +89,26 @@
       "publish_at": "none",
       "why": "aurelien 24/12 : vidéo de Noël refaite en bonshommes, l'ancienne version passe en privé sans date avant l'envoi de la nouvelle",
       "done": true
+    },
+    {
+      "folder": "videos/16-cinema",
+      "publish_at": "none",
+      "why": "aurelien 29/12 : AMC refaite en bonshommes ; la version 10 min ancien style (uZ3JZM6vTYM) et ses Shorts repassent en privé sans date avant l'envoi de la nouvelle (les nouveaux Shorts seront créés le 02/01)"
+    },
+    {
+      "folder": "videos/16-cinema/shorts/1",
+      "publish_at": "none",
+      "why": "aurelien 29/12 : AMC refaite en bonshommes ; la version 10 min ancien style (uZ3JZM6vTYM) et ses Shorts repassent en privé sans date avant l'envoi de la nouvelle (les nouveaux Shorts seront créés le 02/01)"
+    },
+    {
+      "folder": "videos/16-cinema/shorts/2",
+      "publish_at": "none",
+      "why": "aurelien 29/12 : AMC refaite en bonshommes ; la version 10 min ancien style (uZ3JZM6vTYM) et ses Shorts repassent en privé sans date avant l'envoi de la nouvelle (les nouveaux Shorts seront créés le 02/01)"
+    },
+    {
+      "folder": "videos/16-cinema/shorts/3",
+      "publish_at": "none",
+      "why": "aurelien 29/12 : AMC refaite en bonshommes ; la version 10 min ancien style (uZ3JZM6vTYM) et ses Shorts repassent en privé sans date avant l'envoi de la nouvelle (les nouveaux Shorts seront créés le 02/01)"
     }
   ]
 }
