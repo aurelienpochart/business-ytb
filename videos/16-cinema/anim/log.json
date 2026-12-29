@@ -288,5 +288,15 @@
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,
   "prompt": "Sam runs out joyfully hugging the horse bucket, Maya facepalms."
+ },
+ "crowds": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The crowd river pours in, the cashier surfs on top waving."
+ },
+ "lightsdown": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The lights dim, the screen glow flickers on Maya and Sam's faces as they munch popcorn."
  }
 }
