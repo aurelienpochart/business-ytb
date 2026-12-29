@@ -228,5 +228,65 @@
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,
   "prompt": "The theater building wobbles on the edge of the cliff, pebbles fall."
+ },
+ "dust": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The spider swings on its thread from the dusty popcorn machine."
+ },
+ "knock": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The landlord knocks on the door, the executive peeks over the counter and ducks."
+ },
+ "forum": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The stick figures type fast and laugh, the rocket drawings on the screens wiggle."
+ },
+ "rocket": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The rocket blasts off carrying the theater building, smoke billows, the crowd cheers."
+ },
+ "sellshares": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The executive hands out certificates, fans drop coins into a bucket."
+ },
+ "mountain": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The server chips at the mountain with the little pickaxe, a small chunk falls."
+ },
+ "twomovies": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Christmas lights twinkle, the two glowing posters shimmer."
+ },
+ "trophy": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Confetti rains as the executive lifts the trophy, the staff jump."
+ },
+ "bucketpeak": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The sales rocket punches through the ceiling, fans lift their buckets."
+ },
+ "spotlight": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The spotlight sweeps across the dark lobby and stops on the menu board."
+ },
+ "nudges": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The giant fingers poke Sam forward step by step toward the counter."
+ },
+ "horseback": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Sam runs out joyfully hugging the horse bucket, Maya facepalms."
  }
 }
