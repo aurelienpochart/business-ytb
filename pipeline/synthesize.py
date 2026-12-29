@@ -12,10 +12,12 @@ Le jeton Google est lu dans GOOGLE_ACCESS_TOKEN (fourni par le workflow).
 import base64
 import io
 import json
+import time
 import os
 import re
 import subprocess
 import sys
+import urllib.error
 import urllib.request
 import wave
 from pathlib import Path
@@ -68,8 +70,16 @@ def synthesize(text, voice, token):
     body = request_body(text, voice)
     req = urllib.request.Request(API, data=json.dumps(body).encode(), method="POST",
                                  headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=180) as resp:
-        audio = base64.b64decode(json.load(resp)["audioContent"])
+    for attempt in range(5):  # Gemini TTS répond parfois très lentement (29/12/2026) : on réessaie
+        try:
+            with urllib.request.urlopen(req, timeout=180) as resp:
+                audio = base64.b64decode(json.load(resp)["audioContent"])
+            break
+        except (TimeoutError, OSError, urllib.error.HTTPError) as e:
+            if attempt == 4 or (isinstance(e, urllib.error.HTTPError) and e.code < 500 and e.code != 429):
+                raise
+            print(f"  nouvel essai ({e})", flush=True)
+            time.sleep(10 * (attempt + 1))
     with wave.open(io.BytesIO(audio)) as w:  # la réponse LINEAR16 contient un en-tête WAV
         return w.readframes(w.getnframes())
 
