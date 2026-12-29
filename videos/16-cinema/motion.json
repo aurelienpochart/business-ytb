@@ -1,150 +1,246 @@
 {
- "_doc": "Plans animés (pipeline/cartoon_motion.py, Veo 3.1 Lite image -> vidéo, 4 s, 1080p, muet). Une entrée par illustration utilisée en plan. Retirés le 22/12 : gate, crowd, rush (Veo refuse les images avec des enfants : réglage « allow_adult ») et dark (éclairs et texte inventés). Retirés le 23/12 : soldout, memefans (refus Veo, foules), gardés en image fixe.",
+ "_doc": "Plans animés v3 (29/12/2026), Veo 3.1 Lite, 4 s. Chaque plan n'est utilisé qu'une fois dans la vidéo.",
  "seconds": 4,
  "clips": [
   {
-   "id": "lobby",
-   "prompt": "Maya and Sam keep walking arm in arm into the lobby, smiling and looking around, the marquee lights twinkle."
+   "id": "marquee",
+   "prompt": "Maya and Sam walk toward the glowing doors, the marquee bulbs blink in sequence."
   },
   {
-   "id": "ticket",
-   "prompt": "Sam's hand waves the two tickets slightly, Maya smiles and nods behind him."
+   "id": "twotickets",
+   "prompt": "Maya waves the two tickets proudly, Sam gulps and tugs his collar."
   },
   {
-   "id": "counter",
-   "prompt": "The manager smiles and slides the big popcorn bucket and two sodas across the counter toward Maya and Sam; Maya reaches out and takes the popcorn, Sam laughs."
+   "id": "smell",
+   "prompt": "Maya and Sam drift upward following the wavy smell trails, popcorn pops in the machine."
   },
   {
-   "id": "tray",
-   "prompt": "Maya wobbles, struggling to balance the tall tray of snacks, the pile sways, she makes a worried-funny face."
+   "id": "scale",
+   "prompt": "The scale tips slowly, the popcorn side sinks and the ticket side rises, Sam scratches his head."
   },
   {
-   "id": "walk",
-   "prompt": "Maya and Sam keep walking across the lobby toward the snack counter, Sam points at the counter, Maya nods and smiles."
+   "id": "detective",
+   "prompt": "The little dollar coin with legs tiptoes away, Maya follows it with the magnifying glass."
   },
   {
-   "id": "popcorn",
-   "prompt": "The manager spreads his arms proudly, the popcorn machine keeps popping and popcorn spills over."
+   "id": "booth",
+   "prompt": "Maya taps her card on the reader, it beeps with a spark, the cashier yawns."
   },
   {
-   "id": "rent",
-   "prompt": "The manager laughs and squeezes the giant popcorn bucket while banknotes and coins keep bursting out of it and fluttering down like confetti."
+   "id": "split",
+   "prompt": "The giant scissors snip the dollar in half, the two halves flutter apart."
   },
   {
-   "id": "menuboard",
-   "prompt": "The manager points up at the glowing menu board and turns to smile, the board's pictures light up one after another."
+   "id": "truck",
+   "prompt": "The little truck drives away with the money bags, bouncing, the cashier waves."
   },
   {
-   "id": "exec",
-   "prompt": "The studio exec pulls the half of the giant ticket toward himself with a smirk, the torn half floats away, banknotes flutter."
+   "id": "halfhalf",
+   "prompt": "The coin snaps into two halves, the studio boss and the cashier each grab a half."
+  },
+  {
+   "id": "line",
+   "prompt": "The searchlights sweep the night sky, the line of people shuffles forward."
   },
   {
    "id": "bite",
-   "prompt": "The studio exec chews a big bite of the giant ticket, crumbs fly; the manager looks at his tiny corner and sighs."
+   "prompt": "The studio boss chomps a big bite out of the golden ticket, crumbs fly."
   },
   {
-   "id": "openline",
-   "prompt": "The crowd in line shuffles forward excitedly, people chat and point at the marquee, Maya and Sam bounce on their feet."
+   "id": "tensteps",
+   "prompt": "Maya and Sam stride in big comic steps toward the glowing light on the left."
+  },
+  {
+   "id": "counter",
+   "prompt": "The heavenly light beam pulses over the snack bar, the lights twinkle, Maya and Sam shield their eyes."
+  },
+  {
+   "id": "slotboard",
+   "prompt": "The slot-machine menu board spins its pictures and a shower of coins pours out."
+  },
+  {
+   "id": "maya_adds",
+   "prompt": "Maya adds the sodas and candy on top, the tower wobbles, Sam staggers."
   },
   {
    "id": "kernels",
-   "prompt": "The manager taps the tiny scoop of kernels and then pats the gigantic popcorn bucket proudly, eyebrows raised."
+   "prompt": "The few kernels pop and puff up into a huge mountain of popcorn."
   },
   {
-   "id": "mall",
-   "prompt": "Slow evening: a few tiny people walk into the huge cinema building, lights in the windows flicker on."
+   "id": "piggy",
+   "prompt": "Coins pour from the register into the giant popcorn piggy bank, which grins wider."
   },
   {
-   "id": "emptyroom",
-   "prompt": "The manager looks left and right at the empty rows, sighs and scratches his head."
+   "id": "goldmine",
+   "prompt": "The server pushes the mine cart of golden popcorn out of the tunnel, gold sparkles."
   },
   {
-   "id": "landlord",
-   "prompt": "The manager reluctantly hands over the money bag, the landlord taps the clock twice and takes the bag."
+   "id": "boxing",
+   "prompt": "The popcorn bucket throws a punch and the movie ticket falls over, the referee raises the bucket's glove."
   },
   {
-   "id": "emptyseat",
-   "prompt": "The spotlight flickers slightly over the empty seat, a single popcorn kernel falls from the bucket."
+   "id": "horse",
+   "prompt": "The horse-shaped bucket glows and slowly turns on the shelf, Sam's eyes sparkle."
   },
   {
-   "id": "rain",
-   "prompt": "The rain cloud drizzles on the manager, he slumps and sighs, papers on the desk flutter."
+   "id": "rush",
+   "prompt": "The crowd rushes through the doors, buckets fly off the shelves."
   },
   {
-   "id": "ads",
-   "prompt": "Sam yawns widely and stretches, Maya keeps munching popcorn, other viewers glance at their phones."
+   "id": "moneybucket",
+   "prompt": "The executive dives into the bucket of money, banknotes splash out."
   },
   {
-   "id": "phone",
-   "prompt": "Sam taps the phone screen, an extra small coin icon pops up, Sam raises an eyebrow and frowns."
+   "id": "onlyshop",
+   "prompt": "The fans in spacesuits shuffle forward in line toward the only shop on the empty planet."
   },
   {
-   "id": "upsize",
-   "prompt": "The manager pushes the enormous soda cup into Maya's hands, she staggers back laughing."
+   "id": "rewind",
+   "prompt": "Maya and Sam spin into the swirling time tunnel, the clocks spin backward."
   },
   {
-   "id": "refill",
-   "prompt": "The manager scoops fresh popcorn into Sam's bucket until it overflows, Sam grins."
-  },
-  {
-   "id": "reel",
-   "prompt": "The studio exec lifts the shiny film reel higher and spins it like a trophy, grinning."
-  },
-  {
-   "id": "invite",
-   "prompt": "The manager bows and sweeps his arm toward the lobby as Maya and Sam walk in past him, delighted."
-  },
-  {
-   "id": "halfticket",
-   "prompt": "The torn half ticket flies out of the doors and lands in the exec's hand, he pulls it into the limousine and waves."
-  },
-  {
-   "id": "ask",
-   "prompt": "Maya and Sam turn toward the viewer, Maya raises her popcorn and tilts her head questioningly, Sam shrugs with a smile."
-  },
-  {
-   "id": "kc1920",
-   "prompt": "The marquee bulbs twinkle warmly and the adults in 1920s clothes stroll slowly into the theater, a vintage car drives past."
-  },
-  {
-   "id": "tvroom",
-   "prompt": "The couple on the sofa leans closer to the flickering television, the TV light flickers on their faces."
+   "id": "durwood",
+   "prompt": "The theater owner polishes the brass door handle and nods proudly."
   },
   {
    "id": "balcony",
-   "prompt": "The founder slowly tilts his head up looking at the empty balcony, scratching his chin thoughtfully."
+   "prompt": "A tumbleweed rolls across the empty balcony, the theater owner slumps his shoulders."
   },
   {
-   "id": "idea",
-   "prompt": "The founder taps the sketch with his finger and his face lights up with a big smile."
+   "id": "onecounter",
+   "prompt": "Two streams of tiny customers flow from both rooms into the one popcorn counter."
   },
   {
    "id": "twin",
-   "prompt": "The two blank marquees glow brighter and the people walk happily toward the entrance, car headlights sweep across."
+   "prompt": "The theater owner cuts the ribbon with giant scissors, confetti bursts."
   },
   {
-   "id": "buckets",
-   "prompt": "The manager sweeps his arm proudly along the shelf, the buckets gleam and a few popcorn pieces pop out of the top."
+   "id": "multi",
+   "prompt": "The doors multiply and fan out one after another, glowing."
   },
   {
-   "id": "premium",
-   "prompt": "Maya and Sam lean back in amazement, their hair waving in the gust of sound, the giant screen colors shimmer."
+   "id": "bigbuilding",
+   "prompt": "A very long bill unrolls out of the door down to Maya and Sam's feet."
   },
   {
-   "id": "alist",
-   "prompt": "The manager waves Maya through with a big sweeping gesture and she walks in smiling, the revolving door turns."
+   "id": "landlord",
+   "prompt": "The landlord taps his foot impatiently and wiggles his open palm."
   },
   {
-   "id": "closed",
-   "prompt": "The manager slowly sweeps the floor, dust drifts in the single beam of light."
+   "id": "packed",
+   "prompt": "The audience cheers and throws popcorn in the air, the screen flashes."
   },
   {
-   "id": "debt",
-   "prompt": "The manager scoops a tiny bit of paper from the bottom of the mountain with his popcorn bucket, determined, a few papers flutter down."
+   "id": "calendar365",
+   "prompt": "The landlord rips calendar pages, each page turns into a coin dropping into his bag."
   },
   {
-   "id": "record",
-   "prompt": "The crowd moves happily through the lobby and the manager jumps behind the counter cheering, popcorn flies."
+   "id": "truckgone",
+   "prompt": "The little truck drives off toward the sunset and palm trees, getting smaller."
+  },
+  {
+   "id": "pays",
+   "prompt": "The server hands over the coin bag, the landlord tips his top hat."
+  },
+  {
+   "id": "lights",
+   "prompt": "The popcorn bucket's cable glows and all the theater lights switch on one by one."
+  },
+  {
+   "id": "giantscreen",
+   "prompt": "Maya and Sam's hair blows back from the sound, the giant screen pulses with color."
+  },
+  {
+   "id": "shake",
+   "prompt": "The seat rumbles and shakes, popcorn bounces into the air, Sam holds on."
+  },
+  {
+   "id": "map",
+   "prompt": "Glowing screens sprout across the map as the executive waters them."
+  },
+  {
+   "id": "chair",
+   "prompt": "Maya reclines on the golden throne-chair, which slowly tilts back as she waves like a queen."
+  },
+  {
+   "id": "card",
+   "prompt": "Maya raises the shiny card, her cape blows in the wind."
+  },
+  {
+   "id": "members",
+   "prompt": "The crowd waves their shiny cards in the air in a wave motion."
+  },
+  {
+   "id": "couchlazy",
+   "prompt": "Maya snores on the couch, her chest rising, the card glints on the table."
+  },
+  {
+   "id": "walkpast",
+   "prompt": "Maya and Sam walk past, their heads slowly swivel toward the counter as the smell trails curl."
+  },
+  {
+   "id": "hypno",
+   "prompt": "The spirals spin on the menu board and in Sam's glasses."
+  },
+  {
+   "id": "cliff",
+   "prompt": "The theater building wobbles on the edge of the cliff, pebbles fall."
+  },
+  {
+   "id": "dust",
+   "prompt": "The spider swings on its thread from the dusty popcorn machine."
+  },
+  {
+   "id": "knock",
+   "prompt": "The landlord knocks on the door, the executive peeks over the counter and ducks."
+  },
+  {
+   "id": "forum",
+   "prompt": "The stick figures type fast and laugh, the rocket drawings on the screens wiggle."
+  },
+  {
+   "id": "rocket",
+   "prompt": "The rocket blasts off carrying the theater building, smoke billows, the crowd cheers."
+  },
+  {
+   "id": "sellshares",
+   "prompt": "The executive hands out certificates, fans drop coins into a bucket."
+  },
+  {
+   "id": "mountain",
+   "prompt": "The server chips at the mountain with the little pickaxe, a small chunk falls."
+  },
+  {
+   "id": "twomovies",
+   "prompt": "Christmas lights twinkle, the two glowing posters shimmer."
+  },
+  {
+   "id": "crowds",
+   "prompt": "The crowd river pours in, the cashier surfs on top waving."
+  },
+  {
+   "id": "trophy",
+   "prompt": "Confetti rains as the executive lifts the trophy, the staff jump."
+  },
+  {
+   "id": "bucketpeak",
+   "prompt": "The sales rocket punches through the ceiling, fans lift their buckets."
+  },
+  {
+   "id": "spotlight",
+   "prompt": "The spotlight sweeps across the dark lobby and stops on the menu board."
+  },
+  {
+   "id": "lightsdown",
+   "prompt": "The lights dim, the screen glow flickers on Maya and Sam's faces as they munch popcorn."
+  },
+  {
+   "id": "nudges",
+   "prompt": "The giant fingers poke Sam forward step by step toward the counter."
+  },
+  {
+   "id": "horseback",
+   "prompt": "Sam runs out joyfully hugging the horse bucket, Maya facepalms."
   }
  ]
 }

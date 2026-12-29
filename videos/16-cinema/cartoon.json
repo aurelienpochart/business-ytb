@@ -1,201 +1,440 @@
 {
- "_doc": "Format dessin animé (videos/<v>/cartoon.json) : personnages propres à la vidéo + scènes ; Maya et Sam viennent de config/cartoon.json. Les 10 premières scènes et la planche viennent du prototype du 22/12/2026.",
+ "_doc": "Vidéo 16 v3 (29/12/2026) : refonte en bonshommes, une soirée de Maya et Sam au cinéma, chaque illustration utilisée une fois.",
  "characters": {
-  "manager": "THE MANAGER: cheerful round middle-aged man, bald head, thick grey mustache, coral-red vest over a white shirt, small gold name badge without text, black bow tie",
-  "exec": "THE STUDIO EXEC: tall slim man, slicked-back silver hair, black suit, black sunglasses, confident smirk",
-  "founder": "THE FOUNDER: 1950s cinema owner seen mostly from the side or behind, short dark hair, round glasses, brown suit with a narrow tie, generic friendly face (not a real person)"
+  "cashier": "THE CASHIER: stick figure with a tiny green cap and a bright green vest, sleepy half-closed eyes",
+  "server": "THE POPCORN SERVER: stick figure woman with a red visor and a red-and-white striped shirt",
+  "studio": "THE STUDIO BOSS: stick figure man with big black sunglasses, white suit and a gold chain",
+  "landlord": "THE LANDLORD: stick figure man with a black top hat, monocle and curly mustache",
+  "exec": "THE THEATER EXECUTIVE: stick figure man with slicked gray hair, gray suit and red tie",
+  "owner": "THE 1950s THEATER OWNER: stick figure man with slicked-back black hair, bow tie and round spectacles"
+ },
+ "thumbnail": {
+  "prompt": "Stick figures Maya and Sam (as in the reference sheet) at a glowing movie theater snack counter: Sam hugs a gigantic overflowing popcorn bucket bigger than him with a greedy grin, Maya holds a tiny crumpled movie ticket between two fingers looking unimpressed. Bright saturated red and yellow colors, close framing, plain bright sky-blue wall at the top."
  },
  "scenes": [
   {
-   "id": "lobby",
-   "prompt": "Maya and Sam walk arm in arm into a glowing movie theater lobby at night, red carpet, warm marquee lights, excited faces. Wide shot."
+   "id": "marquee",
+   "prompt": "Night street, a glowing movie theater facade with a huge blank marquee of light bulbs; stick figures Maya and Sam walk toward the doors arm in arm, excited, popcorn smell drawn as wavy yellow lines. Wide shot. Adults only, no children."
   },
   {
-   "id": "counter",
-   "prompt": "Maya and Sam at the theater snack counter; the manager hands them an enormous popcorn bucket and two giant sodas, they look delighted. Medium shot."
+   "id": "mathhead",
+   "prompt": "Close-up of Sam squinting, a cloud of floating dollar coins and plus signs spinning around his head, Maya rolling her eyes next to him. Comic. Adults only, no children."
   },
   {
-   "id": "ticket",
-   "prompt": "Close-up of Sam's hand holding two paper movie tickets, Maya smiling behind him slightly out of focus."
+   "id": "twotickets",
+   "prompt": "Maya holds up two big paper movie tickets like a winning hand of cards, Sam stares at them with a nervous grin, a cash register drawer pops open behind them. Medium shot. Adults only, no children."
   },
   {
-   "id": "tray",
-   "prompt": "Medium close-up: Maya fills most of the frame, carrying a cardboard tray piled comically high with popcorn, sodas, nachos and candy, wobbling, worried-funny face, theater snack counter behind her."
+   "id": "smell",
+   "prompt": "Maya and Sam float off the ground, eyes closed in bliss, pulled by long wavy yellow smell trails coming from a giant glowing popcorn machine. Funny. Wide shot. Adults only, no children."
   },
   {
-   "id": "dark",
-   "prompt": "Maya and Sam seated in a dark cinema, faces lit by the blue glow of the screen, popcorn between them. Atmospheric, darker palette."
+   "id": "snackpile",
+   "prompt": "A counter piled with a huge overflowing popcorn bucket, two giant sodas with straws and a box of candy; Sam's arms are full and wobbling. Medium shot. Adults only, no children."
   },
   {
-   "id": "exec",
-   "prompt": "The studio exec stands in a sleek office and pulls one half of a giant torn movie ticket toward himself, smirking. The other half floats away. Medium shot."
+   "id": "strange",
+   "prompt": "Maya stops mid-step and points at the snack counter with a shocked face, a big question mark shape made of popcorn kernels floats above her. Medium shot. Adults only, no children."
   },
   {
-   "id": "popcorn",
-   "prompt": "The manager proudly stands next to a glowing popcorn machine overflowing with popcorn, arms open wide, very happy. Medium shot."
+   "id": "scale",
+   "prompt": "A giant golden balance scale in a theater lobby: on one side a single movie ticket rising up, on the other side a popcorn bucket sinking down heavy. Sam scratches his head. Wide shot. Adults only, no children."
   },
   {
-   "id": "gate",
-   "prompt": "Maya and Sam handing their tickets to a young usher at the entrance of a cinema hallway, polite and quick. Medium shot."
+   "id": "detective",
+   "prompt": "Maya puts on a detective hat and holds a big magnifying glass over a single dollar coin with tiny legs walking away; Sam follows on tiptoe. Comic. Medium shot. Adults only, no children."
   },
   {
-   "id": "rent",
-   "prompt": "The manager hugs a giant popcorn bucket while banknotes and coins fly out of it like confetti in a small office, joyful. Medium shot."
+   "id": "twoscreens",
+   "prompt": "Inside a theater lobby, a giant glowing cinema screen on one side and a small glowing menu board above a popcorn counter on the other; a spotlight hits the menu board. Maya and Sam look back and forth. Wide shot. Adults only, no children."
   },
   {
-   "id": "walk",
-   "prompt": "Maya and Sam walk across a cinema lobby from the ticket desk toward a bright snack counter, Sam pointing at the counter, playful mood. Wide shot."
+   "id": "booth",
+   "prompt": "A small ticket booth with a bored cashier stick figure (green vest, tiny cap); Maya taps a card on a reader, sparks fly. Medium shot. Adults only, no children."
   },
   {
-   "id": "menuboard",
-   "prompt": "The manager proudly points up at a huge glowing menu board above the popcorn machine, the board shows only colorful pictures of popcorn buckets, soda cups and candy (no words, no prices). Low angle, dramatic warm light."
+   "id": "wallet",
+   "prompt": "Sam opens his wallet and a moth flies out, a few coins drop and roll away. Close-up comic gag. Adults only, no children."
+  },
+  {
+   "id": "split",
+   "prompt": "A giant pair of scissors cuts a huge paper dollar bill exactly in half in mid air, Maya and Sam watch with wide eyes. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "truck",
+   "prompt": "Behind the movie theater at night, a little armored truck is loaded with money bags; the cashier waves goodbye. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "hollywood",
+   "prompt": "A sunny palm-tree hillside with big studio buildings; a little truck arrives and a studio boss stick figure (sunglasses, white suit, cigar-shaped lollipop) catches money bags with open arms. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "halfhalf",
+   "prompt": "Two hands pull a giant dollar coin apart like a cookie: one half goes to the studio boss in sunglasses, the other half to the bored cashier. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "line",
+   "prompt": "A huge line of happy stick figures snakes around the block outside a theater on opening night, searchlights in the sky. Wide shot. Adults only, no children."
   },
   {
    "id": "bite",
-   "prompt": "The studio exec, alone on the left, takes a huge comic bite out of a giant golden movie ticket held like a sandwich, crumbs flying; on the right the manager holds only a tiny torn corner of the ticket, dismayed. Exactly two characters. Medium shot in a cinema lobby."
+   "prompt": "The studio boss in sunglasses takes a giant chomp out of a huge golden ticket, crumbs flying, the cashier looks horrified. Comic. Close shot. Adults only, no children."
   },
   {
-   "id": "openline",
-   "prompt": "Night, a long excited crowd lines up around the block outside a glowing movie theater for an opening weekend, Maya and Sam in the middle of the line, people in costumes. Wide shot."
+   "id": "tinyshare",
+   "prompt": "The cashier holds a tiny crumb of a coin in tweezers, in a packed crowded lobby, sweating. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "palace",
+   "prompt": "A huge glittering movie theater lobby like a palace with chandeliers and red carpet, and a tiny pile of coins in the middle of the floor. Maya and Sam look up, mouths open. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "thinker",
+   "prompt": "Sam sits on the lobby floor in a thinking pose, chin on fist, surrounded by giant bills drawn as floating red paper sheets. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "tensteps",
+   "prompt": "Maya and Sam walk in giant exaggerated steps, a trail of footprints leading left toward a glowing doorway of light. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "counter",
+   "prompt": "A dazzling snack bar counter glowing with lights, giant posters of overflowing popcorn, a heavenly light beam shining down on it; Maya and Sam shield their eyes. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "slotboard",
+   "prompt": "A menu board above the counter drawn like a casino slot machine with spinning pictures of popcorn, soda and candy, coins showering out. Close shot. Adults only, no children."
+  },
+  {
+   "id": "orderlarge",
+   "prompt": "Sam points up at the biggest popcorn size, a server stick figure (red visor, striped shirt) lifts a popcorn bucket as big as Sam. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "maya_adds",
+   "prompt": "Maya stacks two giant sodas and a box of candy on top of Sam's huge popcorn bucket, Sam wobbles under the tower. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "xray",
+   "prompt": "An x-ray view of a popcorn bucket on a lab table: inside there are only a few kernels, a little drop of oil and a cardboard tub; a scientist stick figure in goggles inspects it. Close shot. Adults only, no children."
   },
   {
    "id": "kernels",
-   "prompt": "Close-up on a counter: a tiny scoop of raw popcorn kernels and a small cup of soda syrup next to a gigantic overflowing popcorn bucket and a huge soda cup, showing how small the ingredients are. The manager's hand rests proudly nearby."
+   "prompt": "A tiny handful of corn kernels in a palm, they pop into an enormous mountain of popcorn that fills the room. Funny. Medium shot. Adults only, no children."
   },
   {
-   "id": "mall",
-   "prompt": "Exterior of a huge modern multiplex cinema building at the edge of a shopping mall parking lot at dusk, giant and expensive-looking, a few tiny people walking in. Wide establishing shot."
+   "id": "piggy",
+   "prompt": "The server pours a waterfall of coins from the cash register into a gigantic smiling piggy bank shaped like a popcorn bucket. Medium shot. Adults only, no children."
   },
   {
-   "id": "emptyroom",
-   "prompt": "A huge empty cinema auditorium at noon, hundreds of empty red seats, the manager standing alone in the aisle looking worried at the empty rows. Wide shot."
+   "id": "tollroad",
+   "prompt": "Split picture in one single frame: on the left a tiny toll booth on a gray road, on the right a sparkling gold mine with a popcorn-shaped entrance and carts of gold. Wide shot. Adults only, no children."
   },
   {
-   "id": "landlord",
-   "prompt": "In a narrow corridor behind the cinema, the manager reluctantly hands a big heavy money bag to THE LANDLORD, a stern tall woman with a grey bun and a long brown coat holding a ring of keys, who taps a big wall clock. Comic. Medium shot."
+   "id": "goldmine",
+   "prompt": "The server wears a miner helmet and pushes a mine cart full of golden popcorn out of a glittering tunnel. Comic. Medium shot. Adults only, no children."
   },
   {
-   "id": "crowd",
-   "prompt": "A packed, lively cinema lobby full of happy moviegoers of all ages, Maya and Sam in the foreground, the manager beaming behind the counter. Wide shot."
+   "id": "boxing",
+   "prompt": "A boxing ring: a giant popcorn bucket with boxing gloves knocks out a giant movie ticket with boxing gloves, a referee counts. Comic. Wide shot. Adults only, no children."
   },
   {
-   "id": "emptyseat",
-   "prompt": "Inside a dark cinema auditorium, rows of dark seats fill the whole picture; one red seat in the middle is lit by a spotlight, with a lonely untouched popcorn bucket on it. The scene fills the entire 16:9 frame to every edge, no bands, no border."
+   "id": "trick",
+   "prompt": "The server leans over the counter with a sly grin and points up to a mysterious shelf covered by a red velvet cloth. Medium shot. Adults only, no children."
   },
   {
-   "id": "rain",
-   "prompt": "The manager sits at a small desk buried in paper bills, a tiny dark rain cloud raining over his head only, gloomy office, comic sadness. Medium shot."
+   "id": "horse",
+   "prompt": "Sam stares upward, sparkly-eyed, at a shelf where a popcorn bucket shaped like a big wooden horse statue glows under a spotlight. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "pricetag",
+   "prompt": "Extreme close-up of a huge dangling price tag swinging from the horse bucket, Maya and Sam reflected tiny in it, jaws dropped. No text, the tag is blank. Adults only, no children."
+  },
+  {
+   "id": "mayalaugh",
+   "prompt": "Maya bent over laughing so hard she's holding her stomach, tears of laughter; Sam clutches the horse bucket like a baby, dead serious. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "bucketwall",
+   "prompt": "A glowing display wall of crazy collectible popcorn buckets: a spaceship, a monster head, a camera, a dragon, a sandworm; fans press their faces against the glass. Wide shot. Adults only, no children."
   },
   {
    "id": "rush",
-   "prompt": "A huge rush at the cinema snack counter: a long line of customers, staff scooping popcorn at top speed, popcorn flying, the manager juggling soda cups, chaotic and joyful. Wide shot."
+   "prompt": "A crowd of stick-figure fans stampedes into a lobby like a wave at doors opening, buckets flying off the shelves. Wide shot. Adults only, no children."
   },
   {
-   "id": "ads",
-   "prompt": "Maya and Sam sit in cinema seats watching a bright blank screen before the movie, Sam yawning, Maya munching popcorn, other viewers checking phones. Medium shot from the side."
+   "id": "moneybucket",
+   "prompt": "A giant popcorn bucket overflowing with banknotes instead of popcorn, a theater executive stick figure (gray suit, slicked hair) dives into it like a swimming pool. Comic. Wide shot. Adults only, no children."
   },
   {
-   "id": "phone",
-   "prompt": "Close-up over Sam's shoulder: his hands hold a smartphone showing colorful cartoon ticket icons and one small extra coin icon, Sam raising an eyebrow, cinema lobby blurred behind. Only Sam in the picture."
+   "id": "corn",
+   "prompt": "A single sad corn cob with a tiny face sits alone on a pedestal, while everyone crowds around a sparkly souvenir bucket on the next pedestal. Comic. Medium shot. Adults only, no children."
   },
   {
-   "id": "upsize",
-   "prompt": "At the snack counter, the manager hands Maya a comically enormous soda cup, bigger than her head; Maya is wide-eyed and laughing. Only two characters: Maya and the manager. Medium shot."
+   "id": "onlyshop",
+   "prompt": "A theater gift corner drawn as the only shop on a deserted planet, a long line of fans in spacesuits waits in front of it. Comic. Wide shot. Adults only, no children."
   },
   {
-   "id": "refill",
-   "prompt": "Sam holds out an empty popcorn bucket and the manager refills it from the glowing popcorn machine with a big smile, popcorn overflowing. Medium shot."
+   "id": "putback",
+   "prompt": "Sam slowly puts the horse bucket back on the shelf, lip trembling, a single tear; the horse looks back at him sadly. Comic close shot. Adults only, no children."
   },
   {
-   "id": "reel",
-   "prompt": "The studio exec alone in a luxurious office, holding up a shiny film reel like a trophy, very proud, big window with city view behind. Only the exec in the picture."
+   "id": "hungry",
+   "prompt": "A huge cartoon theater building with a giant mouth and eyes, licking its lips, coins flying into its mouth. Wide shot. Adults only, no children."
   },
   {
-   "id": "invite",
-   "prompt": "The manager bows and holds the glass door of the cinema wide open with a welcoming gesture, red carpet, Maya and Sam walking in delighted, the snack counter glowing in the background. Medium wide shot."
+   "id": "rewind",
+   "prompt": "Maya and Sam get sucked into a swirling spiral time tunnel with clocks spinning backward. Dynamic. Wide shot. Adults only, no children."
   },
   {
-   "id": "halfticket",
-   "prompt": "One half of a torn movie ticket flies out of the cinema's front doors toward a black limousine waiting outside at night, the studio exec reaching out of the limo window to catch it. Comic, dynamic. Wide shot. Full-bleed: the illustration fills the entire frame edge to edge, no border, no rounded frame, no vignette card."
+   "id": "kc1950",
+   "prompt": "A 1950s downtown street in sepia-tinted bright colors, old cars, a classic movie palace; Maya and Sam in the corner gawk like tourists. Wide shot. Adults only, no children."
   },
   {
-   "id": "ask",
-   "prompt": "Maya and Sam turn around in their cinema seats toward the viewer, holding popcorn, curious friendly faces, as if asking the audience a question, warm screen light. Medium close-up."
+   "id": "durwood",
+   "prompt": "THE THEATER OWNER, a stick figure man with slicked-back 1950s hair, bow tie and round spectacles, proudly polishing the brass door handle of his theater. Medium shot. Adults only, no children."
   },
   {
-   "id": "kc1920",
-   "prompt": "A small 1920s brick movie theater on a quiet small-town main street at dusk, vintage cars, a few adults in 1920s clothes and hats walking in, warm glowing marquee bulbs with a completely blank marquee. Sepia-tinted version of the palette. Wide shot. Adults only, no children. One single picture, not a comic strip."
-  },
-  {
-   "id": "tvroom",
-   "prompt": "A 1950s living room: a couple of adults sits on a sofa glued to a small boxy black-and-white television, while through the window a movie theater across the street looks empty and dark. Comic. Medium wide shot. Adults only, no children. One single picture, not a comic strip."
+   "id": "tvfamily",
+   "prompt": "A 1950s living room: a family of adults on a couch glued to a tiny box TV glowing blue, popcorn bowl at home. Medium shot. Adults only, no children."
   },
   {
    "id": "balcony",
-   "prompt": "Inside a 1950s cinema auditorium: the founder, seen from behind, stands in the aisle looking up at a large balcony full of empty seats, a few adult viewers scattered downstairs. Moody, slightly dim. Wide shot. Adults only, no children. One single picture, not a comic strip."
+   "prompt": "A dark empty theater balcony with rows of empty red seats, a single cobweb and a tumbleweed rolling across; the theater owner sighs. Wide shot. Adults only, no children."
   },
   {
-   "id": "idea",
-   "prompt": "The founder in his small 1950s office has a eureka moment, eyes wide behind round glasses, pointing at a pencil sketch on his desk showing one building with two little screens (simple drawing, no words). Medium shot. Full-bleed: the office fills the entire 16:9 frame to every edge, no white band, no border, no margin. Adults only, no children. One single picture, not a comic strip."
+   "id": "lightbulb",
+   "prompt": "The theater owner jumps in the air with a giant glowing lightbulb above his head, pointing up at the balcony. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "onecounter",
+   "prompt": "Cross-section of a theater: two screening rooms stacked, and arrows of stick-figure customers from both rooms flowing into one single popcorn counter. Diagram-like, wide shot. Adults only, no children."
   },
   {
    "id": "twin",
-   "prompt": "A shiny 1960s shopping center at night with a modern low cinema building showing two glowing blank marquees side by side, cheerful adults in 1960s clothes walking in from the parking lot full of 1960s cars. Wide shot. Adults only, no children. One single picture, not a comic strip."
+   "prompt": "A 1960s shopping center at dusk with a brand-new theater with two identical glowing doors side by side; a ribbon-cutting with giant scissors by the theater owner. Wide shot. Adults only, no children."
   },
   {
-   "id": "multiplex",
-   "prompt": "Cutaway illustration of a modern multiplex cinema seen from above at an angle, like a dollhouse: many small auditoriums with glowing screens arranged around one big central lobby with a bright snack counter where all the paths meet. No text. Adults only, no children. One single picture, not a comic strip."
+   "id": "multi",
+   "prompt": "The theater owner, older with gray hair, stands in front of a building with many doors, each door a different glowing screen, multiplying like a deck of cards fanning out. Wide shot. Adults only, no children."
   },
   {
-   "id": "buckets",
-   "prompt": "A glowing display shelf behind the snack counter showing whimsical collectible popcorn buckets of original shapes: a rocket ship, a dragon head, a castle tower, a robot, a giant sea monster, each filled with popcorn; the manager presents them like treasures. Medium shot. Adults only, no children. One single picture, not a comic strip."
+   "id": "hub",
+   "prompt": "Top view of a theater floor plan: many screen rooms arranged like petals around one central popcorn counter like the center of a flower. Bright colors. Wide shot. Adults only, no children."
   },
   {
-   "id": "soldout",
-   "prompt": "A frantic line of excited adult fans rushes toward the snack counter while the manager holds up the very last collectible dragon-shaped popcorn bucket, empty shelves behind him. Comic, dynamic. Wide shot. Adults only, no children. One single picture, not a comic strip."
+   "id": "bigbuilding",
+   "prompt": "A gigantic modern theater building towering over Maya and Sam, stretching up into the clouds, a bill as long as a carpet unrolling from its door to their feet. Wide shot. Adults only, no children."
   },
   {
-   "id": "souvenir",
-   "prompt": "At home, Sam proudly places a dragon-shaped popcorn bucket on a bookshelf next to other collectible buckets, Maya watching with crossed arms and an amused smile. Medium shot. Adults only, no children. One single picture, not a comic strip."
+   "id": "giantbox",
+   "prompt": "A shopping mall with a theater drawn as a gigantic cardboard box with screens inside, cranes holding giant screens. Wide shot. Adults only, no children."
   },
   {
-   "id": "premium",
-   "prompt": "Exactly two characters, Maya and Sam, side by side in two huge plush reclining seats, seen from behind at an angle, facing a gigantic curved cinema screen glowing with a colorful space scene; their hair is blown back by the sound, amazed profiles, popcorn in hand. Nobody else in the room. Wide shot. Full-bleed, the picture fills the whole frame edge to edge. One single picture, not a comic strip."
+   "id": "forrent",
+   "prompt": "A big blank sign planted in front of the theater box, a smug landlord stick figure (top hat, monocle, curly mustache) leans on it. Medium shot. No writing on the sign. Adults only, no children."
   },
   {
-   "id": "seats",
-   "prompt": "In a cinema aisle, a plain small cinema seat stands next to a giant plush glowing golden recliner behind a red velvet rope; the manager presents the golden one with a sly grin. Medium shot. Adults only, no children. One single picture, not a comic strip."
+   "id": "landlord",
+   "prompt": "The landlord with top hat and monocle holds out a giant open palm, tapping his foot, in front of the theater doors at sunrise. Medium shot. Adults only, no children."
   },
   {
-   "id": "alist",
-   "prompt": "At the cinema entrance, Maya shows a smartphone with a simple glowing card icon (no text) and the manager waves her in with a big welcoming smile, a revolving door spinning. Medium shot. Adults only, no children. One single picture, not a comic strip."
+   "id": "packed",
+   "prompt": "A packed screening room of cheering stick figures in 3D glasses throwing popcorn during a superhero movie (the screen shows only bright abstract light). Wide shot. Adults only, no children."
   },
   {
-   "id": "regulars",
-   "prompt": "A cheerful montage-like single picture: Maya walks past the snack counter carrying popcorn, while the manager winks and already holds out the next popcorn bucket for her. Medium shot. Adults only, no children. One single picture, not a comic strip."
+   "id": "rainy",
+   "prompt": "The same room empty, one lonely stick figure in a raincoat sitting in the middle, rain visible through an exit door. Wide shot. Adults only, no children."
   },
   {
-   "id": "closed",
-   "prompt": "A dark, empty cinema lobby with chained glass doors and dusty popcorn machines, the manager alone sweeping the floor with a sad face, a single light bulb. Gloomy palette. Wide shot. Adults only, no children. One single picture, not a comic strip."
+   "id": "calendar365",
+   "prompt": "The landlord ripping pages off a giant wall calendar one after another, each page turning into a coin in his bag. Comic. Medium shot. Adults only, no children."
   },
   {
-   "id": "memefans",
-   "prompt": "Many cheerful adults at home and in cafes looking at phones and laptops, all cheering together, little cartoon rocket ship doodles and an upward green arrow floating above them (no numbers, no letters). Energetic. Wide shot. Adults only, no children. One single picture, not a comic strip."
+   "id": "whopays",
+   "prompt": "Maya and Sam look at each other with big question faces, the landlord's giant palm hovering between them. Medium shot. Adults only, no children."
   },
   {
-   "id": "shares",
-   "prompt": "The manager stands on a small stage handing out blank paper certificates to a crowd of cheering adult fans, who pass him big money bags in return. Comic. Medium wide shot. Adults only, no children. One single picture, not a comic strip."
+   "id": "truckgone",
+   "prompt": "The little money truck far away on a desert highway driving into the sunset toward palm trees. Wide shot. Adults only, no children."
   },
   {
-   "id": "debt",
-   "prompt": "The manager stands at the foot of a gigantic mountain of paper bills and blank envelopes that reaches the clouds, holding a tiny popcorn bucket like a shovel, determined face. Wide shot. Adults only, no children. One single picture, not a comic strip."
+   "id": "pays",
+   "prompt": "The popcorn server proudly hands a big bag of coins to the landlord, who tips his top hat. Medium shot. Adults only, no children."
   },
   {
-   "id": "record",
-   "prompt": "A packed cinema lobby at night on a huge opening weekend: long lines of happy adults, many holding fancy collectible popcorn buckets, people heading to a giant premium screen door glowing in blue, the manager celebrating with arms in the air behind the counter. Wide shot. Adults only, no children. One single picture, not a comic strip."
+   "id": "dooropen",
+   "prompt": "A giant movie ticket used as a key opening the theater door, light pouring out. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "lights",
+   "prompt": "A popcorn bucket plugged into the wall with a big power cable, and every light of the theater building switches on at once. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "squeeze",
+   "prompt": "Sam squeezes the theater building like a lemon with both hands, coins dripping out into a glass. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "upsell",
+   "prompt": "The cashier leans out of the booth with a huge sly grin and twinkling eyes, holding up a shiny golden ticket. Close shot. Adults only, no children."
+  },
+  {
+   "id": "giantscreen",
+   "prompt": "Maya and Sam tiny in front of an enormous wall-sized screen glowing with bright abstract colors, their hair blown back by the sound. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "shake",
+   "prompt": "Sam in a big reclining seat that shakes violently, popcorn flying everywhere, his glasses bouncing. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "mayayes",
+   "prompt": "Maya slams her card down on the booth counter with a huge determined grin, the cashier catches it smoothly. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "map",
+   "prompt": "A big bright map of the United States with dozens of giant glowing screens popping up like flowers, a theater executive planting them with a watering can. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "premiumline",
+   "prompt": "Two lines at the ticket booth: a short line for regular seats and a very long line for the premium giant-screen seats. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "chair",
+   "prompt": "A regular red theater chair next to a golden throne-like recliner with a crown, a price tag hanging off the throne, Maya sitting in the throne like a queen. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "magnet",
+   "prompt": "The theater executive holds a giant horseshoe magnet, pulling Maya toward the theater doors across a calendar of weeks. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "card",
+   "prompt": "Maya holds up a shiny membership card like a superhero badge, a cape blowing behind her. Comic. Medium shot. No text on the card. Adults only, no children."
+  },
+  {
+   "id": "members",
+   "prompt": "A huge crowd of stick figures holding up shiny membership cards, filling a stadium-like lobby. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "robbing",
+   "prompt": "Sam in a burglar mask and striped shirt tiptoes out of a theater with arms full of film reels, the executive faints. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "couchlazy",
+   "prompt": "Maya asleep on her couch at home in pajamas, membership card on the coffee table, a calendar on the wall with only two circled days. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "walkpast",
+   "prompt": "Maya and Sam walk past the glowing snack counter and their heads turn like magnets toward it, smell trails curling around their noses. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "hypno",
+   "prompt": "Close-up of the menu board with hypnotic spirals, Sam's glasses filled with spinning spirals. Comic. Adults only, no children."
+  },
+  {
+   "id": "fishing",
+   "prompt": "The theater executive sits on the roof with a fishing rod, a popcorn bucket hanging as bait, Maya and Sam reaching up for it. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "cliff",
+   "prompt": "The theater building balancing on the edge of a cliff, one foot over the void, sweating. Dramatic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "dark",
+   "prompt": "A row of movie theaters with all lights off at night, doors chained, an empty street. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "dust",
+   "prompt": "Inside a dusty empty lobby, the popcorn machine covered in cobwebs, a spider swinging from it. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "knock",
+   "prompt": "The landlord in top hat knocks on the chained theater doors, holding a giant bill, while the theater executive hides behind the counter. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "debtpile",
+   "prompt": "The executive buried up to his neck under a mountain of red bills and envelopes. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "forum",
+   "prompt": "Dozens of stick figures in hoodies at home on laptops, each glowing screen showing a rocket drawing, all laughing and typing. Wide shot. No text. Adults only, no children."
+  },
+  {
+   "id": "funds",
+   "prompt": "Grumpy stick figures in suits holding bags of money, betting against a little theater, the hoodie crowd shouting at them. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "rocket",
+   "prompt": "A theater building strapped to a giant rocket blasting into the sky, the hoodie crowd cheering below. Dynamic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "sellshares",
+   "prompt": "The executive at a little stand handing out shiny paper certificates to a long line of hoodie fans who pay with buckets of coins. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "hole",
+   "prompt": "The executive standing at the edge of an enormous pit, peering in, the hoodie fans holding his belt so he doesn't fall. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "mountain",
+   "prompt": "A huge mountain made of red bills, and the popcorn server climbing it with a tiny pickaxe made of a popcorn bucket, chipping one piece off. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "peek",
+   "prompt": "Maya and Sam peek through the window of a theater at dawn, one light flickering on inside. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "twomovies",
+   "prompt": "Two giant glowing movie posters side by side in a lobby, one with a superhero silhouette, one with a desert planet; Christmas lights and snow outside. No text. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "crowds",
+   "prompt": "A massive flood of stick figures in winter coats pouring into a theater like a river, the cashier surfing on top. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "trophy",
+   "prompt": "The executive lifts a gigantic golden trophy shaped like a popcorn bucket under confetti, the staff cheering. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "records",
+   "prompt": "Glass records shattering one after another like a domino line of trophies falling. Dynamic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "bucketpeak",
+   "prompt": "A long line of fans each holding a different crazy collectible bucket, the snack-bar sales arrow drawn as a rocket going through the ceiling. Wide shot. No text. Adults only, no children."
+  },
+  {
+   "id": "recipe",
+   "prompt": "Close-up of a recipe card style picture: a chef stick figure mixing three ingredients in a bowl: tiny people, golden chairs and popcorn buckets. Comic. No text. Adults only, no children."
+  },
+  {
+   "id": "spotlight",
+   "prompt": "A single spotlight swings across a dark lobby and lands on the glowing menu board. Dramatic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "lightsdown",
+   "prompt": "Maya and Sam in a dark theater, popcorn in their laps, faces lit by the giant screen glow, lights dimming. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "realscreen",
+   "prompt": "Back in the lobby, the menu board glows like a throne with a crown on top, the giant cinema screen behind it looks tiny and grey. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "nudges",
+   "prompt": "A row of giant fingers poking Sam forward toward the snack counter: one holds a giant cup, one a combo box, one a refill. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "invite",
+   "prompt": "The studio boss in sunglasses hands Maya a fancy golden invitation envelope, and through the door behind it is the popcorn counter. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "leftright",
+   "prompt": "A theater split view in one single picture: half of a ticket flying out of the building on a little truck, a big popcorn bucket staying inside behind a velvet rope. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "horseback",
+   "prompt": "Sam running out of the theater lobby hugging the horse-shaped popcorn bucket, triumphant, Maya facepalming behind him. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "comments",
+   "prompt": "Maya and Sam on their couch facing the viewer, Maya holding a tiny popcorn bag, Sam holding the horse bucket, both looking straight at the camera with raised eyebrows. Medium shot. Adults only, no children."
   }
- ],
- "thumbnail": {
-  "prompt": "Inside a cinema lobby, Maya hugs a gigantic overflowing popcorn bucket with a shocked happy face; next to her Sam holds up one tiny movie ticket between two fingers, unimpressed. Exactly two characters, each drawn once. Close framing, bright and punchy, plain warm cream wall at the top."
- }
+ ]
 }

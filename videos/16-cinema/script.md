@@ -1,160 +1,184 @@
-# Vidéo 16 : script v2 (format dessin animé, ≈ 10 min)
+# Vidéo 16 : script v3 (récit, bonshommes, voix énergique, ≈ 10 min)
 
 **Titre** : AMC Keeps More From Your Popcorn Than Your Ticket
-**Format** : dessin animé à personnages (Maya et Sam). **Voix** : Iapetus. Faits arrêtés au 23/12/2026, repères [A1]… dans recherche.md.
+**Format** : dessin animé en bonshommes (stickman), un récit qui suit UNE soirée de Maya et Sam au cinéma, du guichet au générique, avec une question ouverte à chaque fin de chapitre. **Voix** : Gemini TTS (consigne « conteur énergique », config/voice.json). Faits arrêtés au 23/12/2026, repères [A1]… dans recherche.md. Réécrit le 29/12 à la demande d'aurelien (refonte en bonshommes, mêmes règles que la vidéo 17).
 
 ---
 
 ## 0. Saturday night
 
-Saturday night. Maya and Sam walk into an AMC. Two tickets: twenty-seven dollars. [A1]
+Saturday night. Maya and Sam walk into an AMC, and Sam is already doing math in his head.
 
-Then the snack bar. A large popcorn, two sodas, a box of candy. Almost eighteen dollars more. That's what the average American spends at AMC right now. [A1]
+Two tickets. Twenty-seven dollars. [A1]
 
-Here's the strange part. Out of everything they just spent, the theater keeps more from the popcorn than from the movie.
+Then the smell hits them. Butter. Salt. Warm popcorn. A large bucket, two sodas, a box of candy. Almost eighteen dollars more. [A1]
 
-And by the end, you'll see why the most important screen in the building isn't the one showing the film.
+And here's the strange part. Out of everything they're about to spend tonight, the theater keeps more from the popcorn than from the movie.
 
-## 1. A balcony in Kansas City
+So let's follow their money, dollar by dollar. And by the end, you'll see why the most important screen in this building isn't the one showing the film.
 
-AMC didn't start as a giant. It started in nineteen twenty, as a small family business running movie theaters in Kansas City. [A2]
+## 1. The ticket booth
 
-By the nineteen fifties, television was emptying theaters. Stanley Durwood, who ran the family business, had a theater with a big balcony that mostly sat empty. [A5]
+First stop, the ticket booth. Maya taps her card. Twenty-seven dollars, gone.
 
-Then he had an idea. If he could show a second movie up in that balcony, he could double what the building brought in. [A5]
+But that money doesn't stay here. It's split.
 
-In nineteen sixty-three, he opened the Parkway Twin in a Kansas City shopping center. One building, two screens. It's widely believed to be the first theater designed that way. [A5]
+Picture a little truck parked behind the theater. Every night, it drives off to Hollywood with about half of all the ticket money. [A1]
 
-Five years later, the company took a new name: American Multi-Cinema. AMC. Today, it calls itself the largest movie theater chain in the world. [A5] [A2]
+Half. Every ticket dollar: fifty cents for the studio that made the movie, fifty cents for the theater that shows it.
 
-One lobby, one snack bar, more screens. Keep that in mind, because it's still the whole idea today.
+And on opening weekend, it's even worse. Each deal is negotiated film by film, and the studio takes its biggest bite at the start, while the line goes around the block. [A3]
 
-## 2. The ticket
+So the busiest night of the year is when the theater keeps the smallest share.
 
-Start with the ticket. Last quarter, the average AMC ticket in the U.S. cost thirteen dollars and fifty-five cents. [A1]
+That leaves this giant building about thirteen dollars and fifty cents from Maya and Sam. So how do you pay for a palace like this on thirteen fifty?
 
-But that money doesn't stay at the theater. AMC took in nine hundred and fifty-three million dollars from tickets. It paid four hundred and seventy-six million of it straight to the studios. [A1]
+So you walk ten steps to the left.
 
-That's almost exactly half. Every ticket dollar: fifty cents to the studio, fifty cents to the theater.
+## 2. Ten steps to the left
 
-And that's an average. The deals are negotiated film by film, and the split changes week by week. The studio usually takes its biggest bite early, while the crowds are biggest. [A3]
+The snack bar. Bright lights. Giant pictures of overflowing popcorn. A menu board glowing like a slot machine.
 
-So on opening weekend, when the line goes around the block, the theater keeps the smallest share of each ticket.
+Sam orders the large. Then Maya adds two sodas and a box of candy. Eighteen dollars.
 
-## 3. The snack bar
+Now here's what that popcorn actually costs the theater. A few kernels, a splash of oil, a cardboard tub.
 
-Now walk ten steps to the snack bar.
+For every dollar at this counter, only about eighteen cents pays for the food itself. [A1] The other eighty-two cents stay with the theater, before staff and electricity.
 
-Last quarter, AMC sold five hundred and eighty-nine million dollars of food and drinks. The food and drinks themselves cost it one hundred and seven million. [A1]
+In other words, the ticket booth is a toll road. The snack bar is a gold mine.
 
-So for every dollar at the counter, about eighteen cents pays for the actual popcorn, soda and candy. The other eighty-two cents stay with the theater, before staff and electricity.
+From their tickets, the theater keeps about thirteen fifty. From their snacks, about fourteen fifty.
 
-Put the two side by side. Fifty cents of a ticket dollar. Eighty-two cents of a snack dollar.
+The popcorn just beat the movie.
 
-Back to Maya and Sam. From their two tickets, the theater keeps about thirteen fifty. From their snacks, about fourteen fifty.
+But the snack bar has a trick that's even better than popcorn.
 
-And across all of AMC last quarter, it was the same story. Four hundred and seventy-seven million dollars kept from tickets. Four hundred and eighty-two million kept from snacks. [A1]
+## 3. The seventy-dollar bucket
 
-And lately, the snack bar found something even better than popcorn. The bucket.
+Sam sees it first. On a shelf above the counter, there's a popcorn bucket shaped like a giant wooden horse.
 
-For a big movie, AMC sells collectible popcorn buckets shaped like props from the film. Some cost fifty dollars. Some cost seventy. [A9]
+The price tag says seventy dollars. [A9]
 
-When one IMAX bucket went on sale this summer, the first twenty-five hundred sold out almost instantly. The next twenty-five hundred went in seven minutes. [A9]
+Maya laughs. Sam doesn't. Sam wants the horse.
 
-AMC expects these buckets to bring in about one hundred million dollars this year. Nearly double what they made in twenty twenty-three. [A9]
+This is AMC's newest weapon: collectible buckets shaped like props from the movie. When one went on sale this summer, the first twenty-five hundred vanished almost instantly. The next twenty-five hundred sold out in seven minutes. [A9]
 
-People aren't paying seventy dollars for corn. They're paying for a souvenir, and the theater is the only shop that sells it.
+This year, AMC expects these buckets to bring in about a hundred million dollars. [A9]
 
-## 4. The rent
+Nobody pays seventy dollars for corn. They pay for a souvenir. And this theater is the only shop in the world that sells it.
 
-Now, a theater is an expensive box. Giant rooms, giant screens, prime spots in malls. And most of them are rented.
+Sam puts the horse back. For now.
 
-AMC's rent last quarter: two hundred and twenty-one million dollars. That's almost two and a half million dollars a day, whether anyone shows up or not. [A1]
+So why is AMC so hungry for every single dollar? To understand that, you have to go back sixty years, to an empty balcony.
 
-What the snack bar kept would cover that rent twice over.
+## 4. The empty balcony
+
+Kansas City, the late nineteen fifties. A man named Stanley Durwood runs his family's movie theaters. [A5]
+
+And he has a problem. Television. Families are staying home on the couch, and his big balcony sits empty, night after night.
+
+Then he has an idea. What if he shows a second movie up there, in the same building, at the same time? Same lobby. Same staff. Same snack bar. Twice the customers. [A5]
+
+In nineteen sixty-three, he opens the Parkway Twin. One building. Two screens. It's often called the first theater built that way. [A5]
+
+A few years later, the company takes a new name. American Multi-Cinema. A-M-C. [A5]
+
+More screens, one snack bar. Keep that in mind. It comes back.
+
+But more screens means a much bigger building. And big buildings are expensive.
+
+## 5. The two-million-dollar box
+
+A modern theater is a giant box. Huge rooms, huge screens, prime spots in shopping malls. And most of those boxes are rented.
+
+Here's AMC's rent. Almost two and a half million dollars. Every single day. [A1]
+
+Whether the room is packed for a superhero movie, or empty on a rainy Tuesday afternoon.
+
+Picture a landlord at the door with his hand out, three hundred and sixty-five days a year.
+
+And who pays him? Not the ticket. The ticket money is already on its way to Hollywood.
+
+The snack bar pays him. Last quarter, what AMC kept from food and drinks would have covered its rent twice over. [A1]
 
 So here's how the building really works. The ticket opens the door. The snack bar keeps the lights on.
 
-So how do you get more out of the same box? You make some of the seats worth more.
+So how do you squeeze more money out of the very same box?
 
-That's the idea behind giant screens like IMAX and Dolby. Same movie, bigger picture, louder sound, and a higher price. An IMAX ticket can run around nineteen dollars, against about thirteen for a regular one. [A10]
+## 6. The better seat
 
-AMC owns about half of all the IMAX screens in the United States. [A8]
+Back at the ticket booth, the cashier leans in. "Want to upgrade to IMAX?"
 
-And this summer, when a big Christopher Nolan film came out, almost half of its opening-weekend tickets were sold in those premium rooms. [A10]
+Same movie. Bigger screen. Louder sound. Seats that shake.
 
-Same building. Same rent. Just a more expensive seat.
+And a bigger price. An IMAX ticket can cost around nineteen dollars, against about thirteen for a regular one. [A10]
 
-## 5. The subscription
+Maya says yes. Of course she does.
 
-AMC found another way to fill those expensive seats. A subscription.
+This is the plan. AMC runs about half of all the IMAX screens in America. [A8] And this summer, for one big movie, almost half of the opening-weekend tickets were sold in those premium rooms. [A10]
 
-It's called A-List. For about twenty-four to thirty dollars a month, depending on the state, members can watch several movies a week. [A6]
+Same building. Same rent. Same popcorn machine. Just a pricier chair.
 
-By the middle of this year, more than one point one million people had signed up. They make up about a fifth of all of AMC's visits in the U.S. [A6]
+But there's one more way to get Maya back. Every single week.
 
-That sounds like a bad deal for the theater. A standard ticket already costs thirteen to fifteen dollars. [A6]
+## 7. The subscription
 
-But the typical member sees only two or three movies a month. [A6] And every visit is another trip past the snack bar.
+It's called A-List. Pay about twenty-five to thirty dollars a month, and you can see several movies a week. [A6]
 
-The subscription doesn't need to make money on tickets. It needs to bring people back to the popcorn.
+More than a million people have signed up. [A6]
 
-## 6. The empty seat
+Now, that sounds like a terrible deal for the theater. A regular ticket already costs thirteen dollars. Watch three movies a week, and you'd be robbing them.
 
-That's why theaters care so much about how many people walk in.
+But most members don't. The typical member sees two or three movies a month. [A6]
 
-Every missing customer costs them twice. The ticket, and the popcorn they would have bought.
+And here's the real point. Every visit is another walk past the snack bar. Another smell of butter. Another glowing menu board.
 
-And the crowds are smaller than they used to be. In twenty nineteen, North American theaters sold eleven point four billion dollars of tickets. In twenty twenty-five, about eight point six billion. A quarter less money, even though tickets cost more. [A4]
+The subscription doesn't need to make money on tickets. It needs to bring you back to the popcorn.
 
-For years, AMC lost money. In the same quarter last year, it lost two hundred and ninety-eight million dollars. [A1]
+But all of this almost never happened. Because a few years ago, AMC was about to die.
 
-This year, the big films came back. AMC's U.S. attendance jumped from forty-two million to fifty-two million people in the quarter. And it made a profit: one hundred and nine million dollars. [A1]
+## 8. The fans who saved it
 
-Ten million more people at the door. Ten million more trips to the snack bar.
+Twenty twenty. The pandemic. Every theater in America goes dark for months.
 
-## 7. The fans who saved it
+No tickets. No popcorn. But the landlord still knocks every day. And AMC owes billions of dollars.
 
-And there was a moment when AMC almost didn't make it.
+Then something strange happens. Thousands of regular people on internet forums start buying AMC stock. Partly as a joke. Partly to beat the big funds betting that AMC would crash.
 
-During the pandemic, theaters closed for months. AMC was burning cash, with billions of dollars of debt.
+The price explodes. And AMC does something clever. It sells brand-new shares to those fans. In twenty twenty-one alone, that raises one point eight billion dollars. Enough to survive. [A7]
 
-Then, in twenty twenty-one, something strange happened. Small investors, organized on online forums, started piling into AMC stock, partly to squeeze the big funds betting against it.
+The fans saved the theater. But the hole was enormous. Over five years, AMC lost seven and a half billion dollars. [A7]
 
-The price shot up. And AMC did something smart. It sold new shares to those fans. In twenty twenty-one alone, it raised one point eight billion dollars that way. Enough to keep paying the bills and avoid bankruptcy. [A7]
+And it still owes about four billion. [A6] That's why every bucket matters so much. Each one chips away at a mountain.
 
-But it came at a price. Over five years, AMC lost seven and a half billion dollars. [A7] And it still owes about four billion dollars today, now pushed back to the early twenty thirties. [A6]
+So did the theaters ever come back?
 
-That's why every extra customer matters so much. Every bucket of popcorn helps chip away at a mountain.
+## 9. The record weekend
 
-And lately, it's working. The weekend before Christmas, two giant films opened on the same days. More than nine million people walked into AMC and its sister chain, Odeon, in just four days. [A11]
+Last weekend, right before Christmas. Two giant movies open on the same days.
 
-AMC called it the best weekend of revenue in its hundred and six years. One Friday broke every record at once: tickets, food and drinks, everything. [A11]
+And the crowds show up. More than nine million people walk into AMC and its sister chain in just four days. [A11]
 
-The giant screens set records too. And at the snack bar, it was the collectible buckets that pushed food sales to an all-time high. [A11]
+AMC calls it the best weekend of revenue in its hundred and six years. One single Friday breaks every record at once. Tickets. Food and drinks. Everything. [A11]
 
-Notice what made that weekend. Not just more people. More people in pricier seats, carrying pricier popcorn.
+The giant screens set records too. And at the snack bar, it's the collectible buckets that push food sales to an all-time high. [A11]
 
-## 8. The other screen
+Now look at what made that weekend. Not just more people. More people in pricier seats, carrying pricier popcorn.
 
-There's a third line in AMC's accounts. Ads before the trailers, online ticket fees, memberships. One hundred and sixty-eight million dollars last quarter. [A1] [A2]
+Which brings us back to the screen from the very beginning.
 
-But the snack bar is still the star. Which brings us back to the promise from the start.
+## 10. The other screen
 
-The most important screen in the building isn't the one showing the film. It's the menu board above the popcorn machine.
+Back to Maya and Sam. Popcorn in their laps, IMAX seats, the lights going down.
 
-Bigger cups. Combos. Refills. Every one of those nudges you toward the part of the business the theater actually keeps.
+The most important screen in this building isn't the giant one in front of them. It's the menu board they walked past on the way in.
 
-## 9. So what is the movie for?
-
-So picture Maya and Sam again, popcorn in their laps, as the lights go down.
+Bigger cups. Combos. Free refills. Every one of those nudges pushes you toward the part of the business the theater actually keeps.
 
 For the studio, the movie is the product. For the theater, the movie is the invitation.
 
-Half of their ticket left the building before the trailers even started. Most of their popcorn money stayed.
+Half of their ticket money left the building before the trailers even started. Most of their popcorn money stayed.
 
-So here's the question. What's the most you've ever paid for snacks at the movies, and was it worth it? Tell us in the comments.
+And Sam? On the way out, he goes back for the horse.
 
-## Notes
-
-- Ancienne idée « The ticket gets you in. The popcorn pays the rent » écartée (trop proche d'une phrase d'Economics Decoded) ; formulation propre : « The ticket opens the door. The snack bar keeps the lights on. »
+So tell us in the comments. What's the most you've ever paid for snacks at the movies, and was it worth it?

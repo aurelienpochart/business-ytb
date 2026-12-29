@@ -1,5 +1,5 @@
 {
-  "variable": "Format dessin animé à personnages récurrents (Maya et Sam), plans de 6 s au plus, musique coupée sur les révélations, miniature dessinée (scène + 4 mots + étiquettes fléchées) ; narration ≈ 4 min 40",
-  "hypothese": "Part regardée nettement au-dessus des vidéos longues à photos (Hershey 3 %, Kroger 1 %, retours) et plus de vues depuis l'accueil",
-  "mesure": "% regardé, rétention à 30 s et 1 min, vues/jour à J+7, comparées aux 4 dernières longues à photos (point hebdomadaire)"
+ "variable": "Refonte en bonshommes (2e vidéo du nouveau style après Noël) : récit d'une soirée de Maya et Sam, 106 scènes toutes différentes, 60 plans animés, 21 bulles, ≈ 4,5 s par visuel, voix Gemini en conteur ; peu de chiffres, une relance à chaque fin de chapitre",
+ "hypothese": "Part regardée et rétention à 30 s nettement au-dessus de la version précédente (ancien style) et des longues à photos ; confirme Noël",
+ "mesure": "% regardé, rétention à 30 s et 1 min, vues/jour à J+7, comparés à Noël (17) et aux 4 dernières longues à photos (point du 06/01)"
 }
