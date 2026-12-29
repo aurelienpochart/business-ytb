@@ -46,7 +46,7 @@
   },
   {
    "id": "twoscreens",
-   "prompt": "Inside a theater lobby, a giant glowing cinema screen on one side and a small glowing menu board above a popcorn counter on the other; a spotlight hits the menu board. Maya and Sam look back and forth. Wide shot. Adults only, no children."
+   "prompt": "Inside a theater lobby, a giant glowing cinema screen on one side and a small glowing menu board with only pictures of popcorn and soda above a popcorn counter on the other; a spotlight hits the menu board. Maya and Sam look back and forth. No words, no letters anywhere. Wide shot. Adults only, no children."
   },
   {
    "id": "booth",
@@ -102,7 +102,7 @@
   },
   {
    "id": "slotboard",
-   "prompt": "A menu board above the counter drawn like a casino slot machine with spinning pictures of popcorn, soda and candy, coins showering out. Close shot. Adults only, no children."
+   "prompt": "A menu board above a snack counter drawn like a casino slot machine with three windows showing pictures of popcorn, soda and candy, coins showering out; the popcorn server cheers. No words, no letters anywhere. Close shot. Adults only, no children."
   },
   {
    "id": "orderlarge",
@@ -150,7 +150,7 @@
   },
   {
    "id": "mayalaugh",
-   "prompt": "Maya bent over laughing so hard she's holding her stomach, tears of laughter; Sam clutches the horse bucket like a baby, dead serious. Comic. Medium shot. Adults only, no children."
+   "prompt": "Inside a bright movie theater lobby in front of the snack counter, Maya bent over laughing so hard she holds her stomach, tears of laughter; Sam hugs a popcorn bucket shaped like a small toy wooden horse (the same one from the shelf) like a baby, dead serious. Comic. Medium shot. Adults only, no children."
   },
   {
    "id": "bucketwall",
@@ -174,7 +174,7 @@
   },
   {
    "id": "putback",
-   "prompt": "Sam slowly puts the horse bucket back on the shelf, lip trembling, a single tear; the horse looks back at him sadly. Comic close shot. Adults only, no children."
+   "prompt": "In a movie theater lobby, Sam slowly puts a popcorn bucket shaped like a small toy wooden horse back on a glowing display shelf above the snack counter, lip trembling, a single tear; the toy horse bucket has sad cartoon eyes. No real animals. Comic close shot. Adults only, no children."
   },
   {
    "id": "hungry",
@@ -186,7 +186,7 @@
   },
   {
    "id": "kc1950",
-   "prompt": "A 1950s downtown street in sepia-tinted bright colors, old cars, a classic movie palace; Maya and Sam in the corner gawk like tourists. Wide shot. Adults only, no children."
+   "prompt": "A 1950s downtown street in bright retro colors, old rounded cars, a classic movie palace with a blank marquee; Maya and Sam in the corner gawk with their mouths open, Sam holding an old camera. No signs, no words anywhere. Wide shot. Adults only, no children."
   },
   {
    "id": "durwood",
@@ -294,7 +294,7 @@
   },
   {
    "id": "premiumline",
-   "prompt": "Two lines at the ticket booth: a short line for regular seats and a very long line for the premium giant-screen seats. Wide shot. Adults only, no children."
+   "prompt": "Two lines at a theater ticket booth: a very short line in front of a plain gray door, and a very long line snaking toward a shiny golden door with sparkles. No signs, no words, no letters anywhere. Wide shot. Adults only, no children."
   },
   {
    "id": "chair",
@@ -314,7 +314,7 @@
   },
   {
    "id": "robbing",
-   "prompt": "Sam in a burglar mask and striped shirt tiptoes out of a theater with arms full of film reels, the executive faints. Comic. Medium shot. Adults only, no children."
+   "prompt": "Sam in a burglar mask and striped shirt tiptoes out of a theater lobby with arms full of film reels, the executive faints behind him. No signs, no words anywhere. Comic. Medium shot. Adults only, no children."
   },
   {
    "id": "couchlazy",
@@ -386,7 +386,7 @@
   },
   {
    "id": "crowds",
-   "prompt": "A massive flood of stick figures in winter coats pouring into a theater like a river, the cashier surfing on top. Comic. Wide shot. Adults only, no children."
+   "prompt": "A massive flood of stick figures in winter coats pouring into a theater entrance like a river, the cashier surfing on top of the crowd. The building has no sign and no letters. Comic. Wide shot. Adults only, no children."
   },
   {
    "id": "trophy",
