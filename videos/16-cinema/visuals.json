@@ -1121,8 +1121,7 @@
   "at": "c10p0",
   "type": "scene",
   "props": {
-   "id": "lightsdown",
-   "anim": 4
+   "id": "lightsdown"
   }
  },
  {

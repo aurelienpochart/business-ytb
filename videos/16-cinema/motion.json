@@ -231,10 +231,6 @@
    "prompt": "The spotlight sweeps across the dark lobby and stops on the menu board."
   },
   {
-   "id": "lightsdown",
-   "prompt": "The lights dim, the screen glow flickers on Maya and Sam's faces as they munch popcorn."
-  },
-  {
    "id": "nudges",
    "prompt": "The giant fingers poke Sam forward step by step toward the counter."
   },
