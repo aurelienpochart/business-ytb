@@ -26,3 +26,8 @@ Journal tenu par la boucle (pipeline/BOUCLE.md, « Améliorer à chaque vidéo �
 - Noël (17, bonshommes) sortie le 25/12 à 20 h UTC : 2 vues à J+0, rien à juger. Mesure prévue au point du 06/01.
 - AMC (16, ancien style, 01/01) : `check_cartoon.py` échoue (21 illustrations réutilisées 2 à 5 fois, 5,8 s par visuel, 0 bulle, 6 chapitres sans relance). Défaut net à plus de 48 h, mais la refaire coûte ≈ 20 € sur un mois de décembre proche du plafond de 80 €. Décision demandée à aurelien (garder, refaire maintenant, ou décaler au 08/01 et refaire en janvier). Sans réponse, elle sort comme prévue et sert de témoin ancien style contre Noël.
 - Shorts de Noël (27, 28, 29/12) et d'AMC (3, 4, 5/01) : extraits de vidéos animées, titres ≤ 60 caractères, revue, rien à changer.
+
+## 29/12/2026 : AMC refaite en bonshommes (décision d'aurelien)
+
+- aurelien a répondu le 29/12 : « Refait la vidéo dans ce cas ». La refonte d'AMC (videos/16-cinema) en bonshommes est EN COURS dans le fil « The Cost Curve : production automatique » du 26/12, pour la même sortie (01/01 20 h UTC) et ses 3 Shorts (3-5/01).
+- **Boucle du 30/12 : ne pas toucher AMC ni ses Shorts** (pas de revue, pas de reschedule, pas de nouvelle génération sur videos/16-cinema). L'ancienne version reste programmée tant que la nouvelle n'est pas envoyée.
