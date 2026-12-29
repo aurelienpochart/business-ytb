@@ -1,0 +1,232 @@
+{
+ "marquee": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya and Sam walk toward the glowing doors, the marquee bulbs blink in sequence."
+ },
+ "twotickets": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya waves the two tickets proudly, Sam gulps and tugs his collar."
+ },
+ "smell": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya and Sam drift upward following the wavy smell trails, popcorn pops in the machine."
+ },
+ "scale": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The scale tips slowly, the popcorn side sinks and the ticket side rises, Sam scratches his head."
+ },
+ "detective": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The little dollar coin with legs tiptoes away, Maya follows it with the magnifying glass."
+ },
+ "booth": {
+  "model": "veo-3.1-fast-generate-001",
+  "seconds": 4,
+  "prompt": "Maya taps her card on the reader, it beeps with a spark, the cashier yawns."
+ },
+ "split": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The giant scissors snip the dollar in half, the two halves flutter apart."
+ },
+ "truck": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The little truck drives away with the money bags, bouncing, the cashier waves."
+ },
+ "halfhalf": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The coin snaps into two halves, the studio boss and the cashier each grab a half."
+ },
+ "line": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The searchlights sweep the night sky, the line of people shuffles forward."
+ },
+ "bite": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The studio boss chomps a big bite out of the golden ticket, crumbs fly."
+ },
+ "tensteps": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya and Sam stride in big comic steps toward the glowing light on the left."
+ },
+ "counter": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The heavenly light beam pulses over the snack bar, the lights twinkle, Maya and Sam shield their eyes."
+ },
+ "slotboard": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The slot-machine menu board spins its pictures and a shower of coins pours out."
+ },
+ "maya_adds": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya adds the sodas and candy on top, the tower wobbles, Sam staggers."
+ },
+ "kernels": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The few kernels pop and puff up into a huge mountain of popcorn."
+ },
+ "piggy": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Coins pour from the register into the giant popcorn piggy bank, which grins wider."
+ },
+ "goldmine": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The server pushes the mine cart of golden popcorn out of the tunnel, gold sparkles."
+ },
+ "boxing": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The popcorn bucket throws a punch and the movie ticket falls over, the referee raises the bucket's glove."
+ },
+ "horse": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The horse-shaped bucket glows and slowly turns on the shelf, Sam's eyes sparkle."
+ },
+ "rush": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The crowd rushes through the doors, buckets fly off the shelves."
+ },
+ "moneybucket": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The executive dives into the bucket of money, banknotes splash out."
+ },
+ "onlyshop": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The fans in spacesuits shuffle forward in line toward the only shop on the empty planet."
+ },
+ "rewind": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya and Sam spin into the swirling time tunnel, the clocks spin backward."
+ },
+ "durwood": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The theater owner polishes the brass door handle and nods proudly."
+ },
+ "balcony": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "A tumbleweed rolls across the empty balcony, the theater owner slumps his shoulders."
+ },
+ "onecounter": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Two streams of tiny customers flow from both rooms into the one popcorn counter."
+ },
+ "twin": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The theater owner cuts the ribbon with giant scissors, confetti bursts."
+ },
+ "multi": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The doors multiply and fan out one after another, glowing."
+ },
+ "bigbuilding": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "A very long bill unrolls out of the door down to Maya and Sam's feet."
+ },
+ "landlord": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The landlord taps his foot impatiently and wiggles his open palm."
+ },
+ "packed": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The audience cheers and throws popcorn in the air, the screen flashes."
+ },
+ "calendar365": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The landlord rips calendar pages, each page turns into a coin dropping into his bag."
+ },
+ "truckgone": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The little truck drives off toward the sunset and palm trees, getting smaller."
+ },
+ "pays": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The server hands over the coin bag, the landlord tips his top hat."
+ },
+ "lights": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The popcorn bucket's cable glows and all the theater lights switch on one by one."
+ },
+ "giantscreen": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya and Sam's hair blows back from the sound, the giant screen pulses with color."
+ },
+ "shake": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The seat rumbles and shakes, popcorn bounces into the air, Sam holds on."
+ },
+ "map": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Glowing screens sprout across the map as the executive waters them."
+ },
+ "chair": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya reclines on the golden throne-chair, which slowly tilts back as she waves like a queen."
+ },
+ "card": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya raises the shiny card, her cape blows in the wind."
+ },
+ "members": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The crowd waves their shiny cards in the air in a wave motion."
+ },
+ "couchlazy": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya snores on the couch, her chest rising, the card glints on the table."
+ },
+ "walkpast": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Maya and Sam walk past, their heads slowly swivel toward the counter as the smell trails curl."
+ },
+ "hypno": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The spirals spin on the menu board and in Sam's glasses."
+ },
+ "cliff": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The theater building wobbles on the edge of the cliff, pebbles fall."
+ }
+}
