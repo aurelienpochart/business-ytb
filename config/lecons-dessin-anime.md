@@ -31,3 +31,4 @@ Journal tenu par la boucle (pipeline/BOUCLE.md, « Améliorer à chaque vidéo �
 
 - aurelien a répondu le 29/12 : « Refait la vidéo dans ce cas ». La refonte d'AMC (videos/16-cinema) en bonshommes est EN COURS dans le fil « The Cost Curve : production automatique » du 26/12, pour la même sortie (01/01 20 h UTC) et ses 3 Shorts (3-5/01).
 - **Boucle du 30/12 : ne pas toucher AMC ni ses Shorts** (pas de revue, pas de reschedule, pas de nouvelle génération sur videos/16-cinema). L'ancienne version reste programmée tant que la nouvelle n'est pas envoyée.
+- 29/12 (règle d'aurelien « créer au dernier passage ») : les 3 Shorts AMC (3, 4, 5/01) seront créés au passage du **samedi 02/01** à partir de la nouvelle version (passages pré-choisis dans `videos/16-cinema/shorts/<n>/short.json`, à revoir ce jour-là ; avec la nouvelle règle, seuls dim. 3 et lun. 4/01 ont un Short). Les anciens Shorts AMC sont retirés du planning à l'envoi de la nouvelle version.
