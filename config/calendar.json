@@ -350,12 +350,6 @@
       "publish_at": "2027-01-01T17:00:00Z"
     },
     {
-      "kind": "long",
-      "folder": "videos/16-cinema",
-      "video_id": "PDfIvQjlD1k",
-      "publish_at": "2027-01-01T20:00:00Z"
-    },
-    {
       "kind": "short",
       "folder": "videos/17-hallmark/shorts/6",
       "video_id": "vONO4sUMS-A",
@@ -407,6 +401,12 @@
       "kind": "short",
       "folder": "videos/16-cinema/shorts/3",
       "video_id": "v8YYwvyyvK0",
+      "publish_at": null
+    },
+    {
+      "kind": "long",
+      "folder": "videos/16-cinema",
+      "video_id": "PDfIvQjlD1k",
       "publish_at": null
     }
   ]
