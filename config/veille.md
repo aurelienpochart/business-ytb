@@ -149,3 +149,15 @@ Sources : analytics/veille.md du 23/12, recherches web (NRN, Nilson/MPC, Disney)
 ### Ce que la boucle en fait
 - Prochaine vidéo longue (production le 02/01 pour le 08/01) : sujet de la famille « chaîne de restaurants trop chère qui chute » (Wingstop, Crumbl, ou un angle « coût caché » à la Price Is Right), avec un fait à nous ; jamais le même angle que Mr. Company ou Girdley. Ajouté en tête de la réserve.
 - Au moins 3 des 10 titres candidats suivront la structure « situation connue + coût caché » ou « [Marque] Got Too Expensive. Then… », avec nos mots.
+
+## 30/12/2026 (boucle du mercredi, pas de nouvelle longue : AMC programmée le 01/01)
+
+### Constats
+- **Economics Decoded continue de dominer avec la formule « situation connue + coût caché »** : resorts 1,9 M (1 488x), hôtels vides 512 k (403x), « Winning a Car on The Price Is Right Comes With a Bill » 165 k en 14 j (130x), « Your Costco Card Has a Break-Even Number » 27 k en 16 j (21x). Leur « Why Your Popcorn Is More Expensive Than The Movie » ne fait que 7 k (5,7x) : le cinéma n'est pas leur meilleur sujet, notre AMC sort avec un angle différent (où va chaque dollar, l'histoire d'un samedi soir).
+- **Restaurants punis** : « The Shocking Collapse of Wingstop » 746 k en 12 j (63 k/jour), série « (Finally) Getting What They Deserve » (Five Guys 893 k, Wendy's 644 k, McDonald's 625 k), « Crumbl Cookies Fooled the World and Got What They Deserved » 2,1 M en 11 j, « Why Big Pizza Chains Are Struggling » (CNBC, 2,1 M). Toujours le sujet n° 1, confirmé pour la vidéo du 08/01.
+- Titres des outliers : 48 caractères en moyenne, 16 % avec un chiffre ; durée médiane 12 min 9.
+- **Chez nous**, la première vidéo en bonshommes (Noël) prend 56 % de ses vues des suggestions : YouTube la propose à côté d'autres vidéos, ce qu'aucune vidéo à photos n'avait obtenu.
+
+### Ce que la boucle en fait
+- Vidéo du 08/01 (produite le mer. 06/01) : famille « chaîne de restaurants trop chère », angle « coût caché » à nous ; au moins 3 titres candidats en « situation connue + coût caché » (structure Price Is Right / Costco break-even).
+- Shorts du jour : passages « coulisses + chiffre » de la vidéo de Noël (2 $ de pub pour 1 $ de film, un film moins cher qu'un épisode, payé une fois et rediffusé chaque année), dans la lignée du Short « neige au baiser » (135 vues en 2 jours).

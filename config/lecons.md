@@ -18,6 +18,11 @@ Règle : chaque lancement lit `analytics/bilan.md`, met à jour ce fichier (ce q
 - **Réemballer un Short mort** : les 16 Shorts et 2 longues réemballés le 05/12 n'ont pas gagné une seule vue en 7 jours (ex. Ryanair 42 → 42, Netflix 41 → 41, Boeing 26 → 26, Disney 2 → 2). YouTube ne redistribue pas une vidéo déjà testée parce que son titre change. **Réemballage arrêté** (règle de BOUCLE.md modifiée le 12/12/2026). (12/12/2026)
 - **Nouvelles règles du 02/12 seules (titre avant script, 8-10 min, miniature choc)** : Hershey 9 vues et 3 % regardé à J+7 (durée vue 0:17), pire que Boeing (32 %) et Temu (34 %) faits avec l'ancienne méthode. L'emballage ne suffit pas ; le problème est la première minute et l'absence d'impressions. (12/12/2026)
 
+## Observations sans conclusion (30/12/2026)
+
+- **Première vidéo en bonshommes (17, Noël)** : 112 vues en 4 jours (28/jour, meilleur rythme de la chaîne), 59 % regardé (5:59 en moyenne), 56 % des vues depuis les suggestions. Témoins à photos : Hershey 3 %, Kroger 1 %, Children's Place 9 %. Un seul exemple, et un sujet de saison : à confirmer avec AMC (01/01) avant d'en faire une leçon.
+- **Shorts extraits d'une vidéo animée** : « Why It Always Snows Right at the Hallmark Kiss » 135 vues en 2 jours (38 % regardé), 2e meilleur départ de la chaîne ; « Hallmark Lost Half Its Viewers » 17 vues en 1 jour, « Shot in 15 Days » 11 vues à J+0. Les anciens extraits à photos ne marchaient pas (04/12) ; les extraits animés « coulisses » semblent marcher. 3 nouveaux extraits Hallmark (31/12, 01/01, 02/01) pour le vérifier.
+
 ## Observations sans conclusion (23/12/2026)
 
 - Duels 20-21 à J+9-10 : Coca/Pepsi 3, Subway/McDonald's 11. **Ne marche pas** (0 sur 2 au-dessus de 100 vues) : le duel de deux géants ne suffit pas ; Ferrari/Toyota (883) et DG/McDonald's (440) restent des exceptions.
