@@ -435,6 +435,58 @@
   {
    "id": "comments",
    "prompt": "Maya and Sam on their couch facing the viewer, Maya holding a tiny popcorn bag, Sam holding the horse bucket, both looking straight at the camera with raised eyebrows. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "mallspot",
+   "prompt": "Inside a bright shopping mall, the giant box-shaped theater takes the best corner; shoppers with bags stop and stare up at it, and the landlord in top hat rubs his hands at the side. No signs, no words anywhere. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "lossbags",
+   "prompt": "The theater executive at an open window watching dozens of money bags with little wings fly away like a flock of birds into a pink sunset sky. No text. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "ticketprice",
+   "prompt": "The cashier proudly holds up one giant golden movie ticket, as big as a door, while Maya raises her eyebrows next to him. No writing on the ticket. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "jokerocket",
+   "prompt": "Three stick figures in hoodies laughing on a couch launch a small paper rocket shaped like a popcorn bucket out of their living-room window. No text. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "turnstile",
+   "prompt": "The cashier spinning like a cartoon tornado behind the ticket counter, handing tickets to a blur of hands, sweat drops flying. No signs, no words. Comic. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "funnel",
+   "prompt": "Sam slides down a giant rainbow-colored playground slide inside a theater lobby; the slide ends exactly at the popcorn counter where the popcorn server waits with a big bucket. No text. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "longbill",
+   "prompt": "The theater executive unrolls an enormously long paper bill that rolls across the whole lobby floor and out the door, his jaw dropped. No writing on the bill. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "recliners",
+   "prompt": "Maya and Sam sink happily into huge golden leather recliner seats with footrests raised, each holding a giant popcorn bucket, in a dark theater lit by the screen. No text. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "recordscreen",
+   "prompt": "A gigantic glowing theater screen with a golden trophy on top and fireworks bursting around it, a packed audience cheering with arms up. No text, no letters. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "emptylobby",
+   "prompt": "A dark, empty theater lobby with the popcorn machine switched off, a cobweb on the counter and the cashier asleep with his head on the counter. No signs, no words. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "popcornstays",
+   "prompt": "Maya and Sam walk out of the theater doors at night while behind the counter a smiling popcorn bucket with little arms, sitting on a pile of coins, waves goodbye beside the popcorn server. No text. Comic. Wide shot. Adults only, no children."
+  },
+  {
+   "id": "balconydream",
+   "prompt": "The 1950s theater owner stands alone in an empty dusty balcony, holding up an empty golden picture frame shaped like a movie screen, imagining a second crowd. No text. Medium shot. Adults only, no children."
+  },
+  {
+   "id": "summerline",
+   "prompt": "A long line of stick figures in sunglasses and shorts snakes toward a gigantic glowing screen room under a blazing cartoon sun. No signs, no words. Comic. Wide shot. Adults only, no children."
   }
  ]
 }

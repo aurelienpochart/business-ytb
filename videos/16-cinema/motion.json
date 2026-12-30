@@ -237,6 +237,58 @@
   {
    "id": "horseback",
    "prompt": "Sam runs out joyfully hugging the horse bucket, Maya facepalms."
+  },
+  {
+   "id": "mallspot",
+   "prompt": "The shoppers turn their heads up, the landlord rubs his hands together."
+  },
+  {
+   "id": "lossbags",
+   "prompt": "The winged money bags flap away one after another, the executive waves weakly."
+  },
+  {
+   "id": "ticketprice",
+   "prompt": "The cashier lifts the giant ticket higher, Maya's eyebrows go up."
+  },
+  {
+   "id": "jokerocket",
+   "prompt": "The paper rocket lifts off and flies out of the window, the friends laugh."
+  },
+  {
+   "id": "turnstile",
+   "prompt": "The cashier spins faster, tickets flying out to the reaching hands."
+  },
+  {
+   "id": "funnel",
+   "prompt": "Sam slides down the slide and lands at the counter, the server holds out the bucket."
+  },
+  {
+   "id": "longbill",
+   "prompt": "The long bill keeps unrolling across the floor, the executive's jaw drops."
+  },
+  {
+   "id": "recliners",
+   "prompt": "The recliners tilt back slowly, Maya and Sam sigh happily."
+  },
+  {
+   "id": "recordscreen",
+   "prompt": "Fireworks burst around the screen, the audience throws arms up."
+  },
+  {
+   "id": "emptylobby",
+   "prompt": "A spider lowers itself on the cobweb, the cashier snores, chest rising."
+  },
+  {
+   "id": "popcornstays",
+   "prompt": "The popcorn bucket waves goodbye, Maya and Sam walk away."
+  },
+  {
+   "id": "balconydream",
+   "prompt": "The owner lifts the golden frame and looks through it, smiling."
+  },
+  {
+   "id": "summerline",
+   "prompt": "The line shuffles forward, the sun pulses with heat."
   }
  ]
 }

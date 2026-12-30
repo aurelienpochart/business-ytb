@@ -561,6 +561,15 @@
   "at": "c4p2",
   "type": "scene",
   "props": {
+   "id": "balconydream",
+   "anim": 4
+  },
+  "after": "in the same building"
+ },
+ {
+  "at": "c4p2",
+  "type": "scene",
+  "props": {
    "id": "onecounter",
    "caption": "TWICE THE CUSTOMERS",
    "anim": 4
@@ -620,6 +629,16 @@
    "id": "giantbox",
    "caption": "A GIANT BOX"
   }
+ },
+ {
+  "at": "c5p0",
+  "type": "scene",
+  "props": {
+   "id": "mallspot",
+   "anim": 4,
+   "caption": "PRIME MALL SPOTS"
+  },
+  "after": "prime spots"
  },
  {
   "at": "c5p0",
@@ -831,6 +850,15 @@
   "at": "c6p4",
   "type": "scene",
   "props": {
+   "id": "summerline",
+   "anim": 4
+  },
+  "after": "And this summer"
+ },
+ {
+  "at": "c6p4",
+  "type": "scene",
+  "props": {
    "id": "premiumline",
    "caption": "≈ 45% IN PREMIUM ROOMS"
   },
@@ -893,6 +921,16 @@
     "y": 0.3
    }
   }
+ },
+ {
+  "at": "c7p2",
+  "type": "scene",
+  "props": {
+   "id": "ticketprice",
+   "anim": 4,
+   "caption": "$13 A TICKET"
+  },
+  "after": "A regular ticket"
  },
  {
   "at": "c7p3",
@@ -958,6 +996,15 @@
   "at": "c8p1",
   "type": "scene",
   "props": {
+   "id": "emptylobby",
+   "anim": 4,
+   "caption": "NO TICKETS. NO POPCORN."
+  }
+ },
+ {
+  "at": "c8p1",
+  "type": "scene",
+  "props": {
    "id": "knock",
    "anim": 4,
    "say": {
@@ -965,7 +1012,8 @@
     "x": 0.35,
     "y": 0.3
    }
-  }
+  },
+  "after": "But the landlord"
  },
  {
   "at": "c8p1",
@@ -983,6 +1031,21 @@
    "id": "forum",
    "anim": 4
   }
+ },
+ {
+  "at": "c8p2",
+  "type": "scene",
+  "props": {
+   "id": "jokerocket",
+   "anim": 4,
+   "caption": "PARTLY AS A JOKE",
+   "say": {
+    "text": "To the moon!",
+    "x": 0.55,
+    "y": 0.25
+   }
+  },
+  "after": "Partly as a joke"
  },
  {
   "at": "c8p2",
@@ -1036,13 +1099,31 @@
   }
  },
  {
+  "at": "c8p4",
+  "type": "scene",
+  "props": {
+   "id": "lossbags",
+   "anim": 4
+  },
+  "after": "Over five years"
+ },
+ {
+  "at": "c8p5",
+  "type": "scene",
+  "props": {
+   "id": "longbill",
+   "anim": 4,
+   "caption": "STILL ≈ $4B OWED"
+  }
+ },
+ {
   "at": "c8p5",
   "type": "scene",
   "props": {
    "id": "mountain",
-   "caption": "STILL ≈ $4B OWED",
    "anim": 4
-  }
+  },
+  "after": "Each one chips"
  },
  {
   "at": "c8p6",
@@ -1070,9 +1151,18 @@
   "type": "scene",
   "props": {
    "id": "crowds",
-   "caption": "9 MILLION PEOPLE, 4 DAYS",
    "anim": 4
   }
+ },
+ {
+  "at": "c9p1",
+  "type": "scene",
+  "props": {
+   "id": "turnstile",
+   "anim": 4,
+   "caption": "9 MILLION PEOPLE, 4 DAYS"
+  },
+  "after": "More than nine million"
  },
  {
   "at": "c9p2",
@@ -1095,10 +1185,20 @@
   "at": "c9p3",
   "type": "scene",
   "props": {
+   "id": "recordscreen",
+   "anim": 4,
+   "caption": "GIANT SCREENS: RECORDS"
+  }
+ },
+ {
+  "at": "c9p3",
+  "type": "scene",
+  "props": {
    "id": "bucketpeak",
    "caption": "SNACK SALES: ALL-TIME HIGH",
    "anim": 4
-  }
+  },
+  "after": "And at the snack bar"
  },
  {
   "at": "c9p4",
@@ -1107,6 +1207,21 @@
    "id": "recipe",
    "caption": "PEOPLE + PRICIER SEATS + PRICIER POPCORN"
   }
+ },
+ {
+  "at": "c9p4",
+  "type": "scene",
+  "props": {
+   "id": "recliners",
+   "anim": 4,
+   "caption": "PRICIER SEATS",
+   "say": {
+    "text": "Oh, it reclines!",
+    "x": 0.4,
+    "y": 0.25
+   }
+  },
+  "after": "Not just more people"
  },
  {
   "at": "c9p5",
@@ -1143,6 +1258,16 @@
   }
  },
  {
+  "at": "c10p2",
+  "type": "scene",
+  "props": {
+   "id": "funnel",
+   "anim": 4,
+   "caption": "STRAIGHT TO THE SNACK BAR"
+  },
+  "after": "Every one of those nudges"
+ },
+ {
   "at": "c10p3",
   "type": "scene",
   "props": {
@@ -1160,6 +1285,20 @@
   "props": {
    "id": "leftright"
   }
+ },
+ {
+  "at": "c10p4",
+  "type": "scene",
+  "props": {
+   "id": "popcornstays",
+   "anim": 4,
+   "say": {
+    "text": "See you next week!",
+    "x": 0.6,
+    "y": 0.25
+   }
+  },
+  "after": "Most of their popcorn money"
  },
  {
   "at": "c10p5",

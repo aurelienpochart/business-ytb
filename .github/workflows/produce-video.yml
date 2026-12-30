@@ -7,10 +7,15 @@ on:
       video:
         description: Dossier de la vidéo
         default: videos/01-tesla
+      reuse_voice:
+        description: "Facultatif : id d'un run « Produire une vidéo » dont on reprend la voix (artefact prepare, 3 jours), quand le script n'a pas changé"
+        required: false
+        default: ""
 
 permissions:
   contents: write
   id-token: write
+  actions: read
 
 concurrency:
   group: produce-${{ inputs.video }}
@@ -40,7 +45,17 @@ jobs:
       - name: Installer ffmpeg
         run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
 
+      - name: Reprendre la voix d'un run précédent (script inchangé)
+        if: inputs.reuse_voice != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: prepare
+          run-id: ${{ inputs.reuse_voice }}
+          github-token: ${{ github.token }}
+          path: .
+
       - name: Narration (voix Chirp 3 HD, -14 LUFS)
+        if: inputs.reuse_voice == ''
         env:
           GOOGLE_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
         run: |
