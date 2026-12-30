@@ -298,5 +298,70 @@
   "model": "veo-3.1-lite-generate-001",
   "seconds": 4,
   "prompt": "The lights dim, the screen glow flickers on Maya and Sam's faces as they munch popcorn."
+ },
+ "mallspot": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The shoppers turn their heads up, the landlord rubs his hands together."
+ },
+ "lossbags": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The winged money bags flap away one after another, the executive waves weakly."
+ },
+ "ticketprice": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The cashier lifts the giant ticket higher, Maya's eyebrows go up."
+ },
+ "jokerocket": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The paper rocket lifts off and flies out of the window, the friends laugh."
+ },
+ "turnstile": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The cashier spins faster, tickets flying out to the reaching hands."
+ },
+ "funnel": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Sam slides down the slide and lands at the counter, the server holds out the bucket."
+ },
+ "longbill": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The long bill keeps unrolling across the floor, the executive's jaw drops."
+ },
+ "recliners": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The recliners tilt back slowly, Maya and Sam sigh happily."
+ },
+ "recordscreen": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "Fireworks burst around the screen, the audience throws arms up."
+ },
+ "emptylobby": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "A spider lowers itself on the cobweb, the cashier snores, chest rising."
+ },
+ "popcornstays": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The popcorn bucket waves goodbye, Maya and Sam walk away."
+ },
+ "balconydream": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The owner lifts the golden frame and looks through it, smiling."
+ },
+ "summerline": {
+  "model": "veo-3.1-lite-generate-001",
+  "seconds": 4,
+  "prompt": "The line shuffles forward, the sun pulses with heat."
  }
 }
