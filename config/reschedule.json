@@ -113,6 +113,11 @@
       "publish_at": "none",
       "why": "aurelien 29/12 : AMC refaite en bonshommes ; la version 10 min ancien style (uZ3JZM6vTYM) et ses Shorts repassent en privé sans date avant l'envoi de la nouvelle (les nouveaux Shorts seront créés le 02/01)",
       "done": true
+    },
+    {
+      "folder": "videos/16-cinema",
+      "publish_at": "none",
+      "why": "boucle 30/12 : AMC v3 (PDfIvQjlD1k) complétée de 13 scènes (contrôle check_cartoon : 5,5 s par visuel) ; l'ancienne repasse en privé sans date avant l'envoi de la nouvelle, même date 01/01 20 h UTC"
     }
   ]
 }
