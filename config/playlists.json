@@ -62,7 +62,16 @@
     "videos/shorts-originaux/14-costco-hot-dog",
     "videos/shorts-originaux/01-apple-services",
     "videos/shorts-originaux/03-disney",
-    "videos/shorts-originaux/06-lego"
+    "videos/shorts-originaux/06-lego",
+    "videos/17-hallmark/shorts/2"
+   ]
+  },
+  {
+   "title": "Movies & TV: Where the Money Goes",
+   "description": "Popcorn, Christmas movies, giant screens: the real business behind what you watch.",
+   "items": [
+    "videos/17-hallmark",
+    "videos/16-cinema"
    ]
   }
  ]
