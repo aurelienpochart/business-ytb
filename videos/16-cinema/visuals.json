@@ -562,7 +562,7 @@
   "type": "scene",
   "props": {
    "id": "balconydream",
-   "anim": 4
+   "move": "in"
   },
   "after": "in the same building"
  },
@@ -1103,7 +1103,7 @@
   "type": "scene",
   "props": {
    "id": "lossbags",
-   "anim": 4
+   "move": "in"
   },
   "after": "Over five years"
  },
