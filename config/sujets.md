@@ -11,6 +11,7 @@ Piliers : The Business Model, The Supply Chain, Rise & Fall, The Hidden Economic
 ## Vidéos longues
 
 - [ ] (veille du 26/12) Chaîne de restaurants trop chère qui chute : Wingstop ou Crumbl, angle « coût caché » à nous (pas le « rise and fall » déjà fait par Mr. Company et Girdley)
+- [ ] (veille du 02/01) Nike, marque du quotidien en déclin (NBC 1,7 M en 9 j) : angle coût caché à nous, pas le « rise and fall »
 - [x] 09 Œufs : qui a encaissé les œufs à 6 $ (Supply Chain, Journey)
 - [x] 10 Red Lobster : comment l'« Endless Shrimp » a coulé une chaîne de restaurants (Rise & Fall, Timeline)
 - [x] 11 Starbucks : où passent les 9 $ d'une commande (Business Model, Teardown)
