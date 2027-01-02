@@ -18,6 +18,12 @@ Règle : chaque lancement lit `analytics/bilan.md`, met à jour ce fichier (ce q
 - **Réemballer un Short mort** : les 16 Shorts et 2 longues réemballés le 05/12 n'ont pas gagné une seule vue en 7 jours (ex. Ryanair 42 → 42, Netflix 41 → 41, Boeing 26 → 26, Disney 2 → 2). YouTube ne redistribue pas une vidéo déjà testée parce que son titre change. **Réemballage arrêté** (règle de BOUCLE.md modifiée le 12/12/2026). (12/12/2026)
 - **Nouvelles règles du 02/12 seules (titre avant script, 8-10 min, miniature choc)** : Hershey 9 vues et 3 % regardé à J+7 (durée vue 0:17), pire que Boeing (32 %) et Temu (34 %) faits avec l'ancienne méthode. L'emballage ne suffit pas ; le problème est la première minute et l'absence d'impressions. (12/12/2026)
 
+## Observations sans conclusion (02/01/2027)
+
+- **Noël en bonshommes à J+7** : 114 vues (16/jour), 59 % regardé (5:57), 50 % depuis les suggestions. La part regardée tient ; le rythme ralentit après Noël (sujet de saison). AMC sortie hier (2 vues à J+0) : premier vrai point le 06/01.
+- **Extraits animés Hallmark** : neige au baiser 135 (J+5, 37 %), « 15 jours de tournage » 43 (J+3), « moins cher qu'un épisode » 26 en quelques heures, « moitié des spectateurs » 24 (86 % regardé). Médiane des Shorts à photos : 11. Tendance nette (4 sur 4 au-dessus de la médiane) ; la réplique drôle ou la coulisse (neige) bat le chiffre sec. À confirmer avec les Shorts AMC avant d'en faire une leçon.
+- **Shorts AMC du 02/01** : un passage « histoire + gag » (Sam veut le seau-cheval à 70 $, dim. 3/01) contre un passage « chiffre » (18 ¢ du dollar de popcorn, lun. 4/01). L'ancien Short à photos sur le même chiffre (82 ¢) n'avait fait que 3 vues : comparaison directe ancien/nouveau format.
+
 ## Observations sans conclusion (30/12/2026)
 
 - **Première vidéo en bonshommes (17, Noël)** : 112 vues en 4 jours (28/jour, meilleur rythme de la chaîne), 59 % regardé (5:59 en moyenne), 56 % des vues depuis les suggestions. Témoins à photos : Hershey 3 %, Kroger 1 %, Children's Place 9 %. Un seul exemple, et un sujet de saison : à confirmer avec AMC (01/01) avant d'en faire une leçon.
@@ -79,3 +85,4 @@ Règle : chaque lancement lit `analytics/bilan.md`, met à jour ce fichier (ce q
 | 19/12 | 15 Retours de cadeaux (« keep it ») | Durée courte : ≈ 6 min de narration (1 030 mots) au lieu de 8-10 min ; gabarit Journey, sortie le jour de Noël | Part regardée > 30 % et vues/jour au-dessus de la médiane des longues | à mesurer le 01/01 |
 | 19/12 | Shorts 25 retours/Apple, 26 poulet Costco | Chiffre géant en 1re image (comme Toyota/Tesla) + comparaison à un géant connu (Apple) ou à une unité concrète (5 par seconde) | ≥ 100 vues à J+7 pour au moins 1 des 2 | à mesurer le 27-28/12 |
 | 23/12 | Shorts 27 Ruby Tuesday, 28 frais de carte, 29 Disney World | Angles de la veille : actualité < 7 jours sur une catégorie qui cartonne (restaurants assis), prix d'hier contre prix d'aujourd'hui, piège côté client (« cash pays them too ») | ≥ 100 vues à J+7 pour au moins 1 des 3 ; comparer le piège (28) aux deux autres | à mesurer le 31/12-02/01 |
+| 02/01 | Shorts AMC 4 (seau à 70 $) et 5 (18 ¢) | Extrait « histoire + gag » contre extrait « chiffre », même vidéo animée | Le gag fait plus de vues à J+3 | à mesurer le 06-07/01 |

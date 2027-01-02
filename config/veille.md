@@ -161,3 +161,15 @@ Sources : analytics/veille.md du 23/12, recherches web (NRN, Nilson/MPC, Disney)
 ### Ce que la boucle en fait
 - Vidéo du 08/01 (produite le mer. 06/01) : famille « chaîne de restaurants trop chère », angle « coût caché » à nous ; au moins 3 titres candidats en « situation connue + coût caché » (structure Price Is Right / Costco break-even).
 - Shorts du jour : passages « coulisses + chiffre » de la vidéo de Noël (2 $ de pub pour 1 $ de film, un film moins cher qu'un épisode, payé une fois et rediffusé chaque année), dans la lignée du Short « neige au baiser » (135 vues en 2 jours).
+
+## 02/01/2027 (boucle du samedi, pas de vidéo longue)
+
+### Constats
+- **Economics Decoded toujours en tête** : resorts 1,9 M (1 571x), hôtels 519 k (431x), « Winning a Car on The Price Is Right Comes With a Bill » 190 k en 17 j (158x, il accélère), « Your Costco Card Has a Break-Even Number » 27 k (22x). Formule inchangée : situation connue + coût caché, 8 à 13 min.
+- **Restaurants punis, encore** : Wingstop 751 k en 15 j (Mr. Company), série « (Finally) Getting What They Deserve » 626-905 k, « Why Big Pizza Chains Are Struggling » (CNBC, 2,2 M), « The (Overdue) Collapse of Bullsh*t Restaurants » (rooked., 1,8 M). Confirmé pour la vidéo du 08/01.
+- **Déclin de grandes marques** dans les recherches US du mois : Nike (NBC, 1,7 M en 9 j), Oracle (How Money Works, 1,7 M en 3 j).
+- Titres des outliers : 47 caractères, 20 % avec chiffre ; durée médiane 12 min 9.
+
+### Ce que la boucle en fait
+- Vidéo du 08/01 (produite le mer. 06/01) : famille « chaîne de restaurants trop chère », angle coût caché à nous (pas le même que Mr. Company ni rooked.) ; Nike ajouté à la réserve comme marque du quotidien en déclin.
+- Shorts du jour : un extrait « histoire + gag » et un extrait « chiffre » d'AMC, pour mesurer lequel part le mieux (voir config/lecons.md).
