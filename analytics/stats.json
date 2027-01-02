@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:34:42Z",
+ "generated_at": "2027-01-02T09:32:04Z",
  "videos": [
   {
    "id": "7u5rmYz2k-M",
@@ -388,7 +388,7 @@
    "duration": "PT53S",
    "privacy": "public",
    "stats": {
-    "viewCount": "9",
+    "viewCount": "10",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -703,7 +703,7 @@
    "duration": "PT9M48S",
    "privacy": "public",
    "stats": {
-    "viewCount": "13",
+    "viewCount": "14",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -1102,7 +1102,7 @@
    "duration": "PT10M9S",
    "privacy": "public",
    "stats": {
-    "viewCount": "112",
+    "viewCount": "114",
     "likeCount": "3",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -1144,7 +1144,7 @@
    "duration": "PT21S",
    "privacy": "public",
    "stats": {
-    "viewCount": "17",
+    "viewCount": "24",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -1165,7 +1165,7 @@
    "duration": "PT49S",
    "privacy": "public",
    "stats": {
-    "viewCount": "11",
+    "viewCount": "43",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -1178,15 +1178,78 @@
    "region_restriction": null
   },
   {
-   "id": "PDfIvQjlD1k",
+   "id": "DSaMAqh_LL8",
+   "kind": "short",
+   "folder": "videos/17-hallmark/shorts/4",
+   "publish_at": "2026-12-31T17:00:00Z",
+   "title": "Hallmark Makes $2 in Ads for Every $1 It Spends on Movies",
+   "duration": "PT42S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "3",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "gcbYL2ionps",
+   "kind": "short",
+   "folder": "videos/17-hallmark/shorts/5",
+   "publish_at": "2027-01-01T17:00:00Z",
+   "title": "A Hallmark Movie Costs Less Than One TV Crime Episode",
+   "duration": "PT25S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "26",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "59C6RUA9b6c",
    "kind": "long",
    "folder": "videos/16-cinema",
    "publish_at": "2027-01-01T20:00:00Z",
    "title": "AMC Keeps More From Your Popcorn Than Your Ticket",
    "duration": "PT10M56S",
+   "privacy": "public",
+   "stats": {
+    "viewCount": "2",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   },
+   "upload_status": "processed",
+   "rejection": null,
+   "failure": null,
+   "age_restricted": false,
+   "region_restriction": null
+  },
+  {
+   "id": "vONO4sUMS-A",
+   "kind": "short",
+   "folder": "videos/17-hallmark/shorts/6",
+   "publish_at": "2027-01-02T17:00:00Z",
+   "title": "Hallmark Pays for a Movie Once. It Earns Every December",
+   "duration": "PT40S",
    "privacy": "private",
    "stats": {
-    "viewCount": "1",
+    "viewCount": "0",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -1370,7 +1433,7 @@
  "channel": [
   {
    "kind": "youtube#channel",
-   "etag": "wb4QN_EcQ_XKT1WQZRam3yHb4vQ",
+   "etag": "xmKx7yjGDAdqivnfh0OedLmF4WY",
    "id": "UC9jo-GByFScs7WJmBfq8nSg",
    "snippet": {
     "title": "The Cost Curve",
@@ -1402,10 +1465,10 @@
     "country": "FR"
    },
    "statistics": {
-    "viewCount": "4424",
+    "viewCount": "4496",
     "subscriberCount": "15",
     "hiddenSubscriberCount": false,
-    "videoCount": "55"
+    "videoCount": "58"
    }
   }
  ],
@@ -1452,11 +1515,11 @@
    "rows": [
     [
      "7u5rmYz2k-M",
-     1040,
+     1043,
      560,
      155,
      21.09,
-     2,
+     1,
      7
     ],
     [
@@ -1505,6 +1568,24 @@
      4
     ],
     [
+     "6Fvp1ajn5Qg",
+     135,
+     8,
+     18,
+     36.81,
+     0,
+     1
+    ],
+    [
+     "KvE9FMYG1I8",
+     112,
+     420,
+     357,
+     58.67,
+     1,
+     3
+    ],
+    [
      "wTI0-V7peZQ",
      109,
      213,
@@ -1530,24 +1611,6 @@
      94.21,
      5,
      6
-    ],
-    [
-     "KvE9FMYG1I8",
-     78,
-     309,
-     359,
-     59.07,
-     0,
-     1
-    ],
-    [
-     "6Fvp1ajn5Qg",
-     74,
-     5,
-     19,
-     37.71,
-     0,
-     1
     ],
     [
      "V9xGazRsyTo",
@@ -1595,6 +1658,15 @@
      1
     ],
     [
+     "ZvEe57XFLWw",
+     35,
+     4,
+     22,
+     45.31,
+     0,
+     0
+    ],
+    [
      "4f0fBeQMuWU",
      34,
      1,
@@ -1622,6 +1694,15 @@
      0
     ],
     [
+     "YoxThFrcd6A",
+     22,
+     1,
+     18,
+     85.97,
+     0,
+     0
+    ],
+    [
      "l9VQkANQAoU",
      16,
      2,
@@ -1640,6 +1721,15 @@
      1
     ],
     [
+     "97Ia6PY1e5Q",
+     14,
+     43,
+     466,
+     79.31,
+     0,
+     0
+    ],
+    [
      "TwWRLSiHTpc",
      12,
      0,
@@ -1654,15 +1744,6 @@
      1,
      22,
      39.52,
-     0,
-     0
-    ],
-    [
-     "97Ia6PY1e5Q",
-     11,
-     43,
-     466,
-     79.31,
      0,
      0
     ],
@@ -1811,20 +1892,20 @@
      0
     ],
     [
+     "_OB4yILIrj4",
+     6,
+     0,
+     16,
+     37.85,
+     0,
+     0
+    ],
+    [
      "I6nW2N785AI",
      5,
      2,
      38,
      5.57,
-     0,
-     0
-    ],
-    [
-     "_OB4yILIrj4",
-     5,
-     0,
-     23,
-     54.059999999999995,
      0,
      0
     ],
@@ -1928,6 +2009,15 @@
      0
     ],
     [
+     "PDfIvQjlD1k",
+     1,
+     0,
+     46,
+     7.049999999999999,
+     0,
+     0
+    ],
+    [
      "bor2Bw5aCXs",
      1,
      9,
@@ -1978,23 +2068,23 @@
    "rows": [
     [
      "SHORTS",
-     2462,
-     440
+     2542,
+     445
     ],
     [
      "SUBSCRIBER",
-     1345,
-     672
+     1366,
+     688
     ],
     [
      "YT_SEARCH",
-     205,
-     89
+     248,
+     91
     ],
     [
      "RELATED_VIDEO",
-     148,
-     736
+     160,
+     831
     ],
     [
      "YT_OTHER_PAGE",
@@ -2008,18 +2098,18 @@
     ],
     [
      "NO_LINK_OTHER",
-     30,
-     38
+     31,
+     39
+    ],
+    [
+     "EXT_URL",
+     8,
+     2
     ],
     [
      "PLAYLIST",
      7,
      10
-    ],
-    [
-     "EXT_URL",
-     5,
-     1
     ],
     [
      "SHORTS_CONTENT_LINKS",
@@ -2496,6 +2586,24 @@
      126,
      140,
      0
+    ],
+    [
+     "2026-12-28",
+     68,
+     107,
+     1
+    ],
+    [
+     "2026-12-29",
+     63,
+     10,
+     0
+    ],
+    [
+     "2026-12-30",
+     29,
+     3,
+     0
     ]
    ]
   },
@@ -2516,7 +2624,7 @@
    "rows": [
     [
      "US",
-     1314
+     1344
     ],
     [
      "IQ",
@@ -2599,7 +2707,7 @@
     ],
     [
      "YT_SEARCH",
-     27,
+     30,
      37
     ],
     [
@@ -3059,8 +3167,8 @@
    "rows": [
     [
      "YT_SEARCH",
-     6,
-     9
+     9,
+     10
     ],
     [
      "RELATED_VIDEO",
@@ -3222,13 +3330,13 @@
    "rows": [
     [
      "RELATED_VIDEO",
-     44,
-     279
+     56,
+     374
     ],
     [
      "SUBSCRIBER",
-     25,
-     2
+     46,
+     18
     ],
     [
      "NO_LINK_OTHER",
@@ -3246,13 +3354,18 @@
      19
     ],
     [
+     "EXT_URL",
+     1,
+     0
+    ],
+    [
      "PLAYLIST",
      1,
      3
     ]
    ]
   },
-  "sources_PDfIvQjlD1k": {
+  "sources_59C6RUA9b6c": {
    "kind": "youtubeAnalytics#resultTable",
    "columnHeaders": [
     {
