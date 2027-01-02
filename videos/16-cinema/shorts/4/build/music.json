@@ -1,0 +1,15 @@
+{
+  "track": "horizon",
+  "start": 2,
+  "music_lufs": -28.0,
+  "gain_db": -5.22,
+  "duration": 655.67,
+  "cuts": [
+    29.73,
+    129.58,
+    309.05,
+    598.38
+  ],
+  "source_run": "52727081034",
+  "music_run": "52732027846"
+}
